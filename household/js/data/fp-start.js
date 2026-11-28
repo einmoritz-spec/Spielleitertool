@@ -47,8 +47,7 @@ var Z = [
 H["fp/zeit"] = [
  {id: "zeit", t: "Historische Zeitleiste", p: 10, b: [
   "Die Abenteuer dieses Buches spielen während des Brüchigen Friedens, fast 100 Jahre nach dem Verschwinden des Meisters. Die Household-Geschichte steht ausführlich in Household Band I.",
-  {t: "tbl", head: ["Jahr", "Ereignis", "Beschreibung"], rows: Z.map(function(z){ return ["**" + z[0].replace(/ /g, "\u00a0") + "**", "**" + z[1] + "**", z[2]]; })},
-  {t: "bild", s: "fp-s012-historical-time-line", w: 300}
+  {t: "tbl", head: ["Jahr", "Ereignis", "Beschreibung"], rows: Z.map(function(z){ return ["**" + z[0].replace(/ /g, "\u00a0") + "**", "**" + z[1] + "**", z[2]]; })}
  ]}
 ];
 })();

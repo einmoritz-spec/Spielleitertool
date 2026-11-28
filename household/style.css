@@ -448,11 +448,5 @@ body.garten .gkt-map svg{-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit
 /* Saga-Startseite: Verlauf über das ganze Bild (nicht nur die oberen 70 px); Kopfzeile bei der Saga vom Langen Winter in Blau */
 .ss .hero:after{height:auto;bottom:0;background:linear-gradient(90deg,rgba(15,10,20,.5) 0,rgba(15,10,20,.2) 40%,rgba(15,10,20,0) 70%)}
 body.saga-lw .topbar{background:#1b2a3b}
-/* Saga vom Brüchigen Frieden, Zeitleiste: volle Breite nutzen, Bild rechts neben der Tabelle */
-#ab-zeit:has(>.fig){max-width:none;display:grid;grid-template-columns:minmax(0,1fr) 340px;column-gap:40px;align-items:start}
-#ab-zeit:has(>.fig)>h2,#ab-zeit:has(>.fig)>p{grid-column:1/-1}
-#ab-zeit:has(>.fig)>.tbl{grid-column:1;width:100%}
-#ab-zeit:has(>.fig)>.fig{grid-column:2;grid-row:3;float:none;width:100%!important;max-width:340px;margin:0;position:sticky;top:calc(var(--kopf) + var(--sl) + 16px)}
-#ab-zeit:has(>.fig)>.fig img{width:100%;height:auto;display:block}
-#ab-zeit:has(>.fig)>div[style*="clear"]{display:none}
-@media(max-width:900px){#ab-zeit:has(>.fig){grid-template-columns:1fr}#ab-zeit:has(>.fig)>.fig{grid-column:1;grid-row:auto;position:static;margin-top:16px}}
+/* Saga vom Brüchigen Frieden, Zeitleiste: Tabelle über die volle Breite */
+#ab-zeit{max-width:none}

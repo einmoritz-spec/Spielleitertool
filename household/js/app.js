@@ -153,12 +153,13 @@ function render(){
   var P = parse(), tabs = "", bar = "", out = "", mode = P.mode || "haus";
   document.body.classList.toggle("garten", mode === "garten" || (P.m === "gstart"));
   document.body.classList.toggle("saga", P.m === "saga");
+  document.body.classList.toggle("saga-lw", P.m === "saga" && P.s === "lw");
   document.body.classList.toggle("bogenseite", P.m === "bogen");
   document.body.classList.toggle("start", P.m === "start" || P.m === "gstart");
   if(P.m === "start") out = viewStart("haus");
   else if(P.m === "gstart"){ tabs = kopfTabs(P, "garten"); out = viewStart("garten"); }
   else if(P.m === "seite"){ tabs = kopfTabs(P, P.mode); bar = unterleiste(P); out = viewSeite(P); }
-  else if(P.m === "saga"){ tabs = kopfTabs(P, "haus"); var V = viewSaga(P); bar = V.bar; out = V.body; }
+  else if(P.m === "saga"){ tabs = ""; var V = viewSaga(P); bar = V.bar; out = V.body; }
   else if(P.m === "bogen"){ tabs = kopfTabs(P, "haus"); out = HB.ansicht(P.id); }
   var kt = document.getElementById("ktabs"); if(kt) kt.innerHTML = tabs;
   var same = window.__lh === location.hash, y = scrollY; window.__lh = location.hash;

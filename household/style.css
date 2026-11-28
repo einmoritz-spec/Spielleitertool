@@ -444,3 +444,7 @@ body.garten .gkt-map svg{-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit
 .gr-lw .gf:hover span{opacity:1;transform:translate(-50%,0)}
 .gr-lw .gf span b{display:block;font:400 21px Fell,serif;color:var(--akz);letter-spacing:.02em;line-height:1.15}
 .gr-lw .gf span i{display:block;font-style:normal;font-variant:small-caps;letter-spacing:.05em;font-size:13.5px;color:var(--soft);margin-top:1px}
+
+/* Saga-Startseite: Verlauf über das ganze Bild (nicht nur die oberen 70 px); Kopfzeile bei der Saga vom Langen Winter in Blau */
+.ss .hero:after{height:auto;bottom:0;background:linear-gradient(90deg,rgba(15,10,20,.5) 0,rgba(15,10,20,.2) 40%,rgba(15,10,20,0) 70%)}
+body.saga-lw .topbar{background:#1b2a3b}

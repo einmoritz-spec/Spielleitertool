@@ -492,7 +492,8 @@ body.hub .tabs{display:none}
 .page.hub-pg{padding:0}
 .hb{--hh:calc(100vh - 56px);background:#1b1510;display:flex;flex-direction:column;min-height:max(580px,var(--hh))}
 @supports (height:100dvh){.hb{--hh:calc(100dvh - 56px)}body.nohead .hb{--hh:100dvh}}
-body.nohead .hb{--hh:100vh}
+body.nohead .hb,body.hub .hb{--hh:100vh}
+@supports (height:100dvh){body.hub .hb{--hh:100dvh}}
 .hb-st{display:flex;flex:1 1 auto;min-height:520px;gap:3px;overflow:hidden}
 .hp{position:relative;flex:1 1 0;min-width:0;overflow:hidden;cursor:pointer;isolation:isolate;contain:paint;color:#fff;transition:flex-grow .8s cubic-bezier(.5,0,.15,1)}
 .hp.on{flex-grow:3.2;cursor:default}

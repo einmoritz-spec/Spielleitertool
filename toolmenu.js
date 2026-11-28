@@ -162,7 +162,7 @@
   /* Charakterbogen-Symbol oben rechts: Ziel je System (Hash oder Seite) */
   var BOGENZIEL = {household:"#bogen", hh_garten:"#bogen", savageworlds:"#bogen", pico:"#bogen/picnic", mausritter:"#maeuse/bogen", dragonbane:"#n/bogen", db_arkand:"#n/bogen",
     triangle:"#ark/bogen", wildsea:"#bogen", spire:"#bogen", heart:"#bogen", ht_blackops:"#bogen", ht_doors:"#bogen", ht_dagger:"#bogen", discworld:"#k/charaktere/5",
-    tftl:"#bogen", tftl_flood:"#flood/bogen", tftl_es:"#es/bogen", vaesen:"#bogen", vae_mbi:"#bogen", vae_car:"#bogen", slugblaster:"#crew", sb_oolroob:"#crew",
+    tftl:"#kids", tftl_flood:"#flood/kids", tftl_es:"#es/reisende", vaesen:"#bogen", vae_mbi:"#bogen", vae_car:"#bogen", slugblaster:"#crew", sb_oolroob:"#crew",
     intotheodd:"#bogen", cityofmist:"ersteller.html", cm_rw:"ersteller.html", cm_ss:"ersteller.html", otherscape:"ersteller.html",
     paynetown:"../cityofmist/ersteller.html", locallegends:"../cityofmist/ersteller.html"};
   function sgBtns(){

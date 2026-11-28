@@ -958,3 +958,9 @@ body.os-start .topbar .brand,body.os-start .topbar .tm-caret{transition:opacity 
 .os-bx-img img{position:absolute;right:6%;top:16%;width:min(78%,560px);transform:rotate(-2.5deg);box-shadow:0 10px 30px rgba(0,0,0,.6);border-radius:3px;transition:transform .35s}
 .os-bx:hover .os-bx-img img{transform:rotate(-1deg) translateY(-5px)}
 @media(max-width:700px){.os-bx{flex-direction:column;height:auto}.os-bx-lab{width:auto;margin:0;clip-path:none;padding:18px 20px}.os-bx-img{height:150px}}
+/* eingeklappte Leiste: schmaler Streifen mit gut sichtbarem, klickbarem Ausklapp-Pfeil */
+.osrail.rail-off>.osnav{width:28px;max-width:28px;height:auto;min-height:60px;overflow:visible}
+.osrail.rail-off>.osnav .otree,.osrail.rail-off>.osnav .oflat{display:none}
+.osnav .orail-x{width:24px;height:28px;display:flex;align-items:center;justify-content:center;padding:0;font-size:1.3rem;color:var(--text);opacity:.75;z-index:5}
+.osnav .orail-x:hover{opacity:1}
+.osrail.rail-off>.osnav .orail-x{left:2px;right:auto;top:4px;transform:rotate(180deg)}

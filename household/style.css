@@ -450,3 +450,13 @@ body.garten .gkt-map svg{-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit
 body.saga-lw .topbar{background:#1b2a3b}
 /* Saga vom Brüchigen Frieden, Zeitleiste: Tabelle über die volle Breite */
 #ab-zeit{max-width:none}
+
+/* Saga: Untermenü steht in der Kopfzeile, kleiner, eine Zeile */
+body.saga{--sl:0px}
+body.saga .ktabs{flex:0 1 auto;min-width:0;flex-wrap:nowrap;align-items:center;gap:0;overflow:hidden}
+body.saga .ktabs a{font-size:14px;letter-spacing:.02em;padding:0 8px;height:28px;border-radius:3px;flex:none}
+body.saga .ktabs a.nm{padding-right:10px;margin-right:4px;border-right:1px solid rgba(255,255,255,.3);border-radius:0}
+body.saga .ktabs a.on{background:rgba(255,255,255,.16);color:#fff}
+body.saga .ktabs a.on:after{display:none}
+@media(max-width:1200px){body.saga .ktabs a{font-size:12px;padding:0 5px;letter-spacing:.01em}}
+@media(max-width:900px){body.saga .ktabs{flex-wrap:wrap;align-content:center;height:var(--kopf)}body.saga .ktabs a{height:24px;font-size:12px;padding:0 5px}}

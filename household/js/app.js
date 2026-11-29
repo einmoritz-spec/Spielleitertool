@@ -131,8 +131,10 @@ function sagaStart(k){
 function viewSaga(P){
   var S = HH_SAGAS[P.s], sub = "";
   S.unter.forEach(function(u){ if(u[0] === P.sub) sub = u[0]; });
-  var bar = '<div class="sl" style="background:' + S.farbe + '"><a class="nm' + (sub ? '' : ' on') + '" onclick="go(\'' + P.s + '\')">' + esc(S.t) + '</a>' +
-    S.unter.map(function(u){ return '<a class="' + (u[0] === sub ? 'on' : '') + '" onclick="go(\'' + P.s + '/' + u[0] + '\')">' + esc(u[1]) + '</a>'; }).join("") + '</div>';
+  var bar = "";
+  var kt = '<a class="nm' + (sub ? '' : ' on') + '" onclick="go(\'' + P.s + '\')">' + 'Start</a>' +
+    S.unter.map(function(u){ return '<a class="' + (u[0] === sub ? 'on' : '') + '" onclick="go(\'' + P.s + '/' + u[0] + '\')">' + esc(u[1]) + '</a>'; }).join("");
+  window.__sagaTabs = kt;
   var name = sub ? S.unter.filter(function(u){ return u[0] === sub; })[0][1] : S.t;
   var tx = HH_TEXT[P.s + "/" + sub], book = P.s === "fp" ? "hh_a2" : "hh_a1";
   if(!sub) return {bar: bar, body: sagaStart(P.s)};
@@ -159,7 +161,7 @@ function render(){
   if(P.m === "start") out = viewStart("haus");
   else if(P.m === "gstart"){ tabs = kopfTabs(P, "garten"); out = viewStart("garten"); }
   else if(P.m === "seite"){ tabs = kopfTabs(P, P.mode); bar = unterleiste(P); out = viewSeite(P); }
-  else if(P.m === "saga"){ tabs = ""; var V = viewSaga(P); bar = V.bar; out = V.body; }
+  else if(P.m === "saga"){ var V = viewSaga(P); tabs = window.__sagaTabs; bar = V.bar; out = V.body; }
   else if(P.m === "bogen"){ tabs = kopfTabs(P, "haus"); out = HB.ansicht(P.id); }
   var kt = document.getElementById("ktabs"); if(kt) kt.innerHTML = tabs;
   var same = window.__lh === location.hash, y = scrollY; window.__lh = location.hash;

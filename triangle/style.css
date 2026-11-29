@@ -472,3 +472,19 @@ h2 .an,h1 .an{color:var(--blau)}
 
 /* Werkzeug → Leiten: Überschrift steht nur in der Seitenleiste, rechts nur die Seitenangabe */
 .lesen .seitenref{margin:0 0 10px;font-size:13px;line-height:1}.lesen .seitenref .pg,.lesen .seitenref a{margin-left:0}
+
+/* Werkzeug: Breite nutzen – Text und Blöcke fließen in Spalten nebeneinander; Überschrift, Tabellen und breite Bilder laufen über die volle Breite */
+@media(min-width:1100px){
+.lesen.werk{column-width:560px;column-gap:56px;max-width:none!important}
+.lesen.werk>*{break-inside:avoid-column;margin-left:0;margin-right:0}
+.lesen.werk>:is(h1,table,hr,.desk,.sp2,.wkc-knopf,.tbl,.tabelle),
+.lesen.werk>:is(div,section,article):has(table,.desk){column-span:all}
+.lesen.werk>.kasten,.lesen.werk>[class*="kasten"]{margin-right:84px}
+.lesen.werk>:is(p,ul,ol,h2,h3,h4){max-width:none!important}
+}
+@media(min-width:1100px){
+.lesen.werk:has(>.wkc-chaos){columns:auto;column-width:auto}
+.lesen.werk>.wkc-chaos{max-width:none;width:100%;grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
+.lesen.werk:has(>.wkb-w){columns:auto;column-width:auto}
+.lesen.werk>.wkb-w{max-width:min(100%,1180px)}
+}

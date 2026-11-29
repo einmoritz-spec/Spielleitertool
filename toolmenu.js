@@ -1,3 +1,5 @@
+/* Vollbild (Taste v): Pfeiltasten sehen die Leisten kurz wieder – muss vor der Pfeil-Navigation registriert sein */
+(function(){ var H = document.documentElement; window.addEventListener("keydown", function(e){ if(!H.classList.contains("vb") || !/^Arrow/.test(e.key)) return; H.classList.remove("vb"); requestAnimationFrame(function(){ H.classList.add("vb"); }); }, true); })();
 /* Systemwechsel: kleiner, unauffälliger Dropdown-Pfeil rechts neben dem Systemnamen (.brand) in der Kopfzeile.
    Das Menü übernimmt Farben/Schrift des aktuellen Systems. */
 (function(){
@@ -458,4 +460,31 @@
   if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
   window.addEventListener("load", function(){ later(50); });
   document.addEventListener("load", function(e){ if(e.target && e.target.tagName === "IMG" && window.scrollY <= 4) later(80); }, true);
+})();
+
+/* Taste „v“: Vollbild – nur der Inhalt, ohne Kopfzeile, Seitenleiste und andere Bedienelemente. Die Pfeiltasten steuern weiter wie gewohnt; Esc beendet. */
+(function(){
+  var H = document.documentElement, CH = ".topbar,body>header,#topbar,.tm-sg,.tm-bogen,.pn-btn,#pnBtn,.tb-burger,.bf-bar,.side,.nside,.osnav,.onav,.ll-rnav,.ni-nav,.lm-toc,.lm-crumb,.lm-tabs,.unter,.subbar,.ktabs,.ksub,.sl,.fold,.col,.orail-x,#nsT,.rail,.sidecol,.vside,.leiste,.eltern-nav,.tabs,.subtabs,.stabs,.mainnav,nav.sub";
+  var st = document.createElement("style");
+  st.textContent =
+    "html.vb body{padding-top:0!important}" +
+    "html.vb :is(" + CH + "){display:none!important}" +
+    "html.vb :is(.lay,.wrap,.shell,.lm-shell,.osrail,.orail,.ll-rail,.ni-rail,.lm-book,.layout){grid-template-columns:minmax(0,1fr)!important;padding-left:0!important}" +
+    "html.vb :is(.lay,.wrap,.osrail,.orail,.ll-rail,.ni-rail)>*{max-width:none}";
+  document.head.appendChild(st);
+  function an(v, fs){
+    H.classList.toggle("vb", v);
+    if(fs !== false){
+      try{ if(v && !document.fullscreenElement && H.requestFullscreen) H.requestFullscreen().catch(function(){}); else if(!v && document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(function(){}); }catch(x){}
+    }
+    window.scrollTo(window.scrollX, window.scrollY);
+  }
+  window.vollbild = function(v){ an(v === undefined ? !H.classList.contains("vb") : v); };
+  document.addEventListener("keydown", function(e){
+    if(e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
+    var t = e.target || {}; if(/INPUT|TEXTAREA|SELECT/.test(t.tagName || "") || t.isContentEditable) return;
+    if(e.key === "v" || e.key === "V"){ e.preventDefault(); window.vollbild(); }
+    else if(e.key === "Escape" && H.classList.contains("vb") && !document.querySelector(".modal,.gzoom,.bv-open")){ an(false); }
+  });
+  document.addEventListener("fullscreenchange", function(){ if(!document.fullscreenElement && H.classList.contains("vb")) an(false, false); });
 })();

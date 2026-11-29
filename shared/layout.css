@@ -91,3 +91,6 @@ body .scn.stack .scn-r{position:static!important;max-height:none!important;overf
 body .scn.stack .scn-r>*{display:block!important;width:auto!important;margin:0!important;break-inside:auto}
 body .scn.stack .scn-rh{grid-column:1/-1;position:static;padding:0 0 2px}
 @media (min-width:1100px){.scn-r.long{position:static!important}}
+/* Keine Vor-/Zurück-Leiste am unteren Rand */
+.pager{display:none!important}
+body:has(.pager){padding-bottom:0}

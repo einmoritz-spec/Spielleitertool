@@ -494,6 +494,8 @@ body.hub .tabs{display:none}
 @supports (height:100dvh){.hb{--hh:calc(100dvh - 56px)}body.nohead .hb{--hh:100dvh}}
 body.nohead .hb,body.hub .hb{--hh:100vh}
 @supports (height:100dvh){body.hub .hb{--hh:100dvh}}
+body.hub{overflow:hidden}
+body.hub .topbar{position:fixed;top:0;left:0;right:0}
 .hb-st{display:flex;flex:1 1 auto;min-height:520px;gap:3px;overflow:hidden}
 .hp{position:relative;flex:1 1 0;min-width:0;overflow:hidden;cursor:pointer;isolation:isolate;contain:paint;color:#fff;transition:flex-grow .8s cubic-bezier(.5,0,.15,1)}
 .hp.on{flex-grow:3.2;cursor:default}

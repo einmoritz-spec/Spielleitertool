@@ -262,3 +262,8 @@ body.start{background:#05060f}
 .bw-chips .bw-plus{width:20px;height:20px;border-radius:50%;border:1px solid #1a1a1a;background:transparent;color:inherit;opacity:.6;font-weight:500;font-size:14px;line-height:1;font-family:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;flex:none}
 .bw-chips .bw-chip:hover,.bw-chips .bw-plus:hover{opacity:1}
 .bw-bar{justify-content:space-between!important;align-items:center}
+
+@supports (height:100dvh){.hero{height:100dvh}}
+body.start{overflow:hidden;background:#05060f}
+body.start .topbar{position:fixed;top:0;left:0;right:0}
+@media(max-height:640px){body.start{overflow:auto}}

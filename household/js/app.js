@@ -132,8 +132,7 @@ function viewSaga(P){
   var S = HH_SAGAS[P.s], sub = "";
   S.unter.forEach(function(u){ if(u[0] === P.sub) sub = u[0]; });
   var bar = "";
-  var kt = '<a class="nm' + (sub ? '' : ' on') + '" onclick="go(\'' + P.s + '\')">' + 'Start</a>' +
-    S.unter.map(function(u){ return '<a class="' + (u[0] === sub ? 'on' : '') + '" onclick="go(\'' + P.s + '/' + u[0] + '\')">' + esc(u[1]) + '</a>'; }).join("");
+  var kt = S.unter.map(function(u){ var an = u[0] === sub || (u[0] === "einleitung" && !sub); return '<a class="' + (an ? 'on' : '') + '" onclick="go(\'' + P.s + '/' + u[0] + '\')">' + esc(u[1]) + '</a>'; }).join("");
   window.__sagaTabs = kt;
   var name = sub ? S.unter.filter(function(u){ return u[0] === sub; })[0][1] : S.t;
   var tx = HH_TEXT[P.s + "/" + sub], book = P.s === "fp" ? "hh_a2" : "hh_a1";

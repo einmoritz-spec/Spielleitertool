@@ -898,7 +898,7 @@ details.kit{border-top-color:var(--tone)!important}.kb-txt p,.kb-concept{max-wid
 .ktabs a.on{color:var(--tone);background:#101c30}
 .ossub{display:none;position:sticky;top:56px;z-index:49;height:42px;padding:0 16px;gap:2px;align-items:stretch;background:#101c30;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
 .ossub.on{display:flex}
-.ossub a{display:flex;align-items:center;padding:0 16px;font:500 13px/1 var(--f-kopf,inherit);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);cursor:pointer;white-space:nowrap}
+.ossub a{display:flex;align-items:center;padding:0 14px;font:500 12px/1 var(--f-kopf,inherit);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);cursor:pointer;white-space:nowrap}
 .ossub a:hover{color:#fff}.ossub a.on{color:#fff;box-shadow:inset 0 -3px 0 var(--tone)}
 body.osnav .topbar{border-bottom:0}
 body.ossub-on .prail{top:100px;height:calc(100vh - 100px)}
@@ -910,7 +910,9 @@ body.ossub-on .osnav{top:110px}
 @media (min-width:1200px){.os-grps{grid-template-columns:repeat(6,1fr)}.os-grp:nth-child(1){grid-column:span 2;order:2}.os-grp:nth-child(2){grid-column:span 6;order:1}.os-grp:nth-child(3){grid-column:span 4;order:3}.os-grp .os-grid{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
 .case-tabbar.notebar{border:0;margin:0;height:0;overflow:visible;justify-content:flex-end;position:relative;z-index:3}
 .case-tabbar.notebar>*{margin-top:8px}
-.ktabs.adv a{padding:0 14px}
+.ktabs.adv a{padding:0 10px;font-size:12px;letter-spacing:.08em}
+.ktabs.adv{margin-left:8px}
+@media(max-width:1300px){.ktabs.adv a{padding:0 7px;font-size:11px;letter-spacing:.05em}}
 /* Karten füllen jede Zeile ganz aus (keine halbleeren Zeilen) */
 .os-cgrid{display:flex;flex-wrap:wrap;align-items:stretch}
 .os-cgrid>.os-card{flex:1 1 330px;box-sizing:border-box}

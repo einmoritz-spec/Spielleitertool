@@ -63,7 +63,8 @@ function viewBuch(){
       '<div class="op"><small>Abschnitt ' + (i + 1) + '</small><b>' + esc(a.t) + '</b><span>' + a.sub.map(esc).join(" · ") + '</span></div></a>';
   }).join("");
   function zettel(k, lab, t, bild, c, items){
-    return '<div class="zt ' + k + '" style="--f:' + c + '"><div class="cv" style="background-image:url(' + IMG + bild + '.webp)"></div><div class="k">' + esc(lab) + '</div><div class="t">' + esc(t) + '</div><ol>' + items + '</ol></div>';
+    var go = "location.hash='#s/" + (k === "pilot" ? "aj" : k) + "'";
+    return '<div class="zt ' + k + '" style="--f:' + c + '"><div class="cv zl" onclick="' + go + '" style="background-image:url(' + IMG + bild + '.webp)"></div><div class="k zl" onclick="' + go + '">' + esc(lab) + '</div><div class="t zl" onclick="' + go + '">' + esc(t) + '</div><ol>' + items + '</ol></div>';
   }
   var z = zettel("pilot", "Pilot", "Ins Auge des Sturms", BC_PILOT.img, "#1d2c4d", '<li onclick="epGo(\'pilot\',\'' + BC_PILOT.b + '\',' + BC_PILOT.s + ')"><span>P</span>Ins Auge des Sturms</li><li onclick="epGo(\'quetzalcoatl\',\'' + BC_PILOT.b + '\',228)"><span>Z</span>' + esc(BC_PILOT.t) + '</li><li onclick="epGo(\'bogen-fertig\',\'' + BC_PILOT.b + '\',230)"><span>A</span>Fertige Abenteurer</li>');
   z += BC_STAFFELN.map(function(st){

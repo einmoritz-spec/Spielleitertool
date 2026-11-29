@@ -966,3 +966,6 @@ body.os-start .topbar .brand,body.os-start .topbar .tm-caret{transition:opacity 
 .osnav .orail-x{width:24px;height:28px;display:flex;align-items:center;justify-content:center;padding:0;font-size:1.3rem;color:var(--text);opacity:.75;z-index:5}
 .osnav .orail-x:hover{opacity:1}
 .osrail.rail-off>.osnav .orail-x{left:2px;right:auto;top:4px;transform:rotate(180deg)}
+/* Zitat-Kasten im Job-Kopf läuft neben dem Titelbild, nicht darunter */
+.jb-head .jb-lead .blk-read,.jb-head .jb-lead .blk-note{display:flow-root}
+.jb-head .jb-lead .blk-read::after{display:none}

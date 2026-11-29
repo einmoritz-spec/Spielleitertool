@@ -87,8 +87,8 @@ function osAdvItem(a,k,kind){
   const ok = hasData(a.id), c = OS_COVER[a.id], n = String(k+1).padStart(2,"0");
   const bg = c ? `background-image:url(${c[0]});background-position:${c[1]}` : "";
   const st = `--c:${OS_ADV_C[k%OS_ADV_C.length]};--k:${k}`, act = ok ? `onclick="osLaunch(this,'${a.id}')"` : "disabled";
-  if(kind==="ax") return `<button class="os-ax-s" style="${st}" ${act} aria-label="${esc(a.titel)} starten"><span class="os-ax-i" style="${bg}"></span><span class="os-ax-n">${n}</span><span class="os-ax-sm">${esc(a.titel)}</span><span class="os-ax-lg"><em>${esc(ok?a.tag:"in Arbeit")}</em><b>${esc(a.titel)}</b><span><i>${OS_PLAY}Starten</i>${esc(a.seiten)}</span></span></button>`;
-  return `<button class="os-big${ok?"":" off"}" style="${st}" ${act} aria-label="${esc(a.titel)} starten"><span class="ob-img" style="${bg}"></span><span class="ob-n">${n}</span><span class="ob-tx"><em>${esc(ok?a.tag:"in Arbeit")}</em><b>${esc(a.titel)}</b><span class="ob-p">${esc(a.seiten)}</span><span class="ob-more"><span><small>${esc(a.sub)}</small><i class="ob-go">${OS_PLAY}Starten</i></span></span></span></button>`;
+  if(kind==="ax") return `<button class="os-ax-s" style="${st}" ${act} aria-label="${esc(a.titel)} starten"><span class="os-ax-i" style="${bg}"></span><span class="os-ax-n">${n}</span><span class="os-ax-sm">${esc(a.titel)}</span><span class="os-ax-lg"><em>${esc(ok?a.tag:"in Arbeit")}</em><b>${esc(a.titel)}</b><span><i>${OS_PLAY}Starten</i></span></span></button>`;
+  return `<button class="os-big${ok?"":" off"}" style="${st}" ${act} aria-label="${esc(a.titel)} starten"><span class="ob-img" style="${bg}"></span><span class="ob-n">${n}</span><span class="ob-tx"><em>${esc(ok?a.tag:"in Arbeit")}</em><b>${esc(a.titel)}</b><span class="ob-more"><span><small>${esc(a.sub)}</small><i class="ob-go">${OS_PLAY}Starten</i></span></span></span></button>`;
 }
 function osLaunch(el,id){
   if(el.classList.contains("go")) return; el.classList.add("go");
@@ -105,7 +105,7 @@ const OS_COVER = {
 };
 function renderAdvList(){
   let h = "";
-  const card = a => { const ok = hasData(a.id), c = OS_COVER[a.id]; return `<button class="os-ac ${ok?"":"off"}" ${ok?`onclick="location.hash='#/adv/${a.id}'"`:"disabled"}><span class="os-ac-img" ${c?`style="background-image:url(${c[0]});background-position:${c[1]}"`:""}><em>${esc(ok?a.tag:"in Arbeit")}</em></span><span class="os-ac-b"><span class="os-ac-h"><b>${esc(a.titel)}</b><i>${esc(a.seiten)}</i></span><small>${esc(a.sub)}</small></span></button>`; };
+  const card = a => { const ok = hasData(a.id), c = OS_COVER[a.id]; return `<button class="os-ac ${ok?"":"off"}" ${ok?`onclick="location.hash='#/adv/${a.id}'"`:"disabled"}><span class="os-ac-img" ${c?`style="background-image:url(${c[0]});background-position:${c[1]}"`:""}><em>${esc(ok?a.tag:"in Arbeit")}</em></span><span class="os-ac-b"><span class="os-ac-h"><b>${esc(a.titel)}</b></span><small>${esc(a.sub)}</small></span></button>`; };
   h += `<div class="sec-h">Abenteuer</div><div class="os-acg">${OS_ADV_LIST.filter(a=>a.kat===undefined).map(card).join("")}</div>`;
   $("app").innerHTML = ``+h;
 }

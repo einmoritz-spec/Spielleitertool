@@ -92,14 +92,14 @@
     dd.addEventListener("contextmenu", function(e){ e.preventDefault(); });
     dd.addEventListener("click", function(e){ if(longHit){ e.stopPropagation(); e.preventDefault(); longHit = false; } }, true);
     dd.addEventListener("click", function(e){
-      var b = e.target.closest("button"); if(!b) return; var m = b.dataset.m; if(m===c) return close();
+      var b = e.target.closest("button"); if(!b) return; var m = b.dataset.m; if(m===c){ if(m==="tftl" && /\/tftl\//.test(location.pathname)) location.hash = "hub"; return close(); }
       if(/^cm_|^cityofmist$/.test(m) && /\/cityofmist\//.test(location.pathname)){ location.hash = TOOLS.filter(function(t){return t[0]===m;})[0][3].split("/")[1]; return close(); }
       if(/^vae/.test(m) && /\/vaesen\//.test(location.pathname)){ location.hash = m==="vaesen" ? "start" : TOOLS.filter(function(t){return t[0]===m;})[0][3].split("/")[1]; return close(); }
       if(/^db_arkand$|^dragonbane$/.test(m) && /\/dragonbane\//.test(location.pathname)){ location.hash = m==="dragonbane" ? "start" : "arkand"; return close(); }
       if(/^ht_|^heart$/.test(m) && /\/heart\//.test(location.pathname)){ location.hash = m==="heart" ? "start" : m==="ht_blackops" ? "blackops" : m==="ht_doors" ? "doors" : "dagger"; return close(); }
-      if(/^tftl/.test(m) && /\/tftl\//.test(location.pathname)){ location.hash = m==="tftl" ? "start" : m==="tftl_flood" ? "flood" : "es"; return close(); }
+      if(/^tftl/.test(m) && /\/tftl\//.test(location.pathname)){ location.hash = m==="tftl" ? "hub" : m==="tftl_flood" ? "flood" : "es"; return close(); }
       try{ localStorage.setItem("gm_tool_mode_v1", /^tftl/.test(m) ? "tftl" : /^vae/.test(m) ? "vaesen" : /^cm_/.test(m) ? "cityofmist" : /^ht_/.test(m) ? "heart" : m==="db_arkand" ? "dragonbane" : m); }catch(x){}
-      var t = TOOLS.filter(function(t){ return t[0]===m; })[0]; location.href = BASE + t[3];
+      var t = TOOLS.filter(function(t){ return t[0]===m; })[0]; location.href = BASE + (m === "tftl" ? "tftl/#hub" : t[3]);
     });
     document.body.appendChild(dd);
     var r = caret.getBoundingClientRect(), w = dd.offsetWidth;

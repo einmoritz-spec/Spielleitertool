@@ -469,3 +469,6 @@ h2 .an,h1 .an{color:var(--blau)}
 .lesebuch[data-t]{z-index:3}
 .bild:has(.lesebuch){position:relative}
 #leseTip{position:fixed;z-index:200;background:#000c;color:#fff;font:12px/1 Fig,sans-serif;padding:5px 8px;border-radius:4px;pointer-events:none;white-space:nowrap}
+
+/* Werkzeug → Leiten: Überschrift steht nur in der Seitenleiste, rechts nur die Seitenangabe */
+.lesen .seitenref{margin:0 0 10px;font-size:13px;line-height:1}.lesen .seitenref .pg,.lesen .seitenref a{margin-left:0}

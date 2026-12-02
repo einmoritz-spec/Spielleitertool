@@ -2,7 +2,7 @@
 
 Ausgangslage im Repo: Corebook + Rules Apocrypha sind komplett eingebaut (Schritte 0–8 aus `plan/MOERKBORG_PLAN.md`), die Startseite „Bibliothek“ steht, alle anderen Bücher sind dort nur „Nur PDF“-Karten. Offen aus dem alten Plan: Schritt 9 (Abschlusskontrolle) und der Charakterbogen.
 
-Neu hochgeladen: 22 PDFs, ~1.400 Seiten, ~270.000 Wörter Englisch (inkl. Cy_Borg und Cy Map, nachgereicht am 2. Dez.).
+Neu hochgeladen: 24 PDFs, ~1.550 Seiten, ~300.000 Wörter Englisch (inkl. Cy_Borg, Cy Map, Bork Borg, Blood Borg – alle Bücher aus dem Drive sind damit da).
 
 ---
 
@@ -28,10 +28,10 @@ Neu hochgeladen: 22 PDFs, ~1.400 Seiten, ~270.000 Wörter Englisch (inkl. Cy_Bor
 | **Star Borg – Rebel Handbook** | 28 S., ~6 Tsd. | Spielerbuch eines Star-Wars-artigen Hacks (Rebellenschiff, W6-Tabellen) | Untersetting |
 | **Sölitary Depths** | 36 S. A4, ~5 Tsd. | **Solo-Ergänzung** zu „Sölitary Defilement“ | fällt unter „Solo-Regeln weglassen“ – Frage an Moritz |
 | **Cy_Borg** (Grundbuch, Doppelseiten) | 85 Doppelseiten, ~26 Tsd. | eigenständiges Cyberpunk-Spiel: Stadt Cy (Bezirke), Klassen, Waffen, Rüstung, Cyberware, Drogen, Apps, Hacking, Kampf, Drohnen, Konzerne, Auftrags-/Stadt-Generatoren, Abenteuer „Lucky Flight Takedown“ (Casino, Stockwerke, Keller) | eigenes Untersetting |
+| **Blood Borg** | 124 S., ~25 Tsd. | eigenständiges Vampir-Punk-Spiel im Collage-/Fanzine-Stil (Klassen, Blut, Spell-Zines, Fahrzeuge, Drogen, Feinde, Gebäudepläne) | eigenes Untersetting |
+| **Bork Borg** | 21 S. Letter, ~5 Tsd. | Hunde-Hack: Hunde-Klassen, „Dog Tools“, Spielmodus „Shimmering Fields“, Szenario „The Kennels of Galgenbeck“ | Untersetting |
 | **Gutter PVNKS** | 48 S., ~13 Tsd. | Zusatz für Cy_Borg (Arcadia, Kulte, Figuren, Orte) | in Cy_Borg einsortieren |
 | **Cy Map** | 5 Seiten A2 | Stadtplan von Cy in mehreren Ebenen (mit/ohne Beschriftung, nur Straßen) | Karte von Cy_Borg (Taste „m“), Ebenen umschaltbar |
-
-**Fehlen noch** (stehen in der Bibliothek, aber nicht hochgeladen): Bork Borg, Blood Borg.
 
 **Entschieden (2. Dez. 2026):** Forbidden Psalm und Rotten Bits werden weggelassen (Miniaturen-Tabletop, kein Rollenspiel) – Karten in der Bibliothek entfernen.
 
@@ -64,17 +64,26 @@ Neu hochgeladen: 22 PDFs, ~1.400 Seiten, ~270.000 Wörter Englisch (inkl. Cy_Bor
 | **3** | **Book of Misery + Innistrad** (OCR, dann wie Phase 2) | ~57 S. Bildtext | OCR gegen Seitenbild prüfen |
 | **4** | **Demon Dog** | ~11 Tsd. | Mockup Dog-Bogen |
 | **5** | **Box of Shadows** (Kampagne Grift) | ~18 Tsd. | eigene Mockups (Stadt, Palast) |
-| **6** | Kleine Hacks als Untersettings: **Dukk, Orc, Star, Fisk** | ~35 Tsd. | je Hack: Startseiten-Mockup → bauen |
-| **7** | Große Spiele: **Cy_Borg** (+ Gutter PVNKS, Cy Map), **Ronin**, **Vast Grimm**, **Porkin' the Void** | ~140 Tsd. | je eigener Plan + Mockups |
-| **später** | Bork Borg, Blood Borg (PDFs fehlen); ggf. Sölitary Depths | | nach Upload/Entscheidung |
+| **6** | Kleine Hacks als Untersettings: **Bork, Dukk, Orc, Star, Fisk** | ~35 Tsd. | je Hack: Startseiten-Mockup → bauen |
+| **7** | Große Spiele: **Cy_Borg** (+ Gutter PVNKS, Cy Map), **Blood Borg**, **Ronin**, **Vast Grimm**, **Porkin' the Void** | ~165 Tsd. | je eigener Plan + Mockups |
+| **8** | **Sölitary Depths** (eigener Bereich, trotz Solo-Regel) | ~5 Tsd. | Mockup → bauen |
 
 Jede Phase: lesen → Glossar ergänzen → übersetzen (Agents, Sonnet) → bauen → Screenshots 1440×900 + 1280×800 (auch eingeklappte Seitenleiste) → Push → nächste Phase auf dein „Ja“.
 
 ---
 
-## 4. Offene Entscheidungen
+## 4. Entscheidungen (Moritz, 2. Dez. 2026 – verbindlich)
 
-1. **Einsortieren vs. eigenes Heft:** Cult-Hefte und Book of Misery in die bestehenden Bereiche einsortieren (mit Quellen-Abzeichen) – oder jedes Heft als eigene Leseansicht?
-2. **Sölitary Depths** ist eine reine Solo-Ergänzung: nach deiner Regel weglassen (nur PDF-Karte) – oder doch einbauen?
-3. **Reihenfolge** wie in Abschnitt 3 – oder etwas vorziehen (z. B. Cy_Borg, Ronin oder Vast Grimm)?
-4. Fehlende PDFs (Bork Borg, Blood Borg) bei Gelegenheit nachreichen.
+1. **Einsortieren:** Cult: Heretic, Cult: Feretory, Book of Misery, Innistrad kommen in die bestehenden Bereiche (Klassen, Kreaturen, Tabellen, Regeln, Abenteuer) mit kleinem Quellen-Abzeichen und Quellen-Filter.
+2. **Forbidden Psalm + Rotten Bits:** weglassen (Karten aus der Bibliothek entfernen).
+3. **Sölitary Depths:** trotzdem einbauen (Ausnahme von der Solo-Regel).
+4. **Reihenfolge** bleibt wie in Abschnitt 3. Phase 0 = Charakterbogen nach den bekannten Bogen-Regeln (Original-Look, Discworld-Funktionsumfang, A4-quer-PDF, geteilte Links) möglichst genau am Original.
+
+## 5. Design-Anspruch (Moritz: „super wichtig“)
+
+Die PDFs sind extrem stylish – **Stil und Bilder jedes Buchs so gut wie möglich übernehmen**, in Planung und Umsetzung:
+- Je Buch vor dem Bau ein **Stil-Steckbrief** (Farben gemessen, Schriften bestimmt bzw. passende freie Schrift, Textur/Papier, typische Bausteine wie Klebeband, Zeitungsausschnitte, Neon-Ränder, Fraktur, schräge Schrift) und ein **Bild-Inventar** (alle Bilder, Doppelseiten als ein Bild, sauber freigestellt, sprechend benannt).
+- **Mockups je Buch** (mehrere Varianten), erst nach Freigabe bauen.
+- Innerhalb des Mörk-Borg-Gerüsts tragen eingebaute Inhalte ihr Herkunfts-Design sichtbar mit (z. B. Heretic-Klassen auf Heretic-Papier mit dessen Farben/Schrift, Box-of-Shadows-Seiten gelb/pink/schwarz), statt alles in einen Einheitslook zu pressen.
+- Untersettings (Cy_Borg, Blood Borg, Vast Grimm, Ronin, Porkin, Hacks) bekommen **komplett eigenes Design** nach ihrem PDF: Startseite, Kopfzeile, Karten, Ladeschirm, Bogen.
+- Besondere Buchseiten (Collagen, Karten mit Randnotizen, Plakat-Seiten) werden nah am Original nachgebaut, nicht als Fließtext.

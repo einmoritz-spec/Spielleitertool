@@ -291,7 +291,7 @@ Alle Bilder auch in die Galerie (`js/data/galerie.js`).
 8. **Charakterbogen** mit PDF-Export (nach Upload des Character-Sheet-PDFs), **Suche über alles**, Galerie, Gesamtcheck (1280-Viewport, keine JS-Fehler, keine Lücken, eingeklappte Seitenleiste) → Plan als „erledigt“ markieren.
 9. **Abschlusskontrolle:** alle Seiten per Screenshot, Übersetzungs-Stichproben gegen die Seitenbilder, Glossar-Einheitlichkeit, `sw.js`/`VERSION`, Push.
 
-**Später (eigene Pläne):** weitere Drive-Bücher (Abenteuer → Reiter „Abenteuer“; Kulte, Book of Misery), Hacks (Cy_Borg …) als Untersettings im Dropdown.
+**Später:** siehe `plan/MOERKBORG_ERWEITERUNG_PLAN.md` (Sichtung aller Zusatzbücher, Hacks und Abenteuer, Bau-Reihenfolge, Stand 2. Dez. 2026).
 
 Für jede Sitzung bittet Sonnet Moritz, das Corebook-/Apokryphen-PDF (und für Schritt 8 das Character-Sheet-PDF) hochzuladen. Der englische Text liegt schon im Repo.
 

@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1493sq";
+const VERSION = "v1494sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -2871,6 +2871,7 @@ const FILES = [
   "household/img/deko/spinne.png",
   "moerkborg/index.html",
   "moerkborg/style.css",
+  "moerkborg/bogen.css",
   "moerkborg/js/app.js",
   "moerkborg/js/blocks.js",
   "moerkborg/js/nach.js",
@@ -2912,6 +2913,10 @@ const FILES = [
   "moerkborg/js/bibliothek.js",
   "moerkborg/js/data/bibliothek.js",
   "moerkborg/js/galerie.js",
+  "moerkborg/js/bogen.js",
+  "moerkborg/js/data/bogen-felder.js",
+  "moerkborg/img/bogen/bogen.webp",
+  "moerkborg/img/bogen/bogen.jpg",
   "moerkborg/js/data/orte-a.js",
   "moerkborg/js/data/orte-b.js",
   "moerkborg/js/data/orte-c.js",
@@ -2980,6 +2985,10 @@ const FILES = [
   "assets/fonts/mb-alegreya-latin-800-normal.woff2",
   "assets/fonts/mb-anton-latin-400-normal.woff2",
   "assets/fonts/mb-courier-prime-latin-400-normal.woff2",
+  "assets/fonts/mb-caveat-brush-latin-400-normal.woff2",
+  "assets/fonts/mb-permanent-marker-latin-400-normal.woff2",
+  "assets/fonts/pdf/caveat-brush-latin-400-normal.ttf",
+  "assets/fonts/pdf/permanent-marker-latin-400-normal.ttf",
   "assets/fonts/mb-courier-prime-latin-700-normal.woff2",
   "assets/fonts/mb-jost-latin-400-normal.woff2",
   "assets/fonts/mb-jost-latin-500-normal.woff2",

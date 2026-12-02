@@ -46,7 +46,7 @@ VIEWS.register = function(){ return tabsHtml('register') + viewRegister(); };
 function render(){
   var h = (location.hash || "#start").slice(1).split("/").map(decodeURIComponent), v = h[0] || "start", out;
   var kt0 = document.getElementById("ktabs"); if(kt0) kt0.innerHTML = "";
-  if(v !== "start" && VIEWS[v]) out = (v === "nach" ? "" : tabsHtml(v)) + VIEWS[v](h.slice(1)); else out = (window.viewBib || viewRegister)();
+  if(v !== "start" && VIEWS[v]) out = (v === "nach" || v === "bogen" ? "" : tabsHtml(v)) + VIEWS[v](h.slice(1)); else out = (window.viewBib || viewRegister)();
   var same = window.__lh === location.hash, y = scrollY; window.__lh = location.hash;
   APP.innerHTML = out; scrollTo(0, same ? y : 0);
   if(window.afterRender) afterRender();
@@ -54,7 +54,7 @@ function render(){
 function buildMenu(){
   document.getElementById("mmP").innerHTML = '<h3>Register</h3>' +
     MB_TEILE.map(function(t){ return '<button onclick="openMenu(false);' + teilGo(t) + '">' + esc(t.t) + '</button>'; }).join("") +
-    '<h3>Werkzeuge</h3><button class="k" onclick="openMenu(false);sOpen()">Suche</button><button class="k" onclick="openMenu(false);go(\'galerie\')">Galerie</button><h3>Bücher</h3>' + MB_BUECHER.map(function(g){ return g.items.map(function(b){ return '<button class="k" onclick="openMenu(false);openBook(\'' + b.id + '\',1)">' + esc(b.name) + ' (' + b.lang + ')</button>'; }).join(""); }).join("") +
+    '<h3>Werkzeuge</h3><button class="k" onclick="openMenu(false);go(\'bogen\')">Charakterbogen</button><button class="k" onclick="openMenu(false);sOpen()">Suche</button><button class="k" onclick="openMenu(false);go(\'galerie\')">Galerie</button><h3>Bücher</h3>' + MB_BUECHER.map(function(g){ return g.items.map(function(b){ return '<button class="k" onclick="openMenu(false);openBook(\'' + b.id + '\',1)">' + esc(b.name) + ' (' + b.lang + ')</button>'; }).join(""); }).join("") +
     '<button class="k" onclick="openMenu(false);modal(BV.settingsHTML())">PDF hochladen …</button>';
 }
 function openMenu(on){ if(on) buildMenu(); document.getElementById("mmB").classList.toggle("on", on); document.getElementById("mmP").classList.toggle("on", on); }

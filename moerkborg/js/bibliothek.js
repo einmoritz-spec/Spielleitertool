@@ -35,7 +35,7 @@
   return '<div class="bi-hacks">' + MB_BIB.hacks.map(function(b){ return '<div class="bi-hk ' + b.c + '" onclick="openBook(\'' + b.buch + '\',1)"><b>' + esc(b.t) + '</b><em>PDF</em></div>'; }).join("") + '</div>';
  }
  function fuss(){
-  return '<section class="bi-fuss">' + MB_BIB.material.map(function(b){ return '<div class="bi-fz" onclick="openBook(\'' + b.buch + '\',1)"><h5>' + esc(b.t) + '</h5></div>'; }).join("") +
+  return '<section class="bi-fuss">' + MB_BIB.material.map(function(b){ return '<div class="bi-fz" onclick="' + (b.route ? "go('" + b.route + "')" : "openBook('" + b.buch + "',1)") + '"><h5>' + esc(b.t) + '</h5></div>'; }).join("") +
    '<div class="bi-reg"><h5>Nachschlagen</h5><a onclick="go(\'nach/welt\')"><i>I</i>Die sterbende Welt</a><a onclick="go(\'nach/regeln\')"><i>II</i>Die Regeln</a><a onclick="go(\'nach/verdammte\')"><i>III</i>Die Verdammten</a><a onclick="go(\'tabellen\')"><i>IV</i>Tabellen</a><a onclick="go(\'register\')"><i>V</i>Register</a></div></section>';
  }
  window.viewBib = function(){

@@ -1,0 +1,84 @@
+/* MÖRK BORG – Charakterbogen (Original-Look). Felder durchsichtig über dem Original, Markierungen per Multiplizieren. */
+@page { size: A4 landscape; margin: 0 }
+@font-face{font-family:MBHand;src:url(../assets/fonts/mb-caveat-brush-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:MBMark;src:url(../assets/fonts/mb-permanent-marker-latin-400-normal.woff2) format("woff2");font-display:swap}
+
+/* Kopfzeile: kleiner grauer Hinweistext beim Überfahren der Symbolknöpfe */
+.topbar .ib[data-tip],.mbb-leiste [data-tip]{position:relative}
+.topbar .ib[data-tip]::after,.mbb-leiste [data-tip]::after{content:attr(data-tip);position:absolute;top:calc(100% + 4px);left:50%;transform:translateX(-50%);white-space:nowrap;padding:2px 7px;background:rgba(40,40,36,.82);color:#c9c9c2;font:400 11px/1.3 var(--grotesk),sans-serif;letter-spacing:.02em;pointer-events:none;opacity:0;transition:opacity .15s .3s;z-index:70}
+.topbar .ib[data-tip]:hover::after,.mbb-leiste [data-tip]:hover::after{opacity:1}
+.topbar .ib[data-tip]:last-child::after{left:auto;right:0;transform:none}
+
+.mbb-wrap{padding:14px 24px 28px;display:flex;flex-direction:column;align-items:center}
+.mbb-leiste{width:var(--bb);display:flex;align-items:center;gap:2px;margin-bottom:10px;color:var(--gelb)}
+.mbb-leiste .ib{width:38px;height:36px;display:grid;place-items:center;background:none;border:0;color:var(--gelb);cursor:pointer;padding:0}
+.mbb-leiste .ib:hover{background:#222219}
+.mbb-leiste .ib svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mbb-leiste .ib svg .f{fill:currentColor}
+.mbb-leiste>.ib:last-child::after{left:auto;right:0;transform:none}
+.mbb-chips{display:flex;gap:4px;align-items:center;margin-right:auto;flex-wrap:wrap;min-width:0}
+.mbb-chip{display:inline-flex;align-items:center;border:1px solid #6b6a55;color:#bdbcae}
+.mbb-chip>button{border:0;background:none;color:inherit;font:500 12px/1 var(--grotesk),sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;cursor:pointer;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mbb-chip.on{background:var(--gelb);border-color:var(--gelb);color:var(--schwarz)}
+.mbb-chip>button.x{padding:4px 7px 4px 0;font-size:15px;letter-spacing:0}
+.mbb-plus{width:24px;height:24px;border:1px solid #6b6a55;background:none;color:var(--gelb);font:400 17px/1 var(--grotesk),sans-serif;cursor:pointer;display:grid;place-items:center;padding:0}
+.mbb-plus:hover,.mbb-chip:not(.on):hover{border-color:var(--gelb);color:var(--gelb)}
+.mbb-vorw{position:relative}
+.mbb-vorpop{position:absolute;top:calc(100% + 4px);right:0;z-index:60;background:var(--tief);border:2px solid var(--gelb);min-width:230px;padding:4px 0}
+.mbb-vorpop button{display:block;width:100%;text-align:left;background:none;border:0;color:#e9e8df;font:500 13px/1.2 var(--grotesk),sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:8px 14px;cursor:pointer}
+.mbb-vorpop button:hover{background:var(--gelb);color:var(--schwarz)}
+
+/* der Bogen: Breite so, dass er in die Bildschirmhöhe passt */
+.mbb-wrap{--bb:min(100%, calc((100vh - 56px - 76px) * 1.41892), 1500px)}
+.mbb-pg{width:var(--bb)}
+.mbb{position:relative;container-type:inline-size;aspect-ratio:595.276/419.528;background:#0b0b08;user-select:none}
+.mbb .bg{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.mbf{position:absolute;box-sizing:border-box;margin:0;border:0;background:transparent;padding:0 .3cqw;font-family:MBHand,cursive;color:#151313;line-height:1.08;outline:none;resize:none;overflow:hidden;border-radius:0;text-align:left;user-select:text}
+.mbf:hover{background:rgba(255,232,0,.10)}.mbf:focus{background:rgba(255,232,0,.16)}
+textarea.mbf{padding-top:.1cqw;white-space:pre-wrap}
+.mbf.zahl{font-family:MBMark,cursive;text-align:center;padding:0;line-height:1}
+.mbf.wahl{cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mbf-dd{position:absolute;width:1.55cqw;height:1.55cqw;padding:0;border:0;background:#151313;color:var(--gelb);display:grid;place-items:center;cursor:pointer;opacity:0;transition:opacity .12s}
+.mbf-dd svg{width:80%;height:80%}
+.mbf:hover+.mbf-dd{opacity:.45}.mbb .mbf-dd:hover,.mbf:focus+.mbf-dd{opacity:1}
+.mbk{position:absolute;padding:0;border:0;border-radius:50%;background:transparent;cursor:pointer;mix-blend-mode:multiply}
+.mbk:hover{background:rgba(255,232,0,.35)}
+.mbk.stufe.an{background:var(--gelb)}
+.mbk.heim.an,.mbk.siegel.an{background:var(--pink)}
+.mbk.siegel.an{box-shadow:0 0 1.2cqw .2cqw rgba(255,65,180,.75)}
+
+/* Auswahllisten */
+.mbb-pop{position:fixed;z-index:200;background:var(--tief);border:2px solid var(--gelb);color:#e9e8df;font:400 14px/1.3 var(--grotesk),sans-serif;display:flex;flex-direction:column;max-height:min(62vh,560px)}
+.mbb-pop .such{margin:8px;padding:7px 9px;background:#1c1c16;border:1px solid #4a4a3c;color:#fff;font:inherit;outline:none}
+.mbb-pop .such:focus{border-color:var(--gelb)}
+.mbb-pop .lst{overflow-y:scroll;scrollbar-width:thin;scrollbar-color:var(--gelb) #1c1c16;padding-bottom:6px}
+.mbb-pop .lst::-webkit-scrollbar{width:8px}.mbb-pop .lst::-webkit-scrollbar-thumb{background:var(--gelb)}.mbb-pop .lst::-webkit-scrollbar-track{background:#1c1c16}
+.mbb-pop .pk{margin:0;display:flex;width:100%;align-items:center;gap:8px;background:none;border:0;border-top:1px solid #2b2b24;color:var(--gelb);font:600 12px/1.2 var(--grotesk),sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:9px 12px;cursor:pointer;text-align:left}
+.mbb-pop .pk::before{content:"▸";font-size:11px;transition:transform .12s}
+.mbb-pop .pkat.auf .pk::before{transform:rotate(90deg)}
+.mbb-pop .pk em{margin-left:auto;font-style:normal;color:#77766a;font-weight:400}
+.mbb-pop .pkat .pkz{display:none}.mbb-pop .pkat.auf .pkz{display:block}
+.mbb-pop .z{display:flex;align-items:stretch}
+.mbb-pop .n{flex:1;background:none;border:0;color:inherit;font:inherit;text-align:left;padding:6px 12px 6px 22px;cursor:pointer}
+.mbb-pop .lst>.z .n{padding-left:12px}
+.mbb-pop .n i{font-style:normal;color:#8d8c7f;margin-left:8px;font-size:12px}
+.mbb-pop .n:hover{background:var(--gelb);color:var(--schwarz)}.mbb-pop .n:hover i{color:#3b3a2c}
+.mbb-pop .i{width:30px;flex:none;background:none;border:0;color:#8d8c7f;font:italic 700 14px/1 Georgia,serif;cursor:pointer}
+.mbb-pop .i:hover,.mbb-pop .i.sel{color:var(--schwarz);background:var(--pink)}
+.mbb-pop .leer{padding:10px 12px;color:#8d8c7f}
+.mbb-info{position:fixed;z-index:201;width:340px;box-sizing:border-box;overflow-y:auto;background:#fff;color:#151313;border:2px solid var(--gelb);padding:12px 14px;font:400 14px/1.45 var(--text),serif}
+.mbb-info b{display:block;font:700 15px/1.2 var(--grotesk),sans-serif;text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px}
+.mbb-info p{margin:0;white-space:pre-line}
+.mbb-toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:300;background:var(--gelb);color:var(--schwarz);font:600 14px/1 var(--grotesk),sans-serif;padding:10px 16px}
+
+/* Druck: A4 quer, der Bogen füllt die volle Höhe (links/rechts minimal beschnitten) */
+@media print{
+  body{background:#000!important}
+  body *{visibility:hidden}
+  .mbb,.mbb *{visibility:visible}
+  .mbb-wrap{padding:0}
+  .mbb-pg{position:fixed;left:0;top:0;width:297mm;height:210mm;overflow:hidden}
+  .mbb{position:absolute;left:50%;top:0;height:210mm;width:297.97mm;transform:translateX(-50%)}
+  .mbf-dd,.noprint{display:none!important}
+  .mbf:hover,.mbf:focus{background:transparent}
+}

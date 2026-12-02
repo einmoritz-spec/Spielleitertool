@@ -71,7 +71,7 @@ function rglBlk(b){
 }
 NACH.regeln = function(key, teil){
  teil = teil || "regeln"; var NAV = teil === "verdammte" ? VD_NAV : RGL_NAV;
- var e = MB_REGELN.filter(function(r){ return r.id === key; })[0] || MB_REGELN[0];
+ var e = MB_REGELN.filter(function(r){ return r.id === key && NAV.indexOf(r.id) > -1; })[0] || MB_REGELN.filter(function(r){ return r.id === NAV[0]; })[0] || MB_REGELN[0];
  var zu = !!ST.sbzu;
  var nav = NAV.map(function(id){ var r = MB_REGELN.filter(function(q){ return q.id === id; })[0]; return r ? '<button class="' + (id === e.id ? "on" : "") + '" onclick="go(\'nach/' + teil + '/' + id + '\')">' + esc(kurz(r.t)) + '<i>' + r.p + '</i></button>' : ""; }).join("");
  var secs = e.s.map(function(s, i){

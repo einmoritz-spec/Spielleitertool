@@ -58,7 +58,7 @@ Neu hochgeladen: 24 PDFs, ~1.550 Seiten, ~300.000 Wörter Englisch (inkl. Cy_Bor
 
 | Phase | Inhalt | Umfang | Vorgehen |
 |---|---|---|---|
-| **0** | Abschlusskontrolle Grundbuch (alter Schritt 9) + **Charakterbogen** im Original-Look (PDF-Seite als Hintergrund, deutsche Felder, Discworld-Funktionen, A4-quer-Export) | klein | direkt |
+| **0 ✔** | Abschlusskontrolle Grundbuch (alter Schritt 9) + **Charakterbogen** (erledigt 2. Dez. 2026) im Original-Look (PDF-Seite als Hintergrund, deutsche Felder, Discworld-Funktionen, A4-quer-Export) | klein | direkt |
 | **1** | **Abenteuer-Auswahl** + Adventures (6 Verliese) + Tragic Castle Obsession | ~9 Tsd. Wörter | Mockup Auswahl zeigen → bauen |
 | **2** | **Cult: Heretic + Cult: Feretory** in Klassen/Kreaturen/Tabellen/Regeln/Abenteuer | ~31 Tsd. | Quellen-Abzeichen-Mockup → bauen |
 | **3** | **Book of Misery + Innistrad** (OCR, dann wie Phase 2) | ~57 S. Bildtext | OCR gegen Seitenbild prüfen |

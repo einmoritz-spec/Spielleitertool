@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1495sq";
+const VERSION = "v1496sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -2875,7 +2875,7 @@ const FILES = [
   "moerkborg/abt.css",
   "moerkborg/js/abt.js",
   "moerkborg/js/abt-tco.js",
-  "moerkborg/js/data/abt-vaults.js",
+  "moerkborg/js/data/abt-vaults.js", "moerkborg/js/data/abt-murder.js", "moerkborg/js/data/abt-bridge.js", "moerkborg/js/data/abt-flails.js", "moerkborg/js/data/abt-church.js", "moerkborg/js/data/abt-cleaving.js", "moerkborg/img/abt/murder-doppelseite.webp", "moerkborg/img/abt/bridge-doppelseite.webp", "moerkborg/img/abt/flails-doppelseite.webp", "moerkborg/img/abt/church-doppelseite.webp", "moerkborg/img/abt/cleaving-doppelseite.webp", "assets/fonts/mb-averia-gruesa-latin-400-normal.woff2",
   "moerkborg/js/data/abt-tco.js",
   "moerkborg/img/abt/plakat-boxofshadows.webp",
   "moerkborg/img/abt/plakat-bridge.webp",

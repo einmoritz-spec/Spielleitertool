@@ -300,3 +300,10 @@ Für jede Sitzung bittet Sonnet Moritz, das Corebook-/Apokryphen-PDF (und für S
 ## 9. Startauftrag für jede Sonnet-Sitzung (zum Kopieren)
 
 > Lies `plan/MOERKBORG_PLAN.md` und `plan/moerkborg/DESIGN_KONZEPT.md` im Repo einmoritz-spec/Spielleitertool und setze **Schritt N** um. Halte dich an Abschnitt 2 (Grundregeln, Namensregel, Glossar) und Abschnitt 3 (Design) und baue genau nach den Entwürfen in `plan/moerkborg/mockups/`. Der englische Buchtext liegt in `quellen/moerkborg/text/` (Corebook: Buchseite = PDF − 4; Apokryphen: Buchseite = PDF), das PDF hänge ich an. Prüfe die Lesereihenfolge am Seitenbild, übersetze vollständig ins Deutsche, nichts weglassen, nichts erfinden. Prüfe jede Ansicht per Screenshot (1440×900 und 1280×800, auch mit eingeklappter Seitenleiste), behebe Lücken/Überlauf, schick mir die Screenshots, committe ohne Co-Authored-By/Claude-Session-Zeilen und pushe.
+
+### Schritt 10 – Kurz-Verliese komplett (Phase 1 ✔)
+- Murder Dungeon, Black Bvrn Bridge, Flails Akimbo, Church of the Forbidden Gate, The Cleaving in Buskstätt als Originalseiten-Nachbau (`js/data/abt-<id>.js`, Bild `img/abt/<id>-doppelseite.webp`).
+- Black Bvrn Bridge: Text war ins Bild gemalt → Bereiche per OCR gelesen, im Bild wegretuschiert (Morphologie/Inpaint), deutsch neu gesetzt; Koordinaten in Vorschau-Pixeln (W 1600).
+- Murder Dungeon: Schrift Averia Gruesa Libre (`assets/fonts/mb-averia-gruesa-…`), Raumtitel UnifrakturMaguntia.
+- `mdl()` erlaubt jetzt `<i>`, `<b>`, `<small>`; Kapitälchen-Klasse heißt `ab-sc` (Konflikt mit `.sc` in style.css).
+- Startseiten-Plakate der fünf Verliese aus den deutschen Seiten neu erzeugt.

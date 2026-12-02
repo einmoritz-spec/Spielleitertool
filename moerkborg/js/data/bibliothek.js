@@ -8,12 +8,12 @@ MB_BUECHER.push(
 var MB_BIB = {
  abenteuer:[
   {id:"rotblack", t:"Rotblack Sludge", de:"Grundregelwerk", bild:"abenteuer/rotblack-karte", f:"50% 40%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/rotblack", g:[1,4,1]},
-  {id:"murder", t:"Murder Dungeon", de:"Ein gutes, altmodisches Mordverlies", bild:"abt/plakat-murder", f:"50% 18%", c:"#c4332b", s:"frak", status:"pdf", buch:"mb_adv", p:84, g:[5,3,1]},
-  {id:"bridge", t:"Black Bvrn Bridge", de:"Die schwarze Brandbrücke", bild:"abt/plakat-bridge", f:"20% 8%", c:"#e0218a", s:"dirt", status:"pdf", buch:"mb_adv", p:86, g:[8,5,1]},
+  {id:"murder", t:"Murder Dungeon", de:"Ein gutes, altmodisches Mordverlies", bild:"abt/plakat-murder", f:"50% 18%", c:"#c4332b", s:"frak", status:"bereit", route:"abenteuer/murder", g:[5,3,1]},
+  {id:"bridge", t:"Black Bvrn Bridge", de:"Die schwarze Brandbrücke", bild:"abt/plakat-bridge", f:"20% 8%", c:"#e0218a", s:"dirt", status:"bereit", route:"abenteuer/bridge", g:[8,5,1]},
   {id:"vaults", t:"Vaults of Unfaith", de:"Gewölbe des Unglaubens", bild:"abt/plakat-vaults", f:"50% 40%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/vaults", g:[1,5,4]},
-  {id:"flails", t:"Flails Akimbo", de:"Flegel beidhändig", bild:"abt/plakat-flails", f:"30% 10%", c:"#111", s:"dirt", status:"pdf", buch:"mb_adv", p:88, g:[6,3,4]},
-  {id:"church", t:"The Church of the Forbidden Gate", de:"Die Kirche am Verbotenen Tor", bild:"abt/plakat-church", f:"30% 10%", c:"#111", s:"frak", status:"pdf", buch:"mb_adv", p:90, g:[9,4,4]},
-  {id:"cleaving", t:"The Cleaving in Buskstätt", de:"Die Spaltung von Buskstätt", bild:"abt/plakat-cleaving", f:"50% 4%", c:"#111", s:"mono", status:"pdf", buch:"mb_adv", p:92, g:[1,3,7]},
+  {id:"flails", t:"Flails Akimbo", de:"Flegel beidhändig", bild:"abt/plakat-flails", f:"30% 10%", c:"#111", s:"dirt", status:"bereit", route:"abenteuer/flails", g:[6,3,4]},
+  {id:"church", t:"The Church of the Forbidden Gate", de:"Die Kirche am Verbotenen Tor", bild:"abt/plakat-church", f:"30% 10%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/church", g:[9,4,4]},
+  {id:"cleaving", t:"The Cleaving in Buskstätt", de:"Die Spaltung von Buskstätt", bild:"abt/plakat-cleaving", f:"50% 4%", c:"#111", s:"mono", status:"bereit", route:"abenteuer/cleaving", g:[1,3,7]},
   {id:"tco", t:"Tragic Castle Obsession", de:"Besessen von der Tragischen Burg", bild:"abt/plakat-tco_cover", f:"50% 30%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/tco", buch:"mb_tco", p:1, g:[4,3,7]},
   {id:"dog", t:"Demon Dog", de:"Dämonenhund", bild:"abt/plakat-demondog", f:"50% 30%", c:"#ff3b3b", s:"dirt", status:"pdf", buch:"mb_ddg", p:1, g:[7,3,7]},
   {id:"box", t:"Box of Shadows", de:"Die Schattenkiste", bild:"abt/plakat-boxofshadows", f:"50% 30%", c:"#111", s:"frak", status:"pdf", buch:"mb_z11", p:1, g:[10,3,7]}

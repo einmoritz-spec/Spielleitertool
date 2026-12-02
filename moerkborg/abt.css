@@ -25,7 +25,7 @@
 .ab-b p.li{position:relative;padding-left:.95em}
 .ab-b p.li::before{content:"•";position:absolute;left:0}
 .ab-b p.nu b:first-child{display:inline-block;min-width:1.7em}
-.ab-b .sc{font-variant:small-caps;letter-spacing:.04em}
+.ab-b .ab-sc{font-variant:small-caps;letter-spacing:.04em}
 .ab-k{margin:0 0 .25em}
 .ab-nr{display:inline-block;font:700 .72em/1 var(--grotesk);font-style:normal;background:#111;color:var(--gelb);padding:.18em .38em .12em;margin-right:.45em;vertical-align:.18em;letter-spacing:0}
 .f-mono{font-family:AbMono,monospace}.f-grot{font-family:AbGrot,sans-serif}.f-brush{font-family:AbBrush,cursive}
@@ -113,3 +113,36 @@
 .tc-fin>img{width:100%;cursor:zoom-in}
 .tc-fin-ende{text-align:center;font:400 22px AbMagu,serif}
 .tc-ave{display:block;width:300px;margin:18px auto 0;border:1px solid #ccc;cursor:zoom-in}
+.ab-k.gross{font:400 1.4em/1 AbBrush,cursive;margin-bottom:.3em}
+.ab-dn{font:400 1.6em/1.1 "MB Fraktur",serif;display:inline-block;margin-bottom:.1em}
+.ab-b.nw{white-space:nowrap}
+.f-plakat{font-family:var(--plakat)}
+.ab-k.plakat{font:400 1.6em/1.05 var(--plakat);margin-bottom:.2em}
+.ab-mono{font-family:AbMono,monospace;font-size:.95em}
+.ab-flails .ab-k.plakat{margin-left:.95em}
+/* Buskstätt */
+.ab-pk{color:#f6489c;font-weight:700}
+.ab-bel{display:inline-block;font:400 1.05em/1 AbMagu,serif;background:#111;color:#fff;padding:.12em .5em .1em;border-radius:1em;letter-spacing:.14em}
+.ab-kt{display:block;font:400 1.5em/1.05 var(--mono);letter-spacing:.07em;text-transform:uppercase;font-style:italic;margin-bottom:.15em}
+.ab-kt .ab-pk{font-weight:400}
+/* Murder Dungeon */
+@font-face{font-family:AbAver;src:url(../assets/fonts/mb-averia-gruesa-latin-400-normal.woff2)}
+.f-aver{font-family:AbAver,sans-serif;line-height:1.18}
+.f-aver p+p{margin-top:.35em}
+.md-t{display:block;font:400 2.5em/1 AbMagu,serif;white-space:nowrap}
+.md-t b{font-weight:400;font-size:1.5em;vertical-align:-.12em;margin-right:.08em}
+.md-g{display:block;font:700 1.22em/1.1 var(--text);font-variant:small-caps;letter-spacing:.02em;margin:.25em 0 .1em}
+p:first-child>.md-g{margin-top:0}
+.md-zt{display:inline-block;background:#f4f1ea;padding:.05em .35em .15em;transform:rotate(-1deg);box-shadow:.15em .15em 0 rgba(0,0,0,.25)}
+.md-zt .md-g{margin:0}
+/* Black Bvrn Bridge */
+.f-lese p+p{margin-top:.3em}
+.br-h{display:block;font:700 1.2em/1.1 var(--text);text-transform:uppercase;letter-spacing:.02em;text-align:center;margin-bottom:.15em}
+.br-st{display:block;font:400 .9em/1.2 AbGrot,sans-serif;letter-spacing:-.01em;padding-left:1.2em}
+.br-st b{font-weight:800}
+.br-unter{display:inline-block;font:800 1em/1 var(--text);text-transform:uppercase;letter-spacing:.02em;text-shadow:0 0 .2em #000,0 0 .1em #000}
+.br-unter small{display:block;font-size:.55em;font-weight:400;text-transform:none;margin-bottom:.05em}
+.br-gr{font:800 1em/1.1 var(--text)}
+.br-tor{display:block;font:400 1em/1.25 var(--text);letter-spacing:.32em;padding-left:.32em;border:1px solid #111;padding-top:.2em;padding-bottom:.15em}
+.br-keil{float:left;width:52%;height:11em;shape-outside:polygon(0 0,100% 0,0 100%);clip-path:polygon(0 0,100% 0,0 100%)}
+.br-keil.r{float:right;width:22%;height:9em;shape-outside:polygon(0 0,100% 0,100% 100%);clip-path:none}

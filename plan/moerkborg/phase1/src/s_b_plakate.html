@@ -1,0 +1,40 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Abenteuer – Plakatwand</title>
+<link rel="stylesheet" href="../../../../moerkborg/style.css"><link rel="stylesheet" href="mock.css"><style>
+.st-h{display:flex;align-items:baseline;gap:18px;padding:34px 22px 18px}
+.st-h b{font:400 64px/1 "MB Fraktur",serif;color:var(--gelb)}
+.st-h span{font:400 40px/1 "MB Fraktur",serif;color:#fff}
+.frak{font-family:"MB Fraktur",serif}.dirt{font-family:Dirt,sans-serif;text-transform:uppercase}.mono{font-family:SMono,monospace;text-transform:uppercase;letter-spacing:.1em}
+/* A: Streifen */
+.sa{display:flex;height:600px;margin:0 22px;gap:0;overflow:hidden;border-top:3px solid var(--gelb);border-bottom:3px solid var(--gelb)}
+.sa .s{position:relative;flex:1;min-width:0;overflow:hidden;transition:flex .45s cubic-bezier(.2,.7,.2,1);cursor:pointer;background:#000}
+.sa .s img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.15) contrast(1.05)}
+.sa .s::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.86) 100%)}
+.sa .s .v{position:absolute;left:50%;bottom:22px;z-index:2;transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;white-space:nowrap;font-size:27px;line-height:1;color:var(--c);text-shadow:0 2px 6px #000}
+.sa .s.on{flex:6.5}
+.sa .s.on img{filter:none}
+.sa .s.on .v{display:none}
+.sa .s .info{position:absolute;left:26px;right:26px;bottom:24px;z-index:2;display:none;color:#fff}
+.sa .s.on .info{display:block}
+.sa .info h3{margin:0;font-size:46px;line-height:1;color:var(--c)}
+.sa .info .de{font:500 13px var(--grotesk);letter-spacing:.1em;text-transform:uppercase;color:#cfcbbd;margin-top:8px}
+.sa .info .art{display:inline-block;margin-top:12px;background:var(--c);color:#000;font:700 11px var(--grotesk);letter-spacing:.12em;text-transform:uppercase;padding:4px 8px}
+.sa .s.bau img{filter:grayscale(1) brightness(.45)}
+.sa .s.bau .v{color:#8a887d}
+/* B: Plakatwand */
+.sb{margin:0 22px;display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:118px;gap:18px;padding:10px 0 30px}
+.sb .p{position:relative;background:#fff;padding:9px 9px 0;box-shadow:0 8px 18px rgba(0,0,0,.55);transform:rotate(var(--r));cursor:pointer;display:flex;flex-direction:column}
+.sb .p .im{flex:1;min-height:0;background-size:cover;background-position:var(--f)}
+.sb .p .lab{display:flex;align-items:baseline;gap:10px;padding:8px 2px 9px;color:#111}
+.sb .p .lab b{font-size:23px;line-height:1}
+.sb .p .lab i{font:500 11px var(--grotesk);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:#77766a;margin-left:auto;white-space:nowrap}
+.sb .p::before{content:"";position:absolute;top:-12px;left:50%;width:88px;height:24px;margin-left:-44px;background:rgba(255,232,0,.85);transform:rotate(-3deg);z-index:2}
+.sb .p.bau{filter:grayscale(1);opacity:.55}
+.sb .p.bau .lab i::after{content:" · in Arbeit"}
+.sb .p:hover{transform:rotate(0) scale(1.03);z-index:3}
+</style></head>
+<body><div class="topbar"><button class="brand"><span class="logo"></span></button><nav class="ktabs"></nav><div class="sp"></div>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><circle cx="12.5" cy="11" r="2.3"/><path d="M8.8 18c.6-2.2 2-3.3 3.7-3.3s3.1 1.1 3.7 3.3"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5.5C6.5 4 9.5 4 12 6c2.5-2 5.5-2 8-.5V19c-2.5-1.5-5.5-1.5-8 .5-2.5-2-5.5-2-8-.5z"/><path d="M12 6v13.5"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div><div class="st-h"><b>II</b><span>Abenteuer</span></div><div class="sb"><div class="p" style="grid-column:1/span 4;grid-row:1/span 3;--r:-1.2deg;--f:50% 40%"><div class="im" style="background-image:url(../../../../moerkborg/img/abenteuer/rotblack-karte.webp)"></div><div class="lab"><b class="frak" style="color:#111">Rotblack Sludge</b><i>Grundregelwerk</i></div></div><div class="p" style="grid-column:5/span 3;grid-row:1/span 3;--r:1.1deg;--f:50% 18%"><div class="im" style="background-image:url(img/murder.webp)"></div><div class="lab"><b class="frak" style="color:#c4332b">Murder Dungeon</b><i>Kurz-Verlies</i></div></div><div class="p" style="grid-column:8/span 5;grid-row:1/span 3;--r:-0.6deg;--f:40% 12%"><div class="im" style="background-image:url(img/bridge.webp)"></div><div class="lab"><b class="dirt" style="color:#e0218a">Black Bvrn Bridge</b><i>Kurz-Verlies</i></div></div><div class="p" style="grid-column:6/span 3;grid-row:4/span 3;--r:-1.4deg;--f:30% 14%"><div class="im" style="background-image:url(img/flails.webp)"></div><div class="lab"><b class="dirt" style="color:#111">Flails Akimbo</b><i>Kurz-Verlies</i></div></div><div class="p" style="grid-column:9/span 4;grid-row:4/span 3;--r:0.9deg;--f:30% 10%"><div class="im" style="background-image:url(img/church.webp)"></div><div class="lab"><b class="frak" style="color:#111">The Church of the Forbidden Gate</b><i>Kurz-Verlies</i></div></div><div class="p" style="grid-column:1/span 3;grid-row:7/span 3;--r:-0.8deg;--f:50% 4%"><div class="im" style="background-image:url(img/cleaving.webp)"></div><div class="lab"><b class="mono" style="color:#111">The Cleaving in Buskstätt</b><i>Kurz-Verlies</i></div></div><div class="p" style="grid-column:1/span 5;grid-row:4/span 3;--r:0.7deg;--f:40% 45%"><div class="im" style="background-image:url(img/vaults_spread.webp)"></div><div class="lab"><b class="frak" style="color:#111">Vaults of Unfaith</b><i>Kurz-Verlies</i></div></div><div class="p" style="grid-column:4/span 3;grid-row:7/span 3;--r:1.3deg;--f:50% 30%"><div class="im" style="background-image:url(img/tco_cover.webp)"></div><div class="lab"><b class="frak" style="color:#111">Tragic Castle Obsession</b><i>Abenteuer</i></div></div><div class="p bau" style="grid-column:7/span 3;grid-row:7/span 3;--r:-1deg;--f:50% 30%"><div class="im" style="background-image:url(img/demondog.webp)"></div><div class="lab"><b class="dirt" style="color:#ff3b3b">Demon Dog</b><i>Abenteuer</i></div></div><div class="p bau" style="grid-column:10/span 3;grid-row:7/span 3;--r:0.6deg;--f:50% 30%"><div class="im" style="background-image:url(img/boxofshadows.webp)"></div><div class="lab"><b class="frak" style="color:#111">Box of Shadows</b><i>Kampagne in Grift</i></div></div></div><script src="vaults.js"></script><script></script></body></html>

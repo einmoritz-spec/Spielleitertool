@@ -1,16 +1,22 @@
 /* Mörk Borg – Bibliothek (Startseite). status: "bereit" (deutsch im Tool, route) | "pdf" (nur Original, Bookviewer-Id buch). */
 MB_BUECHER.push(
- {grp:"Abenteuer", items:[{id:"mb_tco", name:"Tragic Castle Obsession", lang:"EN", off:0},{id:"mb_adv", name:"Adventures", lang:"EN", off:0},{id:"mb_ddg", name:"NiG Demon Dog", lang:"EN", off:0}]},
+ {grp:"Abenteuer", items:[{id:"mb_tco", name:"Tragic Castle Obsession", lang:"EN", off:0},{id:"mb_adv", name:"Adventures", lang:"EN", off:-82},{id:"mb_ddg", name:"NiG Demon Dog", lang:"EN", off:0}]},
  {grp:"Zusatz", items:[{id:"mb_z1", name:"Cult Heretic", lang:"EN", off:0},{id:"mb_z2", name:"Cult Feretory", lang:"EN", off:0},{id:"mb_z3", name:"Solitary Depths", lang:"EN", off:0},{id:"mb_z4", name:"Vast Grimm", lang:"EN", off:0},{id:"mb_z5", name:"Porkin the Void", lang:"EN", off:0},{id:"mb_z6", name:"Gutter PVNKS", lang:"EN", off:0},{id:"mb_z7", name:"Innistrad x Mörk Borg", lang:"EN", off:0},{id:"mb_z10", name:"Book of Misery", lang:"EN", off:0},{id:"mb_z11", name:"Box of Shadows", lang:"EN", off:0}]},
  {grp:"Material", items:[{id:"mb_m2", name:"Cy Map", lang:"EN", off:0}]},
  {grp:"Hacks", items:[{id:"mb_h1", name:"Ronin", lang:"EN", off:0},{id:"mb_h2", name:"Bork Borg", lang:"EN", off:0},{id:"mb_h3", name:"Dukk Borg", lang:"EN", off:0},{id:"mb_h4", name:"Orc Borg", lang:"EN", off:0},{id:"mb_h5", name:"Fisk Borg", lang:"EN", off:0},{id:"mb_h6", name:"Star Borg", lang:"EN", off:0},{id:"mb_h7", name:"Blood Borg", lang:"EN", off:0},{id:"mb_h8", name:"Cy_Borg", lang:"EN", off:0}]}
 );
 var MB_BIB = {
  abenteuer:[
-  {t:"Rotblack Sludge", sub:"Grundregelwerk · S. 73", bild:"abenteuer/rotblack-karte", status:"bereit", route:"abenteuer"},
-  {t:"Adventures", sub:"Sammelband", bild:"cover/mb_a1", status:"pdf", buch:"mb_adv"},
-  {t:"Tragic Castle Obsession", typo:"Tragic Castle", status:"pdf", buch:"mb_tco"},
-  {t:"Demon Dog", typo:"Demon Dog", status:"pdf", buch:"mb_ddg"}
+  {id:"rotblack", t:"Rotblack Sludge", de:"Grundregelwerk", bild:"abenteuer/rotblack-karte", f:"50% 40%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/rotblack", g:[1,4,1]},
+  {id:"murder", t:"Murder Dungeon", de:"Ein gutes, altmodisches Mordverlies", bild:"abt/plakat-murder", f:"50% 18%", c:"#c4332b", s:"frak", status:"pdf", buch:"mb_adv", p:84, g:[5,3,1]},
+  {id:"bridge", t:"Black Bvrn Bridge", de:"Die schwarze Brandbrücke", bild:"abt/plakat-bridge", f:"20% 8%", c:"#e0218a", s:"dirt", status:"pdf", buch:"mb_adv", p:86, g:[8,5,1]},
+  {id:"vaults", t:"Vaults of Unfaith", de:"Gewölbe des Unglaubens", bild:"abt/plakat-vaults", f:"50% 40%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/vaults", g:[1,5,4]},
+  {id:"flails", t:"Flails Akimbo", de:"Flegel beidhändig", bild:"abt/plakat-flails", f:"30% 10%", c:"#111", s:"dirt", status:"pdf", buch:"mb_adv", p:88, g:[6,3,4]},
+  {id:"church", t:"The Church of the Forbidden Gate", de:"Die Kirche am Verbotenen Tor", bild:"abt/plakat-church", f:"30% 10%", c:"#111", s:"frak", status:"pdf", buch:"mb_adv", p:90, g:[9,4,4]},
+  {id:"cleaving", t:"The Cleaving in Buskstätt", de:"Die Spaltung von Buskstätt", bild:"abt/plakat-cleaving", f:"50% 4%", c:"#111", s:"mono", status:"pdf", buch:"mb_adv", p:92, g:[1,3,7]},
+  {id:"tco", t:"Tragic Castle Obsession", de:"Besessen von der Tragischen Burg", bild:"abt/plakat-tco_cover", f:"50% 30%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/tco", buch:"mb_tco", p:1, g:[4,3,7]},
+  {id:"dog", t:"Demon Dog", de:"Dämonenhund", bild:"abt/plakat-demondog", f:"50% 30%", c:"#ff3b3b", s:"dirt", status:"pdf", buch:"mb_ddg", p:1, g:[7,3,7]},
+  {id:"box", t:"Box of Shadows", de:"Die Schattenkiste", bild:"abt/plakat-boxofshadows", f:"50% 30%", c:"#111", s:"frak", status:"pdf", buch:"mb_z11", p:1, g:[10,3,7]}
  ],
  zusatz:[
   {t:"Book of Misery", f:"y", g:"big", buch:"mb_z10"},{t:"Cult Heretic", f:"k", buch:"mb_z1"},{t:"Cult Feretory", f:"w", buch:"mb_z2"},{t:"Box of Shadows", f:"p", g:"wide", buch:"mb_z11"},

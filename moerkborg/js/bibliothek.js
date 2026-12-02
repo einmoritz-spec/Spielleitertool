@@ -20,9 +20,16 @@
    li([["Sternzeichen & Krankheiten","nach/verdammte/sternzeichen"],["Monströse Völker","kreaturen"],["Verliese, Etablissements, Auftragstafeln","tabellen/verliese"],["d86 Beschwörungen","tabellen/besch"]]) +
    '</ul><span class="bi-st ok">Spielbereit</span></div></div>';
  }
+ /* Abenteuer als Plakatwand: jedes Plakat im Stil seines Hefts, Originaltitel + deutscher Untertitel */
  function streifen(){
-  return '<div class="bi-streif">' + MB_BIB.abenteuer.map(function(b){
-   return '<div class="bi-ab" onclick="' + aktion(b) + '">' + (b.bild ? '<img src="' + IMG(b.bild) + '" alt="">' : '<div class="typo">' + esc(b.typo) + '</div>') + stempel(b) + '<div class="tx"><h4>' + esc(b.t) + '</h4>' + (b.sub ? '<div class="art">' + esc(b.sub) + '</div>' : "") + '</div></div>';
+  var rot = [-1.2, 1.1, -.6, .7, -1.4, .9, -.8, 1.3, -1, .6];
+  return '<div class="bi-pl">' + MB_BIB.abenteuer.map(function(b, i){
+   var bereit = b.status === "bereit", g = b.g || [1, 3, 1];
+   var klick = bereit ? "go('" + b.route + "')" : "openBook('" + b.buch + "'," + (b.p || 1) + ")";
+   return '<div class="p' + (bereit ? "" : " pdf") + '" style="grid-column:' + g[0] + '/span ' + g[1] + ';grid-row:' + g[2] + '/span 3;--r:' + rot[i % rot.length] + 'deg" onclick="' + klick + '">' +
+    '<div class="im" style="background-image:url(' + IMG(b.bild) + ');background-position:' + (b.f || "50% 30%") + '"></div>' +
+    '<div class="lab"><b class="s-' + (b.s || "frak") + '" style="color:' + (b.c || "#111") + '">' + esc(b.t) + '</b><i>' + esc(b.de) + '</i></div>' +
+    (bereit ? "" : '<span class="bi-st pdf">Nur PDF</span>') + '</div>';
   }).join("") + '</div>';
  }
  function collage(){

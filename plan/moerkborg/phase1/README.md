@@ -33,3 +33,14 @@ Schriften (frei): Pinsel-Versalien → Permanent Marker · Mono → Space Mono �
 | `t_b_buch.jpg` | Tragic Castle: Seitenleiste 1–14, Räume wie Buchseiten mit Minikarte |
 
 Abenteuer-Reiter: Unterleiste mit allen Abenteuern (Kurznamen), das zuletzt geöffnete bleibt gewählt.
+
+## Entscheidungen (Moritz, 2. Dez. 2026 – verbindlich)
+1. Startseite Abschnitt II: **B Plakatwand**.
+2. Kurz-Verliese: **A Originalseite nachgebaut** – deutscher Text an den Originalstellen in Originaloptik, Lupe beim Überfahren; Räume **nummeriert** (Orientierungshilfe, nicht im Buch).
+3. Tragic Castle: **A Leitstand** (Burgkarte links mit markiertem Raum, Raum wie im Buch rechts).
+4. Titel: gemalter Originaltitel bleibt, deutscher Untertitel klein und grau darunter.
+
+## Bauweise Originalseite
+- `extract_blocks.py`: Textblöcke je Doppelseite mit Lage, Schrift, Größe, Farbe, Drehung → `quellen/moerkborg/abenteuer/<id>.en.json`.
+- Daten `moerkborg/js/data/abt-<id>.js`: je Block deutsches HTML, Lage in pt; Text wird per Skript in den Originalkasten eingepasst (Schrift schrumpft stufenweise, bis er passt).
+- Bilder `moerkborg/img/abt/<id>-doppelseite.webp` (textfrei).

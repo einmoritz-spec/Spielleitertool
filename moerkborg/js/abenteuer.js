@@ -52,6 +52,9 @@
  };
  window.addEventListener("keydown", function(e){
   var h = (location.hash || "").slice(1).split("/");
+  if(h[1] && h[1] !== "rotblack" && window.MB_VERL && MB_VERL.some(function(v){ return v.id === h[1]; })) return;
+  if(!h[1] && ST.abt && ST.abt !== "rotblack") return;
+  if(h[1] === "rotblack") h = [h[0]].concat(h.slice(2));
   if(h[0] !== "abenteuer" || document.querySelector(".modal,.gzoom") || /INPUT|TEXTAREA|SELECT/.test((e.target || {}).tagName || "") || e.ctrlKey || e.metaKey || e.altKey) return;
   var cur = h[1] || "karte", i = KEYS.indexOf(cur);
   if(e.key === "ArrowDown" || e.key === "ArrowUp"){ var n = KEYS[i + (e.key === "ArrowDown" ? 1 : -1)]; if(n) go("abenteuer/" + n); e.preventDefault(); e.stopPropagation(); }

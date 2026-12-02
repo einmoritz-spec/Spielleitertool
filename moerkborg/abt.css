@@ -1,0 +1,115 @@
+/* MÖRK BORG – Abenteuer: Originalseiten-Nachbau (Kurz-Verliese) und Tragic Castle */
+@font-face{font-family:AbBrush;src:url(../assets/fonts/mb-permanent-marker-latin-400-normal.woff2)}
+@font-face{font-family:AbMono;src:url(../assets/fonts/mb-space-mono-latin-400-normal.woff2)}
+@font-face{font-family:AbMono;font-weight:700;src:url(../assets/fonts/mb-space-mono-latin-700-normal.woff2)}
+@font-face{font-family:AbGrot;src:url(../assets/fonts/mb-libre-franklin-latin-400-normal.woff2)}
+@font-face{font-family:AbGrot;font-weight:700;src:url(../assets/fonts/mb-libre-franklin-latin-700-normal.woff2)}
+@font-face{font-family:AbGrot;font-weight:800;src:url(../assets/fonts/mb-libre-franklin-latin-800-normal.woff2)}
+@font-face{font-family:AbMagu;src:url(../assets/fonts/mb-unifrakturmaguntia-latin-400-normal.woff2)}
+@font-face{font-family:AbDirt;src:url(../assets/fonts/mb-rubik-dirt-latin-400-normal.woff2)}
+
+.abt-sub{flex-wrap:wrap}
+.abt-sub button[disabled]{cursor:default}
+.ab-w{background:#fff;padding:0 22px 26px}
+.ab-tt{display:flex;align-items:baseline;gap:14px;padding:10px 2px 6px;font:500 12px/1.2 var(--grotesk);letter-spacing:.08em;text-transform:uppercase;color:#8a887d}
+.ab-tt span{color:#55544b}
+.ab-tt i{font-style:normal}
+.ab-tt .pg{margin-left:0}
+.ab-sp{position:relative;container-type:inline-size;width:100%;background:#fff top left/100% auto no-repeat}
+.ab-b{position:absolute;--k:1;--z:1.55;--zb:#fff;font-size:calc(var(--fs) * var(--k) * 100cqw / 1190.55);line-height:1.3;color:#141414;transform-origin:top left;transition:transform .18s,box-shadow .18s,background .18s;cursor:default}
+.ab-b.re{transform-origin:top right}.ab-b.un{transform-origin:bottom left}.ab-b.re.un{transform-origin:bottom right}
+.ab-b.rot{transform:rotate(var(--rot))}
+.ab-b:hover{transform:scale(var(--z));z-index:20;background:var(--zb);box-shadow:0 0 0 .5cqw var(--zb),0 0 0 .65cqw #111}
+.ab-b.rot:hover{transform:rotate(var(--rot)) scale(var(--z))}
+.ab-b p{margin:0}
+.ab-b p.li{position:relative;padding-left:.95em}
+.ab-b p.li::before{content:"•";position:absolute;left:0}
+.ab-b p.nu b:first-child{display:inline-block;min-width:1.7em}
+.ab-b .sc{font-variant:small-caps;letter-spacing:.04em}
+.ab-k{margin:0 0 .25em}
+.ab-nr{display:inline-block;font:700 .72em/1 var(--grotesk);font-style:normal;background:#111;color:var(--gelb);padding:.18em .38em .12em;margin-right:.45em;vertical-align:.18em;letter-spacing:0}
+.f-mono{font-family:AbMono,monospace}.f-grot{font-family:AbGrot,sans-serif}.f-brush{font-family:AbBrush,cursive}
+.f-frak{font-family:"MB Fraktur",serif}.f-lese{font-family:var(--text)}.f-typ{font-family:var(--mono)}.f-dirt{font-family:AbDirt,sans-serif}.f-magu{font-family:AbMagu,serif}
+.f-grot b,.f-grot strong{font-weight:800}
+/* Überschriftenstile */
+.ab-k.brush{font:400 calc(15 * var(--k) * 100cqw / 1190.55)/1.05 AbBrush,cursive;text-transform:uppercase}
+.ab-k.grot{font:800 1em/1.2 AbGrot,sans-serif;text-transform:uppercase}
+.ab-k.frak{font:400 1.9em/1 "MB Fraktur",serif}
+.ab-k.dirt{font:400 1.7em/1 AbDirt,sans-serif;text-transform:uppercase}
+.ab-tb{border-collapse:collapse;margin:.2em 0;font-size:1em}.ab-tb td{padding:0 .8em 0 0;vertical-align:top}
+
+/* ---------- Tragic Castle Obsession: Leitstand ---------- */
+.tc-g{--mint:#bfe0c8;display:grid;grid-template-columns:minmax(0,50fr) minmax(0,50fr);background:#fff;color:#151515;min-height:calc(100vh - 150px)}
+.tc-l{position:sticky;top:104px;align-self:start;padding:14px 18px 18px 22px;border-right:2px solid #111;max-height:calc(100vh - 104px);overflow:auto;scrollbar-width:thin}
+.tc-kopf{display:flex;align-items:center;gap:14px;margin-bottom:4px}
+.tc-kopf img{width:54px;border:1px solid #111;cursor:zoom-in}
+.tc-kopf b{display:block;font:400 34px/1 AbMagu,serif}
+.tc-kopf i{display:block;font:500 11.5px var(--grotesk);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:#8a887d;margin-top:5px}
+.tc-karte{position:relative}
+.tc-karte img{display:block;width:100%}
+.tc-karte .h{position:absolute;cursor:pointer;mix-blend-mode:multiply}
+.tc-karte .h:hover{background:rgba(255,232,0,.45)}
+.tc-karte .h.on{background:#fff200}
+.tc-nav{display:grid;grid-template-columns:1fr 1fr;gap:1px 14px;margin-top:6px}
+.tc-nav button{display:flex;gap:8px;align-items:baseline;text-align:left;padding:3px 6px;font:400 14px/1.3 var(--text);color:#222}
+.tc-nav button b{min-width:20px;font:400 16px AbMagu,serif}
+.tc-nav button:hover{background:#f1efe6}
+.tc-nav button.on{background:#fff200;color:#000}
+.tc-nav button.x{grid-column:1/-1;font:500 12px var(--grotesk);letter-spacing:.08em;text-transform:uppercase;color:#4c5a50;background:var(--mint);margin:2px 0}
+.tc-nav button.x.on{background:#111;color:#fff200}
+.tc-r{padding:18px 26px 34px 26px}
+.tc-raum{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:0 24px}
+.tc-raum.voll{grid-template-columns:1fr}
+.tc-h{display:flex;align-items:baseline;flex-wrap:wrap;gap:.3em;margin:0 0 4px;font:400 42px/1.02 AbMagu,serif}
+.tc-h .pg{font-size:11px}
+.tc-st{font:italic 400 17px/1.4 var(--text);margin:6px 0 0}
+.tc-dots{border:0;border-top:2px dotted #333;margin:12px 0}
+.tc-ul{margin:0;padding-left:20px;font:400 16.5px/1.5 var(--text)}
+.tc-ul li{margin:0 0 4px}
+.tc-ak{margin-top:12px;font:400 16.5px/1.5 var(--text)}
+.tc-ak p{margin:0}
+.sk{font-variant:small-caps;font-weight:700;letter-spacing:.04em}
+.tc-ul .sk{text-decoration:underline;text-underline-offset:2px}
+.tc-tab{counter-reset:n;margin:6px 0 0;padding:0;list-style:none}
+.tc-tab li{counter-increment:n;padding:1px 4px 1px 30px;position:relative;margin:0 0 3px;cursor:pointer}
+.tc-tab li::before{content:counter(n) ".";position:absolute;left:4px;font-weight:700}
+.tc-tab li[data-n]::before{content:attr(data-n) "."}
+.tc-tab li[data-n]{padding-left:44px}
+.tc-tab li:hover{background:#f6f4ea}.tc-tab li.on{background:#fff200}
+.tc-ill{display:block;max-width:240px;margin:10px 0 0;cursor:zoom-in}
+.tc-weiter{margin-top:10px;background:#111;color:#fff200;font:400 20px AbMagu,serif;padding:6px 14px}
+.tc-side{display:flex;flex-direction:column;gap:16px}
+.tc-kr{font:400 14px/1.38 AbGrot,sans-serif;border-top:2px solid #111;padding-top:8px}
+.tc-kr h6{margin:0;font:800 15px/1.2 AbGrot,sans-serif}
+.tc-kr .gr{color:#8a8a8a;margin-top:1px}
+.tc-kr ul{list-style:none;margin:4px 0 0;padding:0}
+.tc-kr li{padding-left:12px;position:relative}.tc-kr li::before{content:"▸";position:absolute;left:0;font-size:10px;top:3px}
+.tc-kr li.n{padding-left:12px}
+.tc-kr b{font-weight:800}
+.tc-kr img{display:block;width:72%;margin:10px auto 0;cursor:zoom-in}
+.tc-gabe{display:inline-grid;place-items:center;width:28px;height:28px;border:2px solid #111;font:400 18px/1 AbMagu,serif;margin:0 4px;align-self:center;position:relative}
+.tc-gabe:hover{background:#fff200}
+.tc-gabe[data-tip]:hover::after{content:attr(data-tip);position:absolute;left:0;top:calc(100% + 4px);white-space:nowrap;font:400 11px/1.3 var(--grotesk);background:rgba(40,40,36,.85);color:#ddd;padding:2px 7px;z-index:5}
+.tc-ein{display:grid;grid-template-columns:230px 1fr;gap:26px;align-items:start}
+.tc-vers{text-align:center;font:400 15px/1.25 var(--text);display:flex;flex-direction:column;gap:6px}
+.tc-vers b{display:block;font:400 25px/1 AbMagu,serif;font-weight:400}
+.tc-text p,.tc-p{margin:0 0 12px;font:400 16.5px/1.55 var(--text)}
+.tc-text.zwei{columns:2;column-gap:28px}
+.tc-text.zwei p{break-inside:avoid}
+.tc-h3{display:flex;align-items:center;gap:10px;margin:22px 0 8px;font:400 27px/1.05 AbMagu,serif}
+.tc-h3 i{font:500 12px var(--grotesk);font-style:normal;color:#8a887d;letter-spacing:.08em}
+.tc-h4{margin:14px 0 6px;font:700 13px var(--grotesk);letter-spacing:.08em;text-transform:uppercase}
+.tc-u{margin:0;font:italic 400 15px var(--text)}
+.tc-karten{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tc-kt{border-top:3px solid #111;padding:6px 2px 4px;font:400 14px/1.42 var(--text);cursor:pointer}
+.tc-kt:hover{background:#f6f4ea}
+.tc-kt.on{background:#fff200}
+.tc-kt b.n{display:block;font:400 22px/1 AbMagu,serif;margin-bottom:2px}
+.tc-kt h6{margin:0 0 2px;font:700 14.5px/1.25 var(--text)}
+.tc-kt p{margin:0}
+.tc-mond{margin-top:22px;background:var(--mint);padding:4px 18px 14px;border:2px solid #111}
+.tc-mond p{margin:0;font:400 16px/1.55 var(--text)}
+.tc-fin{display:grid;grid-template-columns:260px 1fr;gap:26px;align-items:start}
+.tc-fin>img{width:100%;cursor:zoom-in}
+.tc-fin-ende{text-align:center;font:400 22px AbMagu,serif}
+.tc-ave{display:block;width:300px;margin:18px auto 0;border:1px solid #ccc;cursor:zoom-in}

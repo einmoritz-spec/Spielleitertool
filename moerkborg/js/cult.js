@@ -129,3 +129,11 @@ CULT.gasthaus = function(){
  var nm = G.namen, namen = '<section class="cx-ka cx-nm"><h3 class="cx-h"><span>' + esc(nm.h) + '</span></h3><p>' + esc(nm.x) + '</p><div class="cx-nl">' + nm.sp.map(function(sp, i){ return '<div><b>W4 ' + (i + 1) + '</b>' + sp.map(function(n, j){ return '<span onclick="this.classList.toggle(\'sel\')"><i>' + (j + 1) + '</i> ' + esc(n) + '</span>'; }).join("") + '</div>'; }).join("") + '</div></section>';
  return '<div class="cx cx-rot nomas"><div class="cx-gk"><div class="cx-gl">' + t(G.karte) + t(G.arm) + '</div><div class="cx-schild"><span>Gasthaus</span><b>' + esc(G.titel) + '</b></div></div>' + t(G.zuck) + gaeste + '<div class="cx-g2">' + spiel + namen + '</div></div>';
 };
+
+/* ───────── Heretic S. 34–35: Du bist verflucht ───────── */
+CULT.fluch = function(){
+ var F = MB_CT.fluch;
+ function t(x){ return '<section class="cx-fk"><h3 class="cx-h"><span>' + esc(x.h) + '</span> <small>' + esc(x.w) + '</small></h3><div class="cx-fz">' + x.r.map(function(s, i){ return '<div class="r" onclick="this.classList.toggle(\'sel\')"><b>' + (i + 1) + '.</b><span>' + md(s) + '</span></div>'; }).join("") + '</div></section>'; }
+ return '<div class="cx cx-sw cx-fl nomas"><div class="cx-swk"><h2 class="cx-gt">' + esc(F.titel) + pgl(F.p, 0, F.buch) + '</h2><p class="cx-von">' + esc(F.von) + '</p></div><div class="cx-flg"><div class="a">' + t(F.was) + '</div><div class="b">' + t(F.wer) + t(F.preis) + '</div><div class="c">' + t(F.wie) + '</div></div></div>';
+};
+CULT.QG.fluch = "h";

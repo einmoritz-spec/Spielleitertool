@@ -184,3 +184,53 @@ MB_CT.gasthaus = {
   ["Gravuld","Krangel","Gneth","Kluvrist","Mardul","Qift-Mol","Klovan","Dölun"],
   ["Vükkan","Loga","Senkil","Domn","Herkavul","Kathan","Drugel","Schlefzum"]]}
 };
+
+/* ───────── Heretic S. 34–35: Du bist verflucht (Johan Nohr) ───────── */
+MB_CT.fluch = {titel:"Du bist verflucht", von:"Johan Nohr", p:34, buch:"mb_z1",
+ was:{h:"Was nun?", w:"W20", r:[
+  "Du musst täglich ein lebendes Wesen töten, sonst stirbst du bei Einbruch der Nacht. Ein dreigesichtiger Leichnam sagt dir das im Traum.",
+  "Du bist verflucht, stets zu scheitern. Wann immer du etwas zum ersten Mal versuchst, wirf drei Würfel und nimm das schlechteste Ergebnis.",
+  "Du vertraust nun jedem, dem du begegnest. Sie wissen das instinktiv.",
+  "Du kannst lebende Wesen im Umkreis von 1,5 m nicht sehen, hören oder auf irgendeine Weise wahrnehmen.",
+  "Du kannst nicht lügen.",
+  "Unablässig sickert Blut aus deinen Handflächen und Füßen. Die Wunden heilen nicht. Du hinterlässt überall, wohin du gehst, eine purpurne Spur.",
+  "Du kannst nicht normal sprechen, nur aus vollem Hals schreien.",
+  "Langsam, aber sicher verwandelst du dich in eine riesige Kakerlake. In W4+4 Tagen ist dein Körper insektenhaft, außerhalb deiner Kontrolle. Nach 3 weiteren Tagen ist dein Verstand fort.",
+  "Glas zerspringt gewaltsam in deiner Gegenwart.",
+  "Deine Hände sind mit schwarzem, teerigem Schmutz bedeckt, der an allem klebt, was du berührst. Er ist hochentzündlich.",
+  "Jedes Werkzeug, das du benutzt, zerbricht.",
+  "Wohin du auch gehst, folgen dir die Geister deiner früheren Freunde, Eltern oder Mentoren. Sie hören nicht auf, davon zu reden, was für eine Enttäuschung und ein Versager du bist.",
+  "Unintelligente Kreaturen greifen dich stets instinktiv an. Intelligente Kreaturen mögen dich nicht.",
+  "Schwarzer Schimmel breitet sich in deinen Adern aus. Du musst den Fluch in W4 + 7 Tagen aufheben oder stirbst. Ein Geist sagt dir jeden Morgen, wie viele bleiben.",
+  "Wohin du auch gehst, folgen dir schwarze Katzen in großer Zahl. In 2W6+4 Tagen kommt ein schwarzer Ziegenbock im Schlaf zu dir und trägt dich in die Ewige Leere.",
+  "Du kannst an Schlamm oder Dreck nicht vorbeigehen, ohne dich darin zu wälzen wie ein Schwein. Waschen tut weh.",
+  "Deine Stimme wird vom Summen von Fliegen verstärkt. In W4+1 Tagen beginnen Fliegen aus deinem Mund zu kriechen.",
+  "Du kannst nicht sterben. Dein Körper kann noch gebrochen, geschlagen, zerquetscht, durchbohrt und zerfleischt werden. Und es tut immer noch weh. Aber du wirst nie von der Qual erlöst, bis alles schwarz wird und brennt.",
+  "Wann immer du dich zum Schlafen hinlegst, fühlt es sich an, als würdest du ertrinken. Was du auch tust. Jeden Morgen erbrichst du Salzlake und bist nicht ausgeruht.",
+  "Du kannst keine Freude, Lust oder Befriedigung empfinden. Das Leben ist elend und sinnlos. Du bist nichts. Niemand kümmert sich um dich. Außerdem bist du jetzt mit Kopfschmerzen verflucht."]},
+ wer:{h:"Man sagt, einer kann dir helfen. Wer?", w:"W10", r:[
+  "**Ketel-Erg,** ein augenloser Einsiedler, der einst einen Fluch aufgehoben haben soll.",
+  "**Hukan II.,** mittelloser Prinz, einst selbst ein Fluchschmied. Jetzt ein Wrack, verloren in Trübsinn.",
+  "**Ulv und Jóte,** Zwillingsseher am Hof Anthelias in Alliáns.",
+  "**Tüwold der Rote.** Ehemaliger Priester, der nun in König Fathmus Verliesen verrottet, weil er in einer wahnsinnigen Nacht Dutzende ermordete. Behauptet, von einem Teufel besessen gewesen zu sein.",
+  "In der Gruft von Iktin liegt ein Wälzer, **„Seelen der Verstimmung“,** in dem verschiedene Anti-Hexen-Rituale beschrieben sind. **Derkan** der Trollschlächter kennt den Ort, will aber nicht hingehen.",
+  "**Belt,** ein kleiner Junge, der im Schlaf ungesagte, esoterische Geheimnisse flüstert. Streng bewacht.",
+  "**Völtu,** Hexe von Wiesentod. Sie lebt im Obsidianmaul einer lebensechten Riesenstatue.",
+  "**Agan-Krit.** Um diesen Dämon zu beschwören, musst du zuerst eine unreine Schriftrolle verbrennen und den Rauch einatmen. Es gibt keinen bekannten Weg, ihn wieder zu verbannen.",
+  "**Krugan vom Todlosen Felsen.** Dieser Lich wird von einem gespenstischen Ritter bewacht, der kein lebendes Wesen in die Höhle lässt.",
+  "**Vater Calth,** Hoher Diakon der Basilika von Gorgh. Empfängt keine Ungetauften."]},
+ preis:{h:"Was kostet dieses Wissen?", w:"W10", r:[
+  "3W10 Silber und ein Kuss.","Ein gefährlicher Botengang an einen gefährlichen Ort.","Eine Woche harte Arbeit.","Dein dunkelstes Geheimnis.","Ein einziger Tropfen Blut.","Deine Seele. Was auch immer das heißt.","Ein Menschenopfer.","Nichts. Oder so sagt man.","Alles, was du besitzt.","Du tauschst ihn gegen einen anderen Fluch."]},
+ wie:{h:"Wie werde ich das los?", w:"W12", r:[
+  "Bestreiche einen Spiegel mit Schlangenspeichel. Schütte Asche und Salz in eine Metallschale. Sieh dir beim Weinen darin zu.",
+  "Schlafe unter dem Vollmond, bekleidet mit dem Fleisch eines Raubtiers.",
+  "Fertige einen zauberbrechenden Talisman aus dem Schädel eines Sünders und dem Ektoplasma des Gespensts und lass ihn von einem Priester weihen. Trage ihn stets bei dir.",
+  "Teile 3 Nächte lang das Bett mit einem Untoten. Ihr dürft euch nicht berühren.",
+  "Forme eine Tonfigur deiner Mutter und lass einen Troll sie bei einem Wolkenbruch zerbrechen. Du musst den Schmerz ignorieren.",
+  "Verzichte 6 Tage und 6 Nächte aufs Essen. Dann iss das Herz eines Sünders.",
+  "Ermorde einen Unschuldigen auf grausame Weise. Sein Geist wird dich für immer heimsuchen.",
+  "Sammle Leichenkraut, Düsternagel und Heulerblatt; verbrenne sie mit getrocknetem Gras. Steh in den Dämpfen und rezitiere die Prophezeiung, bis du ohnmächtig wirst.",
+  "Geh nackt in den tiefsten, dunkelsten Raum eines verfluchten Ortes und kehre unversehrt zurück. Nimm nichts mit. Lass nichts zurück.",
+  "Töte eine Person königlichen Blutes und freunde dich mit einem Familienmitglied an.",
+  "Opfere Nechrubel drei Ziegen und einen guten Hund.",
+  "Schwimm allein in einem dunklen See in einer mondlosen Nacht. Ein Wesen von Jenseits kommt und frisst den Fluch. Aber was auch immer du tust, tu nicht …"]}};

@@ -251,4 +251,4 @@ p:first-child>.md-g{margin-top:0}
 
 .bx-fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 22px}.bx-fg .bx-np{border-top:2px solid #000}
 
-.bx-bild{display:block;max-width:min(100%,520px);margin:12px 0;border:2px solid #000;cursor:zoom-in}
+.bx-bild{display:block;max-width:min(100%,520px);max-height:620px;width:auto;margin:12px 0;border:2px solid #000;cursor:zoom-in}

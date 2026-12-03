@@ -11,44 +11,40 @@
   return '<section class="bi-hero"><img src="' + IMG("start/cover-skelett") + '" alt=""><h1>Mörk<br>Borg</h1><div class="bi-uhr">' + sg + '</div>' +
    '<div class="bi-los" onclick="go(\'spiel\')">Zum Spieltisch →<small>Tag ' + (kk.n || 1) + '</small></div></section>';
  }
+ function ziel(b){ return b.status === "bereit" ? (/^\.\./.test(b.route) ? "location.href='" + b.route + "'" : "go('" + b.route + "')") : "openBook('" + b.buch + "'," + (b.p || 1) + ")"; }
+ function pdfk(b){ return b.buch ? '<button class="nb-pdf" title="Original-PDF öffnen" onclick="event.stopPropagation();openBook(\'' + b.buch + '\',' + (b.p || 1) + ')">PDF</button>' : ""; }
  function schriften(){
   function li(l){ return l.map(function(x){ return '<li onclick="event.stopPropagation();go(\'' + x[1] + '\')">' + x[0] + '</li>'; }).join(""); }
-  return '<div class="bi-duo"><div class="bi-pl core" onclick="go(\'nach/welt\')"><h3>Das Grund-<br>regelwerk</h3><ul>' +
-   li([["Die sterbende Welt","nach/welt"],["Die Regeln & Mächte","nach/regeln"],["Die Verdammten","nach/verdammte"],["Kreaturen","kreaturen"],["Rotblack Sludge","abenteuer"]]) +
-   '</ul><span class="bi-st ok">Spielbereit</span></div>' +
-   '<div class="bi-pl apo" onclick="go(\'nach/verdammte/sternzeichen\')"><h3>Apokryphen</h3><ul>' +
-   li([["Sternzeichen & Krankheiten","nach/verdammte/sternzeichen"],["Monströse Völker","kreaturen"],["Verliese, Etablissements, Auftragstafeln","tabellen/verliese"],["d86 Beschwörungen","tabellen/besch"]]) +
-   '</ul><span class="bi-st ok">Spielbereit</span></div></div>';
+  return '<div class="nb-duo"><div class="nb-s core" onclick="go(\'nach/welt\')"><h3>Grundregelwerk</h3><ul>' +
+   li([["Die sterbende Welt","nach/welt"],["Regeln & Mächte","nach/regeln"],["Die Verdammten","nach/verdammte"],["Kreaturen","kreaturen"],["Rotblack Sludge","abenteuer/rotblack"],["Tabellen","tabellen"]]) + '</ul></div>' +
+   '<div class="nb-s apo" onclick="go(\'nach/verdammte/sternzeichen\')"><h3>Apokryphen</h3><ul>' +
+   li([["Sternzeichen & Krankheiten","nach/verdammte/sternzeichen"],["Monströse Völker","kreaturen"],["Verliese & Auftragstafeln","tabellen/verliese"],["d86 Beschwörungen","tabellen/besch"]]) + '</ul></div></div>';
  }
- /* Abenteuer als Plakatwand: jedes Plakat im Stil seines Hefts, Originaltitel + deutscher Untertitel */
  function streifen(){
-  var rot = [-1.2, 1.1, -.6, .7, -1.4, .9, -.8, 1.3, -1, .6];
-  return '<div class="bi-pl">' + MB_BIB.abenteuer.map(function(b, i){
-   var bereit = b.status === "bereit", g = b.g || [1, 3, 1];
-   var klick = bereit ? (/^\.\./.test(b.route) ? "location.href='" + b.route + "'" : "go('" + b.route + "')") : "openBook('" + b.buch + "'," + (b.p || 1) + ")";
-   return '<div class="p' + (bereit ? "" : " pdf") + '" style="grid-column:' + g[0] + '/span ' + g[1] + ';grid-row:' + g[2] + '/span 3;--r:' + rot[i % rot.length] + 'deg" onclick="' + klick + '">' +
-    '<div class="im" style="background-image:url(' + IMG(b.bild) + ');background-position:' + (b.f || "50% 30%") + '"></div>' +
-    '<div class="lab"><b class="s-' + (b.s || "frak") + '" style="color:' + (b.c || "#111") + '">' + esc(b.t) + '</b><i>' + esc(b.de) + '</i></div>' +
-    (bereit ? "" : '<span class="bi-st pdf">Nur PDF</span>') + '</div>';
+  return '<div class="nb-ab">' + MB_BIB.abenteuer.map(function(b){
+   return '<div class="nb-a' + (b.status === "bereit" ? "" : " pdf") + '" onclick="' + ziel(b) + '"><div class="im" style="background-image:url(' + IMG(b.bild) + ');background-position:' + (b.f || "50% 30%") + '"></div>' +
+    '<div class="lab"><b class="s-' + (b.s || "frak") + '">' + esc(b.t) + '</b><i>' + esc(b.de) + '</i></div></div>';
   }).join("") + '</div>';
  }
+ var HB = {"Cy_Borg":"../cyborg/img/titel.webp","Ronin":"../ronin/img/held.webp","Bork Borg":"../bork/img/titel.webp","Orc Borg":"../orc/img/orks.webp","Fisk Borg":"../fisk/img/hero.webp","Star Borg":"../star/img/titel.webp","Blood Borg":"../blood/img/held.webp","Dukk Borg":"../dukk/img/hero.webp","Vast Grimm":"../vast/img/held.webp","Porkin the Void":"../pork/img/held.webp"};
+ function kachel(b, kl){
+  var bild = HB[b.t], bereit = b.status === "bereit";
+  return '<div class="nb-k ' + (kl || "") + (bereit ? "" : " pdf") + '" onclick="' + ziel(b) + '">' + (bild ? '<div class="im" style="background-image:url(' + bild + ')"></div>' : "") +
+   '<div class="nm ' + (/^h\d$/.test(kl || "") ? kl : "") + '"><b>' + esc(b.t) + '</b>' + (b.sub ? '<i>' + esc(b.sub) + '</i>' : "") + (bereit ? "" : '<i>Nur PDF</i>') + '</div>' + (bereit ? pdfk(b) : "") + '</div>';
+ }
+ function hacks(){ return '<div class="nb-hk">' + MB_BIB.hacks.map(function(b){ return kachel(b, b.c); }).join("") + '</div>'; }
  function collage(){
-  var rot = [-1.5, 1.2, -2, .8, -.6, 2, -1, 1.6, 1, -1.4, .5];
-  return '<div class="bi-coll">' + MB_BIB.zusatz.map(function(b, i){
-   return '<div class="bi-z ' + b.f + ' ' + (b.g || "") + '" style="transform:rotate(' + rot[i % rot.length] + 'deg)" onclick="' + aktion({status:"pdf", buch:b.buch}) + '"><h5>' + esc(b.t) + '</h5>' + (b.sub ? '<div class="art">' + esc(b.sub) + '</div>' : "") + '<span class="bi-st pdf">PDF</span></div>';
-  }).join("") + '</div>';
- }
- function hacks(){
-  return '<div class="bi-hacks">' + MB_BIB.hacks.map(function(b){ return '<div class="bi-hk ' + b.c + '" onclick="openBook(\'' + b.buch + '\',1)"><b>' + esc(b.t) + '</b><em>PDF</em></div>'; }).join("") + '</div>';
+  var L = MB_BIB.zusatz.slice().sort(function(x, y){ return (y.status === "bereit") - (x.status === "bereit"); });
+  return '<div class="nb-zs">' + L.map(function(b){ return kachel(b, "z " + b.f); }).join("") + '</div>';
  }
  function fuss(){
   return '<section class="bi-fuss">' + MB_BIB.material.map(function(b){ return '<div class="bi-fz" onclick="' + (b.route ? "go('" + b.route + "')" : "openBook('" + b.buch + "',1)") + '"><h5>' + esc(b.t) + '</h5></div>'; }).join("") +
    '<div class="bi-reg"><h5>Nachschlagen</h5><a onclick="go(\'nach/welt\')"><i>I</i>Die sterbende Welt</a><a onclick="go(\'nach/regeln\')"><i>II</i>Die Regeln</a><a onclick="go(\'nach/verdammte\')"><i>III</i>Die Verdammten</a><a onclick="go(\'tabellen\')"><i>IV</i>Tabellen</a><a onclick="go(\'register\')"><i>V</i>Register</a></div></section>';
  }
  window.viewBib = function(){
-  return '<div class="bi">' + hero() + '<section class="bi-band">' + kopf("I", "Die Schriften") + schriften() + '</section>' +
-   '<section class="bi-band" id="bi-abenteuer">' + kopf("II", "Abenteuer") + streifen() + '</section>' +
+  return '<div class="bi nb">' + hero() + '<section class="bi-band">' + kopf("I", "Die Schriften") + schriften() + '</section>' +
+   '<section class="bi-band" id="bi-hacks">' + kopf("II", "Hacks") + hacks() + '</section>' +
    '<section class="bi-band" id="bi-zusatz">' + kopf("III", "Zusatz") + collage() + '</section>' +
-   '<section class="bi-band bi-hb" id="bi-hacks">' + kopf("IV", "Hacks") + hacks() + '</section>' + fuss() + '</div>';
+   '<section class="bi-band" id="bi-abenteuer">' + kopf("IV", "Abenteuer") + streifen() + '</section>' + fuss() + '</div>';
  };
 })();

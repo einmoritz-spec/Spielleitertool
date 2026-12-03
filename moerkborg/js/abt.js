@@ -10,7 +10,7 @@ var MB_VERL = window.MB_VERL || [];
  function liste(){ return [{id:"rotblack", kurz:"Rotblack Sludge"}].concat(MB_VERL.filter(function(a){ return !a.versteckt; })).concat(window.MB_ABT_SPAETER || []); }
  window.abtSub = function(cur){
   return '<nav class="sub abt-sub">' + liste().map(function(a){
-   return '<button class="' + (a.id === cur ? "on" : "") + (a.bau ? " grau" : "") + '"' + (a.bau ? " disabled" : ' onclick="go(\'abenteuer/' + a.id + '\')"') + '>' + esc(a.kurz || a.t) + '</button>';
+   return '<button class="' + (a.id === cur ? "on" : "") + (a.bau ? " grau" : "") + '"' + (a.bau ? " disabled" : ' onclick="go(\'abenteuer/' + a.id + '\')"') + '>' + esc(a.kurz || a.t) + (a.q && window.CULT ? CULT.qz(a.q) : "") + '</button>';
   }).join("") + '</nav>';
  };
  function mdl(s){ return md(s).replace(/&lt;(\/?)(u|span|sc|br|i|b|small)([^&]*)&gt;/g, function(m, sl, t, r){ return "<" + sl + (t === "sc" ? "span" : t) + (t === "sc" && !sl ? ' class="ab-sc"' : r.replace(/&quot;/g, '"')) + ">"; }); }

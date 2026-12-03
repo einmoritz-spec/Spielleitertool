@@ -250,3 +250,5 @@ p:first-child>.md-g{margin-top:0}
 .bx-basic .z{display:grid;grid-template-columns:1fr auto 54px;gap:10px;font:700 12px/1.9 AbGrot,sans-serif;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px dashed #444}.bx-basic .z i{font-style:normal;color:#ff41b4}.bx-basic .z b{color:#ffe800;text-align:right}
 
 .bx-fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 22px}.bx-fg .bx-np{border-top:2px solid #000}
+
+.bx-bild{display:block;max-width:min(100%,520px);margin:12px 0;border:2px solid #000;cursor:zoom-in}

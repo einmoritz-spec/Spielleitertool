@@ -16,7 +16,7 @@
  }
  function kolonnen(t){
   return '<h4 class="ls-th">' + mdt(t.t) + (t.w ? ' <i>(' + t.w + ')</i>' : "") + '</h4>' + (t.x ? '<p class="ls-p">' + mdt(t.x) + '</p>' : "") + '<div class="bx-kol" style="--n:' + t.sp.length + '">' + t.sp.map(function(s){
-   return '<div><h5>' + mdt(s.h) + '</h5>' + s.l.map(function(x, i){ return '<p><b>' + (s.nr || i + 1) + (s.nr ? "" : "") + '</b>' + mdt(x) + '</p>'; }).join("") + '</div>';
+   return '<div><h5>' + mdt(s.h) + '</h5>' + s.l.map(function(x, i){ var m = /^([\d–]+)\|(.*)$/.exec(x); return '<p><b>' + (m ? m[1] : i + 1) + '</b>' + mdt(m ? m[2] : x) + '</p>'; }).join("") + '</div>';
   }).join("") + '</div>';
  }
  function waren(r){
@@ -54,6 +54,7 @@
   (o.tab || []).forEach(function(t){ h += tabelle(t); });
   (o.kol || []).forEach(function(t){ h += kolonnen(t); });
   (o.box || []).forEach(function(b){ h += '<div class="bx-box ' + (b.c || "sw") + '"><h4>' + mdt(b.t) + '</h4><p>' + mdt(b.x) + '</p></div>'; });
+  (o.bilder || []).forEach(function(m){ h += '<img class="bx-bild" src="' + IMG("box/" + m) + '" alt="" onclick="zoom(this.src)">'; });
   (o.raeume || []).forEach(function(r){ h += raum(r); });
   return h;
  }

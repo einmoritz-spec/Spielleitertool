@@ -7,7 +7,7 @@ var ST = {};
 try{ ST = JSON.parse(localStorage.getItem("dk_state_v1") || "{}") || {}; }catch(e){ ST = {}; }
 function save(){ try{ localStorage.setItem("dk_state_v1", JSON.stringify(ST)); }catch(e){} }
 function go(h){ if(location.hash === "#" + h) render(); else location.hash = h; }
-function openBook(id, p){ try{ BV.open(id || "dk_core", p || 1); }catch(e){} }
+function openBook(id, p){ try{ BV.open(id || "dk_core", p ? Math.ceil(p / 2) + 2 : 1); }catch(e){} }
 function pgl(p){ return p ? '<span class="pg" onclick="event.stopPropagation();openBook(null,' + p + ')">S. ' + p + '</span>' : ""; }
 window.addEventListener("hashchange", function(){ render(); });
 function modal(html){ var m = document.createElement("div"); m.className = "modal"; m.innerHTML = '<div>' + html + '</div>'; m.onclick = function(e){ if(e.target === m) m.remove(); }; document.body.appendChild(m); return m; }

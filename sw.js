@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1527sq";
+const VERSION = "v1528sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -2972,6 +2972,34 @@ const FILES = [
   "dukk/js/data/dk-schaetze.js",
   "dukk/js/data/dk-stadt.js",
   "dukk/style.css",
+  "orc/img/bogen.webp",
+  "orc/img/daemonen.webp",
+  "orc/img/doom.webp",
+  "orc/img/gott1.webp",
+  "orc/img/gott2.webp",
+  "orc/img/gott3.webp",
+  "orc/img/gott4.webp",
+  "orc/img/gott5.webp",
+  "orc/img/gott6.webp",
+  "orc/img/orcborg.webp",
+  "orc/img/orks.webp",
+  "orc/img/pilot.webp",
+  "orc/img/raumfahrer.webp",
+  "orc/img/schaedel.webp",
+  "orc/img/titel.webp",
+  "orc/img/waffen.webp",
+  "orc/img/zeug.webp",
+  "orc/index.html",
+  "orc/js/ansichten.js",
+  "orc/js/app.js",
+  "orc/js/bogen.js",
+  "orc/js/data/or-erschaffung.js",
+  "orc/js/data/or-gegner.js",
+  "orc/js/data/or-karten.js",
+  "orc/js/data/or-kloppen.js",
+  "orc/js/data/or-kraefte.js",
+  "orc/js/data/or-welt.js",
+  "orc/style.css",
   "demondog/index.html",
   "demondog/js/ansichten.js",
   "demondog/js/bogen.js",

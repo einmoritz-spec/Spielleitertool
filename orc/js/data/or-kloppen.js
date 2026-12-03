@@ -1,0 +1,19 @@
+/* ORC BORG – Kloppen (S. 17–18) */
+window.OR = window.OR || {};
+OR.kloppen = {t:"Kloppen", p:17,
+ reaktion:{t:"Reaktion", text:"Nicht jeder ist auf Streit aus. Ist die Absicht einer Gruppe gegenüber den SC unklar, würfle 2W6:", liste:[["2–4","Will eigentlich Streit"],["5–6","Will, dass du dich verpisst"],["7–8","Will dich ausnutzen"],["9–10","Braucht deine Hilfe"],["11–12","Freut sich, dich zu sehen"]]},
+ runde:{t:"Der Zug", text:"Wer am Zug ist, kann sich ein Stück bewegen und eine wichtige Sache tun (etwas greifen, jemanden schlagen, eine Kraft wirken usw.). Jeder Zug dauert etwa sechs Sekunden, aber verzettle dich nicht in Einzelheiten."},
+ ini:{t:"Initiative", text:"Probe auf Gewandtheit SG12. Gelingt sie, handelst du vor den Feinden. Misslingt sie, handelst du nach ihnen."},
+ aktionen:[
+  {t:"Schlagen", text:"Probe auf Stärke SG12. Gelingt sie, triffst du den Feind; er verliert TP in Höhe des Schadens deiner Waffe, verringert um seine Rüstung."},
+  {t:"Schießen", text:"Probe auf Präsenz SG12. Wie Schlagen, aber auf Entfernung. Nach dem Schuss musst du mit einer Aktion nachladen."},
+  {t:"Ausweichen", text:"Probe auf Gewandtheit SG12. Misslingt sie, trifft dich der Feind. Feinde würfeln nicht zum Treffen; du würfelst zum Verteidigen."}],
+ kritA:{t:"Kritisch (natürliche 20)", text:"Doppelter Schaden, die Rüstung des Feindes sinkt um eine Würfelstufe."}, patzA:{t:"Patzer (natürliche 1)", text:"Du verlierst deine Waffe."},
+ kritV:{t:"Kritisch (natürliche 20)", text:"Greife sofort den Trottel an, der dich verfehlt hat."}, patzV:{t:"Patzer (natürliche 1)", text:"Nimm doppelten Schaden, deine Rüstung sinkt um eine Würfelstufe."},
+ treffer:"Wirst du getroffen, verlierst du TP in Höhe des Schadenswürfels des Feindes. Hast du Rüstung, würfle ihren Würfel und ziehe das Ergebnis vom Schaden ab.",
+ moral:{t:"Moral", text:"Die meisten wollen nicht sterben und geben lieber auf, als bis zum Ende zu kämpfen. Würfle 2W6, um die MORAL zu prüfen, wenn:", wenn:["Der Anführer der Feinde stirbt","Die Hälfte der Feindgruppe ausgeschaltet ist","(Bei einem großen Feind) Der Feind noch ⅓ TP hat","Ein Spielercharakter etwas angemessen Beeindruckendes und Furchteinflößendes tut"],
+  ergebnis:["Würfelst du gleich oder weniger als die Moral eines Feindes, bleibt er vorerst.","Würfelst du darüber, gibt er auf, rennt weg, versucht zu verhandeln oder entschärft die Lage anderweitig."]},
+ tp:{t:"Trefferpunkte, Sterben und Cyborkteile", text:["Du startest mit W8+Zähigkeit Trefferpunkten (TP), mindestens 1.","Bei 0 TP bist du am Boden. Du bist zäh wie Nägel, also stirbst du erst bei −6 TP.","Kommt dir niemand zu Hilfe oder macht dir den Garaus, wachst du in W6 Stunden mit W6 TP und fürchterlichen Kopfschmerzen auf.","Würfle auf der Tabelle VERSTÜMMELT, wenn du nicht stirbst.","Du kannst ein VERSTÜMMELT-Ergebnis entfernen, indem du das beschädigte Körperteil durch eine bionische Prothese ersetzt (zahle W4×15t und finde einen Chirurgen)."]},
+ heilen:{t:"Heilen", text:"Verschnaufe nach einem Kampf und hol dir etwas zu trinken, um W4 TP zu heilen. Eine Nacht Schlaf und eine Mahlzeit heilen W6 TP. Gibt es weder Essen noch Trinken, kannst du nicht heilen."},
+ verst:{t:"Verstümmelt", w:"W6", liste:["Arm, −2 Stärke und du kannst ihn nicht benutzen","Bein, −2 Gewandtheit","Auge, −2 auf Angriff/Bemerken","Gob, −2 Präsenz","Eingeweide, −2 Zähigkeit","Kopf, entwickle eine MACKE"]},
+ macken:{t:"Macken", w:"W8", liste:["Du allein bist der Herold des UNTERGANGS","Kannst mit niemandem sprechen, ohne ihn erst zu schmecken","Wirst bester Freund eines Goblins (der dich ausnutzt)","Misstraust allem Geschriebenen","Überzeugt, dass der UNTERGANG nicht kommt, rutschst du in Schwermut","Du hältst Verstecken jetzt für eine Form von Ketzerei","Waffen funktionieren nur, wenn du sie anbrüllst","Du isst TEK (W12t pro Tag) oder leidest unter kumulativ −1 auf alle Würfe"]}};

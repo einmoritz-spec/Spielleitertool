@@ -1,6 +1,6 @@
 # SLAYERS – Bauplan
 
-> **Stand: Planung + Entwürfe (3. Dez. 2026), noch nichts gebaut.** Entscheidungen in Abschnitt 0 warten auf Moritz.
+> **Stand: im Bau (3. Dez. 2026).** Etappen 1–5 umgesetzt (Gerüst, Regeln, Klassen, Stadt/Bezirke, Jagden, Bestiarium, Kampftafel, Stadtplan). Offen: Almanach-Karten mit Punkten, Charakterbögen, Galerie, Suche. Datenformat: `plan/slayers/DATENFORMAT.md`; Datendateien einbinden mit `python3 plan/slayers/daten_einbinden.py`, sw.js mit `python3 plan/slayers/sw_eintragen.py`.
 
 Slayers (Spencer Campbell, Gila RPGs, CC BY 4.0) ist ein leichtes Monsterjäger-Rollenspiel in **der Stadt**, die sich verflucht immer weiter ausdehnt. Herzstück: die **Regel der 4+** und vier völlig unterschiedlich spielende Klassen. Gespielt wird in **Jagden** (Auftrag → Nachforschung → Kampf → Rückblick/Aufstieg).
 
@@ -25,13 +25,13 @@ Screenshots 1440 px in `plan/slayers/mockups/` (je sauber + `-erklaert.jpg` mit 
 
 ---
 
-## 0. Entscheidungen für Moritz (bitte beantworten)
+## 0. Entscheidungen (beantwortet 3. Dez. 2026)
 
-1. **Spielbegriffe übersetzen?** Vorschlag (so in den Entwürfen): alles deutsch – Treffer/Fehlschlag, Regel der 4+, Bereit-/Angriffs-/Schnellaktion, Vorteil/Nachteil, Nahkampf/Nah/Fern, LP, Tempo, Verderbnis … (Glossar Abschnitt 3). Nur **„Slayer“** bleibt (Spielname und Beruf). Alternative wie bei Slugblaster: Spielbegriffe englisch.
-2. **Eigennamen** (Bezirke, Orte, Fraktionen, NSC, Jagd-Bezirke wie The Barrows) bleiben englisch, wie in den Entwürfen? Monsternamen sind in den Entwürfen **deutsch** (Gassentroll, Knochenpriester, Uhrwerkmörder …) – passt das?
-3. **Almanach**: in „Die Stadt › Bezirke“ eingegliedert (Entwurf 4/5) oder zusätzlich als Untersetting im Dropdown (Slayers › Almanach)? Vorschlag: eingegliedert, kein Untersetting – es ist dieselbe Stadt.
-4. **Zusatzwerkzeuge**: **Stadtplan** (Wabenkarte, Entwurf 6) und **Kampftafel** (Entwurf 9) – beide setzen nur um, was das Buch beschreibt (S. 36 Kartierung, S. 11 Zugreihenfolge). Gewünscht?
-5. **Charakterbogen-Format**: Original ist hochkant (Halbbrief). Vorschlag: PDF A4 quer mit **zwei** Bögen nebeneinander (z. B. zwei Slayer) bzw. ein Bogen + Regelübersicht – oder lieber A4 hoch, ein Bogen?
+1. **Spielbegriffe deutsch** (Glossar Abschnitt 3); nur „Slayer“ bleibt.
+2. **Eigennamen englisch** (Bezirke, Orte, Fraktionen, NSC), **Monsternamen deutsch**. Schreibweise wie im Buch: „Little Khói“ (Akut), „Vikara Jagat“ (Schlüssel bleiben `little-khoi`, `vihara-jagat`).
+3. **Almanach eingegliedert** in Die Stadt › Bezirke, kein Untersetting.
+4. **Stadtplan und Kampftafel: ja.**
+5. **Charakterbogen im Original-Format** (hochkant wie im Buch, ein Bogen je Seite).
 
 ---
 

@@ -99,6 +99,29 @@ def build(base, glyphs, out):
                 dcs[dn].draw(TransformPen(Cu2QuPen(pen, 1.0, reverse_direction=True),
                                           (s, 0, 0, s, x - dx0 * s, top - dy0 * s)))
             add('uni%04X' % ord(ch), pen.glyph(), w, ord(ch))
+        # Ô/ô: Grundbuchstabe + gezeichneter Zirkumflex (Little Khôi)
+        for b, ch in (('O', 'Ô'), ('o', 'ô')):
+            src = glyphs.get(b) or glyphs.get(b.swapcase())
+            if ord(ch) in cmap or not src:
+                continue
+            cs, n, w = src; bp = BoundsPen(cs); cs[n].draw(bp)
+            x0, y0, x1, y1 = bp.bounds
+            pen = TTGlyphPen(None); cs[n].draw(Cu2QuPen(pen, 1.0, reverse_direction=True))
+            cx = (x0 + x1) / 2; a = (x1 - x0) * 0.32; t = max(dw * 0.9, 40); top = y1 + dh * 0.3; h = a * 0.75
+            pen.moveTo((cx - a, top)); pen.lineTo((cx, top + h)); pen.lineTo((cx + a, top))
+            pen.lineTo((cx + a - t, top)); pen.lineTo((cx, top + h - t * 0.8)); pen.lineTo((cx - a + t, top)); pen.closePath()
+            add('uni%04X' % ord(ch), pen.glyph(), w, ord(ch))
+        # Ó/ó: Grundbuchstabe + gezeichneter Akut (Little Khói)
+        for b, ch in (('O', 'Ó'), ('o', 'ó')):
+            src = glyphs.get(b) or glyphs.get(b.swapcase())
+            if ord(ch) in cmap or not src:
+                continue
+            cs, n, w = src; bp = BoundsPen(cs); cs[n].draw(bp)
+            x0, y0, x1, y1 = bp.bounds
+            pen = TTGlyphPen(None); cs[n].draw(Cu2QuPen(pen, 1.0, reverse_direction=True))
+            cx = (x0 + x1) / 2; t = max(dw * 0.9, 40); top = y1 + dh * 0.3; h = (x1 - x0) * 0.26
+            pen.moveTo((cx - t * 0.6, top)); pen.lineTo((cx + t * 0.5, top + h)); pen.lineTo((cx + t * 1.6, top + h)); pen.lineTo((cx + t * 0.4, top)); pen.closePath()
+            add('uni%04X' % ord(ch), pen.glyph(), w, ord(ch))
         # ß = SS
         src = glyphs.get('S') or glyphs.get('s')
         if src and ord('ß') not in cmap:
@@ -129,7 +152,7 @@ def main(dest, *pdfs):
     for base, fn in FONTS.items():
         font, cmap = build(base, allg[base], fn)
         font.save(f'{dest}/{fn}.woff2')
-        miss = [c for c in 'ABCDEFGHIJKLMNOPQRSTUVWXYZÄÖÜß0123456789:-' if ord(c) not in cmap]
+        miss = [c for c in 'ABCDEFGHIJKLMNOPQRSTUVWXYZÄÖÜÔÓß0123456789:-' if ord(c) not in cmap]
         print(f'{fn}.woff2  Zeichen: {len(cmap)}  fehlt: {"".join(miss) or "–"}')
 
 

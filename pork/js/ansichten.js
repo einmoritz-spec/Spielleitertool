@@ -22,10 +22,10 @@
  var RM = ["I","II","III","IV","V","VI","VII"];
 
  /* ---------- Start ---------- */
- var KACH = [["leere","Die Leere","o-galgenbeck"],["schweine","Schweinepack","k-keiler"],["regeln","Regeln","k-erhaben"],["zeug","Ausrüstung","k-musketier"],["kreaturen","Kreaturen","c-basiliskin"],["tafeln","Tafeln","k-verschleiert"]];
+ var KACH = [["leere","Die Leere","o-galgenbeck"],["schweine","Schweinepack","k-keiler"],["regeln","Regeln","k-erhaben"],["zeug","Ausrüstung","k-musketier"],["schiffe","Stallschiffe","s-leere"],["kreaturen","Kreaturen","c-basiliskin"],["tafeln","Tafeln","k-verschleiert"]];
  VIEWS.start = function(){
   return '<div class="s-hero" style="background-image:url(' + IMG("held") + ')"><div class="tx"><img class="lg" src="' + IMG("logo") + '" alt="Porkin’ the Void"><p>' + esc(PV.intro.motto) + '</p></div></div>' +
-   '<div class="s-kach">' + KACH.map(function(k){ return '<a class="k" onclick="go(\'' + k[0] + '\')"><span class="im" style="background-image:url(' + IMG(k[2]) + ')"></span><h3>' + esc(k[1]) + '</h3></a>'; }).join("") + '</div>' +
+   '<div class="s-kach" style="--n:' + KACH.length + '">' + KACH.map(function(k){ return '<a class="k" onclick="go(\'' + k[0] + '\')"><span class="im" style="background-image:url(' + IMG(k[2]) + ')"></span><h3>' + esc(k[1]) + '</h3></a>'; }).join("") + '</div>' +
    '<div class="s-intro"><div>' + P(PV.intro.text.slice(0, 2)) + '</div><div>' + P(PV.intro.text.slice(2)) + '</div></div>';
  };
 
@@ -241,4 +241,80 @@
   }
   return lay(sideHtml("tafeln", id), b);
  };
+
+ /* ---------- Stallschiffe ---------- */
+ function tbl(sp, rows, kl){ return '<table class="st ' + (kl || "") + '"><thead><tr>' + sp.map(function(c){ return '<th>' + esc(c) + '</th>'; }).join("") + '</tr></thead><tbody>' + rows.map(function(r){ return '<tr>' + r.map(function(c, i){ return '<td' + (i === 0 ? ' class="f"' : "") + '>' + esc(c) + '</td>'; }).join("") + '</tr>'; }).join("") + '</tbody></table>'; }
+ function ol(L){ return '<ol class="ol">' + L.map(function(s){ return '<li>' + esc(s) + '</li>'; }).join("") + '</ol>'; }
+ function ul(L){ return '<ul class="ul">' + L.map(function(s){ return '<li>' + esc(s) + '</li>'; }).join("") + '</ul>'; }
+ function pr(p){ if(!p) return []; if(!/Schlempe|abhängig/.test(p)) p = p.replace(/^(\S+) pro (.*)$/, "$1 Schlempe pro $2"); if(!/Schlempe|abhängig/.test(p)) p += " Schlempe"; return [["Preis", p]]; }
+ function ausf(x){ return (x.ausfall ? '<p class="ausf"><b>Modulausfall:</b> ' + esc(x.ausfall) + '</p>' : "") + (x.schaden ? '<p class="ausf"><b>Modulschaden' + (x.w ? " (" + esc(x.w) + ")" : " (W4)") + ':</b></p>' + ol(x.schaden) + (x.hinweis ? '<p class="ausf">' + esc(x.hinweis) + '</p>' : "") : "") + (x.schadentext ? '<p class="ausf"><b>Modulschaden:</b> ' + esc(x.schadentext) + '</p>' : ""); }
+ function wd(t, w, L){ return wt({t: t, w: w, l: L}); }
+ VIEWS.schiffe = function(a){
+  var it = navItems("schiffe"), id = sec(a[0], it), b = "", S = PV.sch, A = PV.sa;
+  window.TH = /^(reisen|stallschiffe|navigation|anomalien)$/.test(id) ? "leere" : "weiss";
+  if(id === "reisen"){
+   b = '<div class="kl-kopf er"><div>' + ti(S.intro.t, S.intro.p) + P(S.intro.text, "lead") + '</div>' + img("s-leere", "kbild") + '</div>' +
+    h2(S.lj.t) + P(S.lj.text) + tbl(S.lj.spalten, S.lj.l, "zahl") +
+    '<div class="kl-kopf er">' + '<div>' + h2(S.gross.t) + P(S.gross.text) + '</div>' + img("s-galaxie", "kbild") + '</div>' +
+    h2(S.dist.t) + '<div class="zw2"><div>' + P(S.dist.text[0]) + '</div><div>' + P(S.dist.text[1]) + '</div></div>';
+  }else if(id === "stallschiffe"){
+   b = ti(S.schiffe.t) + '<div class="zw2"><div>' + P(S.schiffe.text, "lead") + '</div><div>' + img("s-sch3", "sch") + '</div></div>' +
+    h2(S.kat.t) + '<div class="cg">' + S.kat.l.map(function(x){ return card(x[0], '<p>' + esc(x[1]) + '</p>'); }).join("") + '</div>' +
+    h2(S.klassen.t) + '<div class="zw2"><div>' + P(S.klassen.text) + '</div><div>' + img("s-sch1", "sch") + '</div></div>' + tbl(S.klassen.spalten, S.klassen.l) +
+    h2(S.register.t) + P(S.register.text) + h2(S.crew.t) + P(S.crew.text) +
+    '<div class="cg cm">' + S.crew.l.map(function(x){ return card(x[0], '<p>' + esc(x[1]) + '</p>'); }).join("") + '</div>';
+  }else if(id === "navigation"){
+   var T = S.tor;
+   b = ti("Reisen & Navigation", S.reisen.p) + '<div class="kl-kopf er"><div>' + h2(S.reisen.t) + P(S.reisen.text) + '</div>' + img("s-astronaut", "kbild") + '</div>' +
+    '<div class="zw2"><div>' + wd(S.patzer.t, S.patzer.w, S.patzer.l) + '<p class="kl">' + esc(S.patzer.text) + '</p></div><div>' + h2(S.finders.t) + P(S.finders.text) + '</div></div>' +
+    '<div class="kl-kopf er"><div>' + h2(T.t) + P(T.text) + h3t(T.nutzen.t) + P(T.nutzen.text) + nl(T.nutzen.l) + P(T.nutzen.ende) + '</div>' + img("s-tor", "kbild") + '</div>' +
+    '<div class="zw2"><div>' + h2(S.leerenwandeln.t) + P(S.leerenwandeln.text) + h2(S.kampfnav.t) + P(S.kampfnav.text) + nl(S.kampfnav.l) + '</div><div>' + h2(S.landen.t) + P(S.landen.text) + nl(S.landen.l) + tbl(["Bedingungen", "SG", "Beispiele"], S.landen.tab) + '</div></div>' +
+    '<div class="kl-kopf er"><div>' + h2(S.truemmer.t) + P(S.truemmer.text) + '</div>' + img("s-truemmer", "kbild") + '</div>' + tbl(S.truemmer.spalten, S.truemmer.l) +
+    h2(S.rammen.t) + '<div class="zw2"><div>' + P(S.rammen.text) + '<p class="kl">' + esc(S.rammen.bsp) + '</p></div>' + tbl(S.rammen.spalten, S.rammen.l) + '</div>';
+  }else if(id === "anomalien"){
+   var AN = S.anomalien;
+   b = '<div class="kl-kopf er"><div>' + ti(AN.t, AN.p) + P(AN.text, "lead") + '</div>' + img("s-nebel", "kbild") + '</div><div class="cg cm">' + AN.l.map(function(x){ return card(x[0], '<p>' + esc(x[1]) + '</p>'); }).join("") + '</div>';
+  }else if(id === "grundlagen"){
+   var F = S.faehig;
+   b = ti("Alles über Stallschiffe", F.p) + '<div class="zw2"><div><h2 class="h2"><span>' + esc(F.t) + '</span></h2>' + nl(F.l) + P(F.text) + '</div><div>' + tbl(F.tab.spalten, F.tab.l, "kurz") + '</div></div>' +
+    tbl(F.klassen.spalten, F.klassen.l) +
+    '<div class="zw2"><div>' + h2(S.proben.t) + P(S.proben.text) + h2(S.tp.t) + P(S.tp.text) + '</div><div>' + img("s-sch2", "sch") + h2(S.gewalt.t) + P(S.gewalt.text) + h3t(S.gewalt.ini.t) + P(S.gewalt.ini.text) + '</div></div>' +
+    h2(S.treibend.t) + '<p>' + esc(S.treibend.text) + '</p>' + wd("", "W4", S.treibend.l) +
+    '<div class="zw2"><div>' + h2(S.harpune.t) + P(S.harpune.text) + h2(S.schaden.t) + P(S.schaden.text) + tbl(S.schaden.spalten, S.schaden.l, "kurz") + '</div><div>' + h2(S.verteidigung.t) + nl(S.verteidigung.l) + wd(S.waffenpatzer.t, S.waffenpatzer.w, S.waffenpatzer.l) + '</div></div>' +
+    '<div class="zw2"><div>' + h2(S.runde.t) + P(S.runde.text) + h2(S.rast.t, S.rast.p ? "" : "") + P(S.rast.text) + nl(S.rast.l) + '</div><div>' + h2(S.ressourcen.t) + P(S.ressourcen.text) + '</div></div>';
+  }else if(id === "bau"){
+   var Bu = S.bau, V = S.verbessern;
+   b = '<div class="kl-kopf er"><div>' + ti(Bu.t, Bu.p) + ol(Bu.schritte) + '</div>' + img("s-sch4", "sch") + '</div>' + tbl(Bu.spalten, Bu.l) +
+    '<div class="zw2"><div>' + wd(S.hintergrund.t, "W10", S.hintergrund.l) + '</div><div>' + h2(S.quanten.t) + P(S.quanten.text) + ul(S.quanten.l) + '</div></div>' +
+    h2(S.namen.t) + '<div class="zw2"><div>' + P(S.namen.text) + '</div><div>' + tbl(S.namen.spalten, S.namen.l, "kurz") + '</div></div>' +
+    h2(V.t) + '<div class="zw2"><div>' + P(V.text) + '</div><div>' + P(V.ende) + '</div></div><div class="cg">' + V.l.map(function(x){ return card(x[0], '<p>' + esc(x[1]) + '</p>'); }).join("") + '</div>';
+  }else if(id === "verbrauch"){
+   var Bt = A.batterien, Ue = A.ueberladen, Fx = A.fixkit, Tr = A.treibstoff;
+   b = '<div class="kl-kopf er"><div>' + ti(A.intro.t, A.intro.p) + P(A.intro.text, "lead") + '</div>' + img("s-sonne", "kbild") + '</div>' +
+    h2(A.muni.t) + P(A.muni.text) + h2("Sprengköpfe") + '<div class="cg cm">' + A.sprengkoepfe.l.map(function(x){ return gk(x[0], x[1], "", null, [["Preis", x[2] + " Schlempe"]]); }).join("") + '</div>' +
+    '<div class="zw2"><div>' + h2(Bt.t) + chips(pr(Bt.preis)) + P(Bt.text) + nl(Bt.l) + '</div><div>' + h2(Ue.t) + P(Ue.text) + card("Überladungsboni", ul(Ue.boni)) + '</div></div>' +
+    '<div class="cg cm">' + gk(Fx.t, "", "", null, [["Preis", Fx.preis]]).replace(/<\/div><\/div>$/, P(Fx.text) + nl(Fx.l) + P(Fx.ende) + "</div></div>") +
+    gk(A.pille.t, A.pille.text, "s-pille", null, pr(A.pille.preis)) + gk(A.medkit.t, A.medkit.text, "", null, pr(A.medkit.preis)) +
+    gk(Tr.t, "", "", null, [["Preis", Tr.preis]]).replace(/<\/div><\/div>$/, P(Tr.text) + nl(Tr.l) + ul(Tr.ende) + "</div></div>") + '</div>';
+  }else if(id === "verteidigung"){
+   b = '<div class="kl-kopf er"><div>' + ti(A.vert.t, A.vert.p) + P(A.vert.text, "lead") + '</div>' + img("s-sch5", "sch") + '</div><div class="cg cm">' + A.vert.l.map(function(x){ return gk(x.n, x.text, "", x.k, pr(x.preis)); }).join("") + '</div>';
+  }else if(id === "module"){
+   b = '<div class="kl-kopf er"><div>' + ti(A.mod.t, A.mod.p) + P(A.mod.text, "lead") + '</div>' + img("s-sch6", "sch") + '</div><div class="cg cm">' + A.mod.l.map(function(x){
+    var ex = x.sorten ? '<div class="sort">' + x.sorten.map(function(s){ return '<div><b>' + esc(s[0]) + '</b><u>' + esc(pr(s[2])[0][1]) + '</u><span>' + esc(s[1]) + '</span></div>'; }).join("") + '</div>' : "";
+    return gk(x.n, x.text, "", null, pr(x.preis)).replace(/<\/div><\/div>$/, ex + ausf(x) + "</div></div>"); }).join("") + '</div>';
+  }else if(id === "systeme"){
+   var Sy = A.sys;
+   b = ti(Sy.t, Sy.p) + '<div class="cg cm">' + Sy.l.map(function(x){
+    var body = "", t0 = x.text;
+    if(Array.isArray(t0)) body = P(t0.filter(function(_, i){ return !(x.gesetze && i === 1); }).map(function(s){ return s; }));
+    else if(t0) body = '<p>' + esc(t0) + '</p>';
+    if(x.gesetze) body = P(t0[0]) + ol(x.gesetze) + P(t0.slice(1));
+    if(x.tab) body += tbl(x.tab.spalten, x.tab.l, "kurz");
+    if(x.sub) body += '<div class="sort">' + x.sub.map(function(s){ return '<div><b>' + esc(s[0]) + '</b><u>' + esc(pr(s[1])[0][1]) + '</u><span>' + esc(s[2] || s[1]) + '</span></div>'; }).join("") + '</div>';
+    return '<div class="cd gk"><div><h3>' + esc(x.n) + '</h3>' + (x.preis ? chips(pr(x.preis)) : "") + body + '</div></div>'; }).join("") + '</div>' +
+    '<div class="zw2"><div>' + wd(A.stinkend.t, A.stinkend.w, A.stinkend.l) + '</div><div>' + wd(A.duftend.t, A.duftend.w, A.duftend.l) + '</div></div>';
+  }
+  return lay(sideHtml("schiffe", id), b);
+ };
+ function h3t(t){ return '<h3 class="h3t">' + esc(t) + '</h3>'; }
 })();

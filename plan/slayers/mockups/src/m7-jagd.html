@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="sl.css">
+<style>
+body{background:var(--gruft);color:#ece6f0}
+.kb{position:relative;height:190px;overflow:hidden;background:#847e8b}
+.kb img{position:absolute;left:0;right:0;top:-150px;width:100%;}
+.kb::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--gruft) 2%,rgba(22,15,27,0) 55%)}
+.kb h1{position:absolute;left:300px;bottom:22px;z-index:2;font:400 62px/1 var(--titel);color:var(--gold)}
+.kb .bz{position:absolute;left:304px;bottom:6px;z-index:2;font:400 12px var(--etikett);letter-spacing:.14em;color:#b9b0c4}
+.lay{display:grid;grid-template-columns:250px 1fr;gap:0 50px;padding:0 40px 50px 0}
+.sl{padding-top:24px}
+.sl a{color:#958ca2;border-left-color:transparent}
+.sl a+a{border-top-color:#2e2436}
+.sl a.on{color:#fff;border-left-color:var(--gold)}
+.sl .unterp{color:#6f667b}
+.sl .kt{margin:18px 0 0 14px;display:inline-block;font:700 11.5px var(--etikett);letter-spacing:.1em;color:var(--gruft);background:var(--gold);padding:8px 14px;clip-path:polygon(0 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.inh{padding-top:26px;display:grid;grid-template-columns:1fr 380px;gap:0 34px;align-items:start}
+.inh p{margin:0 0 12px;font-size:16.5px;line-height:1.58;color:#ddd5e4}
+.inh p b{color:#fff}
+.vorl{font-size:17px;line-height:1.6;color:#fff;margin-bottom:16px}
+.akt{grid-column:1;margin-top:8px}
+.akt .schild{margin:8px 0 12px}
+ul.dr li{font-size:16px;line-height:1.5;color:#ddd5e4;cursor:pointer;padding:3px 0 3px 22px}
+ul.dr li::before{border-left-color:var(--gold);top:.75em}
+ul.dr li.weg{color:#6c6377}
+ul.dr li.weg::before{border-left-color:#6c6377}
+.kon{background:var(--gruft2);border-left:4px solid var(--gold);padding:12px 16px;margin:12px 0 0;font-size:16px;line-height:1.55;color:#ddd5e4}
+.kon b{font:700 13px var(--etikett);letter-spacing:.1em;color:var(--gold);margin-right:6px}
+.monst{grid-column:2;grid-row:1/span 4;display:flex;flex-direction:column;gap:14px}
+.mk,.inh .mk p{color:var(--tinte)}.inh .mk p{font-size:14.5px;line-height:1.42;margin:0 12px 6px}
+</style></head>
+<body data-reiter="Jagden" data-unter="Eine Jagd entwerfen|Herr der (Un)toten|Kult der Ausgerenkten Hand|Reputation" data-unter-on="Herr der (Un)toten">
+<div class="kb"><img src="img/jagd-untot-kopf.webp"><h1>Herr der (Un)toten</h1><div class="bz">THE BARROWS · S. 62–65</div></div>
+<div class="lay">
+  <nav class="sl">
+    <a class="on">EINSTIEG &amp; PRÄMISSE<span class="ein">‹</span></a>
+    <a>AKT 1: VOR DEN BARROWS</a>
+    <a>AKT 2: DIE BARROWS ERKUNDEN</a>
+    <a>AKT 3: DRAUZHAL STELLEN</a>
+    <span class="kt">+ KAMPFTAFEL</span>
+  </nav>
+  <div class="inh">
+    <div>
+      <p class="vorl">The Barrows ist ein Bezirk der Stadt, der abgeriegelt und vom Rest der Stadt getrennt wurde. Wer immer den Befehl gab, hat sich nicht dazu geäußert, aber hinter diesen Mauern leben noch gute Menschen. Das Seltsame an dieser Quarantäne: Niemand scheint hinauszuwollen, aber manche versuchen hineinzukommen. Wer es tut, kommt nicht zurück. Ihr wurdet angeheuert, die Barrows zu untersuchen, herauszufinden, was vor sich geht, und – wenn möglich – damit fertigzuwerden.</p>
+      <p><b>Prämisse:</b> Ein mächtiger Arkanist, Drauzhal, hat eine Krone in die Finger bekommen, die nun mit seinem Schädel verschmolzen ist. Diese Faulende Krone birgt große Macht: Drauzhal kann die Untoten beherrschen. The Barrows ist für seine Friedhöfe bekannt, und Drauzhal hat begonnen, dessen Tote zu erwecken. Doch er kann nicht alle kontrollieren, und nun ziehen Horden von Untoten durch den Bezirk. Seine treuesten Wights schickt er aus, um Menschen mit psychischen Kräften zu fangen und deren Macht in die Krone zu leiten.</p>
+      <p>Haltet die Wights auf, zerstört die Krone und tötet Drauzhal – alles, um ihn aufzuhalten, bevor er die Mauern niederreißt.</p>
+    </div>
+    <div class="akt"><span class="schild gold">AKT 1: <b>VOR DEN BARROWS</b></span>
+      <p>Die Slayer müssen Nachforschungen anstellen, bevor sie über die Tore in die Barrows springen. Nur wenige wissen, was wirklich vorgeht, doch mit etwas Nachforschung können die Slayer Folgendes herausfinden:</p>
+      <ul class="dr"><li class="weg">The Barrows ist ein schöner Ort und wird von vielen verehrt.</li><li>Inquisitoren überwachen die Quarantäne – die Bedrohung ist also nicht gewöhnlich.</li><li>Die Verschleppten stammen aus allen Schichten.</li><li>Genug Fragen bringen das Psychische als Gemeinsamkeit ans Licht.</li></ul>
+      <div class="kon"><b>KONFLIKT</b>Ein intelligenter Wight streift vor den Barrows umher; die Slayer sehen, wie er einen bewusstlosen Psioniker in die Barrows zurückschleift.</div>
+    </div>
+    <div class="monst">
+      <div class="mk"><div class="kz"><span class="name">Wight</span><span class="wt">LP<b>10</b>TEMPO<b>5</b></span></div>
+        <p>Hochintelligente Untote. Sie haben einen eigenen Verstand und arbeiten meist für jene, die ihnen bei ihren Plänen helfen.</p>
+        <span class="lb">PASSIV</span><div class="ak"><b>Anpassen:</b> Ab der Hälfte seiner LP verursacht der Wight +1 Schaden.</div>
+        <span class="lb">AKTIONEN: 2</span><div class="ak"><b>Hieb:</b> 2W8. 1 Schaden pro Treffer.</div><div class="ak"><b>Giftmesser:</b> 1W6. Slayer erleiden zu Beginn ihres Zuges 1 Schaden, bis eine Heilen-Aktion gelingt.</div>
+        <div style="height:22px"></div><span class="plus">+ KAMPFTAFEL</span></div>
+      <div class="mk" style="opacity:.55"><div class="kz"><span class="name">Leichenriese</span><span class="wt">LP<b>12</b>TEMPO<b>2</b></span></div><p>Akt 2 · Ghule · Psioniker · Skelette …</p></div>
+    </div>
+  </div>
+</div>
+<div class="ann" style="left:760px;top:120px"><b>1</b>Jagd im Look der Jagd-Seiten: Grufttinte, Gold, Kopfbild mit Silhouetten aus dem Buch.</div>
+<div class="ann" style="left:20px;top:520px"><b>2</b>Akte als schmale Liste links (Szenen mit Unterszenen), rechts alles flach untereinander. „+ Kampftafel“ legt alle Monster des aktuellen Akts auf die Kampftafel.</div>
+<div class="ann" style="left:560px;top:720px"><b>3</b>Hinweise, die die Slayer herausfinden können: Klick = gefunden (grau).</div>
+<div class="ann" style="left:1080px;top:600px"><b>4</b>Monster des Akts als Karten im Bestiariums-Look daneben (Akt 2 blasst auf, bis man dort ist).</div>
+<script src="sl.js"></script></body></html>

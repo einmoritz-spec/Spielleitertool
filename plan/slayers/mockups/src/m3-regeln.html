@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="sl.css">
+<style>
+body{background:var(--lavendel)}
+.seite{grid-template-columns:270px 1fr}
+.sl{padding-top:34px}
+.sl a.on{border-left-color:#5b5470}
+.inhalt{padding:22px 44px 50px 22px}
+.kopfbild{position:relative;height:200px;margin:0 0 30px;background:var(--tinte);overflow:hidden;clip-path:polygon(0 0,100% 0,100% 82%,0 100%)}
+.kopfbild img{position:absolute;left:0;top:-30px;width:56%;}
+.kopfbild h1{position:absolute;right:60px;top:52px;font:400 76px/1 var(--titel);color:#fff;letter-spacing:.01em}
+.raster{display:grid;grid-template-columns:1fr 1fr 1fr;gap:26px 34px}
+.abs .schild{background:var(--lav2);color:#4a445e;margin-bottom:10px}
+.abs p{margin:0 0 10px;font-size:16px;line-height:1.55}
+.entf{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:4px 0 6px}
+.entf div{background:#5b5470;color:#fff;padding:14px 20px 14px 28px;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 50%,calc(100% - 22px) 100%,0 100%,22px 50%)}
+.entf div:first-child{clip-path:polygon(0 0,calc(100% - 22px) 0,100% 50%,calc(100% - 22px) 100%,0 100%)}
+.entf div:nth-child(2){background:#746c8c}.entf div:nth-child(3){background:#948cab}
+.entf b{display:block;font:400 30px/1 var(--titel);margin-bottom:4px}
+.entf span{font:italic 400 15px/1.35 var(--text)}
+.aktionen{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:4px}
+.aktionen div{background:#fff;padding:12px 16px;border-top:4px solid #5b5470;font-size:15px;line-height:1.45}
+.aktionen b{display:block;font:400 26px/1 var(--titel);margin-bottom:6px}
+.aktionen i{display:block;margin-top:8px;color:#6b6480;font-size:14px}
+.vn{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:6px;background:#fff}
+.vn h5{font:700 13px var(--etikett);letter-spacing:.1em;padding:8px 14px;background:#5b5470;color:#fff;margin:0}
+.vn h5+h5{background:#3f3a52}
+.vn ul{margin:0;padding:8px 14px 10px 30px;font-size:15px;line-height:1.6}
+</style></head>
+<body data-reiter="Regeln" data-unter="Grundregeln|Kampf|Charaktere|Regelübersicht" data-unter-on="Kampf">
+<div class="seite">
+  <nav class="sl">
+    <a class="on">THEATER DES GEISTES &amp; ENTFERNUNG<span class="ein">‹</span></a>
+    <div class="unterp">Relative Entfernung<br>Kampfbeginn</div>
+    <a>ZUGREIHENFOLGE</a>
+    <a>KAMPFAKTIONEN &amp; BEWEGUNG</a>
+    <a>VORTEIL &amp; NACHTEIL</a>
+    <a>SCHADEN, HEILUNG UND TOD</a>
+    <a>AUSRÜSTUNG UND GELD</a>
+  </nav>
+  <main class="inhalt">
+    <div class="kopfbild"><img src="img/kampf.webp"><h1>Kampf</h1></div>
+    <div class="raster">
+      <div class="abs"><span class="schild">Theater des Geistes</span><p>Kampf in Slayers spielt sich im Theater des Geistes ab: Viele Entscheidungen im Kampf werden danach getroffen, was in der Erzählung sinnvoll ist, statt Dinge wie Bewegungsweite mechanisch zu verfolgen. Ihr braucht keine Karte, könnt aber gern eine benutzen, wenn sie euch hilft, den Überblick zu behalten, wo alle während eines Kampfes stehen.<a class="sz">S. 10</a></p></div>
+      <div class="abs"><span class="schild">Relative Entfernung</span><p>Entfernungen werden abstrakt bestimmt. Die Begriffe Entfernung und Reichweite werden in diesem Regelwerk gleichbedeutend verwendet.</p><p>Ist je unklar, wie weit zwei Dinge voneinander entfernt sind, fragt die Spielleitung.</p></div>
+      <div class="abs"><span class="schild">Kampfbeginn</span><p>Bevor der Kampf beginnt, hat jeder Slayer eine Bereit-Aktion, mit der er sich auf den Kampf vorbereitet. Jede Klasse hat ihre eigene Bereit-Aktion. Sobald jeder Slayer seine Bereit-Aktion abgehandelt hat, legen wir die Zugreihenfolge fest.</p></div>
+      <div class="entf"><div><b>Nahkampf</b><span>In Nahkampf-Reichweite, ein paar Schritte entfernt.</span></div><div><b>Nah</b><span>Ein kurzer Sprint entfernt, quer durch den Raum oder über die Straße.</span></div><div><b>Fern</b><span>Alles jenseits von Nah.</span></div></div>
+      <div class="abs" style="grid-column:1/-1"><span class="schild">Kampfaktionen &amp; Bewegung</span><p>Spieler können in ihrem Zug bis zu zwei Kampfaktionen und eine Bewegung ausführen. Kampfaktionen sind Angriff, Schnell und Fertigkeit – in beliebiger Kombination und Reihenfolge, aber keine Aktion zweimal.<a class="sz">S. 11</a></p>
+        <div class="aktionen">
+          <div><b>Angriff</b>Slayer greifen mit der einzigartigen Angriffsaktion ihrer Klasse an. Jeder Würfel mit 4+ ist ein Treffer – bei jeder Klasse.<i>Beispiel: Die Klinge würfelt 1W6. Trifft sie, würfelt sie einen weiteren W6, bis sie verfehlt.</i></div>
+          <div><b>Schnell</b>Schnellaktionen sind Gelegenheiten, sich dem laufenden Kampf anzupassen. Jede Klasse hat eine eigens für sie entworfene Schnellaktion.<i>Beispiel: Mit der Schnellaktion lädt der Revolverheld zwei seiner kostbaren Kugeln nach.</i></div>
+          <div><b>Fertigkeit</b>Sag der Spielleitung, was du erreichen willst und mit welcher Fertigkeit. Hält sie es für machbar, würfle den Würfel der Fertigkeit; jedes Ergebnis von 4+ ist ein Treffer.<i>Beispiel: Mit Kraft ein Monster wegstoßen, das dich festhält.</i></div>
+        </div></div>
+      <div class="abs" style="grid-column:1/-1"><span class="schild">Vorteil &amp; Nachteil</span>
+        <div class="vn"><h5>VORTEIL – ALLE WÜRFEL ZWEIMAL, HÖHERES ERGEBNIS</h5><h5>NACHTEIL – ALLE WÜRFEL ZWEIMAL, NIEDRIGERES ERGEBNIS</h5>
+          <ul><li>Jemanden aus dem Hinterhalt angreifen</li><li>Das Ziel ist abgelenkt</li><li>Es zuerst mit Kraft zu Boden werfen</li></ul>
+          <ul><li>Aus dem Hinterhalt angegriffen werden</li><li>Festgehalten, verlangsamt oder abgelenkt</li><li>Angriff aus großer Entfernung</li></ul></div></div>
+    </div>
+  </main>
+</div>
+<div class="ann" style="left:290px;top:40px"><b>1</b>Regeln haben eine Unterleiste (Grundregeln · Kampf · Charaktere · Regelübersicht) und darin die Seitenleiste.</div>
+<div class="ann" style="left:24px;top:420px"><b>2</b>Seitenleiste: kurze Abschnitte zusammengefasst, aktiver Eintrag mit Unterpunkten grau, ‹ zum Einklappen.</div>
+<div class="ann" style="left:840px;top:150px"><b>3</b>Kapitel in der Farbe des Buch-Kapitels (Kampf = Lavendel), Kopfbild schräg angeschnitten, Titel in Chinese Rocks.</div>
+<div class="ann" style="left:1080px;top:350px"><b>4</b>Etiketten wie die abgeschrägten Schilder im Buch; Absätze im Raster statt langer Spalte.</div>
+<div class="ann" style="left:960px;top:520px"><b>5</b>Die drei Entfernungen als Pfeilkette Nahkampf → Nah → Fern.</div>
+<script src="sl.js"></script></body></html>

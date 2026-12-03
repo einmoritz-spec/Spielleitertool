@@ -3,3 +3,4 @@ node_modules/
 dist/
 quellen/**/*.pdf
 __pycache__/
+quellen/slayers/bilder/

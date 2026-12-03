@@ -13,7 +13,7 @@
   /* ---- System erkennen ---- */
   var p = location.pathname, h = location.hash || "";
   function sys(){
-    var m = p.match(/\/(tftl|cityofmist|locallegends|nights|otherscape|vaesen|etr|wildsea|triangle|compass|dragonbane|heart|household|moerkborg|savageworlds|slugblaster|spire|pico|intotheodd|cairn|mausritter|discworld)\//);
+    var m = p.match(/\/(tftl|cityofmist|locallegends|nights|otherscape|vaesen|etr|wildsea|triangle|compass|dragonbane|heart|household|moerkborg|savageworlds|slugblaster|slayers|spire|pico|intotheodd|cairn|mausritter|discworld)\//);
     if(!m) return /\/(creator|tools|bookviewer)\//.test(p) ? null : "litm";
     var s = m[1];
     if(s === "tftl") return /^#flood/.test(h) ? "flood" : /^#es/.test(h) ? "es" : "tftl";
@@ -46,6 +46,7 @@
     moerkborg: {bg:"#ffe900", logo:L("moerk-borg.webp"), lf:"filter:brightness(0);transform:rotate(-6deg)", lh:240, a:'<div class="slash"><i></i></div>', x:'<div class="mbstripe"></div>'},
     savageworlds: {bg:"radial-gradient(#3a1410,#1b1c1e)", logo:L("savage-worlds.webp"), lh:190, a:'<div class="suits"><i>&#9824;</i><i>&#9829;</i><i>&#9830;</i><i>&#9827;</i></div>'},
     slugblaster: {bg:"#6d4d9f", logo:L("slugblaster.webp"), lh:170, a:'<div class="sbtrack"><i></i></div>'},
+    slayers: {bg:"radial-gradient(ellipse at 50% 30%,#2a355f,#141a31 70%)", logo:L("slayers.webp"), lh:110, a:'<div class="bar thin"><i></i></div>'},
     spire: {bg:"radial-gradient(#172a3d,#0d1a27)", logo:L("the-spire.webp"), lh:170, a:'<div class="ink">' + n(2) + '</div>'},
     pico: {bg:"#f6f6f3", logo:L("pico.webp"), lf:dk, lh:130, a:'<div class="dots">' + n(5) + '</div>'},
     intotheodd: {bg:"linear-gradient(#0e1033,#2b1d4f)", logo:L("into-the-odd.webp"), lh:190, a:'<div class="bar thin pink"><i></i></div>', x:'<div class="meteors">' + n(4) + '</div>'},

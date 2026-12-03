@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="sl.css">
+<style>
+body{background:var(--lavendel)}
+.leiste{display:flex;align-items:center;gap:0;padding:22px 40px 18px;background:#e4dcec}
+.runde{font:400 15px var(--etikett);letter-spacing:.12em;color:#5b5470;margin-right:26px;text-align:center;line-height:1}
+.runde b{display:block;font:400 54px/1 var(--titel);color:var(--tinte);letter-spacing:0}
+.zug{display:flex;gap:6px;flex:1;align-items:flex-end}
+.tk{position:relative;min-width:104px;padding:8px 12px 8px 46px;height:52px;background:#fff;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%,12px 50%);display:flex;flex-direction:column;justify-content:center}
+.tk:first-child{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%)}
+.tk .t{position:absolute;left:14px;top:12px;width:26px;height:28px;font:400 22px/28px var(--titel);text-align:center;color:#fff;background:var(--c,#231f20);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.tk .n{font:700 12px var(--etikett);letter-spacing:.06em;white-space:nowrap}
+.tk .k{font:400 11px var(--etikett);letter-spacing:.06em;color:#7d7690}
+.tk.s{background:#f4f8f4}
+.tk.dran{background:var(--gold);transform:translateY(-6px)}
+.tk.durch{opacity:.45}
+.tk.tot{opacity:.25;text-decoration:line-through}
+.knopf{font:700 12.5px var(--etikett);letter-spacing:.1em;background:var(--tinte);color:#fff;padding:12px 18px;margin-left:12px;clip-path:polygon(0 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.knopf.hell{background:transparent;color:#5b5470;border:0}
+.haupt{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:30px;padding:24px 40px 40px}
+h3.zw{font:400 30px var(--titel);margin-bottom:12px;display:flex;align-items:baseline;gap:14px}
+h3.zw span{font:400 12px var(--etikett);letter-spacing:.1em;color:#7d7690}
+.mg{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.mk{font-size:14px}
+.lp{display:flex;flex-wrap:wrap;gap:3px;margin:6px 12px 8px}
+.lp i{width:15px;height:15px;border:1.5px solid var(--tinte);background:#fff}
+.lp i.x{background:var(--tinte);position:relative}
+.lp i.x::after{content:"";position:absolute;inset:3px;background:#c33;transform:rotate(45deg) scaleY(.25)}
+.zeile{display:flex;gap:8px;align-items:center;margin:2px 12px 6px;flex-wrap:wrap}
+.chip{font:400 11px var(--etikett);letter-spacing:.07em;border:1.5px solid var(--tinte);padding:3px 8px}
+.chip.on{background:var(--tinte);color:#fff}
+.chip.gold{background:var(--gold);border-color:var(--gold);color:var(--tinte);font-weight:700}
+.zahl{font:400 11px var(--etikett);letter-spacing:.07em;display:flex;align-items:center;gap:6px}
+.zahl b{font:400 20px var(--titel);background:var(--tinte);color:#fff;padding:0 8px}
+.mehr{font:400 11px var(--etikett);letter-spacing:.08em;color:#7d7690;margin:0 12px}
+.mk.klein .lp i{width:13px;height:13px}
+.horde{display:flex;gap:8px}
+.horde .mk{flex:1}
+.sl-k{background:#fff;margin-bottom:12px;border-left:6px solid var(--c);padding:10px 14px 12px}
+.sl-k .kopf2{display:flex;align-items:baseline;gap:10px}
+.sl-k .kopf2 b{font:400 25px/1 var(--titel)}
+.sl-k .kopf2 span{font:400 11.5px var(--etikett);letter-spacing:.08em;color:#7d7690}
+.sl-k .kopf2 em{margin-left:auto;font:normal 400 12px var(--etikett);letter-spacing:.06em}
+.sl-k .kopf2 em b{font:400 22px var(--titel);margin-left:4px}
+.hp{display:flex;align-items:center;gap:8px;margin-top:8px;font:400 11px var(--etikett);letter-spacing:.07em}
+.hp .bar{flex:1;height:12px;background:#e6e1ec;position:relative;clip-path:polygon(0 0,100% 0,calc(100% - 5px) 100%,0 100%)}
+.hp .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--c)}
+.hp b{font:400 20px var(--titel)}
+.pm{font:700 14px var(--etikett);width:24px;height:24px;border:1.5px solid #c8c1d2;display:flex;align-items:center;justify-content:center}
+.stat{display:flex;gap:6px;margin-top:9px;align-items:center;font:400 11px var(--etikett);letter-spacing:.07em;color:#5b5470}
+.kammer{display:flex;gap:5px}
+.kammer i{width:17px;height:17px;border-radius:50%;border:2px solid #3e4f77;background:#3e4f77}
+.kammer i.leer{background:#fff}
+.kammer i.rune{box-shadow:0 0 0 2px var(--gold)}
+.vd{display:flex;gap:3px}
+.vd i{width:14px;height:20px;background:#e6e1ec;clip-path:polygon(50% 0,100% 30%,80% 100%,20% 100%,0 30%)}
+.vd i.x{background:#7a3d8c}
+.pool{display:flex;gap:4px}
+.pool i{font:normal 700 12px/22px var(--etikett);width:22px;height:22px;text-align:center;background:#3e4f77;color:#fff}
+.pool i.weg{background:#e6e1ec;color:#aaa}
+</style></head>
+<body data-reiter="Spielleitung" data-unter="Ratschläge|Monster erschaffen|Eine Jagd entwerfen|Kampftafel" data-unter-on="Kampftafel">
+<div class="leiste">
+  <div class="runde">RUNDE<b>2</b></div>
+  <div class="zug">
+    <div class="tk durch s" style="--c:#6f846f"><span class="t">9</span><span class="n">MIRA</span><span class="k">KLINGE</span></div>
+    <div class="tk dran" style="--c:#231f20"><span class="t">6</span><span class="n">DRAUZHAL</span><span class="k">MACHT 2</span></div>
+    <div class="tk s" style="--c:#7a3d8c"><span class="t">5</span><span class="n">ODA</span><span class="k">ARKANISTIN</span></div>
+    <div class="tk s" style="--c:#3e4f77"><span class="t">4</span><span class="n">JUL</span><span class="k">REVOLVERHELD</span></div>
+    <div class="tk s" style="--c:#b0884a"><span class="t">2</span><span class="n">BRAM</span><span class="k">TAKTIKER</span></div>
+    <div class="tk"><span class="t">2</span><span class="n">SKELETTE ×5</span><span class="k">HORDE</span></div>
+  </div>
+  <span class="knopf">NÄCHSTER ZUG ›</span>
+</div>
+<div class="haupt">
+  <div>
+    <h3 class="zw">Monster <span>HERR DER (UN)TOTEN · AKT 3</span></h3>
+    <div class="mg">
+      <div class="mk"><div class="kz"><span class="name">Drauzhal</span><span class="wt">LP<b>14/18</b>TEMPO<b>6</b></span></div>
+        <div class="lp"><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="zeile"><span class="zahl">MACHTSTUFE <b>2</b></span><span class="chip">−</span><span class="chip">+</span><span class="chip gold">2 AKTIONEN</span><span class="chip">REAKTION FREI</span></div>
+        <span class="lb">AKTIONEN: 1, + 1 JE 2 MACHT</span><div class="ak"><b>Energieblitz:</b> 2W8. 1 Schaden pro Treffer.</div><div class="ak"><b>Altern:</b> Der Zugreihenfolge-Wert des Ziels sinkt um 1, dann altert es 1 Jahr pro Machtstufe.</div><div class="ak"><b>Bezaubern:</b> Der Slayer würfelt Taktik. Bei einem Fehlschlag setzt er seinen nächsten Zug aus.</div><div class="ak"><b>Entziehen:</b> 1W3 Schaden an so vielen Zielen auf Nah, wie die Machtstufe beträgt. Heilt LP in Höhe des Schadens.</div>
+        <span class="lb">REAKTION</span><div class="ak"><b>Wiedergeburt:</b> Ab Machtstufe 5. Stirbt ein Slayer, holt Drauzhal ihn unter seiner Kontrolle ins Leben zurück.</div></div></div>
+      <div>
+        <div class="mk klein"><div class="kz"><span class="name">Skelett</span><span class="wt">LP<b>3</b>TEMPO<b>2</b></span></div>
+          <div class="zeile"><span class="chip on">1 ✕</span><span class="chip on">2 ✕</span><span class="chip">3 · 3 LP</span><span class="chip">4 · 2 LP</span><span class="chip">5 · 3 LP</span><span class="chip">6 · 3 LP</span><span class="chip">+</span></div>
+          <div class="ak" style="margin:4px 12px"><b>Schwarm:</b> 3+ im Nahkampf mit einem Slayer → Vorteil. <b>Horde:</b> 4+ im Spiel → Klaue +1 Schaden.</div></div>
+        <div class="mk klein" style="margin-top:16px"><div class="kz"><span class="name">Psioniker</span><span class="wt">OPFER<b>7/10</b></span></div>
+          <div class="zeile"><span class="chip on">✕</span><span class="chip on">✕</span><span class="chip on">✕</span><span class="chip">1 LP</span><span class="chip">1 LP</span><span class="chip">1 LP</span><span class="chip">1 LP</span><span class="chip">1 LP</span><span class="chip">1 LP</span><span class="chip">1 LP</span></div>
+          <div class="mehr">ZU BEGINN JEDER RUNDE: +1 SKELETT, 1 PSIONIKER GEOPFERT → MACHT +1</div></div>
+      </div>
+    </div>
+  </div>
+  <aside>
+    <h3 class="zw">Slayer</h3>
+    <div class="sl-k" style="--c:#6f846f"><div class="kopf2"><b>Mira</b><span>KLINGE</span><em>TEMPO<b>9</b></em></div>
+      <div class="hp">LP <b>8</b>/10<span class="bar"><i style="width:80%"></i></span><span class="pm">−</span><span class="pm">+</span></div>
+      <div class="stat">HALTUNG <span class="chip">FLUSS</span><span class="chip">PARADE</span><span class="chip on">GEMETZEL</span></div></div>
+    <div class="sl-k" style="--c:#7a3d8c"><div class="kopf2"><b>Oda</b><span>ARKANISTIN</span><em>TEMPO<b>5</b></em></div>
+      <div class="hp">LP <b>3</b>/6<span class="bar"><i style="width:50%"></i></span><span class="pm">−</span><span class="pm">+</span></div>
+      <div class="stat">VERDERBNIS <span class="vd"><i class="x"></i><i class="x"></i><i class="x"></i><i></i><i></i><i></i></span> · BEVORZUGT: ENERGIEBLITZ</div></div>
+    <div class="sl-k" style="--c:#3e4f77"><div class="kopf2"><b>Jul</b><span>REVOLVERHELD</span><em>TEMPO<b>4</b></em></div>
+      <div class="hp">LP <b>8</b>/8<span class="bar"><i style="width:100%"></i></span><span class="pm">−</span><span class="pm">+</span></div>
+      <div class="stat">TROMMEL <span class="kammer"><i class="rune"></i><i class="leer"></i><i class="leer"></i><i></i><i class="rune"></i><i></i></span></div></div>
+    <div class="sl-k" style="--c:#b0884a"><div class="kopf2"><b>Bram</b><span>TAKTIKER</span><em>TEMPO<b>2</b></em></div>
+      <div class="hp">LP <b>0</b>/8<span class="bar"><i style="width:0"></i></span><span class="chip gold">NIEDERGESTRECKT</span></div>
+      <div class="stat">STRATEGIE-VORRAT <span class="pool"><i>6</i><i class="weg">5</i><i>5</i><i>4</i><i>2</i><i class="weg">1</i></span></div></div>
+  </aside>
+</div>
+<div class="ann" style="left:360px;top:180px"><b>1</b>Zugreihenfolge nach Tempo (S. 11): Slayer tragen ihren gewürfelten Tempo-Wert ein, Monster haben feste Werte; bei Gleichstand handelt der Slayer zuerst. Wer dran ist, steht gold hervor. Runde zählt mit.</div>
+<div class="ann" style="left:60px;top:560px"><b>2</b>Monster aus Bestiarium oder Jagd („+ Kampftafel“): LP-Kästchen zum Anklicken, Aktionen je Zug, eine Reaktion pro Runde (wird zum Rundenbeginn zurückgesetzt), Sonderzähler wie Drauzhals Machtstufe.</div>
+<div class="ann" style="left:560px;top:690px"><b>3</b>Horden als Zeile mit Nummern statt vieler Karten.</div>
+<div class="ann" style="left:1100px;top:700px"><b>4</b>Slayer mit LP und dem Zustand ihrer Klasse: Haltung, Verderbnis, Trommel mit Runen, Strategie-Vorrat; bei 0 LP „niedergestreckt“ (S. 14).</div>
+<script src="sl.js"></script></body></html>

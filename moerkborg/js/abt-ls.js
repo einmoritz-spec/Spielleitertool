@@ -22,7 +22,8 @@
   if(gift && e.ev) h += '<div class="ls-ev">' + e.ev.map(function(x){ return '<p><b>◆</b> ' + mdt(x) + '</p>'; }).join("") + '</div>';
   (e.bl || []).forEach(function(b){ h += '<h4 class="ls-th">' + mdt(b.t) + '</h4>' + (b.x || []).map(function(p){ return '<p class="ls-p">' + mdt(p) + '</p>'; }).join("") + (b.tab ? tabelle(b.tab) : ""); });
   (e.tab || []).forEach(function(t){ h += tabelle(t); });
-  var side = (e.kr || []).map(kreatur).join("");
+  var side = e.krgrid ? "" : (e.kr || []).map(kreatur).join("");
+  if(e.krgrid) h += '<div class="ls-krg">' + e.kr.map(kreatur).join("") + '</div>';
   return '<div class="tc-raum' + (side ? "" : " voll") + '"><div class="tc-main">' + h + '</div>' + (side ? '<div class="tc-side">' + side + '</div>' : "") + '</div>';
  }
  window.lsAnsicht = function(L, a){
@@ -30,7 +31,7 @@
   ST.ls = ST.ls || {}; if(ST.ls[L.id] !== k){ ST.ls[L.id] = k; save(); }
   var e = L.eintraege[K.indexOf(k)];
   var gift = L.gift && (ST.ls || {}).gift;
-  var mk = L.marken.map(function(m){ return m.hex ? '<span class="ls-hex" style="left:' + m.x + '%;top:' + m.y + '%">◆</span>' : m.txt ? '<span class="ls-txt" style="left:' + m.x + '%;top:' + m.y + '%;' + (m.st || "") + '">' + esc(m.t) + '</span>' : '<span class="gl' + (m.k === k ? " on" : "") + '" style="left:' + m.x + '%;top:' + m.y + '%" onclick="go(\'abenteuer/' + L.id + '/' + m.k + '\')">' + (m.n ? '<i>' + m.n + '</i>' : "") + esc(m.t) + '</span>'; }).join("");
+  var mk = L.marken.map(function(m){ return m.html ? '<div class="' + (m.cls || "") + '" style="left:' + m.x + '%;top:' + m.y + '%">' + m.html + '</div>' : m.hex ? '<span class="ls-hex" style="left:' + m.x + '%;top:' + m.y + '%">◆</span>' : m.txt ? '<span class="ls-txt" style="left:' + m.x + '%;top:' + m.y + '%;' + (m.st || "") + '">' + esc(m.t) + '</span>' : '<span class="gl' + (m.k === k ? " on" : "") + '" style="left:' + m.x + '%;top:' + m.y + '%" onclick="go(\'abenteuer/' + L.id + '/' + m.k + '\')">' + (m.n ? '<i>' + m.n + '</i>' : "") + esc(m.t).replace("|", "<br>") + '</span>'; }).join("");
   var nav = '<div class="tc-nav">' + L.eintraege.map(function(x){ return '<button class="' + (x.k === k ? "on" : "") + '" onclick="go(\'abenteuer/' + L.id + '/' + x.k + '\')">' + (x.n ? '<b>' + x.n + '</b>' : "") + esc(x.nav || x.t) + '</button>'; }).join("") + '</div>';
   return '<div class="tc-g ls-g ls-' + L.id + ' nomas"><div class="tc-l"><div class="tc-kopf"><div><b>' + esc(L.t) + '</b><i>' + esc(L.de) + (L.von ? ' · ' + esc(L.von) : "") + '</i></div></div>' +
    '<div class="tc-karte ls-karte" style="aspect-ratio:' + L.ratio + '"><img src="' + IMG(L.karte) + '" alt="">' + mk + '</div>' + nav + '</div><div class="tc-r">' + (L.gift ? '<button class="ls-gift' + (gift ? " an" : "") + '" onclick="ST.ls=ST.ls||{};ST.ls.gift=!ST.ls.gift;save();go(\'abenteuer/' + L.id + '/' + k + '\')">◆ ' + esc(L.gift) + ': ' + (gift ? "an" : "aus") + '</button>' : "") + eintrag(L, e) + '</div></div>';

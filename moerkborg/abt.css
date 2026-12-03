@@ -187,3 +187,12 @@ p:first-child>.md-g{margin-top:0}
 .ls-hexe .ls-karte{background:#0b0d0a}.ls-hexe .ls-karte .gl{background:#c8ff3a;color:#111}.ls-hexe .ls-karte .gl.on{background:#fff;box-shadow:0 0 0 2px #c8ff3a}
 .ls-hexe .ls-karte .gl i{background:none;color:#111;width:auto;height:auto;margin-right:.3em}
 .ls-hexe a.pg,.ls-hexe .pg{color:#9fb08a}
+.ls-krg{columns:2;column-gap:22px;margin-top:10px}.ls-krg .tc-kr{break-inside:avoid;margin-bottom:14px}
+.ls-karte .ls-hexleg{position:absolute;transform:translate(-50%,-50%);width:15.5cqw;height:13.4cqw;background:#111;color:#fff;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 3cqw;box-sizing:border-box;font:700 1.25cqw/1.2 AbGrot,sans-serif;text-align:center;z-index:3}.ls-hexleg b{color:#ffe500}
+/* Death Ziggurat: hellblaues Papier */
+.ls-zigg{background:#cfe3ee;color:#111}.ls-zigg .tc-l{border-right-color:#111}.ls-zigg .tc-r{background:#e3eef4}.ls-zigg .ls-karte{background:#e5f2fa}
+.ls-zigg .tc-h{display:inline-flex;background:#ffe500;padding:4px 14px;margin-bottom:12px}.ls-zigg .tc-st{font:400 15px/1.5 var(--text)}
+.ls-zigg .ls-th{border:0;font:700 13px/1.2 AbGrot,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.ls-zigg .tc-tab{background:#fff;border:2px solid #111;padding:8px 12px 8px 4px}
+.ls-zigg .ls-karte .gl{white-space:nowrap;background:#ffe500;color:#111;font:700 clamp(7px,1.9cqw,13px)/1.1 AbGrot,sans-serif;text-align:center}.ls-zigg .ls-karte .gl.on{background:#111;color:#ffe500;box-shadow:none}
+.ls-zigg .tc-nav button.on{background:#ffe500}.ls-zigg .tc-kr{background:#fff;border:2px solid #111;padding:10px 14px}

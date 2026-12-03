@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1528sq";
+const VERSION = "v1529sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -3000,6 +3000,27 @@ const FILES = [
   "orc/js/data/or-kraefte.js",
   "orc/js/data/or-welt.js",
   "orc/style.css",
+  "star/img/bits.webp",
+  "star/img/bot.webp",
+  "star/img/bot2.webp",
+  "star/img/holo.webp",
+  "star/img/jungspund.webp",
+  "star/img/kopfgeld.webp",
+  "star/img/logo.webp",
+  "star/img/magi.webp",
+  "star/img/planet.webp",
+  "star/img/schiff.webp",
+  "star/img/schmuggler.webp",
+  "star/img/spezies.webp",
+  "star/img/techniker.webp",
+  "star/img/titel.webp",
+  "star/index.html",
+  "star/js/ansichten.js",
+  "star/js/app.js",
+  "star/js/data/sb-klassen.js",
+  "star/js/data/sb-rebell.js",
+  "star/js/data/sb-regeln.js",
+  "star/style.css",
   "demondog/index.html",
   "demondog/js/ansichten.js",
   "demondog/js/bogen.js",

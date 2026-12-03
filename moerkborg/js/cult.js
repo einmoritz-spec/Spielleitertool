@@ -37,3 +37,31 @@ CULT.taten = function(e){
   '<p class="ct-w">' + esc(T.einl[0]) + '</p>' + T.einl.slice(1).map(function(x){ return '<p class="cu-m">' + md(x) + '</p>'; }).join("") + '<div class="ct-sp">' + sprung + '</div></div></div>' +
   '<div class="ct-g">' + karten + '</div></div>';
 };
+/* Tabellen: Reisen (Karte + Tabellen) und Jagd (Wild je Gegend) aus Cult: Feretory */
+CULT.ttab = function(t){
+ return '<section class="cr-t' + (t.breit ? " breit" : "") + '"><h3>' + esc(t.h) + ' <small>' + esc(t.w) + '</small></h3>' + (t.x ? '<p class="cr-x">' + md(t.x) + '</p>' : "") +
+  '<div class="cr-z">' + t.r.map(function(r){ return '<div class="r" onclick="this.classList.toggle(\'sel\')"><b>' + esc(r[0]) + '</b><span>' + md(r[1]) + '</span></div>'; }).join("") + '</div></section>';
+};
+CULT.reisen = function(){
+ var R = MB_REISEN;
+ var karte = '<div class="cr-karte" style="background-image:url(' + IMG(R.bild) + ')">' +
+  '<div class="cr-tit">' + esc(R.titel) + '</div><div class="cr-tx"><mark>' + esc(R.karte) + '</mark></div>' +
+  R.orte.map(function(o){ return '<span class="cr-o" style="left:' + o[1] + '%;top:' + o[2] + '%">' + o[0] + '</span>'; }).join("") +
+  R.tage.map(function(o){ return '<span class="cr-d" style="left:' + o[1] + '%;top:' + o[2] + '%">' + o[0] + '</span>'; }).join("") +
+  '<div class="cr-fu"><p>' + esc(R.klein) + '</p><p>' + esc(R.wetter) + '</p></div></div>';
+ return '<div class="cr nomas"><div class="cr-l">' + karte + '</div><div class="cr-r"><h2 class="cr-h">Unterwegs' + pgl(R.p, 0, R.buch) + '</h2>' +
+  '<ul class="cr-li">' + R.liste.map(function(x){ return '<li>' + md(x) + '</li>'; }).join("") + '</ul><div class="cr-g">' + R.t.map(CULT.ttab).join("") + '</div></div></div>';
+};
+CULT.jagd = function(gid){
+ var J = MB_JAGD, g = J.g.filter(function(x){ return x.id === gid; })[0] || J.g[0];
+ var tabs = '<div class="cj-tabs">' + J.g.map(function(x){ return '<button class="' + (x === g ? "on" : "") + '" onclick="go(\'tabellen/jagd/' + x.id + '\')">' + esc(x.t) + '</button>'; }).join("") + '</div>';
+ var karten = g.w.map(function(w){
+  var st = [w[5] !== "" ? "TP " + w[5] : "", w[6] !== "" ? "Moral " + w[6] : "", w[7], w[8]].filter(Boolean).join(" · ");
+  return '<div class="cj-k" onclick="this.classList.toggle(\'sel\')">' + (w[10] ? '<img src="' + IMG("kreaturen/cult/" + w[10]) + '" alt="">' : "") +
+   '<div class="cj-kt"><span class="cj-n">' + w[0] + '</span><b>' + esc(w[2]) + (w[3] ? ' <small>(' + esc(w[3]) + ')</small>' : "") + '</b></div><p>' + md(w[4]) + '</p>' +
+   (w[9] ? '<p class="cj-b"><b>Besonders:</b> ' + md(w[9]) + '</p>' : "") + (st ? '<div class="cj-w">' + esc(st) + '</div>' : "") + '</div>';
+ }).join("");
+ return '<div class="cj nomas"><div class="cj-kopf"><div><h2>' + esc(g.t) + ' <small>W6</small>' + pgl(g.p, 0, J.buch) + '</h2>' + J.einl.map(function(x){ return '<p>' + md(x) + '</p>'; }).join("") + '</div>' +
+  '<div class="cj-side">' + CULT.ttab({h:"Jagdmissgeschicke", w:"W10", r:J.pannen.map(function(x, i){ return [String(i + 1), x]; })}) + '</div></div>' + tabs +
+  '<div class="cj-g">' + karten + '</div><div class="cj-bauch">' + CULT.ttab({h:"Im Bauch der Bestie findet ihr …", w:"W10", x:J.bauchFn, r:J.bauch.map(function(x, i){ return [String(i + 1), x]; })}) + '</div></div>';
+};

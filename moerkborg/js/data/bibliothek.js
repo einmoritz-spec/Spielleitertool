@@ -34,7 +34,7 @@ var MB_BIB = {
   {t:"Porkin the Void", f:"p", buch:"mb_z5"},{t:"Solitary Depths", f:"k", g:"wide", buch:"mb_z3"},{t:"Innistrad × Mörk Borg", f:"w", g:"wide", sub:"Ausrüstung", buch:"mb_z7"},{t:"Gutter PVNKS", f:"y", sub:"Cy_Borg", buch:"mb_z6"}
  ],
  hacks:[
-  {t:"Cy_Borg", c:"h1", buch:"mb_h8"},{t:"Ronin", c:"h2", buch:"mb_h1"},{t:"Bork Borg", c:"h3", buch:"mb_h2"},{t:"Orc Borg", c:"h4", buch:"mb_h4"},
+  {t:"Cy_Borg", c:"h1", buch:"mb_h8"},{t:"Ronin", c:"h2", buch:"mb_h1"},{t:"Bork Borg", c:"h3", buch:"mb_h2", status:"bereit", route:"../bork/"},{t:"Orc Borg", c:"h4", buch:"mb_h4"},
   {t:"Fisk Borg", c:"h5", buch:"mb_h5"},{t:"Star Borg", c:"h6", buch:"mb_h6"},{t:"Blood Borg", c:"h7", buch:"mb_h7"},{t:"Dukk Borg", c:"h8", buch:"mb_h3"}
  ],
  material:[{t:"Charakterbogen", buch:"mb_m1", route:"bogen"},{t:"Cy-Karte", buch:"mb_m2"}]

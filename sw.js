@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1525sq";
+const VERSION = "v1526sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -2900,6 +2900,23 @@ const FILES = [
   "demondog/img/steuer.webp",
   "demondog/img/titel.webp",
   "demondog/img/zelot.webp",
+  "bork/img/borzoi.webp",
+  "bork/img/chow.webp",
+  "bork/img/collie.webp",
+  "bork/img/karte.webp",
+  "bork/img/samojede.webp",
+  "bork/img/scottie.webp",
+  "bork/img/setter.webp",
+  "bork/img/struppig.webp",
+  "bork/img/titel.webp",
+  "bork/index.html",
+  "bork/js/ansichten.js",
+  "bork/js/app.js",
+  "bork/js/data/bk-abenteuer.js",
+  "bork/js/data/bk-hunde.js",
+  "bork/js/data/bk-spielen.js",
+  "bork/js/data/bk-zeug.js",
+  "bork/style.css",
   "demondog/index.html",
   "demondog/js/ansichten.js",
   "demondog/js/bogen.js",

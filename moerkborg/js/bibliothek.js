@@ -1,7 +1,7 @@
 /* MÖRK BORG – Startseite „Bibliothek“: Kopf mit Kalender, Plakate, Abenteuer-Streifen, Zettel-Collage, Hack-Bänder. */
 "use strict";
 (function(){
- function aktion(b){ return b.status === "bereit" ? "go('" + b.route + "')" : "openBook('" + b.buch + "',1)"; }
+ function aktion(b){ return b.status === "bereit" ? (/^\.\./.test(b.route) ? "location.href='" + b.route + "'" : "go('" + b.route + "')") : "openBook('" + b.buch + "',1)"; }
  function stempel(b){ return '<span class="bi-st ' + (b.status === "bereit" ? "ok" : "pdf") + '">' + (b.status === "bereit" ? "Spielbereit" : "Nur PDF") + '</span>'; }
  function kopf(n, t){ return '<div class="bi-kopf"><span class="bi-n">' + n + '</span><h2>' + t + '</h2></div>'; }
  function hero(){
@@ -25,7 +25,7 @@
   var rot = [-1.2, 1.1, -.6, .7, -1.4, .9, -.8, 1.3, -1, .6];
   return '<div class="bi-pl">' + MB_BIB.abenteuer.map(function(b, i){
    var bereit = b.status === "bereit", g = b.g || [1, 3, 1];
-   var klick = bereit ? "go('" + b.route + "')" : "openBook('" + b.buch + "'," + (b.p || 1) + ")";
+   var klick = bereit ? (/^\.\./.test(b.route) ? "location.href='" + b.route + "'" : "go('" + b.route + "')") : "openBook('" + b.buch + "'," + (b.p || 1) + ")";
    return '<div class="p' + (bereit ? "" : " pdf") + '" style="grid-column:' + g[0] + '/span ' + g[1] + ';grid-row:' + g[2] + '/span 3;--r:' + rot[i % rot.length] + 'deg" onclick="' + klick + '">' +
     '<div class="im" style="background-image:url(' + IMG(b.bild) + ');background-position:' + (b.f || "50% 30%") + '"></div>' +
     '<div class="lab"><b class="s-' + (b.s || "frak") + '" style="color:' + (b.c || "#111") + '">' + esc(b.t) + '</b><i>' + esc(b.de) + '</i></div>' +

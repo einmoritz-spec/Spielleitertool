@@ -25,7 +25,7 @@ var MB_BIB = {
   {id:"dungeon", t:"A dungeon most pointless", de:"Ein höchst sinnloser Dungeon", bild:"mis/hoehle-karte", f:"50% 40%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/dungeon", g:[4,3,16]},
   {id:"hoehlen", t:"Howling Caverns", de:"Die Heulenden Höhlen", bild:"mis/hoehle-maul", f:"50% 30%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/hoehlen", g:[7,3,16]},
   {id:"gran", t:"Gran’s Tea Hut", de:"Grans Teehütte", bild:"mis/tee-neg", f:"50% 40%", c:"#ff3fa4", s:"dirt", status:"bereit", route:"abenteuer/gran", g:[10,3,16]},
-  {id:"dog", t:"Demon Dog", de:"Dämonenhund", bild:"abt/plakat-demondog", f:"50% 30%", c:"#ff3b3b", s:"dirt", status:"pdf", buch:"mb_ddg", p:1, g:[7,3,7]},
+  {id:"dog", t:"Demon Dog", de:"Dämonenhund", bild:"abt/plakat-demondog", f:"50% 30%", c:"#ff3b3b", s:"dirt", status:"bereit", route:"../demondog/", g:[7,3,7]},
   {id:"box", t:"Box of Shadows", de:"Die Schattenkiste", bild:"abt/plakat-boxofshadows", f:"50% 30%", c:"#111", s:"frak", status:"pdf", buch:"mb_z11", p:1, g:[10,3,7]}
  ],
  zusatz:[

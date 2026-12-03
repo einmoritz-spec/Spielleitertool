@@ -170,3 +170,20 @@ p:first-child>.md-g{margin-top:0}
 .ls-th i{font-weight:400}
 .ls-p{margin:6px 0;font:400 16px/1.5 var(--text)}
 .ls-text p{margin:0 0 10px;font:400 17px/1.55 var(--text)}
+.tc-ul li.ls-sub{list-style:none;margin-left:6px}.tc-ul li.ls-sub::before{content:"→ ";margin-left:-14px}
+.ls-ev{margin:10px 0;padding:8px 12px;background:#c8ff3a;color:#111;border-left:6px solid #111}
+.ls-ev p{margin:4px 0;font:400 15.5px/1.5 var(--text)}.ls-ev b{margin-right:4px}
+.ls-gift{display:inline-block;margin:0 0 12px;padding:5px 10px;font:700 12px/1 AbGrot,sans-serif;background:#222;color:#c8ff3a;border:2px solid #c8ff3a;cursor:pointer}
+.ls-gift.an{background:#c8ff3a;color:#111}
+.ls-karte .ls-hex{position:absolute;transform:translate(-50%,-50%);width:4.2cqw;height:4.2cqw;background:#ffe500;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);font:800 1.8cqw/4.2cqw sans-serif;text-align:center;color:#111;z-index:2}
+.ls-karte .ls-txt{position:absolute;transform:translate(-50%,-50%);color:#fff;font:400 2cqw/1.1 AbGrot,sans-serif;white-space:nowrap}
+/* Sumpfhexe: schwarz / neongrün */
+.ls-hexe{background:#0b0d0a;color:#e9f0e2}.ls-hexe .tc-l{border-right-color:#c8ff3a}
+.ls-hexe .tc-kopf b,.ls-hexe .tc-kopf i,.ls-hexe .tc-h,.ls-hexe .tc-st,.ls-hexe .tc-ul,.ls-hexe .ls-p,.ls-hexe .ls-text p,.ls-hexe .tc-tab{color:#e9f0e2}
+.ls-hexe .ls-th{border-bottom-color:#c8ff3a;color:#c8ff3a}.ls-hexe .tc-dots{border-color:#4a5a3a}.ls-hexe .ls-kick{color:#c8ff3a}
+.ls-hexe .tc-nav button{color:#cfd8c6}.ls-hexe .tc-nav button.on{background:#c8ff3a;color:#111}
+.ls-hexe .tc-tab li:hover{background:#1c2417}.ls-hexe .tc-tab li.on{background:#c8ff3a;color:#111}
+.ls-hexe .tc-kr{background:#c8ff3a;color:#111;border-top:0;padding:10px 14px;margin-bottom:12px}.ls-hexe .tc-kr .gr{color:#111}
+.ls-hexe .ls-karte{background:#0b0d0a}.ls-hexe .ls-karte .gl{background:#c8ff3a;color:#111}.ls-hexe .ls-karte .gl.on{background:#fff;box-shadow:0 0 0 2px #c8ff3a}
+.ls-hexe .ls-karte .gl i{background:none;color:#111;width:auto;height:auto;margin-right:.3em}
+.ls-hexe a.pg,.ls-hexe .pg{color:#9fb08a}

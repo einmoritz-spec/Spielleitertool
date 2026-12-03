@@ -26,6 +26,8 @@
   if(e.krgrid) h += '<div class="ls-krg">' + e.kr.map(kreatur).join("") + '</div>';
   return '<div class="tc-raum' + (side ? "" : " voll") + '"><div class="tc-main">' + h + '</div>' + (side ? '<div class="tc-side">' + side + '</div>' : "") + '</div>';
  }
+
+ window.lsEintrag = eintrag;
  window.lsAnsicht = function(L, a){
   var K = keys(L), k = a[0] || (ST.ls || {})[L.id] || K[0]; if(K.indexOf(k) < 0) k = K[0];
   ST.ls = ST.ls || {}; if(ST.ls[L.id] !== k){ ST.ls[L.id] = k; save(); }

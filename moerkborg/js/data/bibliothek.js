@@ -31,10 +31,10 @@ var MB_BIB = {
  zusatz:[
   {t:"Book of Misery", f:"y", g:"big", buch:"mb_z10"},{t:"Cult Heretic", f:"k", buch:"mb_z1"},{t:"Cult Feretory", f:"w", buch:"mb_z2"},{t:"Box of Shadows", f:"p", g:"wide", buch:"mb_z11"},
   {t:"Vast Grimm", f:"y", buch:"mb_z4"},
-  {t:"Porkin the Void", f:"p", buch:"mb_z5"},{t:"Solitary Depths", f:"k", g:"wide", buch:"mb_z3"},{t:"Innistrad × Mörk Borg", f:"w", g:"wide", sub:"Ausrüstung", buch:"mb_z7"},{t:"Gutter PVNKS", f:"y", sub:"Cy_Borg", buch:"mb_z6"}
+  {t:"Porkin the Void", f:"p", buch:"mb_z5"},{t:"Solitary Depths", f:"k", g:"wide", buch:"mb_z3"},{t:"Innistrad × Mörk Borg", f:"w", g:"wide", sub:"Ausrüstung", buch:"mb_z7"},{t:"Gutter PVNKS", f:"y", sub:"Cy_Borg", buch:"mb_z6", status:"bereit", route:"../cyborg/"}
  ],
  hacks:[
-  {t:"Cy_Borg", c:"h1", buch:"mb_h8"},{t:"Ronin", c:"h2", buch:"mb_h1"},{t:"Bork Borg", c:"h3", buch:"mb_h2", status:"bereit", route:"../bork/"},{t:"Orc Borg", c:"h4", buch:"mb_h4", status:"bereit", route:"../orc/"},
+  {t:"Cy_Borg", c:"h1", buch:"mb_h8", status:"bereit", route:"../cyborg/"},{t:"Ronin", c:"h2", buch:"mb_h1"},{t:"Bork Borg", c:"h3", buch:"mb_h2", status:"bereit", route:"../bork/"},{t:"Orc Borg", c:"h4", buch:"mb_h4", status:"bereit", route:"../orc/"},
   {t:"Fisk Borg", c:"h5", buch:"mb_h5", status:"bereit", route:"../fisk/"},{t:"Star Borg", c:"h6", buch:"mb_h6", status:"bereit", route:"../star/"},{t:"Blood Borg", c:"h7", buch:"mb_h7"},{t:"Dukk Borg", c:"h8", buch:"mb_h3", status:"bereit", route:"../dukk/"}
  ],
  material:[{t:"Charakterbogen", buch:"mb_m1", route:"bogen"},{t:"Cy-Karte", buch:"mb_m2"}]

@@ -75,3 +75,12 @@
  .cu-k,.cu-k.c4,.cu-k.c5,.ct-g{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 .cu-re{margin-top:22px}
+/* Kreaturen: Cult-Abzeichen, Quellen-Schalter, Moorbitor-Look */
+[data-akz=gruen]{--kak:#3dff2a}
+@font-face{font-family:CuHand;src:url(../assets/fonts/mb-covered-by-your-grace-latin-400-normal.woff2)}
+[data-nf=hand] h3,[data-nf=hand] h1{font-family:CuHand,cursive!important;text-transform:none!important;color:#3dff2a!important;font-weight:400!important}
+.kk .typ .qz,.kd .ktyp .qz{font-size:8px;margin-right:4px}
+.krq{display:flex;flex-wrap:wrap;gap:8px;padding:14px 22px 2px}
+.krq button{font:600 12px var(--grotesk);border:1.5px solid #111;background:transparent;color:#888;padding:4px 10px;cursor:pointer;text-decoration:line-through}
+.krq button.on{background:#fff;color:#111;text-decoration:none}
+.krq button.on.her{background:#fff36a}.krq button.on.fer{background:#cfe3ee}

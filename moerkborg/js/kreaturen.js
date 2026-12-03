@@ -1,6 +1,6 @@
 /* MÖRK BORG – Kreaturen (Entwurf 4, nach Buchseiten gestaltet): Bildraster, Detailseite je Kreatur, „Auf den Spieltisch“. */
 "use strict";
-var KR = {gruppe:"grund"};
+var KR = {gruppe:"alle"};
 (function(){
  MB_KREATUR.forEach(function(k){
   k.werte = [k.rue && k.rue[0] ? k.rue[0] + (k.rue[1] ? " " + k.rue[1] : "") : ""].concat((k.angr || []).map(function(a){ return a[0] + " " + a[1]; })).filter(Boolean).join(" · ");
@@ -17,13 +17,18 @@ var KR = {gruppe:"grund"};
   "seuchenwichtel-knoechelbeisser":["#fff","#111","magenta","fraktur"], gnoll:["#fff","#111","schwarz","anton"], milphage:["#fff","#111","schwarz","fraktur"], semyaza:["#3d6e73","#f4f1ea","weiss","fraktur"],
   "jack-merit":["#8e4a68","#fbe9d7","weiss","fraktur"], minka:["#8e4a68","#fbe9d7","weiss","fraktur"], ramphas:["#ffdd00","#111","rot","anton"], seherfalke:["#000","#fff","weiss","fraktur"],
   steinwolf:["#ec008c","#111","weiss","fraktur"], vroeg:["#fff","#111","magenta","anton"], salzpriester:["#000","#f4f1ea","rot","fraktur"], geschlagener:["#000","#f4f1ea","weiss","antiqua"],
-  halbtroll:["#fff","#111","rot","anton"], kriegsschwein:["#df0024","#fff","weiss","fraktur"], "goblin-magier":["#fff","#111","magenta","anton"], "dochtkopf-flammer":["#ffdd00","#111","schwarz","fraktur"]
+  halbtroll:["#fff","#111","rot","anton"], kriegsschwein:["#df0024","#fff","weiss","fraktur"], "goblin-magier":["#fff","#111","magenta","anton"], "dochtkopf-flammer":["#ffdd00","#111","schwarz","fraktur"],
+  knochenbogner:["#fff","#111","schwarz","fraktur"], moorbitor:["#14100a","#e8e4d8","gruen","hand"], pflegerin:["#000","#f2f2f2","pink","anton"]
  };
  var APO = [["#ffdd00","#231f20","rot","anton"],["#231f20","#f4f1ea","gelb","anton"],["#ec008c","#231f20","weiss","anton"],["#f4f1ea","#231f20","rot","anton"],["#df0024","#f4f1ea","gelb","anton"]];
- function look(k){ if(LOOK[k.id]) return LOOK[k.id]; if(k.buch === "mb_apo"){ var L = liste0(k.gruppe), i = L.indexOf(k); return APO[i % APO.length]; } return ["#ff3eb5","#111","weiss","fraktur"]; }
+ function look(k){ if(LOOK[k.id]) return LOOK[k.id]; if(k.buch === "mb_apo"){ var L = liste0(k.gruppe), i = L.indexOf(k); return APO[i % APO.length]; } if(k.gruppe === "fer") return ["#dbe8ef","#111","schwarz","fraktur"]; return ["#ff3eb5","#111","weiss","fraktur"]; }
  function liste0(g){ return MB_KREATUR.filter(function(k){ return k.gruppe === g; }); }
- var GRUPPEN = [["grund","Grundbuch"],["aus","Ausgestoßene"],["apo","Apokryphen"],["voelker","Monströse Völker"]];
- function liste(){ return MB_KREATUR.filter(function(k){ return k.gruppe === KR.gruppe; }); }
+ var GRUPPEN = [["alle","Alle"],["grund","Grundbuch"],["aus","Ausgestoßene"],["apo","Apokryphen"],["voelker","Monströse Völker"]];
+ var QUELLEN = [["grund","Grundbuch"],["aus","Ausgestoßene"],["apo","Apokryphen"],["voelker","Monströse Völker"],["her","Heretic"],["fer","Feretory"]];
+ function aus(){ return ST.krAus || []; }
+ function liste(){ if(KR.gruppe === "alle"){ var a = aus(); return MB_KREATUR.filter(function(k){ return a.indexOf(k.gruppe) < 0; }); } return MB_KREATUR.filter(function(k){ return k.gruppe === KR.gruppe; }); }
+ function qz(k){ return k.q && window.CULT ? CULT.qz(k.q) + " " : ""; }
+ KR.q = function(g){ var a = aus().slice(), i = a.indexOf(g); if(i < 0) a.push(g); else a.splice(i, 1); ST.krAus = a; save(); render(); };
  function minus(s){ return String(s).replace("-", "−"); }
  function stil(k){ var l = look(k); return 'style="--kbg:' + l[0] + ';--kfg:' + l[1] + '" data-akz="' + l[2] + '" data-nf="' + l[3] + '"'; }
  function werte(k){
@@ -34,7 +39,7 @@ var KR = {gruppe:"grund"};
  function kachel(k){
   var bild = k.img ? '<div class="kbild"><img src="' + IMG(k.img) + '" alt=""></div>' : '<div class="kbild leer"><span>' + esc(k.z || k.nr || "") + '</span></div>';
   return '<article class="kk" ' + stil(k) + ' onclick="go(\'kreaturen/' + k.id + '\')">' + bild +
-   '<div class="kn"><h3>' + esc(k.t) + pgl(k.p, 0, k.buch) + '</h3><div class="typ">' + esc(k.typ) + '</div><div class="tm">TP <em>' + k.tp + '</em> · Moral <em>' + k.moral + '</em></div></div></article>';
+   '<div class="kn"><h3>' + esc(k.t) + pgl(k.p, 0, k.buch) + '</h3><div class="typ">' + qz(k) + esc(k.typ) + '</div><div class="tm">TP <em>' + k.tp + '</em> · Moral <em>' + k.moral + '</em></div></div></article>';
  }
  function detail(k){
   var L = liste(), i = L.indexOf(k), vor = L[i - 1], nach = L[i + 1];
@@ -43,10 +48,10 @@ var KR = {gruppe:"grund"};
   var beute = k.beute ? '<div class="kbeute">' + k.beute.map(function(b){ return '<div><span>' + esc(b[0]) + '</span><b>' + esc(b[1]) + '</b></div>'; }).join("") + (k.beuteFn ? '<i>' + esc(k.beuteFn) + '</i>' : "") + '</div>' : "";
   var navi = '<div class="knav">' + (vor ? '<button onclick="go(\'kreaturen/' + vor.id + '\')">‹ ' + esc(vor.t) + '</button>' : '<span></span>') +
    (nach ? '<button onclick="go(\'kreaturen/' + nach.id + '\')">' + esc(nach.t) + ' ›</button>' : '<span></span>') + '</div>';
-  return '<section class="kd" ' + stil(k) + '>' +
+  return '<section class="kd nomas" ' + stil(k) + '>' +
    (k.img ? '<div class="kdb"><img src="' + IMG(k.img) + '" alt="" onclick="zoom(this.src)"></div>' : '<div class="kdb glyph"><span>' + esc(k.z || "") + '</span></div>') +
    '<div class="kdt">' + beute + '<h1>' + (k.nr ? '<small>' + k.nr + '.</small>' : "") + esc(k.t) + '</h1>' +
-   '<div class="ktyp">' + esc(k.typ) + pgl(k.p, 0, k.buch) + '</div>' +
+   '<div class="ktyp">' + qz(k) + esc(k.typ) + pgl(k.p, 0, k.buch) + '</div>' +
    '<div class="kw">' + werte(k) + (k.bes ? '<div class="kbes"><b>Besonders</b> ' + esc(k.bes) + '</div>' : "") + '</div>' +
    (txt ? '<div class="ktx">' + txt + (k.fn ? '<p class="kl">' + esc(k.fn) + '</p>' : "") + '</div>' : "") +
    (tab ? '<div class="rts">' + tab + '</div>' : "") +
@@ -54,10 +59,11 @@ var KR = {gruppe:"grund"};
  }
  VIEWS.kreaturen = function(a){
   var f = a[0] ? MB_KREATUR.filter(function(k){ return k.id === a[0]; })[0] : null;
-  if(f) KR.gruppe = f.gruppe;
-  var sub = GRUPPEN.map(function(g){ var n = MB_KREATUR.filter(function(k){ return k.gruppe === g[0]; }).length; return '<button class="' + (g[0] === KR.gruppe ? "on" : "") + '" onclick="KR.gr(\'' + g[0] + '\')">' + g[1] + '<i>' + n + '</i></button>'; }).join("");
+  if(f && KR.gruppe !== "alle") KR.gruppe = f.gruppe; if(f && (f.gruppe === "her" || f.gruppe === "fer")) KR.gruppe = "alle";
+  var sub = GRUPPEN.map(function(g){ var n = g[0] === "alle" ? MB_KREATUR.length : MB_KREATUR.filter(function(k){ return k.gruppe === g[0]; }).length; return '<button class="' + (g[0] === KR.gruppe ? "on" : "") + '" onclick="KR.gr(\'' + g[0] + '\')">' + g[1] + '<i>' + n + '</i></button>'; }).join("");
   if(f) return '<nav class="sub">' + sub + '</nav>' + detail(f);
   var kopfz = KR.gruppe === "aus" ? '<div class="aint"><p>' + esc(MB_AUSGEST.intro) + '</p><p>' + md(MB_AUSGEST.folge) + pgl(MB_AUSGEST.p) + '</p></div>' : "";
+  if(KR.gruppe === "alle"){ var A = aus(); kopfz = '<div class="krq">' + QUELLEN.map(function(q){ return '<button class="' + (A.indexOf(q[0]) < 0 ? "on " : "") + q[0] + '" onclick="KR.q(\'' + q[0] + '\')">' + q[1] + '</button>'; }).join("") + '</div>'; }
   return '<nav class="sub">' + sub + '</nav>' + kopfz + '<div class="kgrid">' + liste().map(kachel).join("") + '</div>';
  };
  KR.gr = function(g){ KR.gruppe = g; if(location.hash !== "#kreaturen") go("kreaturen"); else render(); };

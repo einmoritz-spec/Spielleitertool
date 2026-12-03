@@ -238,6 +238,24 @@
   }else if(id === "namen"){
    var N = PV.namen;
    b = ti(N.t) + '<p class="gross">' + esc(N.sub) + '</p><div class="nam">' + N.l.map(function(sp, i){ return '<div><h4>' + (i + 1) + '</h4>' + sp.map(function(n, j){ return '<div class="r"><i>' + (j + 1) + '</i>' + esc(n) + '</div>'; }).join("") + '</div>'; }).join("") + '</div>';
+  }else if(id === "mission"){
+   var Mi = PV.kw.mission, ztab = function(T){ return wt({t:T.t, w:T.w, l:T.l.map(function(x){ return x.length === 2 && !/^[0-9–]+$/.test(x[0]) ? x : x; })}, "lang"); };
+   b = fk(ti(Mi.t, Mi.p) + P(Mi.text, "lead"), "s-ameise") +
+    '<div class="zw2"><div>' + ztab(Mi.auftraggeber) + wt(Mi.schurke, "mittel") + wt(Mi.schurkenziel, "mittel") + '</div><div>' + h2(Mi.ziele.t, Mi.ziele.w) + Mi.ziele.gruppen.map(function(g){ return wt({t:g.t, w:g.w, l:g.l}, "lang"); }).join("") + '</div></div>' +
+    wt(Mi.ort, "lang zwei") +
+    h2(Mi.beispiele.t) + gn(Mi.beispiele.l.map(function(x){ return card(x.n, '<p class="kl">' + esc(x.rolls) + '</p><p>' + esc(x.plot) + '</p>'); }));
+  }else if(id === "sonnen"){
+   var Na = PV.kw.namen, So = PV.kw.sonne, Pn = So.planeten;
+   b = fk(ti(Na.t, Na.p) + P(Na.text, "lead"), "s-spirale") +
+    '<div class="wt d66"><h3>' + esc("Galaxien und Sterne") + '<span class="wd">W66</span></h3><div class="wl">' + Na.l.map(function(x){ return '<div class="r"><i>' + x[0] + '</i><span><b>' + esc(x[1]) + '</b> ' + esc(x[2]) + '</span></div>'; }).join("") + '</div></div>' +
+    fk(ti(So.t, So.p) + P(So.text, "lead"), "s-system") + tbl(So.spalten, So.l) + nl(So.erkl) +
+    fk(h2(Pn.t) + P(Pn.text), "s-gasriese") + tbl(Pn.spalten, Pn.l) +
+    '<div class="zw2"><div>' + h2(So.monde.t) + P(So.monde.text) + tbl(So.monde.spalten, So.monde.l, "kurz") + '</div><div>' + h2(So.leben.t) + P(So.leben.text) + tbl(So.leben.spalten, So.leben.l, "kurz") + '</div></div>' +
+    [So.kolonie, So.verloren, So.primitiv, So.fortgeschritten].map(function(T){ return h2(T.t) + tbl(T.spalten, T.l); }).join("");
+  }else if(id === "seuchen"){
+   var Se = PV.kw.seuche;
+   b = fk(ti(Se.t, Se.p) + P(Se.text, "lead") + nl(Se.l), "s-falter") +
+    h2("Krankheiten benennen", "5W10") + tbl(Se.spalten, Se.tab) + '<p class="kl">' + esc(Se.bsp) + '</p>';
   }
   return lay(sideHtml("tafeln", id), b);
  };
@@ -253,9 +271,9 @@
   var it = navItems("schiffe"), id = sec(a[0], it), b = "", S = PV.sch, A = PV.sa;
   window.TH = /^(reisen|stallschiffe|navigation|anomalien)$/.test(id) ? "leere" : "weiss";
   if(id === "reisen"){
-   b = '<div class="kl-kopf er"><div>' + ti(S.intro.t, S.intro.p) + P(S.intro.text, "lead") + '</div>' + img("s-leere", "kbild") + '</div>' +
+   b = fk(ti(S.intro.t, S.intro.p) + P(S.intro.text, "lead"), "s-leere") +
     h2(S.lj.t) + P(S.lj.text) + tbl(S.lj.spalten, S.lj.l, "zahl") +
-    '<div class="kl-kopf er">' + '<div>' + h2(S.gross.t) + P(S.gross.text) + '</div>' + img("s-galaxie", "kbild") + '</div>' +
+    fk(h2(S.gross.t) + P(S.gross.text), "s-galaxie") +
     h2(S.dist.t) + '<div class="zw2"><div>' + P(S.dist.text[0]) + '</div><div>' + P(S.dist.text[1]) + '</div></div>';
   }else if(id === "stallschiffe"){
    b = ti(S.schiffe.t) + '<div class="zw2"><div>' + P(S.schiffe.text, "lead") + '</div><div>' + img("s-sch3", "sch") + '</div></div>' +
@@ -265,11 +283,11 @@
     '<div class="cg cm">' + S.crew.l.map(function(x){ return card(x[0], '<p>' + esc(x[1]) + '</p>'); }).join("") + '</div>';
   }else if(id === "navigation"){
    var T = S.tor;
-   b = ti("Reisen & Navigation", S.reisen.p) + '<div class="kl-kopf er"><div>' + h2(S.reisen.t) + P(S.reisen.text) + '</div>' + img("s-astronaut", "kbild") + '</div>' +
+   b = ti("Reisen & Navigation", S.reisen.p) + fk(h2(S.reisen.t) + P(S.reisen.text), "s-astronaut") +
     '<div class="zw2"><div>' + wd(S.patzer.t, S.patzer.w, S.patzer.l) + '<p class="kl">' + esc(S.patzer.text) + '</p></div><div>' + h2(S.finders.t) + P(S.finders.text) + '</div></div>' +
-    '<div class="kl-kopf er"><div>' + h2(T.t) + P(T.text) + h3t(T.nutzen.t) + P(T.nutzen.text) + nl(T.nutzen.l) + P(T.nutzen.ende) + '</div>' + img("s-tor", "kbild") + '</div>' +
+    fk(h2(T.t) + P(T.text) + h3t(T.nutzen.t) + P(T.nutzen.text) + nl(T.nutzen.l) + P(T.nutzen.ende), "s-tor") +
     '<div class="zw2"><div>' + h2(S.leerenwandeln.t) + P(S.leerenwandeln.text) + h2(S.kampfnav.t) + P(S.kampfnav.text) + nl(S.kampfnav.l) + '</div><div>' + h2(S.landen.t) + P(S.landen.text) + nl(S.landen.l) + tbl(["Bedingungen", "SG", "Beispiele"], S.landen.tab) + '</div></div>' +
-    '<div class="kl-kopf er"><div>' + h2(S.truemmer.t) + P(S.truemmer.text) + '</div>' + img("s-truemmer", "kbild") + '</div>' + tbl(S.truemmer.spalten, S.truemmer.l) +
+    fk(h2(S.truemmer.t) + P(S.truemmer.text), "s-truemmer") + tbl(S.truemmer.spalten, S.truemmer.l) +
     h2(S.rammen.t) + '<div class="zw2"><div>' + P(S.rammen.text) + '<p class="kl">' + esc(S.rammen.bsp) + '</p></div>' + tbl(S.rammen.spalten, S.rammen.l) + '</div>';
   }else if(id === "anomalien"){
    var AN = S.anomalien;
@@ -284,13 +302,13 @@
     '<div class="zw2"><div>' + h2(S.runde.t) + P(S.runde.text) + h2(S.rast.t, S.rast.p ? "" : "") + P(S.rast.text) + nl(S.rast.l) + '</div><div>' + h2(S.ressourcen.t) + P(S.ressourcen.text) + '</div></div>';
   }else if(id === "bau"){
    var Bu = S.bau, V = S.verbessern;
-   b = '<div class="kl-kopf er"><div>' + ti(Bu.t, Bu.p) + ol(Bu.schritte) + '</div>' + img("s-sch4", "sch") + '</div>' + tbl(Bu.spalten, Bu.l) +
+   b = fk(ti(Bu.t, Bu.p) + ol(Bu.schritte), "s-sch4") + tbl(Bu.spalten, Bu.l) +
     '<div class="zw2"><div>' + wd(S.hintergrund.t, "W10", S.hintergrund.l) + '</div><div>' + h2(S.quanten.t) + P(S.quanten.text) + ul(S.quanten.l) + '</div></div>' +
     h2(S.namen.t) + '<div class="zw2"><div>' + P(S.namen.text) + '</div><div>' + tbl(S.namen.spalten, S.namen.l, "kurz") + '</div></div>' +
     h2(V.t) + '<div class="zw2"><div>' + P(V.text) + '</div><div>' + P(V.ende) + '</div></div><div class="cg">' + V.l.map(function(x){ return card(x[0], '<p>' + esc(x[1]) + '</p>'); }).join("") + '</div>';
   }else if(id === "verbrauch"){
    var Bt = A.batterien, Ue = A.ueberladen, Fx = A.fixkit, Tr = A.treibstoff;
-   b = '<div class="kl-kopf er"><div>' + ti(A.intro.t, A.intro.p) + P(A.intro.text, "lead") + '</div>' + img("s-sonne", "kbild") + '</div>' +
+   b = fk(ti(A.intro.t, A.intro.p) + P(A.intro.text, "lead"), "s-sonne") +
     h2(A.muni.t) + P(A.muni.text) + h2("Sprengköpfe") + '<div class="cg cm">' + A.sprengkoepfe.l.map(function(x){ return gk(x[0], x[1], "", null, [["Preis", x[2] + " Schlempe"]]); }).join("") + '</div>' +
     '<div class="zw2"><div>' + h2(Bt.t) + chips(pr(Bt.preis)) + P(Bt.text) + nl(Bt.l) + '</div><div>' + h2(Ue.t) + P(Ue.text) + card("Überladungsboni", ul(Ue.boni)) + '</div></div>' +
     '<div class="cg cm">' + gk(Fx.t, "", "", null, [["Preis", Fx.preis]]).replace(/<\/div><\/div>$/, P(Fx.text) + nl(Fx.l) + P(Fx.ende) + "</div></div>") +
@@ -313,8 +331,45 @@
     if(x.sub) body += '<div class="sort">' + x.sub.map(function(s){ return '<div><b>' + esc(s[0]) + '</b><u>' + esc(pr(s[1])[0][1]) + '</u><span>' + esc(s[2] || s[1]) + '</span></div>'; }).join("") + '</div>';
     return '<div class="cd gk"><div><h3>' + esc(x.n) + '</h3>' + (x.preis ? chips(pr(x.preis)) : "") + body + '</div></div>'; }).join("") + '</div>' +
     '<div class="zw2"><div>' + wd(A.stinkend.t, A.stinkend.w, A.stinkend.l) + '</div><div>' + wd(A.duftend.t, A.duftend.w, A.duftend.l) + '</div></div>';
+  }else if(id === "waffen"){
+   var W = PV.sk.waffen;
+   b = fk(ti(W.t, W.p) + P(W.text, "lead"), "s-sch7") +
+    [W.kin, W.en, W.dread].map(function(g){ return h2(g.t) + P(g.text) + gn(g.l.map(function(x){ return gk(x.n, x.text, "", null, [["Preis", x.preis]]); })); }).join("");
+  }else if(id === "kampf"){
+   var K = PV.sk.kampf, M = PV.sk.moral;
+   b = fk(ti(K.t, M.p) + P(K.faehig, "lead"), "s-schlacht") +
+    '<div class="zw2"><div>' + h2("Initiative") + P(K.ini) + h2("Ablauf einer Kampfrunde") + ol(K.zug) + P(K.zugtext) + h2("Nach dem Kampf") + nl(K.nach) + '</div><div>' + h2(M.t) + P(M.text.slice(0, 2)) + nl(M.kontrolle) + P(M.text.slice(2)) + '</div></div>' +
+    h2("Besatzungsaktionen") + '<div class="cg cm">' + K.akt.map(function(x){ return card(x[0], '<p>' + esc(x[1]) + '</p>'); }).join("") + '</div>' +
+    '';
+  }else if(id === "schaeden"){
+   var Sd = PV.sk.kampf.schaden, Au = PV.sk.ausfall, R = PV.sk.reparatur, Rs = PV.sk.reserve;
+   b = fk(ti(Sd.t, 223) + P(Sd.text, "lead"), "s-station") +
+    '<div class="wt lang zwei"><h3>' + esc(Au.t) + '<span class="wd">' + Au.w + '</span></h3><div class="wl">' + Au.l.map(function(x){ return '<div class="r"><i>' + x[0] + '</i><span><b>' + esc(x[1]) + '</b> ' + esc(x[2]) + '</span></div>'; }).join("") + '</div></div><p class="kl">' + esc(Au.fuss) + '</p>' +
+    '<div class="zw2"><div>' + h2(R.t) + P(R.text) + nl(R.l) + P(R.ende) + '</div><div>' + h2(Rs.t) + P(Rs.text) + nl(Rs.l) + h3t(R.impro.t) + P(R.impro.text) + nl(R.impro.l) + '</div></div>';
+  }else if(id === "bord"){
+   var E = PV.sk.entern, J = PV.sk.jagd, Fe = PV.sk.feuer, Mu = PV.sk.meuterei;
+   b = fk(ti(E.t, 227) + P(E.text, "lead"), "s-flotte") + gn(E.l.map(function(x){ return card(x[0], '<p>' + esc(x[1]) + '</p>'); })) +
+    '<div class="zw2"><div>' + h2(J.t) + P(J.text) + ol(J.l) + '</div><div>' + h2(Fe.t) + P(Fe.text) + nl(Fe.l) + '</div></div>' +
+    h2(Mu.t) + '<div class="zw2"><div>' + P(Mu.text.slice(0, 1)) + '</div><div>' + P(Mu.text.slice(1)) + '</div></div>';
+  }else if(id === "bergung"){
+   var Bg = PV.sk.berg, Tm = PV.sk.truemmer, Ab = PV.sk.alienbeute, Pl = PV.sk.plue;
+   b = fk(ti(Bg.t, Bg.p) + P(Bg.text, "lead"), "s-planetnebel") +
+    '<div class="zw2"><div>' + tbl(Bg.spalten, Bg.l) + '</div><div>' + nl(Bg.erg) + '</div></div>' +
+    h2(Tm.t, Tm.w) + tbl(Tm.spalten, Tm.l) + '<p class="kl">' + esc(Tm.fuss) + '</p>' +
+    h2(Ab.t, Ab.w) + tbl(Ab.spalten, Ab.l) +
+    h2(Pl.t) + P(Pl.text) + '<div class="zw2"><div>' + h3t(Pl.atem.t) + tbl(Pl.atem.spalten, Pl.atem.l) + '</div><div>' + h3t(Pl.nicht.t) + tbl(Pl.nicht.spalten, Pl.nicht.l) + '</div></div>';
+  }else if(id === "alien"){
+   var Al = PV.sk.alien;
+   b = fk(ti(Al.t, Al.p) + P(Al.text, "lead"), "s-schwarzloch") +
+    Al.v.map(function(v){ return h2(v.n) + P(v.text) + gn(v.l.map(function(x){ return card(x[0], '<p>' + esc(x[1]) + '</p>'); })); }).join("");
+  }else if(id === "deck"){
+   var DK = [["deck-kutter","Hauptdeck · Stallschiff der Kutterklasse",[["Cockpit",48,25],["Kälteschlafkapseln",48.7,32.7],["Leitungen",56,41.3],["Treibstoff",39.5,48],["Küche",53.2,48],["Leitungen",49.2,54.7],["Leitungen",53.8,61.7],["Bucht",48.6,66.4],["Deckluke",40.2,70],["Laderaum",56,74.7]]],
+    ["deck-fregatte","Hauptdeck · Stallschiff der Fregattenklasse",[["Drohnenlager",37,9.6],["Cockpit",50,11.3],["Kälteschlafkapseln",63.5,6.7],["Leitungen",65,13.8],["Leitungen",40,27.9],["Küche",60,32.8],["Leitungen",38.5,39.1],["Leitungen",60.8,39.1],["Dekontamination & Haupteingang",49.2,48.5],["Leitungen",32.5,64.7],["Schlafraum",43,64.8],["Schlafraum",58,64.8],["Leitungen",67.7,64],["Laderaum",35.5,85.1],["Krankenstation",46,85.8],["Munition",55.5,82.3],["Luke zu den unteren Decks",64.5,85.1]]]];
+   b = ti("Deckpläne", PV.kw.deck.p) + DK.map(function(d){ return h2(d[1]) + '<div class="deck"><img src="' + IMG(d[0]) + '" alt="" onclick="zoom(this.src)">' + d[2].map(function(l){ return '<span style="left:' + l[1] + '%;top:' + l[2] + '%">' + esc(l[0]) + '</span>'; }).join("") + '</div>'; }).join("");
   }
   return lay(sideHtml("schiffe", id), b);
  };
+ function fk(h, n){ return '<div class="fk"><img class="fki" src="' + IMG(n) + '" alt="" onclick="zoom(this.src)">' + h + '</div>'; }
+ function gn(L){ var n = L.length === 4 ? 2 : Math.min(L.length, 3); return '<div class="cg gn" style="grid-template-columns:repeat(' + n + ',minmax(0,1fr))">' + L.join("") + '</div>'; }
  function h3t(t){ return '<h3 class="h3t">' + esc(t) + '</h3>'; }
 })();

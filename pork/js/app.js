@@ -20,9 +20,9 @@ function navItems(tab){
   if(tab === "schweine") return [["erschaffung","Erschaffung"],["faehigkeiten","Fähigkeiten"]].concat(PV.klassen.map(function(k){ return [k.id, k.n]; })).concat([["labor","Labor & Akademie"],["kybernetik","Kybernetik"],["psionik","Psionik"]]);
   if(tab === "regeln") return [["gewalt","Gewalt"],["verbessern","Verbessern & Omen"],["schweinshaeute","Schweinshäute"],["leerenwut","Leerenwut"],["gefahren","Gefahren"],["haustiere","Domestizierte Bestien"]];
   if(tab === "zeug") return [["munition","Munition"],["ruestung","Rüstung & Schilde"],["ausruestung","Ausrüstung"],["batterie","Batterien & Datentrüffel"],["hackerset","Hackerset"],["fahrzeuge","Fahrzeuge"],["waffen","Waffen"],["waffenplus","Weitere Waffen"]];
-  if(tab === "schiffe") return [["reisen","Die Leere erkunden"],["stallschiffe","Stallschiffe"],["navigation","Reisen & Navigation"],["anomalien","Anomalien"],["grundlagen","Alles über Stallschiffe"],["bau","Erschaffen & Verbessern"],["verbrauch","Verbrauchsgüter"],["verteidigung","Verteidigungen"],["module","Module"],["systeme","Systeme"]];
+  if(tab === "schiffe") return [["reisen","Die Leere erkunden"],["stallschiffe","Stallschiffe"],["navigation","Reisen & Navigation"],["anomalien","Anomalien"],["grundlagen","Alles über Stallschiffe"],["bau","Erschaffen & Verbessern"],["verbrauch","Verbrauchsgüter"],["verteidigung","Verteidigungen"],["module","Module"],["systeme","Systeme"],["waffen","Waffen"],["kampf","Kampf"],["schaeden","Schäden & Reparatur"],["bord","Entern, Feuer & Meuterei"],["bergung","Bergen & Plündern"],["alien","Alientechnik"],["deck","Deckpläne"]];
   if(tab === "kreaturen") return PV.kreaturen.filter(function(k){ return !/ohrschwein|gosa|koenigin/.test(k.id); }).map(function(k){ return [k.id, k.n]; }).concat([["roboter","Roboter"]]);
-  if(tab === "tafeln") return [["schaetze","Techschätze & Fallen"],["leichen","Leichen plündern"],["namen","Namen"]];
+  if(tab === "tafeln") return [["schaetze","Techschätze & Fallen"],["leichen","Leichen plündern"],["namen","Namen"],["mission","Missionserschaffer"],["sonnen","Sonnensysteme"],["seuchen","Ansteckung & Krankheit"]];
   return [];
 }
 function tabsHtml(cur){
@@ -97,6 +97,14 @@ if(window.GSuche){
     PV.sa.sprengkoepfe.l.forEach(function(x){ add(x[0], "Sprengköpfe", "#schiffe/verbrauch", x); });
     PV.sa.vert.l.forEach(function(x){ add(x.n, "Stallschiff-Verteidigung", "#schiffe/verteidigung", x); }); PV.sa.mod.l.forEach(function(x){ add(x.n, "Stallschiff-Module", "#schiffe/module", x); });
     PV.sa.sys.l.forEach(function(x){ add(x.n, "Stallschiff-Systeme", "#schiffe/systeme", x); }); PV.sa.stinkend.l.concat(PV.sa.duftend.l).forEach(function(x){ add(x[0], "Unwahrscheinliche Exekutiven", "#schiffe/systeme", x); });
+    var K3 = PV.sk; [K3.waffen.kin, K3.waffen.en, K3.waffen.dread].forEach(function(g){ g.l.forEach(function(x){ add(x.n, "Stallschiff-Waffen", "#schiffe/waffen", x); }); });
+    add("Stallschiff-Kampf", "Stallschiffe", "#schiffe/kampf", [K3.kampf.faehig, K3.kampf.ini, K3.kampf.zug, K3.moral]); K3.kampf.akt.concat(K3.kampf.nach).forEach(function(x){ add(x[0], "Stallschiff-Kampf", "#schiffe/kampf", x); });
+    add("Schäden & Reparatur", "Stallschiffe", "#schiffe/schaeden", [K3.kampf.schaden, K3.reparatur, K3.reserve]); K3.ausfall.l.forEach(function(x){ add(x[1], "Systemausfälle", "#schiffe/schaeden", x); });
+    add("Entern, Feuer & Meuterei", "Stallschiffe", "#schiffe/bord", [K3.entern, K3.jagd, K3.feuer, K3.meuterei]);
+    add("Bergen & Plündern", "Stallschiffe", "#schiffe/bergung", [K3.berg, K3.truemmer, K3.alienbeute, K3.plue]);
+    K3.alien.v.forEach(function(v){ v.l.forEach(function(x){ add(x[0], "Alientechnik · " + v.n, "#schiffe/alien", x); }); });
+    add("Deckpläne", "Stallschiffe", "#schiffe/deck", ["Kutter Fregatte Hauptdeck"]);
+    add("Missionserschaffer", "Tafeln", "#tafeln/mission", PV.kw.mission); add("Sonnensysteme", "Tafeln", "#tafeln/sonnen", [PV.kw.namen, PV.kw.sonne]); add("Ansteckung & Krankheit", "Tafeln", "#tafeln/seuchen", PV.kw.seuche);
     PV.kreaturen.forEach(function(k){ add(k.n, "Kreaturen", "#kreaturen/" + ({ohrschwein:"ohrwackler", gosa:"yogdu", koenigin:"termite"}[k.id] || k.id), k); });
     PV.roboter.forEach(function(r){ add(r.n, "Roboter", "#kreaturen/roboter", r); });
     add("Techschätze & Fallen", "Tafeln", "#tafeln/schaetze", [PV.techschaetze, PV.fallen, PV.anomalien]); add("Leichen plündern", "Tafeln", "#tafeln/leichen", PV.leichen); add("Namen", "Tafeln", "#tafeln/namen", PV.namen);

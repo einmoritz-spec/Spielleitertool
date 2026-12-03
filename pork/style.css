@@ -387,3 +387,14 @@ table.st td{padding:6px 10px;border-top:1px solid #0003;vertical-align:top}table
 .bi.sch,img.sch{width:100%;max-height:280px;object-fit:contain;background:none;box-shadow:none}
 .h3t{font:400 20px Anton;text-transform:uppercase;letter-spacing:.04em;margin:16px 0 6px}
 .s-kach h3{font-size:clamp(18px,2.05vw,30px);letter-spacing:.03em;padding-left:12px;padding-right:8px}
+/* Deckpläne mit deutscher Beschriftung */
+.deck{position:relative;max-width:1100px;margin:6px auto 26px}
+.deck img{width:100%;display:block;cursor:zoom-in}
+.deck span{position:absolute;transform:translate(-50%,-50%);font:600 12px/1.15 var(--sans,sans-serif);color:#fff;background:#000a;padding:2px 6px;border-radius:2px;white-space:nowrap;pointer-events:none;letter-spacing:.02em}
+.wt.d66 .wl{grid-template-columns:repeat(6,1fr)}
+.wt.d66 .r span b{display:block}
+@media(max-width:900px){.wt.d66 .wl{grid-template-columns:repeat(3,1fr)}}
+.fk{display:flow-root;margin-bottom:20px}
+.fk .fki{float:right;width:min(42%,560px);max-height:400px;object-fit:contain;margin:4px 0 14px 28px;cursor:zoom-in}
+.fk .fki[src*="s-sch"],.fk .fki[src*="s-station"]{max-height:300px;width:min(34%,420px)}
+@media(max-width:700px){.fk .fki{float:none;width:100%;margin:0 0 14px}.cg.gn{grid-template-columns:1fr!important}}

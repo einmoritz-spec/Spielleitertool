@@ -24,7 +24,7 @@ var KR = {gruppe:"alle"};
  function look(k){ if(LOOK[k.id]) return LOOK[k.id]; if(k.buch === "mb_apo"){ var L = liste0(k.gruppe), i = L.indexOf(k); return APO[i % APO.length]; } if(k.gruppe === "fer") return ["#dbe8ef","#111","schwarz","fraktur"]; return ["#ff3eb5","#111","weiss","fraktur"]; }
  function liste0(g){ return MB_KREATUR.filter(function(k){ return k.gruppe === g; }); }
  var GRUPPEN = [["alle","Alle"],["grund","Grundbuch"],["aus","Ausgestoßene"],["apo","Apokryphen"],["voelker","Monströse Völker"]];
- var QUELLEN = [["grund","Grundbuch"],["aus","Ausgestoßene"],["apo","Apokryphen"],["voelker","Monströse Völker"],["her","Heretic"],["fer","Feretory"]];
+ var QUELLEN = [["grund","Grundbuch"],["aus","Ausgestoßene"],["apo","Apokryphen"],["voelker","Monströse Völker"],["her","Heretic"],["fer","Feretory"],["mis","Misery"]];
  function aus(){ return ST.krAus || []; }
  function liste(){ if(KR.gruppe === "alle"){ var a = aus(); return MB_KREATUR.filter(function(k){ return a.indexOf(k.gruppe) < 0; }); } return MB_KREATUR.filter(function(k){ return k.gruppe === KR.gruppe; }); }
  function qz(k){ return k.q && window.CULT ? CULT.qz(k.q) + " " : ""; }

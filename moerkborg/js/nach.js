@@ -57,7 +57,7 @@ NACH.bar = function(teil){ var kt = document.getElementById("ktabs"); if(kt) kt.
  s[0].p = 90;
  MB_REGELN.push({id:"uebersicht", t:"Regelübersicht", p:90, cols:2, s:s});
 })();
-var VD_NAV = ["erschaffen","waffen","ausruestung","deserteur","abschaum","einsiedler","koenigtum","priester","kraeutermeister","singvogel","vikar","hautwandler","bleicher","prophet","philosoph","taten","sternzeichen","krankheiten","wiederkehr"];
+var VD_NAV = ["erschaffen","waffen","ausruestung","deserteur","abschaum","einsiedler","koenigtum","priester","kraeutermeister","singvogel","vikar","hautwandler","bleicher","prophet","philosoph","denker","eroberer","hexe","hund","kanalbaby","asche","taten","sternzeichen","krankheiten","wiederkehr"];
 var RGL_NAV = ["faehigkeiten","tragkraft","gewalt","rast","besser","maechte","unrein","heilig","basilisken","omen","tabellen","geschichten","katastrophen","uebersicht"];
 function rglBlk(b){
  if(b.t === "cards") return '<div class="cards">' + b.x.map(function(c){ return '<div class="card">' + (c.n ? '<span class="nr">' + c.n + '</span>' : "") + '<h5>' + esc(c.h) + '</h5><p>' + md(c.b) + '</p></div>'; }).join("") + '</div>';

@@ -11,7 +11,7 @@ var TB = {gruppe:"unterwegs"};
   {id:"schaetze", gruppe:"unterwegs", t:V.schaetze.t, w:V.schaetze.w, rows:num(V.schaetze.rows), cols:1, breit:1},
   {id:"namen", gruppe:"unterwegs", t:V.namen.t, w:V.namen.w, x:V.namen.u, namen:V.namen.spalten}
  ].concat(MB_TAB);
- var GRUPPEN = [["unterwegs","Unterwegs"],["reisen","Reisen"],["jagd","Jagd"],["generator","Monster"],["reliquiar","Reliquiar"],["krimskrams","Krimskrams"],["gasthaus","Gasthaus"],["haendler","Händler"],["pulver","Schwarzpulver"],["samen","Samen"],["fluch","Fluch"],["innis","Innistrad"],["anfang","Anfang"],["verlies","Verlies"],["verliese","Verliese"],["etab","Etablissements"],["tafeln","Auftragstafeln"],["besch","Beschwörungen"],["psalme","Psalmen"]];
+ var GRUPPEN = [["unterwegs","Unterwegs"],["reisen","Reisen"],["jagd","Jagd"],["generator","Monster"],["reliquiar","Reliquiar"],["krimskrams","Krimskrams"],["gasthaus","Gasthaus"],["haendler","Händler"],["pulver","Schwarzpulver"],["samen","Samen"],["fluch","Fluch"],["innis","Ausrüstung"],["misery","Patzer & Waffen"],["anfang","Anfang"],["verlies","Verlies"],["verliese","Verliese"],["etab","Etablissements"],["tafeln","Auftragstafeln"],["besch","Beschwörungen"],["psalme","Psalmen"]];
  TB.gruppen = GRUPPEN;
  function kopf(t){ return '<header><h3>' + esc(t.t) + '</h3><span class="w">' + esc(t.w || "") + '</span>' + (t.p ? pgl(t.p, 0, t.buch) : "") + '</header>' + (t.x ? '<p class="hx">' + md(t.x) + '</p>' : ""); }
  function zeilen(t){ return '<div class="tr" style="--c:' + (t.cols || 1) + '">' + t.rows.map(function(r){ return '<div class="r" onclick="this.classList.toggle(\'sel\')"><b>' + esc(r[0]) + '</b><span>' + md(r[1]) + '</span></div>'; }).join("") + '</div>'; }
@@ -42,7 +42,7 @@ var TB = {gruppe:"unterwegs"};
   if(TB.orte && TB.orte.has(g)) return sub + TB.orte.render(g, a[1]);
   if(g === "reisen" && window.CULT) return sub + CULT.reisen();
   if(g === "jagd" && window.CULT) return sub + CULT.jagd(a[1]);
-  if(window.CULT && CULT.QG[g]) return sub + {generator:CULT.gen, reliquiar:CULT.reliq, krimskrams:CULT.w100, gasthaus:CULT.gasthaus, haendler:function(){ return CULT.haendler(a[1]); }, pulver:CULT.pulver, samen:CULT.samen, fluch:CULT.fluch, innis:function(){ return CULT.innis(a[1]); }}[g]();
+  if(window.CULT && CULT.QG[g]) return sub + {generator:CULT.gen, reliquiar:CULT.reliq, krimskrams:CULT.w100, gasthaus:CULT.gasthaus, haendler:function(){ return CULT.haendler(a[1]); }, pulver:CULT.pulver, samen:CULT.samen, fluch:CULT.fluch, innis:function(){ return CULT.innis(a[1]); }, misery:CULT.misery}[g]();
   if(g === "psalme") return sub + '<div class="tbw">' + psalmen() + '</div>';
   var L = ALLE.filter(function(t){ return t.gruppe === g; });
   var titel = g === "anfang" ? '<h2 class="tbh">Noch mehr Gründe, sein Leben zu riskieren</h2>' : g === "verlies" ? '<h2 class="tbh">Eines der vielen verteufelten Verliese</h2>' : "";

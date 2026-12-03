@@ -15,11 +15,11 @@ CULT.karten = function(k, cls){
 CULT.klasse = function(e){
  var lang = e.tab.length > 1 && e.tab[1].r.length < 12 && !e.tab[1].sp, tabs = (lang ? e.tab.slice(0, 1) : e.tab).map(CULT.tab).join(""), rechts = lang ? e.tab.slice(1).map(CULT.tab).join("") : "";
  var kopf = '<div class="cu-kopf"><div class="cu-bild"><img src="' + IMG(e.bild) + '" alt="" onclick="zoom(this.src)"></div><div class="cu-txt">' +
-  '<img class="cu-siegel" src="' + IMG("cult/siegel") + '" alt="">' +
+  (e.q === "m" ? "" : '<img class="cu-siegel" src="' + IMG("cult/siegel") + '" alt="">') +
   '<h1 class="cu-tit t-' + e.tf + '">' + esc(e.tt || e.t) + '</h1>' +
   '<div class="cu-unter">' + (e.art ? '<span>' + esc(e.art) + '</span>' : "") + (e.von ? 'von ' + esc(e.von) : "") + pgl(e.p, 0, e.b) + '</div>' +
   '<p class="cu-intro">' + md(e.intro) + '</p>' +
-  '<p class="cu-mark"><mark>' + md(e.start) + '</mark><br><mark>' + md(e.tp) + '</mark></p>' +
+  (e.start || e.tp ? '<p class="cu-mark">' + (e.start ? '<mark>' + md(e.start) + '</mark>' : "") + (e.start && e.tp ? '<br>' : "") + (e.tp ? '<mark>' + md(e.tp) + '</mark>' : "") + '</p>' : "") +
   '<div class="cu-2sp"><div>' + tabs + '</div><div><h3 class="cu-fr">Fähigkeiten</h3><p class="cu-m">' + md(e.faeh) + '</p>' + (rechts ? '<div class="cu-re">' + rechts + '</div>' : "") + '</div></div>' +
   '</div></div>';
  var kh = e.kh ? (/\(W\d\)$/.test(e.kh) ? '<h3 class="cu-fr cu-kh">' + esc(e.kh.replace(/ \((W\d)\)$/, "")) + ' <small>(' + e.kh.match(/\((W\d)\)$/)[1] + ')</small></h3>' : '<p class="cu-m cu-sch">' + md(e.kh) + '</p>') : "";
@@ -148,4 +148,14 @@ CULT.innis = function(sid){
  var tabs = (A.tab || []).map(function(t){ return '<section class="cx-fk"><h3 class="cx-h"><span>' + esc(t.h) + '</span> <small>' + t.w + '</small></h3><div class="cx-fz">' + t.r.map(zeile).join("") + '</div></section>'; }).join("");
  var zl = A.zl ? '<div class="cx-fz ix-zl">' + A.zl.map(zeile).join("") + '</div>' : "";
  return '<div class="cx cx-sw cx-fl cx-ix nomas"><div class="cx-swk">' + chips + kopf + '</div>' + (A.zl ? zl : '<div class="ix-g">' + tabs + '</div>') + '</div>';
+};
+
+/* ───────── Book of Misery: Tabellen (Patzer, Waffen) ───────── */
+CULT.QN.m = "Misery"; CULT.QG.misery = "m";
+CULT.misery = function(){
+ var M = MB_CT.mis;
+ function zeile(s, i){ return '<div class="r" onclick="this.classList.toggle(\'sel\')"><b>' + (i + 1) + '</b><span>' + md(s) + '</span></div>'; }
+ var pz = M.patzer.map(function(t){ return '<section class="cx-fk"><h3 class="cx-h"><span>' + esc(t.h) + '</span> <small>' + t.w + '</small>' + pgl(t.p, 0, "mb_z10") + '</h3>' + (t.sub ? '<p class="ix-i">' + esc(t.sub) + '</p>' : "") + '<div class="cx-fz">' + t.r.map(zeile).join("") + '</div></section>'; }).join("");
+ var wf = '<section class="cx-fk ix-w"><h3 class="cx-h"><span>Weitere Waffen</span>' + pgl(18, 0, "mb_z10") + '</h3><div class="cx-fz">' + M.waffen.map(function(w){ return '<div class="r" onclick="this.classList.toggle(\'sel\')"><b>' + esc(w.w) + '</b><span>' + esc(w.n) + '</span></div>'; }).join("") + '</div></section>';
+ return '<div class="cx cx-sw cx-fl cx-ix nomas"><div class="cx-swk"><h2 class="cx-gt">Book of Misery</h2><p class="cx-von">Exalted Funeral</p></div><div class="ix-g">' + pz + wf + '</div></div>';
 };

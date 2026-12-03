@@ -1,5 +1,5 @@
 /* Innistrad × Mörk Borg – Ausrüstung (5 Querformat-Seiten, Matthew Chiamis). Seiten = PDF-Seiten. */
-MB_CT.innis = {titel:"Innistrad", von:"Matthew Chiamis", buch:"mb_inn",
+MB_CT.innis = {titel:"Innistrad", von:"Matthew Chiamis", buch:"mb_z7",
  abs:[
  {id:"start", h:"Startausrüstung", p:2, intro:"Viel gibt es nicht zu verteilen; Dinge sind kostbar in Innistrad. Du beginnst mit nur **2W6 × 10 Silber**, einem Wasserschlauch, W4 Tagesrationen, den wenigen Dingen, die du behalten konntest, und einer treuen Waffe. Ein Spielercharakter nutzt eine Klasse aus diesem oder dem Grundbuch.",
   tab:[

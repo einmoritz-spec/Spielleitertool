@@ -216,3 +216,6 @@ p:first-child>.md-g{margin-top:0}
 .gb-np{border-top:2px solid #111;padding:8px 0 10px}.gb-np b{display:block;font:400 22px/1 AbMagu,serif}.gb-np em{display:block;font-style:normal;color:#555;margin:2px 0 3px}.gb-np .w b{display:inline;font:700 13px AbGrot,sans-serif;color:#ff3fa4}.gb-np p{margin:4px 0 0}
 @media(max-width:1100px){.gb-g{grid-template-columns:200px minmax(0,1fr)}.gb-r{grid-column:1 / -1;padding:0 20px 30px}}
 .gb-st{width:82%;margin:0 auto -26px}.gb-st.on{z-index:2}.gb-st span{bottom:20%}
+.ls-haus .ls-karte,.ls-dungeon .ls-karte{max-width:min(100%,380px);margin:0 auto}
+.ls-hoehlen .ls-karte{max-width:min(100%,420px);margin:0 auto}
+.ls-gran .ls-karte{max-width:min(100%,460px);margin:0 auto}

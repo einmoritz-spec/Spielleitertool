@@ -26,7 +26,7 @@
     '<div class="lab"><b class="s-' + (b.s || "frak") + '">' + esc(b.t) + '</b><i>' + esc(b.de) + '</i></div></div>';
   }).join("") + '</div>';
  }
- var HB = {"Cy_Borg":"../cyborg/img/titel.webp","Ronin":"../ronin/img/held.webp","Bork Borg":"../bork/img/titel.webp","Orc Borg":"../orc/img/orks.webp","Fisk Borg":"../fisk/img/hero.webp","Star Borg":"../star/img/titel.webp","Blood Borg":"../blood/img/held.webp","Dukk Borg":"../dukk/img/hero.webp","Vast Grimm":"../vast/img/held.webp","Porkin the Void":"../pork/img/held.webp"};
+ var HB = {"Cy_Borg":"../cyborg/img/titel.webp","Ronin":"../ronin/img/held.webp","Bork Borg":"../bork/img/titel.webp","Orc Borg":"../orc/img/orks.webp","Fisk Borg":"../fisk/img/hero.webp","Star Borg":"../star/img/titel.webp","Blood Borg":"../blood/img/held.webp","Dukk Borg":"../dukk/img/hero.webp","Vast Grimm":"../vast/img/held.webp","Porkin the Void":"../pork/img/held.webp","Sölitary Depths":"../depths/img/titel.webp"};
  function kachel(b, kl){
   var bild = HB[b.t], bereit = b.status === "bereit";
   return '<div class="nb-k ' + (kl || "") + (bereit ? "" : " pdf") + '" onclick="' + ziel(b) + '">' + (bild ? '<div class="im" style="background-image:url(' + bild + ')"></div>' : "") +

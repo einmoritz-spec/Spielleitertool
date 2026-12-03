@@ -1,0 +1,42 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../moerkborg/style.css"><style>
+@font-face{font-family:SMono;src:url(../phase1/src/fonts/space-mono-latin-400-normal.woff2)}
+@font-face{font-family:SMono;font-weight:700;src:url(../phase1/src/fonts/space-mono-latin-700-normal.woff2)}
+@font-face{font-family:Frank;src:url(../phase1/src/fonts/libre-franklin-latin-400-normal.woff2)}
+@font-face{font-family:Frank;font-weight:700;src:url(../phase1/src/fonts/libre-franklin-latin-700-normal.woff2)}
+@font-face{font-family:Frank;font-weight:800;src:url(../phase1/src/fonts/libre-franklin-latin-800-normal.woff2)}
+@font-face{font-family:Magu;src:url(../phase1/src/fonts/unifrakturmaguntia-latin-400-normal.woff2)}
+@font-face{font-family:Dirt;src:url(../phase1/src/fonts/rubik-dirt-latin-400-normal.woff2)}
+body{overflow-x:hidden;background:var(--creme)}
+nav.sub{display:flex;flex-wrap:wrap;padding:0 22px;background:var(--creme);border-bottom:2px solid var(--schwarz)}
+nav.sub button{padding:9px 14px;font:500 13px/1.2 var(--grotesk);letter-spacing:.06em;text-transform:uppercase;color:#3a3a32;position:relative}
+nav.sub button.on{background:var(--schwarz);color:var(--gelb)}
+.qz{display:inline-block;font:700 8.5px/1 var(--grotesk);letter-spacing:.12em;text-transform:uppercase;padding:2px 4px 1px;margin-left:6px;vertical-align:2px;border:1px solid currentColor;opacity:.75}
+.qz.h{color:#b59a00;background:#fff36a;border-color:#fff36a;opacity:1;color:#111}
+.qz.f{background:#cfe3ee;border-color:#cfe3ee;color:#111;opacity:1}
+.pg{font:400 11px var(--grotesk);color:#9a988b;margin-left:8px;text-decoration:underline dotted}
+.ann{position:absolute;z-index:50;background:var(--pink);color:#fff;font:700 13px/1.3 var(--grotesk);padding:6px 10px;max-width:270px;box-shadow:0 0 0 2px #000}
+.ann b{display:inline-block;background:#000;color:var(--gelb);padding:0 6px;margin-right:6px}
+
+.kg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding:22px}
+.kk{background:#fff;border:2px solid #111;display:flex;flex-direction:column}
+.kk .kb{aspect-ratio:4/3;overflow:hidden;background:#111;height:auto}.kk .kb img{width:100%;height:100%;cursor:default;object-fit:cover;object-position:50% 20%}
+.kk{color:#111}.kt{padding:10px 12px 12px;font:400 12.5px/1.4 SMono,monospace}
+.kt h3{margin:0;font:400 30px/1 var(--plakat);text-transform:uppercase}
+.ty{font:500 10.5px var(--grotesk);letter-spacing:.1em;text-transform:uppercase;color:#777;margin:3px 0 8px}
+.kw{border-top:2px solid currentColor;border-bottom:1px solid currentColor;padding:5px 0;margin-bottom:6px;font-size:12px}
+.kt p{margin:0}
+.kk.bitor{background:#14100a;color:#e8e4d8;border-color:#14100a}.kk.bitor h3{font:400 38px/1 "Covered",cursive;color:#3dff2a;text-transform:none}
+.kk.nurse{background:#000;color:#f2f2f2;border-color:#000}.kk.nurse h3{color:#fff}.kk.nurse .kw{border-color:#ff4fa3}.kk.nurse .ty{color:#ff4fa3}
+.kk.fer{background:#dbeaf2}.kk.fer h3{font:400 30px/1 "MB Fraktur",serif;text-transform:none}.kk.fer .kw b:first-child{background:#ffe500}
+@font-face{font-family:Covered;src:url(../../../assets/fonts/mb-covered-by-your-grace-latin-400-normal.woff2)}
+</style></head><body><div class="topbar"><button class="brand"><span class="logo"></span></button><nav class="ktabs"></nav><div class="sp"></div>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><circle cx="12.5" cy="11" r="2.3"/><path d="M8.8 18c.6-2.2 2-3.3 3.7-3.3s3.1 1.1 3.7 3.3"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5.5C6.5 4 9.5 4 12 6c2.5-2 5.5-2 8-.5V19c-2.5-1.5-5.5-1.5-8 .5-2.5-2-5.5-2-8-.5z"/><path d="M12 6v13.5"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div><nav class="reiter"><button class="">Spieltisch</button><button class="">Abenteuer</button><button class="on">Kreaturen</button><button class="">Tabellen</button><span class="sp"></span></nav><nav class="sub"><button class="">Grundbuch</button><button class="">Ausgestoßene</button><button class="">Apokryphen</button><button class="">Monströse Völker</button><button class="on">Heretic</button><button class="">Feretory</button></nav><div class="kg"><div class="kk bitor"><div class="kb"><img src="src/img/bitor_bild.png"></div><div class="kt"><h3>Moorbitor</h3><div class="ty">Gliederfüßer · Heretic</div>
+<div class="kw"><b>TP</b> 8 · <b>Moral</b> – · Gummiartiges Chitin −W4<br><b>Biss W4 + Gift (Zähigkeit SG6 oder Tod)</b></div><p>Raupenartige, hundertfüßige Gliederfüßer, von Unwissenden und Groben Bitor genannt. Ein typisches Exemplar wird von Stein, Mörtel und Holz etwa zwei Meter lang. Seine bohrerartigen Kiefer triefen vor ätzendem Gift.</p></div></div><div class="kk nurse"><div class="kb"><img src="src/img/nurse_bild.png"></div><div class="kt"><h3>Verfaulte Pflegerin</h3><div class="ty">Untote · Heretic</div>
+<div class="kw"><b>TP</b> – · <b>Moral</b> – · –<br><b>Unmöglich zu fassen</b></div><p>Verborgen vor neugierigen Blicken und mit spitzen Fingern hausen die Pflegerinnen unter der Erde. Präsenz SG14, um ihrem Geistesgefängnis zu entkommen; jede Runde sinkt eine zufällige Fähigkeit um 1.</p></div></div><div class="kk fer"><div class="kb"><img src="src/img/eule.png"></div><div class="kt"><h3>Aaseulen</h3><div class="ty">Sarkash · Feretory</div>
+<div class="kw"><b>TP</b> 2 · <b>Moral</b> – · –<br><b>Biss/Klauen W4</b></div><p>Fressen nur, was in der Nacht zuvor gestorben ist.</p></div></div><div class="kk fer"><div class="kb"><img src="src/img/heulbaer.png"></div><div class="kt"><h3>Heulbären</h3><div class="ty">Sarkash · Feretory</div>
+<div class="kw"><b>TP</b> 18 · <b>Moral</b> – · Fell −W2<br><b>Biss/Klauen W8</b></div><p>Man sagt, Heulbären locken Beute, indem sie wie Sterbende wimmern. Manche formen sogar Worte wie „HILFE“.</p></div></div></div><div class="ann" style="left:540px;top:64px"><b>A</b>Je Buch ein eigener Unterpunkt (wie Apokryphen). Jede Karte trägt das Design ihres Buchs: Moorbitor giftgrün auf Schwarz, Pflegerin schwarz/pink, Feretory-Tiere auf hellblauem Papier mit Fraktur.</div></body></html>

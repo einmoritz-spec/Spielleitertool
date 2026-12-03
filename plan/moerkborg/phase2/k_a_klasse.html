@@ -1,0 +1,79 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../moerkborg/style.css"><style>
+@font-face{font-family:SMono;src:url(../phase1/src/fonts/space-mono-latin-400-normal.woff2)}
+@font-face{font-family:SMono;font-weight:700;src:url(../phase1/src/fonts/space-mono-latin-700-normal.woff2)}
+@font-face{font-family:Frank;src:url(../phase1/src/fonts/libre-franklin-latin-400-normal.woff2)}
+@font-face{font-family:Frank;font-weight:700;src:url(../phase1/src/fonts/libre-franklin-latin-700-normal.woff2)}
+@font-face{font-family:Frank;font-weight:800;src:url(../phase1/src/fonts/libre-franklin-latin-800-normal.woff2)}
+@font-face{font-family:Magu;src:url(../phase1/src/fonts/unifrakturmaguntia-latin-400-normal.woff2)}
+@font-face{font-family:Dirt;src:url(../phase1/src/fonts/rubik-dirt-latin-400-normal.woff2)}
+body{overflow-x:hidden;background:var(--creme)}
+nav.sub{display:flex;flex-wrap:wrap;padding:0 22px;background:var(--creme);border-bottom:2px solid var(--schwarz)}
+nav.sub button{padding:9px 14px;font:500 13px/1.2 var(--grotesk);letter-spacing:.06em;text-transform:uppercase;color:#3a3a32;position:relative}
+nav.sub button.on{background:var(--schwarz);color:var(--gelb)}
+.qz{display:inline-block;font:700 8.5px/1 var(--grotesk);letter-spacing:.12em;text-transform:uppercase;padding:2px 4px 1px;margin-left:6px;vertical-align:2px;border:1px solid currentColor;opacity:.75}
+.qz.h{color:#b59a00;background:#fff36a;border-color:#fff36a;opacity:1;color:#111}
+.qz.f{background:#cfe3ee;border-color:#cfe3ee;color:#111;opacity:1}
+.pg{font:400 11px var(--grotesk);color:#9a988b;margin-left:8px;text-decoration:underline dotted}
+.ann{position:absolute;z-index:50;background:var(--pink);color:#fff;font:700 13px/1.3 var(--grotesk);padding:6px 10px;max-width:270px;box-shadow:0 0 0 2px #000}
+.ann b{display:inline-block;background:#000;color:var(--gelb);padding:0 6px;margin-right:6px}
+
+.lay{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 104px)}
+.sl{background:var(--gelb);padding:0;display:flex;flex-direction:column}
+.sl a{display:block;padding:7px 12px;font:600 12.5px/1.25 var(--grotesk);color:#111;border-bottom:1px solid rgba(0,0,0,.08)}
+.sl a.on{background:#111;color:var(--gelb)}
+.sl a .qz{font-size:7.5px;padding:1px 3px 0;margin-left:5px;opacity:1}
+.sl a.on .qz{background:#fff36a;color:#111}
+
+.hp{background:#fff;padding:26px 34px 40px;color:#111}
+.hkopf{display:grid;grid-template-columns:minmax(280px,34%) 1fr;gap:30px}
+.hbild img{width:100%;display:block}
+.htxt{position:relative}
+.siegel{position:absolute;right:0;top:-6px;width:118px}
+.htit{margin:0;font:400 50px/.9 Dirt,sans-serif;text-transform:uppercase;letter-spacing:-.01em;max-width:calc(100% - 130px)}
+.htit .pg{font-size:11px;letter-spacing:0;vertical-align:top}
+.hunter{margin:10px 0 14px;font:400 12px/1 SMono,monospace}
+.hunter span{display:inline-block;background:#ffe500;padding:3px 8px;margin-right:8px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.hintro{font:700 14px/1.5 SMono,monospace;max-width:640px;margin:0 0 10px}
+.hmark{font:400 14px/1.9 SMono,monospace;margin:0 0 16px}
+.hmark mark{background:#ffe500;padding:1px 4px}
+.h2sp{display:grid;grid-template-columns:1fr 1.25fr;gap:26px}
+.hfr{margin:0 0 6px;font:400 25px/1 "MB Fraktur",serif}.hfr small{font-size:.6em}
+.hol{margin:0;padding:0;list-style:none;counter-reset:n;font:400 13px/1.45 SMono,monospace}
+.hol li{counter-increment:n;padding:3px 0 3px 26px;position:relative;border-bottom:1px solid #ddd}
+.hol li::before{content:counter(n);position:absolute;left:4px}
+.hm{font:400 13px/1.5 SMono,monospace;margin:0}
+.hsch{margin:26px 0 10px;font-style:italic}
+.hgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid #111}
+.hk{padding:12px 16px 14px;border-bottom:1px solid #111;border-right:1px solid #111;font:400 12.5px/1.45 SMono,monospace}
+.hk:nth-child(3n){border-right:0}
+.hk .hn{font:700 13px SMono,monospace}
+.hk h4{display:inline;margin:0 0 0 4px;font:700 13px/1.3 SMono,monospace;text-transform:uppercase;letter-spacing:.03em}
+.hk p{margin:6px 0 0}
+</style></head><body><div class="topbar"><button class="brand"><span class="logo"></span></button><nav class="ktabs"></nav><div class="sp"></div>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><circle cx="12.5" cy="11" r="2.3"/><path d="M8.8 18c.6-2.2 2-3.3 3.7-3.3s3.1 1.1 3.7 3.3"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5.5C6.5 4 9.5 4 12 6c2.5-2 5.5-2 8-.5V19c-2.5-1.5-5.5-1.5-8 .5-2.5-2-5.5-2-8-.5z"/><path d="M12 6v13.5"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div><nav class="reiter"><button class="">Die sterbende Welt</button><button class="">Die Regeln</button><button class="on">Die Verdammten</button><span class="sp"></span></nav><div class="lay"><aside class="sl"><a class="">Charakter erschaffen</a><a class="">Waffen & Rüstung</a><a class="">Ausrüstung</a><a class="">Gezahnter Deserteur</a><a class="">Gossengeborener Abschaum</a><a class="">Esoterischer Einsiedler</a><a class="">Elendes Königtum</a><a class="">Ketzerischer Priester</a><a class="">Okkulter Kräutermeister</a><a class="on">Gotteslästerlicher Singvogel<span class='qz h'>Heretic</span></a><a class="">Häutender Vikar<span class='qz h'>Heretic</span></a><a class="">Verfluchter Hautwandler<span class='qz f'>Feretory</span></a><a class="">Prophet des toten Gottes<span class='qz f'>Feretory</span></a><a class="">Verlorener Philosoph<span class='qz f'>Feretory</span></a><a class="">Unheroische Taten<span class='qz h'>Heretic</span></a><a class="">Sternzeichen</a><a class="">Krankheiten & Heilmittel</a><a class="">Unheilige Wiederkehr</a></aside>
+<main class="hp">
+ <div class="hkopf">
+  <div class="hbild"><img src="src/img/songbird_bild.png"></div>
+  <div class="htxt">
+   <img class="siegel" src="src/img/siegel.png">
+   <h1 class="htit">Gotteslästerlicher<br>Singvogel<a class="pg">S. 10</a></h1>
+   <div class="hunter"><span>Eine Bardenklasse</span> von Karl Druid</div>
+   <p class="hintro">Stets Überbringer unwillkommener Klänge, ließ dich deine Berufung als Barde mittellos und verrufen zurück … bis zu jenem reuevollen Tag, an dem ein Wesen von gottlosem Charakter dir das Geschäft deines Lebens anbot. Deine Seele mag schreien, doch deine Kehle singt süß, und dein Beutel noch süßer. Ein kleiner Preis.</p>
+   <p class="hmark"><mark>Beginnt mit <b>4W6×10 s</b> und <b>W2 Omen.</b></mark><br><mark><b>TP:</b> Zähigkeit + W6</mark></p>
+   <div class="h2sp">
+    <div><h3 class="hfr">Ein Handel wurde geschlossen <small>(W6)</small></h3>
+     <ol class="hol"><li>In einem Abort gleich vor Grift.</li><li>Versteckt vor Wachen in Galgenbeck.</li><li>Im Schlafgemach eines Wästland-Adligen.</li><li>Träumend in einem vergessenen Graben.</li><li>In einer Gefängniszelle in Schleswig.</li><li>Minuten vor dem Erfrieren auf dem Weg nach Alliáns.</li></ol></div>
+    <div><h3 class="hfr">Fähigkeiten</h3><p class="hm">Deine gesteigerte Persönlichkeit wiegt eine verschacherte Seele auf: würfle <b>3W6+2</b> für Präsenz. Ein hartes Leben hat dich für ein frühes Grab bestimmt: würfle <b>3W6−2</b> für Zähigkeit. Würfle W6 auf der Waffentabelle und W3 auf der Rüstungstabelle. Dich umgibt überall eine Aura unnatürlichen Charmes, die Feinde verunsichert und Freunde beruhigt: <b>Gib eine Anwendung deiner täglichen Mächte aus, um W6 zu einer Moralprobe zu addieren oder davon abzuziehen.</b></p></div>
+   </div>
+  </div>
+ </div>
+ <p class="hm hsch">Als du den Handel um Leib und Seele schlossest, erhieltest du eines (1) der folgenden verfluchten Instrumente:</p>
+ <div class="hgrid"><div class="hk"><span class="hn">1.</span><h4>Schicksalsdarmpfeifen</h4><p>Dieses Gemenge aus zusammengenähten, haarigen Darmsäcken hat hervorstehende Knochenpfeifen. Bläst du hinein, befällt Zuhörer deiner Wahl unirdischer Hunger, als hätten sie eine Woche gehungert.</p></div><div class="hk"><span class="hn">2.</span><h4>Schmerzleier</h4><p>Wer dieses Saitending aus Holz und Blut kurbelt, erzeugt ein dröhnendes Summen, das Kreaturen in den Ohren schmerzt, die eine Präsenzprobe SG12 nicht bestehen. In der ersten gespielten Runde W2 Schaden, in den folgenden W4 und mehr.</p></div><div class="hk"><span class="hn">3.</span><h4>Rückgrathülse</h4><p>Schlägt jemand diese Trommel aus einem Höllenpanzer, würfle 2W6:<br><b>6+</b> Alle außer dir testen Geschicklichkeit SG14 oder stürzen.<br><b>11</b> Wähle W4 Kreaturen, die dich hören: Ihr Rückgrat bricht wie Reisig. Heute nicht mehr nutzbar.<br><b>12</b> Deine Ohren hören nicht auf zu klingeln: 24 Stunden taub.<br>Taugt auch als Schild.</p></div><div class="hk"><span class="hn">4.</span><h4>Des Teufels Grundwasser</h4><p>Das Horn einer beelzebubonischen Kreatur aus den tiefsten Tiefen der Endlosen See. Geblasen füllen sich die Lungen deiner Feinde mit Meerwasser, wenn sie eine Zähigkeitsprobe SG14 nicht bestehen; sie brauchen eine Runde, um es auszuhusten.</p></div><div class="hk"><span class="hn">5.</span><h4>Mund-zu-Mund-Orgel</h4><p>Spiele diese knöcherne Maultrommel, und ein gebrochener Zuhörer erhält sofort W4 TP zurück. Er kann nicht sprechen, bis seine TP vollständig zurück sind.</p></div><div class="hk"><span class="hn">6.</span><h4>Laute des grausamen Rohlings</h4><p>Angeschlagen vertauscht der Klang dieses axtförmigen Instruments (W8 Schaden) für W6 Tage Stärke und Präsenz aller, die ihn hören. Wiederholtes Zuhören wirkt nicht.</p></div></div>
+</main></div>
+<div class="ann" style="left:270px;top:118px"><b>A</b>App-Raster im Heretic-Look: weißes Papier, gelbe Markierungen, Siegel, Mono-Text, Fraktur-Zwischentitel. Instrumente als Karten.</div>
+<div class="ann" style="left:24px;top:640px;max-width:190px"><b>i</b>Neue Klassen stehen bei den alten, kleines Buch-Abzeichen.</div></body></html>

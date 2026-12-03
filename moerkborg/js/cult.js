@@ -1,6 +1,7 @@
 /* Cult-Ansichten (Mörk Borg Cult: Heretic / Feretory): Klassen und Unheroische Taten im Look der Bücher. */
 var CULT = {};
 CULT.QN = {h:"Heretic", f:"Feretory"};
+CULT.QG = {reisen:"f", jagd:"f", generator:"f", reliquiar:"f", krimskrams:"f", gasthaus:"f", haendler:"h", pulver:"h", samen:"h"};
 CULT.qz = function(q){ return q ? '<span class="qz ' + q + '">' + CULT.QN[q] + '</span>' : ""; };
 CULT.tab = function(t){
  var mehr = t.sp && t.sp.length > 1;
@@ -64,4 +65,67 @@ CULT.jagd = function(gid){
  return '<div class="cj nomas"><div class="cj-kopf"><div><h2>' + esc(g.t) + ' <small>W6</small>' + pgl(g.p, 0, J.buch) + '</h2>' + J.einl.map(function(x){ return '<p>' + md(x) + '</p>'; }).join("") + '</div>' +
   '<div class="cj-side">' + CULT.ttab({h:"Jagdmissgeschicke", w:"W10", r:J.pannen.map(function(x, i){ return [String(i + 1), x]; })}) + '</div></div>' + tabs +
   '<div class="cj-g">' + karten + '</div><div class="cj-bauch">' + CULT.ttab({h:"Im Bauch der Bestie findet ihr …", w:"W10", x:J.bauchFn, r:J.bauch.map(function(x, i){ return [String(i + 1), x]; })}) + '</div></div>';
+};
+
+/* ───────── Weitere Tabellen (js/data/tabellen-cult.js) ───────── */
+CULT.cxz = function(r, cls){ return '<div class="cx-z' + (cls ? " " + cls : "") + '">' + r.map(function(x){ return '<div class="r" onclick="this.classList.toggle(\'sel\')"><b>' + esc(x[0]) + '</b><span>' + md(x[1]) + '</span></div>'; }).join("") + '</div>'; };
+CULT.cxn = function(l){ return l.map(function(t, i){ return [String(i + 1), t]; }); };
+CULT.cxh = function(t, w, cls){ return '<h3 class="cx-h ' + (cls || "") + '"><span>' + esc(t) + '</span>' + (w ? ' <small>' + esc(w) + '</small>' : "") + '</h3>'; };
+CULT.samen = function(){
+ var S = MB_CT.samen, N = S.name, M = S.mitglied;
+ var name = '<section class="cx-t"><h3 class="cx-h fr"><span>Sein Name</span> <small>' + N.w + '</small> <em>' + esc(N.u) + '</em></h3><div class="cx-paar">' +
+  N.a.map(function(a, i){ return '<div class="r" onclick="this.classList.toggle(\'sel\')"><b>' + (i + 1) + '</b><span>' + esc(a) + '</span><span>' + esc(N.b[i]) + '</span></div>'; }).join("") + '</div></section>';
+ var mit = '<section class="cx-t cx-m"><h3 class="cx-h"><span>' + esc(M.h) + '</span> <small>' + M.w + '</small></h3><div class="cx-drei">' +
+  M.a.map(function(a, i){ return '<div class="r" onclick="this.classList.toggle(\'sel\')"><b>' + (i + 1) + '</b><span>' + esc(a) + '</span><span>' + esc(M.b[i]) + '</span><span>' + esc(M.c[i]) + '</span><b>' + (i + 1) + '</b></div>'; }).join("") + '</div></section>';
+ function lst(t, cls){ return '<section class="cx-t ' + (cls || "") + '">' + CULT.cxh(t.h, t.w, "fr") + (t.fn ? '' : '') + CULT.cxz(t.r.map(function(r, i){ return Array.isArray(r) ? r : [String(i + 1), r]; })) + (t.fn ? '<p class="cx-fn">' + esc(t.fn) + '</p>' : "") + '</section>'; }
+ return '<div class="cx cx-gelb nomas"><h2 class="cx-gt">' + esc(S.titel) + '</h2><div class="cx-sg">' +
+  '<div class="cx-c1">' + name + lst({h:"Der Kult ist …", w:"W10", r:S.ist.r}, "") + mit + lst({h:"Hauptquartier", w:"W10", r:S.sitz.r}, "") + '</div>' +
+  '<div class="cx-c2">' + lst(S.felder) + lst(S.hass) + '</div></div></div>';
+};
+CULT.haendler = function(oid){
+ var H = MB_CT.haendler, o = H.orte.filter(function(x){ return x.id === oid; })[0] || H.orte[0];
+ var tabs = '<div class="cj-tabs">' + H.orte.map(function(x){ return '<button class="' + (x === o ? "on" : "") + '" onclick="go(\'tabellen/haendler/' + x.id + '\')">' + esc(x.t) + '</button>'; }).join("") + '</div>';
+ var kopf = '<div class="cj-kopf cx-hk"><div><h2 class="cx-ht">' + esc(H.titel) + pgl(H.p, 0, H.buch) + '</h2>' + H.geschichte.map(function(x){ return '<p>' + md(x) + '</p>'; }).join("") + '</div>' +
+  '<aside class="cx-bl"><h3 class="cx-h fr"><span>' + esc(H.name) + '</span></h3><div class="cx-wv">' + esc(H.werte) + '</div>' +
+  H.regeln.map(function(r){ return '<p><b>' + esc(r[0]) + '</b> ' + md(r[1]) + '</p>'; }).join("") +
+  CULT.cxz(CULT.cxn(H.seele), "kl") + '<p><b>' + esc(H.kauft[0]) + '</b> ' + md(H.kauft[1]) + '</p></aside></div>';
+ var karten = o.w.map(function(w){ return '<div class="cj-k" onclick="this.classList.toggle(\'sel\')"><div class="cj-kt"><span class="cj-n">' + w[0] + '</span><b>' + esc(w[1]) + '</b></div>' + md(w[2]).replace(/^<p>|<\/p>$/g, "") + '</div>'; }).join("");
+ return '<div class="cj cx-w nomas">' + kopf + '<h3 class="cx-h"><span>Was er heute feilbietet</span> <small>' + esc(o.t) + ' · W6</small></h3>' + tabs + '<div class="cj-g">' + karten + '</div></div>';
+};
+CULT.pulver = function(){
+ var P = MB_CT.pulver;
+ var w = P.w.map(function(x){ return '<div class="cx-pw" onclick="this.classList.toggle(\'sel\')"><b>' + esc(x[0]) + '</b><p>' + md(x[1]) + '</p><span>' + esc(x[2]) + '</span></div>'; }).join("");
+ return '<div class="cx cx-gelb cx-pv nomas"><div class="cx-pk"><h2 class="cx-gt">' + esc(P.titel) + pgl(P.p, 0, P.buch) + '</h2><div class="cx-pi"><p class="cx-von">' + esc(P.von) + '</p><p><b>' + esc(P.einl) + '</b></p><ul>' +
+  P.merk.map(function(m){ return '<li>' + md(m) + '</li>'; }).join("") + '</ul><div class="cx-mu"><b>Munition</b>' + P.munition.map(function(m){ return '<div><span>' + esc(m[0]) + '</span><i>' + esc(m[1]) + '</i></div>'; }).join("") + '</div></div></div>' +
+  '<div class="cx-pg">' + w + '</div><p class="cx-merke"><i>' + esc(P.merke[0]) + '</i> ' + esc(P.merke[1]) + '</p></div>';
+};
+CULT.gen = function(){
+ var G = MB_CT.gen, W = G.wert;
+ var abc = '<div class="cx-abc">' + [["A", G.a, ""], ["B", G.b, "mit"], ["C", G.c, "es …"]].map(function(t){
+  return '<section class="cx-t"><h3 class="cx-h"><span>Tabelle ' + t[0] + '</span> <small>W12</small> ' + (t[2] ? '<em>' + t[2] + '</em>' : "") + '</h3>' + CULT.cxz(CULT.cxn(t[1])) + '</section>'; }).join("") + '</div>';
+ var regel = '<div class="cx-gr"><section class="cx-t"><h3 class="cx-h"><span>' + esc(W.h) + '</span></h3>' + W.t.map(function(x){ return '<p>' + md(x) + '</p>'; }).join("") +
+  '<p>' + md(W.ruestung[0]) + '</p>' + CULT.cxz(W.rt, "kl") + '<p>' + W.tp.map(md).join("</p><p>") + '</p><p class="cx-fu">' + esc(W.fu) + '</p></section>' +
+  '<section class="cx-t"><h3 class="cx-h"><span>Schaden nach niedrigstem W12</span></h3>' + CULT.cxz(W.schaden, "kl") + '</section></div>';
+ return '<div class="cx cx-gelb nomas"><h2 class="cx-gt">' + esc(G.titel) + '</h2><p class="cx-von">' + esc(G.kopf) + '</p>' + abc + regel +
+  '<div class="cx-sg"><section class="cx-t">' + CULT.cxh(G.will.h, G.will.w, "fr") + CULT.cxz(CULT.cxn(G.will.r)) + '</section><section class="cx-t">' + CULT.cxh(G.zug.h, G.zug.w, "fr") + CULT.cxz(G.zug.r) + '</section></div></div>';
+};
+CULT.reliq = function(){
+ var R = MB_CT.reliq;
+ var k = R.w.map(function(w){ return '<article class="cx-rk" onclick="this.classList.toggle(\'sel\')"><span class="cx-rn">' + w[0] + '</span><h4>' + esc(w[1]) + '</h4><p class="cx-au">von ' + esc(w[2]) + '</p>' + md(w[3]) + '</article>'; }).join("");
+ return '<div class="cx cx-rl nomas"><h2 class="cx-gt">' + esc(R.titel) + pgl(R.p, 0, R.buch) + '</h2><p class="cx-von">' + esc(R.sub) + '</p><div class="cx-rg">' + k + '</div></div>';
+};
+CULT.w100 = function(){
+ var Q = MB_CT.w100;
+ return '<div class="cx cx-sw nomas"><div class="cx-swk"><h2 class="cx-gt">' + esc(Q.titel) + pgl(Q.p, 0, Q.buch) + '</h2><p class="cx-von">' + esc(Q.von) + '</p></div><div class="cx-sl">' +
+  Q.r.map(function(t, i){ return '<div class="r" onclick="this.classList.toggle(\'sel\')"><b>' + (i === 99 ? "00" : (i < 9 ? "0" : "") + (i + 1)) + '</b><span>' + esc(t) + '</span></div>'; }).join("") + '</div></div>';
+};
+CULT.gasthaus = function(){
+ var G = MB_CT.gasthaus, S = G.spiel;
+ function t(x){ return '<section class="cx-ka"><h3 class="cx-h"><span>' + esc(x.h) + '</span> <small>' + esc(x.w) + '</small></h3>' + CULT.cxz(CULT.cxn(x.r)) + '</section>'; }
+ var gaeste = '<section class="cx-ka cx-gae"><h3 class="cx-h"><span>' + esc(G.gaeste.h) + '</span> <small>' + esc(G.gaeste.w) + '</small></h3><div class="cx-z kl2">' + G.gaeste.r.map(function(x, i){ return '<div class="r" onclick="this.classList.toggle(\'sel\')"><b>' + (i + 1) + '</b><span>' + esc(x) + '</span></div>'; }).join("") + '</div></section>';
+ var spiel = '<section class="cx-ka cx-sp"><p class="cx-von">' + esc(S.k) + '</p><h2 class="cx-gt">' + esc(S.t) + '</h2>' + S.regeln.map(function(r, i){ return '<p class="' + (i ? "sk2" : "") + '">' + md(r) + '</p>'; }).join("") +
+  '<h3 class="cx-h"><span>Gewinnkombinationen</span></h3><div class="cx-kb">' + S.kombi.map(function(k){ return '<div onclick="this.classList.toggle(\'sel\')"><span class="cx-wu">' + (/^\d \d( \d)?$/.test(k[0]) ? k[0].split(" ").map(function(d){ return '<i>' + d + '</i>'; }).join("") : '<small>' + esc(k[0]) + '</small>') + '</span><p>' + esc(k[1]) + '</p></div>'; }).join("") + '</div>' +
+  '<p><b>' + esc(S.abschaum[0]) + '</b><br>' + esc(S.abschaum[1]) + '</p><p><b>' + esc(S.ratte[0]) + '</b><br>' + esc(S.ratte[1]) + '</p><p class="cx-fn">' + esc(S.fn) + '</p></section>';
+ var nm = G.namen, namen = '<section class="cx-ka cx-nm"><h3 class="cx-h"><span>' + esc(nm.h) + '</span></h3><p>' + esc(nm.x) + '</p><div class="cx-nl">' + nm.sp.map(function(sp, i){ return '<div><b>W4 ' + (i + 1) + '</b>' + sp.map(function(n, j){ return '<span onclick="this.classList.toggle(\'sel\')"><i>' + (j + 1) + '</i> ' + esc(n) + '</span>'; }).join("") + '</div>'; }).join("") + '</div></section>';
+ return '<div class="cx cx-rot nomas"><div class="cx-gk"><div class="cx-gl">' + t(G.karte) + t(G.arm) + '</div><div class="cx-schild"><span>Gasthaus</span><b>' + esc(G.titel) + '</b></div></div>' + t(G.zuck) + gaeste + '<div class="cx-g2">' + spiel + namen + '</div></div>';
 };

@@ -137,3 +137,15 @@ CULT.fluch = function(){
  return '<div class="cx cx-sw cx-fl nomas"><div class="cx-swk"><h2 class="cx-gt">' + esc(F.titel) + pgl(F.p, 0, F.buch) + '</h2><p class="cx-von">' + esc(F.von) + '</p></div><div class="cx-flg"><div class="a">' + t(F.was) + '</div><div class="b">' + t(F.wer) + t(F.preis) + '</div><div class="c">' + t(F.wie) + '</div></div></div>';
 };
 CULT.QG.fluch = "h";
+
+/* ───────── Innistrad × Mörk Borg: Ausrüstung ───────── */
+CULT.QN.i = "Innistrad"; CULT.QG.innis = "i";
+CULT.innis = function(sid){
+ var I = MB_CT.innis, A = I.abs.filter(function(x){ return x.id === sid; })[0] || I.abs[0];
+ function zeile(s, i){ var m = String(s).match(/^([^|]{1,8})\|([\s\S]*)$/); return '<div class="r" onclick="this.classList.toggle(\'sel\')"><b>' + (m ? m[1] : i + 1) + '</b><span>' + md(m ? m[2] : s) + '</span></div>'; }
+ var chips = '<nav class="ix-n">' + I.abs.map(function(x){ return '<button class="' + (x === A ? "on" : "") + '" onclick="go(\'tabellen/innis/' + x.id + '\')">' + esc(x.h) + '</button>'; }).join("") + '</nav>';
+ var kopf = '<h2 class="cx-gt">' + esc(A.h) + (A.w ? ' <small>' + A.w + '</small>' : "") + pgl(A.p, 0, I.buch) + '</h2>' + (A.intro ? '<p class="ix-i">' + md(A.intro) + '</p>' : "");
+ var tabs = (A.tab || []).map(function(t){ return '<section class="cx-fk"><h3 class="cx-h"><span>' + esc(t.h) + '</span> <small>' + t.w + '</small></h3><div class="cx-fz">' + t.r.map(zeile).join("") + '</div></section>'; }).join("");
+ var zl = A.zl ? '<div class="cx-fz ix-zl">' + A.zl.map(zeile).join("") + '</div>' : "";
+ return '<div class="cx cx-sw cx-fl cx-ix nomas"><div class="cx-swk">' + chips + kopf + '</div>' + (A.zl ? zl : '<div class="ix-g">' + tabs + '</div>') + '</div>';
+};

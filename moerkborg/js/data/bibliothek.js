@@ -21,6 +21,10 @@ var MB_BIB = {
   {id:"hexe", t:"Sepulchre of the Swamp Witch", de:"Die Grabstätte der Sumpfhexe", bild:"abt/plakat-hexe", f:"50% 40%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/hexe", g:[10,3,10]},
   {id:"zigg", t:"The Death Ziggurat", de:"Die Todeszikkurat", bild:"abt/plakat-zigg", f:"50% 50%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/zigg", g:[1,6,13]},
   {id:"goblin", t:"The Goblin Grinder", de:"Die Goblinmühle", bild:"abt/plakat-goblin", f:"50% 20%", c:"#ff3fa4", s:"dirt", status:"bereit", route:"abenteuer/goblin", g:[7,6,13]},
+  {id:"haus", t:"The Putrid House", de:"Das faulige Haus", bild:"mis/haus-karte", f:"50% 40%", c:"#ff3fa4", s:"dirt", status:"bereit", route:"abenteuer/haus", g:[1,3,16]},
+  {id:"dungeon", t:"A dungeon most pointless", de:"Ein höchst sinnloser Dungeon", bild:"mis/hoehle-karte", f:"50% 40%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/dungeon", g:[4,3,16]},
+  {id:"hoehlen", t:"Howling Caverns", de:"Die Heulenden Höhlen", bild:"mis/hoehle-maul", f:"50% 30%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/hoehlen", g:[7,3,16]},
+  {id:"gran", t:"Gran’s Tea Hut", de:"Grans Teehütte", bild:"mis/tee-neg", f:"50% 40%", c:"#ff3fa4", s:"dirt", status:"bereit", route:"abenteuer/gran", g:[10,3,16]},
   {id:"dog", t:"Demon Dog", de:"Dämonenhund", bild:"abt/plakat-demondog", f:"50% 30%", c:"#ff3b3b", s:"dirt", status:"pdf", buch:"mb_ddg", p:1, g:[7,3,7]},
   {id:"box", t:"Box of Shadows", de:"Die Schattenkiste", bild:"abt/plakat-boxofshadows", f:"50% 30%", c:"#111", s:"frak", status:"pdf", buch:"mb_z11", p:1, g:[10,3,7]}
  ],

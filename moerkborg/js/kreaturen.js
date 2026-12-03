@@ -18,7 +18,14 @@ var KR = {gruppe:"alle"};
   "jack-merit":["#8e4a68","#fbe9d7","weiss","fraktur"], minka:["#8e4a68","#fbe9d7","weiss","fraktur"], ramphas:["#ffdd00","#111","rot","anton"], seherfalke:["#000","#fff","weiss","fraktur"],
   steinwolf:["#ec008c","#111","weiss","fraktur"], vroeg:["#fff","#111","magenta","anton"], salzpriester:["#000","#f4f1ea","rot","fraktur"], geschlagener:["#000","#f4f1ea","weiss","antiqua"],
   halbtroll:["#fff","#111","rot","anton"], kriegsschwein:["#df0024","#fff","weiss","fraktur"], "goblin-magier":["#fff","#111","magenta","anton"], "dochtkopf-flammer":["#ffdd00","#111","schwarz","fraktur"],
-  knochenbogner:["#fff","#111","schwarz","fraktur"], moorbitor:["#14100a","#e8e4d8","gruen","hand"], pflegerin:["#000","#f2f2f2","pink","anton"]
+  knochenbogner:["#fff","#111","schwarz","fraktur"], moorbitor:["#14100a","#e8e4d8","gruen","hand"], pflegerin:["#000","#f2f2f2","pink","anton"],
+  "kosmische-phasenspinne":["#0d0d0d","#f2f2f2","magenta","anton"], piskie:["#fff","#111","magenta","fraktur"], "untoter-blitz":["#ffe600","#111","schwarz","anton"],
+  spulenkrieger:["#cfcfcf","#111","rot","anton"], nordtroll:["#f6f6f4","#111","rot","fraktur"], "psychedelischer-prismajaeger":["#ec008c","#111","weiss","anton"],
+  ork:["#2b3a1f","#f4f1ea","gelb","anton"], menschenspinne:["#fff","#111","schwarz","fraktur"], "flammen-von-huzaat":["#df0024","#fff","gelb","anton"],
+  "mutter-der-krabbler":["#14100a","#e8e4d8","gruen","fraktur"], "rote-brut-der-faeulnis":["#8e1f2f","#fbe9d7","weiss","fraktur"], flussriese:["#dbe8ef","#111","schwarz","anton"],
+  migraeneaura:["#ffdd00","#111","magenta","anton"], "schatten-albtraum":["#000","#f2f2f2","weiss","fraktur"], "heimgesuchte-albtraeume":["#0d0d0d","#f2f2f2","pink","fraktur"],
+  heligas:["#f6d3e6","#231f20","magenta","fraktur"], kali:["#ffe600","#111","rot","anton"], rindenhexe:["#14100a","#e8e4d8","gruen","hand"],
+  wurzelkinder:["#3d6e73","#f4f1ea","weiss","fraktur"], "schwarzhaarige-maenner":["#000","#f4f1ea","rot","antiqua"], wahnsinnige:["#fff","#111","pink","anton"]
  };
  var APO = [["#ffdd00","#231f20","rot","anton"],["#231f20","#f4f1ea","gelb","anton"],["#ec008c","#231f20","weiss","anton"],["#f4f1ea","#231f20","rot","anton"],["#df0024","#f4f1ea","gelb","anton"]];
  function look(k){ if(LOOK[k.id]) return LOOK[k.id]; if(k.buch === "mb_apo"){ var L = liste0(k.gruppe), i = L.indexOf(k); return APO[i % APO.length]; } if(k.gruppe === "fer") return ["#dbe8ef","#111","schwarz","fraktur"]; return ["#ff3eb5","#111","weiss","fraktur"]; }

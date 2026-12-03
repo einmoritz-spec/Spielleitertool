@@ -15,6 +15,12 @@ var MB_BIB = {
   {id:"church", t:"The Church of the Forbidden Gate", de:"Die Kirche am Verbotenen Tor", bild:"abt/plakat-church", f:"30% 10%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/church", g:[9,4,4]},
   {id:"cleaving", t:"The Cleaving in Buskstätt", de:"Die Spaltung von Buskstätt", bild:"abt/plakat-cleaving", f:"50% 4%", c:"#111", s:"mono", status:"bereit", route:"abenteuer/cleaving", g:[1,3,7]},
   {id:"tco", t:"Tragic Castle Obsession", de:"Besessen von der Tragischen Burg", bild:"abt/plakat-tco_cover", f:"50% 30%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/tco", buch:"mb_tco", p:1, g:[4,3,7]},
+  {id:"nurse", t:"Nurse the Rot", de:"Pflegerin der Fäulnis", bild:"abt/plakat-nurse", f:"50% 30%", c:"#111", s:"dirt", status:"bereit", route:"abenteuer/nurse", g:[1,3,10]},
+  {id:"bloat", t:"Bloat", de:"Ein Völlerei-Verlies", bild:"abt/plakat-bloat", f:"50% 30%", c:"#111", s:"dirt", status:"bereit", route:"abenteuer/bloat", g:[4,3,10]},
+  {id:"graves", t:"Graves Left Wanting", de:"Gräber, die zu wünschen übrig lassen", bild:"abt/plakat-graves", f:"50% 30%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/graves", g:[7,3,10]},
+  {id:"hexe", t:"Sepulchre of the Swamp Witch", de:"Die Grabstätte der Sumpfhexe", bild:"abt/plakat-hexe", f:"50% 40%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/hexe", g:[10,3,10]},
+  {id:"zigg", t:"The Death Ziggurat", de:"Die Todeszikkurat", bild:"abt/plakat-zigg", f:"50% 50%", c:"#111", s:"frak", status:"bereit", route:"abenteuer/zigg", g:[1,6,13]},
+  {id:"goblin", t:"The Goblin Grinder", de:"Die Goblinmühle", bild:"abt/plakat-goblin", f:"50% 20%", c:"#ff3fa4", s:"dirt", status:"bereit", route:"abenteuer/goblin", g:[7,6,13]},
   {id:"dog", t:"Demon Dog", de:"Dämonenhund", bild:"abt/plakat-demondog", f:"50% 30%", c:"#ff3b3b", s:"dirt", status:"pdf", buch:"mb_ddg", p:1, g:[7,3,7]},
   {id:"box", t:"Box of Shadows", de:"Die Schattenkiste", bild:"abt/plakat-boxofshadows", f:"50% 30%", c:"#111", s:"frak", status:"pdf", buch:"mb_z11", p:1, g:[10,3,7]}
  ],

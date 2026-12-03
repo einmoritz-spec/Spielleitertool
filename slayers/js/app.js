@@ -127,7 +127,7 @@ function seitenleiste(base, G, gi, extra){
   var h = '<nav class="sl" id="sl">';
   G.forEach(function(g, i){
     var a = '<a class="' + (i === gi ? "on" : "") + '" onclick="go(\'' + base + "/" + g[0].id + '\')">' + esc(titelKurz(g[0].titel)) + '</a>';
-    h += i === 0 ? '<div class="erst">' + a + '<button class="fold" onclick="slFold()" title="Seitenleiste einklappen (<)" aria-label="Seitenleiste einklappen">‹</button></div>' : a;
+    h += i === 0 ? '<div class="erst">' + a + '<button class="fold fx" onclick="slFold()" title="Seitenleiste einklappen (<)" aria-label="Seitenleiste einklappen">‹</button></div>' : a;
     if(i === gi && g.length > 1) h += '<div class="unterp">' + g.slice(1).map(function(x){ return '<span onclick="slZu(\'' + x.id + '\')">' + esc(titelKurz(x.titel)) + '</span>'; }).join("") + '</div>';
   });
   return h + (extra || "") + '</nav>';

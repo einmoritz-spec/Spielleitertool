@@ -265,3 +265,56 @@ h3.zw span{font:400 11.5px var(--etikett);letter-spacing:.1em;color:#7d7690}
 .mkarte:hover{transform:rotate(0) scale(1.05)!important}
 .mkarte img,.mkarte .eig{width:100%;aspect-ratio:.8;object-fit:cover;object-position:50% 0;display:block}
 .mkarte span{display:block;text-align:center;font:700 11px var(--etikett);letter-spacing:.08em;color:var(--tinte);margin-top:7px;border-top:3px solid var(--c);padding-top:5px}
+/* ---------- Charakterbögen ---------- */
+.bgwrap{display:grid;grid-template-columns:minmax(220px,1fr) 563px minmax(260px,1fr);gap:30px;padding:18px 30px 40px;align-items:start}
+.halter{width:563px;height:870px;position:relative}
+.blatt{width:396pt;height:612pt;position:absolute;left:0;top:0;transform:scale(1.064);transform-origin:0 0;background:#fff;box-shadow:0 2px 12px rgba(20,26,49,.25);overflow:hidden;font-family:var(--etikett);--blau:#3e4f77}
+.halter.flach .blatt{transform:none;box-shadow:none}
+.blatt>*{position:absolute}
+.bgsvg{left:0;top:0;width:396pt;height:612pt;max-width:none}
+.bgtitel{font:400 34pt/1 var(--titel);color:var(--blau);white-space:nowrap}
+.bgl{white-space:nowrap;line-height:1.15;color:#231f20}
+.bgl.john{font-family:var(--etikett)}
+.bgl.rocks{font-family:var(--titel)}
+.bgl.fett{font-weight:700}
+.bgl.weiss{color:#fff}
+.bgl.zentr{text-align:center;overflow:hidden}
+.bgl b{font-weight:700}
+.bgp{font:400 10pt/1.2 var(--text);color:#231f20;overflow:hidden;hyphens:auto;text-align:left}
+.bgp.klein{font-size:8pt;line-height:1.1}
+.bgp b{font-weight:700}
+.bgf{border:0;background:transparent;font:400 11pt var(--text);color:#1c2a52;padding:0 2px;outline:0;margin:0}
+.bgf:focus{background:rgba(255,255,255,.55)}
+.bgf.hand{font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive}
+.bgf.gross{font-size:15pt}
+.bgf.klein{font-size:9pt}
+.bgf.zentr{text-align:center}
+.bgf.rechts{text-align:right}
+.bgf.wurf{font:400 10pt var(--titel);padding:0}
+.bgf.wurf::placeholder{color:#9aa8c4}
+textarea.bgf{resize:none;line-height:1.3;overflow:hidden}
+textarea.bgf.fort{font:400 7.4pt/1.3 var(--text);color:#231f20}
+.bgsl{font:400 15pt 'Segoe Print','Comic Sans MS',cursive;color:#1c2a52}
+.vk{display:block;cursor:pointer}
+.vk.on::after{content:"";position:absolute;inset:18% 12%;background:#7a3d8c;clip-path:polygon(50% 0,100% 30%,80% 100%,20% 100%,0 30%)}
+.bgseite{padding-top:20px}
+.bgseite h3{font:400 30px var(--titel);margin-bottom:12px;color:var(--tinte)}
+.bgseite .kl{display:flex;flex-direction:column;gap:6px;margin-bottom:20px}
+.bgseite .kl span{font:700 12.5px var(--etikett);letter-spacing:.1em;color:#56688f;padding:9px 14px;background:#e3eaf4;clip-path:polygon(0 0,100% 0,calc(100% - 8px) 100%,0 100%);cursor:pointer}
+.bgseite .kl span.on{background:#3e4f77;color:#fff}
+.bgseite .kn{display:flex;flex-direction:column;gap:8px}
+.bgseite .kn span,.bgseite .kn label{font:700 12px var(--etikett);letter-spacing:.1em;padding:10px 14px;border:2px solid #3e4f77;color:#3e4f77;text-align:center;cursor:pointer}
+.bgseite .kn span.voll{background:var(--tinte);border-color:var(--tinte);color:#fff}
+.bgseite .kn span.hell{border-color:transparent;color:#7d8aa8;font-weight:400}
+.hinweis{font:400 14.5px/1.5 var(--text);color:#3e4f77;margin-top:22px;border-left:3px solid #3e4f77;padding-left:12px}
+.hinweis b{font:700 12px var(--etikett);letter-spacing:.08em;display:block;margin-bottom:4px}
+.wahl{margin-bottom:18px}
+.wahl h4{font:700 12px var(--etikett);letter-spacing:.12em;color:#56688f;margin-bottom:8px;text-transform:uppercase}
+.wahl>div{font:400 13.5px/1.35 var(--text);padding:6px 10px;margin-bottom:4px;background:#fff;color:#231f20;display:flex;flex-direction:column;gap:2px;cursor:pointer}
+.wahl>div:hover{background:#eef2f8}
+.wahl>div.on{background:#3e4f77;color:#fff}
+.wahl>div i{font-style:normal;font:700 11px var(--etikett);letter-spacing:.06em;padding-top:2px}
+.wahl.zu>div{opacity:.5}
+.wahl .pr{background:#e3eaf4;font:400 14px var(--text);cursor:default;display:block}
+.wahl .pr.ok{background:#dfeedd}
+.wahl .pr small{display:block;color:#7d8aa8}

@@ -1,0 +1,11 @@
+window.SL_KARTEN = window.SL_KARTEN || {};
+SL_KARTEN["ancients-arch"] = { img: "img/karte-ancients-arch.webp", pins: { 1: [30.8, 53.0], 2: [49.6, 31.9], 3: [77.5, 44.1], 4: [21.1, 79.8], 5: [69.0, 83.3] } };
+SL_KARTEN["boca-de-lobo"] = { img: "img/karte-boca-de-lobo.webp", pins: { 1: [70.1, 51.8], 2: [19.8, 36.3], 3: [42.3, 70.9], 4: [82.0, 23.6] } };
+SL_KARTEN["the-canvas"] = { img: "img/karte-the-canvas.webp", pins: { 1: [17.0, 31.5], 2: [90.6, 34.8], 3: [53.2, 40.8], 4: [28.6, 77.2], 5: [65.7, 67.9] } };
+SL_KARTEN["gaspardly-hollow"] = { img: "img/karte-gaspardly-hollow.webp", pins: { 1: [48.9, 59.1], 2: [31.9, 41.5], 3: [59.9, 85.7], 4: [66.1, 40.5] } };
+SL_KARTEN["the-graveway"] = { img: "img/karte-the-graveway.webp", pins: { 1: [80.9, 32.7], 2: [49.8, 57.9], 3: [36.0, 28.7], 4: [13.5, 77.8], 5: [85.0, 94.0] } };
+SL_KARTEN["janus"] = { img: "img/karte-janus.webp", pins: { 1: [15.9, 33.5], 2: [21.9, 64.1], 3: [61.8, 59.8], 4: [51.1, 51], 5: [35.1, 59.8], 6: [82.1, 68.9] } };
+SL_KARTEN["little-khoi"] = { img: "img/karte-little-khoi.webp", pins: { 1: [41.8, 83.7], 2: [25.0, 31.0], 3: [70.1, 36.5], 4: [50.0, 62.4], 5: [63.2, 64.4] } };
+SL_KARTEN["the-orchard"] = { img: "img/karte-the-orchard.webp", pins: { 1: [32.8, 67.4], 2: [34.4, 46.9], 3: [57.6, 63.5], 4: [50.4, 58.1] } };
+SL_KARTEN["third-inochian"] = { img: "img/karte-third-inochian.webp", pins: { 1: [52.3, 53.9], 2: [77.3, 49.1], 3: [89.2, 72.8], 4: [52.6, 77.0], 5: [29.2, 82.1], 6: [20.7, 67.2] } };
+SL_KARTEN["vihara-jagat"] = { img: "img/karte-vihara-jagat.webp", pins: { 1: [53.0, 52.0], 2: [68.9, 39.5], 3: [32.7, 70.5], 4: [60.9, 69.0] } };

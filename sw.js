@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1499sq";
+const VERSION = "v1500sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -3043,6 +3043,10 @@ const FILES = [
   "slayers/fonts/sl-john-r.woff2",
   "slayers/fonts/sl-rocks.woff2",
   "slayers/img/bezirke-collage.webp",
+  "slayers/img/bogen/arkanist.svg",
+  "slayers/img/bogen/klinge.svg",
+  "slayers/img/bogen/revolverheld.svg",
+  "slayers/img/bogen/taktiker.svg",
   "slayers/img/bz-agora.webp",
   "slayers/img/bz-ancients-arch.webp",
   "slayers/img/bz-boca-de-lobo.webp",
@@ -3069,6 +3073,16 @@ const FILES = [
   "slayers/img/jagd-untot-kopf.webp",
   "slayers/img/janus-titel.webp",
   "slayers/img/kampf.webp",
+  "slayers/img/karte-ancients-arch.webp",
+  "slayers/img/karte-boca-de-lobo.webp",
+  "slayers/img/karte-gaspardly-hollow.webp",
+  "slayers/img/karte-janus.webp",
+  "slayers/img/karte-little-khoi.webp",
+  "slayers/img/karte-the-canvas.webp",
+  "slayers/img/karte-the-graveway.webp",
+  "slayers/img/karte-the-orchard.webp",
+  "slayers/img/karte-third-inochian.webp",
+  "slayers/img/karte-vihara-jagat.webp",
   "slayers/img/kl-arkanist.webp",
   "slayers/img/kl-klinge.webp",
   "slayers/img/kl-revolver.webp",
@@ -3097,11 +3111,13 @@ const FILES = [
   "slayers/js/data/bezirk-third-inochian.js",
   "slayers/js/data/bezirk-vihara-jagat.js",
   "slayers/js/data/bezirke-grundbuch.js",
+  "slayers/js/data/bogen-layout.js",
   "slayers/js/data/galerie.js",
   "slayers/js/data/jagd-entwerfen.js",
   "slayers/js/data/jagd-kult.js",
   "slayers/js/data/jagd-ruf.js",
   "slayers/js/data/jagd-untot.js",
+  "slayers/js/data/karten.js",
   "slayers/js/data/klasse-arkanist.js",
   "slayers/js/data/klasse-klinge.js",
   "slayers/js/data/klasse-revolverheld.js",

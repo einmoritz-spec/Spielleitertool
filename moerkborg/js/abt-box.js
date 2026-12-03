@@ -34,6 +34,7 @@
   if(r.text) h += '<div class="ls-text">' + r.text.map(function(p){ return '<p>' + mdt(p) + '</p>'; }).join("") + '</div>';
   if(r.x) h += '<ul class="tc-ul bx-ul">' + r.x.map(function(x){ return /^→ /.test(x) ? '<li class="ls-sub">' + mdt(x.slice(2)) + '</li>' : '<li>' + mdt(x) + '</li>'; }).join("") + '</ul>';
   (r.bl || []).forEach(function(b){ h += '<h4 class="ls-th">' + mdt(b.t) + '</h4>' + (b.x || []).map(function(p){ return '<p class="ls-p">' + mdt(p) + '</p>'; }).join(""); });
+  (r.bilder || []).forEach(function(m){ h += '<img class="bx-bild" src="' + IMG("box/" + m) + '" alt="" onclick="zoom(this.src)">'; });
   (r.tab || []).forEach(function(t){ h += tabelle(t); });
   (r.kol || []).forEach(function(t){ h += kolonnen(t); });
   if(r.waren) h += waren(r);

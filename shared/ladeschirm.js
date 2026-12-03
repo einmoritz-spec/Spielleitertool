@@ -13,8 +13,10 @@
   /* ---- System erkennen ---- */
   var p = location.pathname, h = location.hash || "";
   function sys(){
-    var m = p.match(/\/(tftl|cityofmist|locallegends|nights|otherscape|vaesen|etr|wildsea|triangle|compass|dragonbane|heart|household|moerkborg|savageworlds|slugblaster|slayers|spire|pico|intotheodd|cairn|mausritter|discworld)\//);
-    if(!m) return /\/(creator|tools|bookviewer)\//.test(p) ? null : "litm";
+    /* Erstes Ordnersegment relativ zur Wurzel der Anwendung bestimmen */
+    var rel = location.href.slice(0, BASE.length) === BASE ? location.href.slice(BASE.length) : p.replace(/^\/[^\/]*\//, "");
+    var m = rel.match(/^([^\/?#]+)\//);
+    if(!m) return "litm";
     var s = m[1];
     if(s === "tftl") return /^#flood/.test(h) ? "flood" : /^#es/.test(h) ? "es" : "tftl";
     return s;

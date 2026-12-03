@@ -1,0 +1,77 @@
+/* Mörk Borg Cult: Heretic / Feretory – Klassen und Unheroische Taten im Look der Bücher */
+.qz{display:inline-block;font:700 8px/1 var(--grotesk);letter-spacing:.12em;text-transform:uppercase;padding:2px 4px 1px;border-radius:1px;color:#111;vertical-align:1px;white-space:nowrap}
+.qz.h{background:#fff36a}
+.qz.f{background:#cfe3ee}
+.rl .sb button .qz{margin:0 auto 0 6px;align-self:center}
+.rl .sb button.on .qz{box-shadow:0 0 0 1px #111}
+
+.cu-rc{background:#fff;padding:0}
+.cu{background:#fff;color:#111;padding:26px 34px 44px;font:400 13.5px/1.5 AbMono,monospace}
+.cu b{font-weight:700}
+.cu .pg{margin-left:10px}
+.cu-kopf{display:grid;grid-template-columns:minmax(260px,32%) minmax(0,1fr);gap:32px;align-items:start}
+.cu-bild img{width:100%;display:block;cursor:zoom-in}
+.cu-txt{position:relative;min-width:0}
+.cu-siegel{position:absolute;right:0;top:-8px;width:118px;transform:rotate(-8deg)}
+.cu-tit{margin:0 140px 0 0;font-weight:400;line-height:.9;color:#111;overflow-wrap:break-word;hyphens:manual}
+.cu-tit.t-dirt{font:400 54px/.92 AbDirt,sans-serif;text-transform:uppercase}
+.cu-tit.t-frak{font:400 64px/.95 var(--fraktur)}
+.cu-tit.t-plakat{font:400 78px/.9 var(--plakat);text-transform:uppercase;letter-spacing:-.01em}
+.cu-tit.t-magu{font:400 64px/.95 AbMagu,serif}
+.cu-unter{margin:12px 0 16px;font:400 12.5px/1.6 AbMono,monospace}
+.cu-unter span{display:inline-block;background:var(--gelb);padding:2px 8px;margin-right:10px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.cu-intro{font-weight:700;font-size:14.5px;line-height:1.55;max-width:720px;margin:0 0 12px}
+.cu-mark{line-height:2;margin:0 0 18px}
+.cu-mark mark{background:var(--gelb);padding:1px 5px;color:#111}
+.cu-2sp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:30px}
+.cu-fr{margin:0 0 6px;font:400 27px/1.05 var(--fraktur)}
+.cu-fr small{font-size:.6em}
+.cu-m{margin:0}
+.cu-tab{margin-bottom:18px}
+.cu-tab ol{margin:0;padding:0;list-style:none}
+.cu-tab li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:0 10px;padding:4px 0;border-bottom:1px solid #ddd;line-height:1.4}
+.cu-tab li .n{font-weight:700}
+.cu-tab.m2 li{grid-template-columns:24px minmax(0,.7fr) minmax(0,1.3fr)}
+.cu-tab.m3 li{grid-template-columns:24px repeat(3,minmax(0,1fr))}
+.cu-tab li.kp{border-bottom:2px solid #111;font-weight:700}
+.cu-kh{margin:30px 0 8px}
+.cu-sch{margin:30px 0 10px;font-style:italic}
+.cu-k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid #111}
+.cu-k.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cu-k.c5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.cu-k .ck{padding:12px 16px 14px;border-bottom:1px solid #111;border-right:1px solid #111;font-size:12.8px;line-height:1.5}
+.cu-k .ck:nth-child(3n){border-right:0}
+.cu-k.c4 .ck:nth-child(3n){border-right:1px solid #111}.cu-k.c4 .ck:nth-child(4n){border-right:0}
+.cu-k.c5 .ck:nth-child(3n){border-right:1px solid #111}.cu-k.c5 .ck:nth-child(5n){border-right:0}
+.cu-k h4{margin:0 0 6px;font:700 13px/1.3 AbMono,monospace;text-transform:uppercase;letter-spacing:.03em}
+.cu-k p{margin:0}
+/* Feretory-Tafeln: gelbes Blatt, rote Schrift */
+.cu-zus{margin:34px -34px -44px;padding:28px 34px 40px;background:var(--gelb);color:#c8351f}
+.cu-zus h2{margin:0 0 8px;font:400 46px/1 var(--fraktur);color:#c8351f}
+.cu-zus>p{max-width:980px;margin:0 0 16px;font-weight:700}
+.cu-zus .cu-fr{color:#c8351f}
+.cu-zus .cu-k{border-color:#c8351f}
+.cu-zus .cu-k .ck{border-color:#c8351f}
+/* Unheroische Taten */
+.ct-kopf{display:grid;grid-template-columns:minmax(220px,24%) minmax(0,1fr);gap:32px;align-items:start;border-bottom:3px solid #111;padding-bottom:20px;margin-bottom:4px}
+.ct-kopf img{width:100%;display:block;cursor:zoom-in}
+.ct-kopf h1{margin:0;font:800 88px/.82 AbGrot,sans-serif;letter-spacing:-.045em;text-transform:uppercase}
+.ct-w{font:400 30px/1.05 var(--fraktur);margin:0 0 12px;max-width:640px}
+.ct-kopf .cu-m{max-width:760px;margin-bottom:8px}
+.ct-sp{display:flex;gap:4px;margin-top:16px;flex-wrap:wrap}
+.ct-sp b{cursor:pointer;border:1.5px solid #111;padding:4px 10px;font:700 12px AbMono,monospace}
+.ct-sp b:hover{background:var(--gelb)}
+.ct-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.ct{padding:16px 20px 18px;border-bottom:1px solid #111;border-right:1px solid #ccc;scroll-margin-top:120px}
+.ct:nth-child(3n){border-right:0}
+.ct h4{margin:0 0 6px;font:700 18px/1.15 AbGrot,sans-serif;letter-spacing:-.01em}
+.ct h4 span{font-weight:800}
+.ct .fl{margin:0 0 8px;font:400 15px/1.42 var(--text)}
+.ct .rg{margin:0 0 6px;font:italic 400 12.8px/1.5 AbMono,monospace;position:relative;padding-left:30px;display:block}
+.ct .rg i{position:absolute;left:0;font-style:normal;color:#444}
+@media (max-width:1100px){
+ .cu-kopf,.ct-kopf{grid-template-columns:minmax(0,1fr)}
+ .cu-bild,.ct-kopf>img{max-width:420px}
+ .cu-k,.cu-k.c4,.cu-k.c5,.ct-g{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.cu-re{margin-top:22px}

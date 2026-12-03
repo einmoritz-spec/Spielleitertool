@@ -25,17 +25,26 @@
   function regel(id){ return (window.MB_REGELN || []).filter(function(r){ return r.id === id; })[0]; }
   function bloecke(r){ var a = []; (r ? r.s : []).forEach(function(s){ (s.x || []).forEach(function(b){ a.push({h: s.h, b: b}); }); }); return a; }
   var KL = [["deserteur", 10], ["abschaum", 6], ["einsiedler", 4], ["koenigtum", 6], ["priester", 8], ["kraeutermeister", 6]];
+  var KL_CULT = [["singvogel", 6, "Cult: Heretic"], ["vikar", 4, "Cult: Heretic"], ["hautwandler", 8, "Cult: Feretory"], ["bleicher", 6, "Cult: Feretory"], ["prophet", 4, "Cult: Feretory"], ["philosoph", 4, "Cult: Feretory"]];
+  KL = KL.concat(KL_CULT);
   var MOD = {deserteur: {staerke: 2, geschick: -1, praesenz: -1}, abschaum: {staerke: -2}, einsiedler: {praesenz: 2, staerke: -2},
-    koenigtum: {}, priester: {praesenz: 2, staerke: -2}, kraeutermeister: {zaehigkeit: 2, staerke: -2}};
+    koenigtum: {}, priester: {praesenz: 2, staerke: -2}, kraeutermeister: {zaehigkeit: 2, staerke: -2},
+    singvogel: {praesenz: 2, zaehigkeit: -2}, vikar: {geschick: -2, praesenz: 2}, hautwandler: {praesenz: -2, staerke: 1, zaehigkeit: 1},
+    bleicher: {}, prophet: {praesenz: 2, zaehigkeit: -2}, philosoph: {praesenz: 2, staerke: -2}};
   var REG = {deserteur: {silber: 2, omen: 2, waffe: 10, ruest: 4, analph: 1}, abschaum: {silber: 1, omen: 2, waffe: 6, ruest: 2},
     einsiedler: {silber: 1, omen: 4, waffe: 4, ruest: 2, rolle: 1}, koenigtum: {silber: 4, omen: 2, waffe: 8, ruest: 4, keinSchwer: 1, zwei: 1},
-    priester: {silber: 3, omen: 4, waffe: 8, ruest: 4}, kraeutermeister: {silber: 2, omen: 2, waffe: 6, ruest: 2, absude: 1}};
+    priester: {silber: 3, omen: 4, waffe: 8, ruest: 4}, kraeutermeister: {silber: 2, omen: 2, waffe: 6, ruest: 2, absude: 1},
+    singvogel: {silber: 4, omen: 2, waffe: 6, ruest: 3}, vikar: {silber: 1, omen: 4, waffe: 8, ruest: 1, unrein: 2},
+    hautwandler: {silber: 2, omen: 2, waffe: 6, ruest: 2}, bleicher: {silber: 1, omen: 4, waffe: 6, ruest: 2, analph: 1, nach: {geschick: 1, praesenz: 1, zaehigkeit: -2}},
+    prophet: {silber: 1, mal: 5, omen: 3, waffe: 4, ruest: 2, zwei: 1}, philosoph: {silber: 1, omen: 4, waffe: 6, ruest: 2, tafel: 1}};
   function klasse(id){
     var r = regel(id); if(!r) return null;
     var b = bloecke(r), start = (b[0] && b[0].b.x) || "", intro = (b[1] && b[1].b.x) || "";
     var karten = b.filter(function(x){ return x.b.t === "cards"; });
     var hk = b.filter(function(x){ return x.b.t === "liste" || x.b.t === "tab"; });
+    var sp = b.filter(function(x){ return x.b.t === "spalten"; })[0];
     return {id: id, t: r.t, p: r.p, start: nur(start), intro: nur(intro), karten: karten.length ? karten[0].b.x : [], kartenKopf: karten.length ? karten[0].h : "",
+      spalten: sp ? {h: sp.h, x: sp.b.x} : null,
       herkunft: hk.length ? {h: hk[0].h, x: hk.reduce(function(a, q){ return a.concat(q.h === hk[0].h ? (q.b.t === "liste" ? q.b.x : q.b.rows.map(function(z){ return z[1]; })) : []); }, [])} : null};
   }
   function tabZeilen(rid, kopf){
@@ -174,7 +183,8 @@
     if(!("ontouchstart" in window)) setTimeout(function(){ p.querySelector(".such").focus(); }, 20);
   }
   function auswahlKlassen(){
-    return [{kat: "Grundbuch", auf: 1, x: KL.map(function(k){ var c = klasse(k[0]); return c ? {n: c.t, v: c.id, info: c.start + "\n\n" + c.intro} : null; }).filter(Boolean)}];
+    function g(liste, kat, auf){ return {kat: kat, auf: auf, x: liste.map(function(k){ var c = klasse(k[0]); return c ? {n: c.t, v: c.id, info: c.start + "\n\n" + c.intro} : null; }).filter(Boolean)}; }
+    return [g(KL.filter(function(k){ return !k[2]; }), "Grundbuch", 1), g(KL.filter(function(k){ return k[2] === "Cult: Heretic"; }), "Cult: Heretic"), g(KL.filter(function(k){ return k[2] === "Cult: Feretory"; }), "Cult: Feretory")];
   }
   function auswahlWaffen(){
     var w = tabZeilen("waffen", "Waffen"), r = tabZeilen("waffen", "Rüstung");
@@ -234,11 +244,11 @@
     var F = ["staerke", "geschick", "praesenz", "zaehigkeit"], vier = kid ? [] : F.slice().sort(function(){ return Math.random() - .5; }).slice(0, 2);
     F.forEach(function(f){
       var s; if(vier.indexOf(f) > -1){ var a = [w(6), w(6), w(6), w(6)].sort(); s = a[1] + a[2] + a[3]; } else s = wn(3, 6);
-      o[f] = vz(wert(s + (M[f] || 0)));
+      o[f] = vz(Math.max(-3, Math.min(3, wert(s + (M[f] || 0)) + ((R.nach || {})[f] || 0))));
     });
     var tp = Math.max(1, zahl(o.zaehigkeit) + w(kid ? KL.filter(function(k){ return k[0] === kid; })[0][1] : 8));
     o.tp = String(tp); o.tpmax = String(tp);
-    o.omen = String(w(R.omen)); o.silber = String(wn(R.silber, 6) * 10);
+    o.omen = String(w(R.omen)); o.silber = String(wn(R.silber, 6) * (R.mal || 10));
     /* Startausrüstung: W6, W12, W12 – Schriftrollen wandern zu den Mächten */
     var tg = w(4), aus = ["Wasserschlauch", tg + (tg === 1 ? " Tag" : " Tage") + " Proviant"], maechte = [], st = startTabellen();
     function rolle(art){ var r = pick(rollen(art)); maechte.push(r.h + " (" + (art === "unrein" ? "unrein" : "heilig") + "): " + nur(r.b)); }
@@ -250,6 +260,7 @@
       aus.push(kurzAus(t));
     });
     if(R.rolle) rolle(pick(["unrein", "heilig"]));
+    if(R.unrein){ for(var ur = w(R.unrein); ur > 0; ur--) rolle("unrein"); }
     var mitRolle = maechte.length > 0;
     var wt = tabZeilen("waffen", "Waffen"), rt = tabZeilen("waffen", "Rüstung");
     var wd = R.waffe === 10 && mitRolle ? 6 : R.waffe, rd = R.ruest === 4 && mitRolle ? 2 : R.ruest;
@@ -264,6 +275,8 @@
       if(R.absude){ var ab = c.karten.slice().sort(function(){ return Math.random() - .5; }).slice(0, 2); kt.push("Absude heute: " + ab.map(function(k){ return k.h; }).join(", ") + " (W4 Dosen)"); }
       else if(c.karten.length){ var ks = c.karten.slice().sort(function(){ return Math.random() - .5; }).slice(0, R.zwei ? 2 : 1); ks.forEach(function(k){ kt.push(k.h + ": " + nur(k.b)); }); }
       o.klassetext = kt.join("\n");
+      if(R.tafel) aus.unshift("Tafel der Ockerdunkelheit");
+      if(c.spalten){ besch.push(nur(c.spalten.h).replace(/\s*\d?W\d+$/, "").replace(/\s*…$/, "").trim() + ": " + c.spalten.x.map(function(sp){ return pick(sp); }).join(" ") + "."); }
       if(c.herkunft){ var hk = nur(c.herkunft.h).replace(/\s*W\d+$/, "").trim(), hx = nur(pick(c.herkunft.x)).trim(); besch.push(/…$/.test(hk) ? hk.replace(/\s*…$/, " ") + hx.replace(/\.?$/, ".") : hk + ": " + hx.charAt(0).toLowerCase() + hx.slice(1).replace(/\.?$/, ".")); }
     }
     var te = liste("Schreckliche").slice().sort(function(){ return Math.random() - .5; }).slice(0, 2);

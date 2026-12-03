@@ -57,7 +57,7 @@ NACH.bar = function(teil){ var kt = document.getElementById("ktabs"); if(kt) kt.
  s[0].p = 90;
  MB_REGELN.push({id:"uebersicht", t:"Regelübersicht", p:90, cols:2, s:s});
 })();
-var VD_NAV = ["erschaffen","waffen","ausruestung","deserteur","abschaum","einsiedler","koenigtum","priester","kraeutermeister","sternzeichen","krankheiten","wiederkehr"];
+var VD_NAV = ["erschaffen","waffen","ausruestung","deserteur","abschaum","einsiedler","koenigtum","priester","kraeutermeister","singvogel","vikar","hautwandler","bleicher","prophet","philosoph","taten","sternzeichen","krankheiten","wiederkehr"];
 var RGL_NAV = ["faehigkeiten","tragkraft","gewalt","rast","besser","maechte","unrein","heilig","basilisken","omen","tabellen","geschichten","katastrophen","uebersicht"];
 function rglBlk(b){
  if(b.t === "cards") return '<div class="cards">' + b.x.map(function(c){ return '<div class="card">' + (c.n ? '<span class="nr">' + c.n + '</span>' : "") + '<h5>' + esc(c.h) + '</h5><p>' + md(c.b) + '</p></div>'; }).join("") + '</div>';
@@ -73,11 +73,12 @@ NACH.regeln = function(key, teil){
  teil = teil || "regeln"; var NAV = teil === "verdammte" ? VD_NAV : RGL_NAV;
  var e = MB_REGELN.filter(function(r){ return r.id === key && NAV.indexOf(r.id) > -1; })[0] || MB_REGELN.filter(function(r){ return r.id === NAV[0]; })[0] || MB_REGELN[0];
  var zu = !!ST.sbzu;
- var nav = NAV.map(function(id){ var r = MB_REGELN.filter(function(q){ return q.id === id; })[0]; return r ? '<button class="' + (id === e.id ? "on" : "") + '" onclick="go(\'nach/' + teil + '/' + id + '\')">' + esc(kurz(r.t)) + '<i>' + r.p + '</i></button>' : ""; }).join("");
+ var nav = NAV.map(function(id){ var r = MB_REGELN.filter(function(q){ return q.id === id; })[0]; return r ? '<button class="' + (id === e.id ? "on" : "") + '" onclick="go(\'nach/' + teil + '/' + id + '\')">' + esc(kurz(r.t)) + (r.q && window.CULT ? CULT.qz(r.q) : "") + '<i>' + r.p + '</i></button>' : ""; }).join("");
  var secs = e.s.map(function(s, i){
   var h = s.h ? (i === 0 ? '<h1' + (s.wide ? "" : ' class="m"') + '>' + esc(s.h) + pgl(s.p, 0, s.b || e.b) + '</h1>' : '<span class="etikett">' + esc(s.h) + '</span>' + pgl(s.p, 0, s.b || e.b)) : "";
   return '<section class="rs' + (s.wide ? " wide" : "") + '">' + h + s.x.map(rglBlk).join("") + '</section>';
  }).join("");
+ if(e.ansicht && window.CULT) return NACH.bar(teil) + '<div class="rl' + (zu ? " zu" : "") + '"><aside class="sb"><button class="sbx" onclick="NACH.sb()" aria-label="Leiste einklappen">‹</button>' + nav + '</aside><div class="rc cu-rc"><button class="sbo" onclick="NACH.sb()" aria-label="Leiste ausklappen">›</button>' + (e.ansicht === "taten" ? CULT.taten(e) : CULT.klasse(e)) + '</div></div>';
  var img = e.img ? '<div class="rimg"><img src="' + IMG(e.img) + '" alt="" onclick="zoom(this.src)"></div>' : "";
  return NACH.bar(teil) + '<div class="rl' + (zu ? " zu" : "") + '"><aside class="sb"><button class="sbx" onclick="NACH.sb()" aria-label="Leiste einklappen">‹</button>' + nav + '</aside><div class="rc"><button class="sbo" onclick="NACH.sb()" aria-label="Leiste ausklappen">›</button>' + img + '<div class="rg" style="--cols:' + (e.cols || 1) + '">' + secs + '</div></div></div>';
 };

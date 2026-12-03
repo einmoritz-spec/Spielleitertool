@@ -6,7 +6,7 @@ MB_BOX.orte.push(
  x:["Verstreute Gebäude mit Vordächern und doppeltürigen Werkstätten bilden den Bezirk.","Rauch quillt aus vielen der Bauten. Schilder an den Fassaden zeigen die Art des Handwerks oder die Spezialität an.","**Die SC sehen:** ein Schild für Rüstungen und Zubehör, ein Schild für aufgearbeitete Relikte und zwei Schilder für Waffen."],
  box:[{c:"pink",t:"Fluch", x:"Männliche SC, die Valdís’ Laden betreten und nichts kaufen oder unhöflich sind, werden von ihr verflucht und erhalten eine Infektion."}],
  raeume:[
-  {t:"Die Handwerker", p:24, fig:[
+  {t:"Die Handwerker", p:24, grid:1, fig:[
    {img:"ingimarr", t:"Ingimárr Voll", w:"**TP** 3 **Moral** 2 **Leder** −W2 **Speer** W6", d:"Bekannt für seine feinen Rüstungen und erfinderischen Apparate; Ingimárr besitzt eine der größten Werkstätten in Grift. Da der Markt verlassen ist, hat er einen Vorrat an Arbeit angehäuft."},
    {img:"ulfr", t:"Úlfr Eklund", w:"**TP** 1 **Moral** 4 **Keine Rüstung**", d:"Mehr Händler als Handwerker. Úlfr arbeitet magische Gegenstände und nutzlose Relikte auf, ohne viel Ahnung, wie oder warum sie funktionieren. Schick sehen sie trotzdem aus."},
    {img:"agnar", t:"Agnar Agnarsson", w:"**TP** 5 **Moral** 2 **Keine Rüstung** **Schwert** W4", d:"Agnar steht mit fast jedem in Grift auf Kriegsfuß. Grob und grausam; er hat viele nur für einen schmutzigen Blick getötet. Seine mächtigen Waffen sind allerdings nicht zu leugnen. Als Waffenlieferant der Wachen eingezogen, hat er eine starke Stellung inne und stellt sie zur Schau."},
@@ -20,7 +20,7 @@ MB_BOX.orte.push(
     ["Pelzrüstung · Gepolsterte Stoffrüstung · Lederrüstung","−W2 Schaden · Stufe 1","20 S"],
     ["Schuppenpanzer · Kettenhemd","−W4 Schaden · Stufe 2","100 S"],
     ["Schienenpanzer · Plattenrüstung","−W6 Schaden · Stufe 3","200 S"],
-    ["Decke","Juckt","4 S"],["Schwere Kette","4,5 m","10 S"],["Metallfeile","","10 S"],["Scharfe Nadel","","3 S"],["Peitsche","W2","5 S"]]},
+    ["Decke","Juckt","4 S"],["Schwere Kette","4,5 m","10 S"],["Metallfeile","","10 S"],["Scharfe Nadel","","3 S"],["Peitsche","W2","5 S"]]}},
   {t:"Eklunds aufgearbeitete Waren", p:27, waren:[
    {t:"Thrush-Kornpuppe", w:"Dämonenbesessenes Seelengefängnis", img:"poppet", preis:"10 S", x:"Dieses dämonenbesessene Seelengefängnis wurde mit nachahmender Magie verzaubert. (Nutze eine deiner täglichen Kräfte, um den Namen von jemandem zu flüstern, den du siehst.) Nach W4 Tagen dieses Rituals kannst du ihn 1 Stunde lang kontrollieren. Ist er mit deinen Befehlen fertig, tötet er sich selbst.", z:"„Das perfekte Spielzeug für kleine Mädchen oder Jungen! Seht, wie sauber ich es gemacht habe! Wie neu!“ – Úlfr Eklund"},
    {t:"Inquisitoren-Saturno", w:"Hut", img:"saturno", preis:"40 S", x:"Wird nur von Inquisitoren des zweiköpfigen Basilisken getragen. Dieser Hut könnte sich als Verkleidung nützlich machen. Menschliche NSC müssen **(SG 5)** bestehen oder sich vor euch fürchten.", z:"„Könnt ihr glauben, dass jemand diesen reizenden Hut zurückgelassen hat?“ – Úlfr Eklund"},

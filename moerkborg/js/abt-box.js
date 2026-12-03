@@ -42,6 +42,7 @@
   var side = (r.fig || []).map(figur).join("") + (r.kr || []).map(function(k){
    return '<div class="tc-kr"><h6>' + mdt(k.t) + '</h6>' + (k.d ? '<div class="gr">' + mdt(k.d) + '</div>' : "") + (k.w ? '<ul>' + k.w.map(function(x){ return '<li>' + mdt(x) + '</li>'; }).join("") + '</ul>' : "") + '</div>';
   }).join("");
+  if(r.grid) return '<div class="tc-raum voll"><div class="tc-main">' + h + '<div class="bx-fg">' + side + '</div></div></div>';
   return '<div class="tc-raum' + (side ? "" : " voll") + '"><div class="tc-main">' + h + '</div>' + (side ? '<div class="tc-side">' + side + '</div>' : "") + '</div>';
  }
  function inhalt(o){

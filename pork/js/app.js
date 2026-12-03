@@ -1,4 +1,4 @@
-/* PORKIN' THE VOID – Spielleiter-Tafel. Hash-Routing: #start · #leere · #schweine · #regeln · #kreaturen · #tafeln */
+/* PORKIN' THE VOID – Spielleiter-Tafel. Hash-Routing: #start · #leere · #schweine · #regeln · #zeug · #kreaturen · #tafeln */
 "use strict";
 var APP = document.getElementById("app");
 function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
@@ -14,11 +14,12 @@ function modal(html){ var m = document.createElement("div"); m.className = "moda
 function zoom(src){ var z = document.createElement("div"); z.className = "gzoom"; z.innerHTML = '<img src="' + src + '" alt="">'; z.onclick = function(){ z.remove(); }; document.body.appendChild(z); }
 
 /* ---------- Navigation ---------- */
-var TABS = [["leere","Die Leere"],["schweine","Schweinepack"],["regeln","Regeln"],["kreaturen","Kreaturen"],["tafeln","Tafeln"]];
+var TABS = [["leere","Die Leere"],["schweine","Schweinepack"],["regeln","Regeln"],["zeug","Ausrüstung"],["kreaturen","Kreaturen"],["tafeln","Tafeln"]];
 function navItems(tab){
   if(tab === "leere") return [["ende","Was das Ende ist"]].concat(PV.orte.map(function(o){ return [o.id, o.t]; })).concat([["herold","Der Herold des Nechrubel"],["kulte","Ketzerische Kulte"],["glaube","Glaube & Regierung"],["voellereien","Die Sieben Völlereien"]]);
   if(tab === "schweine") return [["erschaffung","Erschaffung"],["faehigkeiten","Fähigkeiten"]].concat(PV.klassen.map(function(k){ return [k.id, k.n]; })).concat([["labor","Labor & Akademie"],["kybernetik","Kybernetik"],["psionik","Psionik"]]);
   if(tab === "regeln") return [["gewalt","Gewalt"],["verbessern","Verbessern & Omen"],["schweinshaeute","Schweinshäute"],["leerenwut","Leerenwut"],["gefahren","Gefahren"],["haustiere","Domestizierte Bestien"]];
+  if(tab === "zeug") return [["munition","Munition"],["ruestung","Rüstung & Schilde"],["ausruestung","Ausrüstung"],["batterie","Batterien & Datentrüffel"],["hackerset","Hackerset"],["fahrzeuge","Fahrzeuge"],["waffen","Waffen"],["waffenplus","Weitere Waffen"]];
   if(tab === "kreaturen") return PV.kreaturen.filter(function(k){ return !/ohrschwein|gosa|koenigin/.test(k.id); }).map(function(k){ return [k.id, k.n]; }).concat([["roboter","Roboter"]]);
   if(tab === "tafeln") return [["schaetze","Techschätze & Fallen"],["leichen","Leichen plündern"],["namen","Namen"]];
   return [];
@@ -81,6 +82,11 @@ if(window.GSuche){
     PV.schweinshaeute.stinkend.l.concat(PV.schweinshaeute.duftend.l).forEach(function(x){ add(x[0], "Schweinshäute", "#regeln/schweinshaeute", x); });
     add("Leerenwut", "Regeln", "#regeln/leerenwut", PV.leerenwut); add("Gefahren", "Regeln", "#regeln/gefahren", PV.gefahren);
     PV.haustiere.l.forEach(function(x){ add(x.n, "Domestizierte Bestien", "#regeln/haustiere", x); });
+    add("Munition", "Ausrüstung", "#zeug/munition", PV.munition); add("Rüstung & Schilde", "Ausrüstung", "#zeug/ruestung", PV.ruestung);
+    PV.ausruestung.items.forEach(function(x){ add(x.n, "Ausrüstung", "#zeug/ausruestung", x); });
+    add("Batterien", "Ausrüstung", "#zeug/batterie", [PV.ausruestung.batterie, PV.ausruestung.ueberladen]); add("Datentrüffel", "Ausrüstung", "#zeug/batterie", PV.ausruestung.truffel);
+    add("Hackerset", "Ausrüstung", "#zeug/hackerset", PV.hackerset); add("Fahrzeuge", "Ausrüstung", "#zeug/fahrzeuge", PV.fahrzeuge);
+    PV.waffen.b.forEach(function(x){ add(x[0], "Waffen", "#zeug/waffen", x); }); PV.waffenPlus.b.forEach(function(x){ add(x.n, "Waffen", "#zeug/waffenplus", x); });
     PV.kreaturen.forEach(function(k){ add(k.n, "Kreaturen", "#kreaturen/" + ({ohrschwein:"ohrwackler", gosa:"yogdu", koenigin:"termite"}[k.id] || k.id), k); });
     PV.roboter.forEach(function(r){ add(r.n, "Roboter", "#kreaturen/roboter", r); });
     add("Techschätze & Fallen", "Tafeln", "#tafeln/schaetze", [PV.techschaetze, PV.fallen, PV.anomalien]); add("Leichen plündern", "Tafeln", "#tafeln/leichen", PV.leichen); add("Namen", "Tafeln", "#tafeln/namen", PV.namen);

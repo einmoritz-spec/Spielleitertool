@@ -330,3 +330,30 @@ body{font:400 15px/1.5 var(--mono)}
 [data-th=kreaturen]{--bg:#0b0b0b;--fg:#ececec;--cb:#1a1a1a;--ak:#d9d9d9}
 [data-th=gefahren]{--bg:#0b0b0b;--fg:#ececec;--cb:#1a1a1a;--ak:#e0503a}
 [data-th=tafeln]{--bg:#0b0b0b;--fg:#ececec;--cb:#1a1a1a;--ak:#9fd34f}
+
+/* Ausrüstung */
+[data-th=gelb]{--bg:#f2e233;--fg:#121212;--cb:#f8ee7a;--ak:#121212}
+[data-th=gelb] .side,[data-th=gelb] .lay.fold-on .fx{background:#e0d02a}
+[data-th=gelb] .side a{color:#4a4510}[data-th=gelb] .side a:hover{color:#000}[data-th=gelb] .side a.on{color:#000;background:#cdbd22;box-shadow:inset 3px 0 #000}
+[data-th=gelb] .side a small{color:#6a6420}[data-th=gelb] .side .fold{color:#333}
+[data-th=gelb] .ti .tt{-webkit-text-stroke-color:#121212}
+[data-th=gelb] .wd{background:#121212;color:#f2e233}
+.s-kach{grid-template-columns:repeat(6,1fr)}
+.pr{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:3px}
+.pr div{display:flex;justify-content:space-between;gap:10px;background:var(--cb);padding:5px 10px;font-size:13.5px}
+.pr i{font:400 15px Anton;font-style:normal;color:var(--ak);white-space:nowrap}
+.cd.gk{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;padding-bottom:12px}
+.cd.gk:not(:has(.gi)){grid-template-columns:1fr}
+.gi{width:110px;max-height:120px;object-fit:contain;cursor:zoom-in}
+.cg.eins{grid-template-columns:1fr}
+.por2{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:14px}.por2 .bi{width:100%;max-height:200px;object-fit:contain}
+.tab.hk th:first-child,.tab.wf td:first-child{white-space:nowrap}
+.tab.hk tr:first-child th{background:var(--ak);color:var(--bg)}
+.tab.wf tr:first-child th{background:var(--ak);color:var(--bg)}
+.tab.wf td,.tab.hk td{font-size:13.5px}
+.cd.gk h3{font-size:19px}
+
+[data-th=gelb] .pr{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+[data-th=gelb] .kl-kopf .kbild{background:none;box-shadow:none;max-height:380px}
+.cd.gk{break-inside:avoid}
+.mas{columns:3;column-gap:16px}.mas .cd{break-inside:avoid;margin-bottom:16px}

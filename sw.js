@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1536sq";
+const VERSION = "v1537sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -3290,7 +3290,7 @@ const FILES = [
   "vast/img/y-wiedergaenger.webp",
   "vast/img/y-woerhund.webp",
   "vast/img/y-wutbot.webp",
-  "vast/img/y-zombies.webp",
+  "vast/img/y-zombies.webp", "pork/index.html", "pork/style.css", "pork/js/app.js", "pork/js/ansichten.js", "pork/js/data/pv-gegner.js", "pork/js/data/pv-klassen.js", "pork/js/data/pv-regeln.js", "pork/js/data/pv-tafeln.js", "pork/js/data/pv-welt.js", "pork/img/basilisk.webp", "pork/img/c-basiliskin.webp", "pork/img/c-charlotteaner.webp", "pork/img/c-ferkelbombe.webp", "pork/img/c-geist.webp", "pork/img/c-kriegsschwein.webp", "pork/img/c-milbe.webp", "pork/img/c-mundi.webp", "pork/img/c-ohrwackler.webp", "pork/img/c-prophet.webp", "pork/img/c-puppe.webp", "pork/img/c-quieker.webp", "pork/img/c-quieker2.webp", "pork/img/c-ribsgespenst.webp", "pork/img/c-schweinepack.webp", "pork/img/c-termite.webp", "pork/img/c-yogdu.webp", "pork/img/c-zomborg.webp", "pork/img/ende.webp", "pork/img/erschaffung.webp", "pork/img/forderung.webp", "pork/img/galaxie.webp", "pork/img/gefahren.webp", "pork/img/glaube.webp", "pork/img/h-huemawn.webp", "pork/img/h-matschyak.webp", "pork/img/h-spidoc.webp", "pork/img/haut.webp", "pork/img/held.webp", "pork/img/herold.webp", "pork/img/i-bot.webp", "pork/img/i-hand.webp", "pork/img/i-helm.webp", "pork/img/i-kiste.webp", "pork/img/i-waffe.webp", "pork/img/intro.webp", "pork/img/k-besetzer.webp", "pork/img/k-borstenruecken.webp", "pork/img/k-erhaben.webp", "pork/img/k-ferkel.webp", "pork/img/k-keiler.webp", "pork/img/k-mastschwein.webp", "pork/img/k-musketier.webp", "pork/img/k-schlaeger.webp", "pork/img/k-verschleiert.webp", "pork/img/k-warzenschwein.webp", "pork/img/logo.webp", "pork/img/o-bergen.webp", "pork/img/o-dominion.webp", "pork/img/o-galgenbeck.webp", "pork/img/o-kern.webp", "pork/img/psionik.webp", "pork/img/r-klinge.webp", "pork/img/r-kumpel.webp", "pork/img/r-saustall.webp", "pork/img/r-strahl.webp", "pork/img/r-stress.webp", "pork/img/r1.webp", "pork/img/r2.webp", "pork/img/r3.webp", "pork/img/r4.webp", "pork/img/r5.webp", "pork/img/r6.webp", "pork/img/r7.webp", "pork/img/r8.webp", "pork/img/s1.webp", "pork/img/s2.webp", "pork/img/s3.webp", "pork/img/s4.webp", "pork/img/s5.webp", "pork/img/s6.webp", "pork/img/s7.webp", "pork/img/s8.webp", "pork/img/schweinshaut.webp", "pork/img/siegel.webp", "pork/img/z-dose.webp", "pork/img/z-flasche.webp", "pork/img/z-pistole.webp",
   "star/style.css",
   "demondog/index.html",
   "demondog/js/ansichten.js",

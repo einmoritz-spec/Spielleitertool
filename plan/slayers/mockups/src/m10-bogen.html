@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="sl.css">
+<style>
+body{background:#c9d3e3}
+.wrap{display:grid;grid-template-columns:1fr 600px 1fr;gap:30px;padding:18px 40px 30px}
+.blatt{width:396px;height:612px;transform:scale(1.42);transform-origin:0 0;position:relative;background:#f6fafd;box-shadow:0 2px 12px rgba(20,26,49,.2);overflow:hidden;font-family:var(--etikett)}
+.halter{width:563px;height:870px}
+.blatt>*,.ecke>*{position:absolute}
+.ecke{left:233px;top:0;width:163px;height:78px;background:#3e4f77;clip-path:polygon(0 0,100% 0,100% 95%,16% 100%)}
+.ecke img{left:38px;top:34px;width:84px}
+.ecke span{left:62px;top:56px;font:400 5.4px var(--titel);color:#fff;letter-spacing:.04em;white-space:nowrap}
+.titel{left:66px;top:30px;font:400 38px/1 var(--titel);color:#3e4f77}
+.schwert1{left:18px;top:47px;width:40px;height:5px;background:#3e4f77;clip-path:polygon(0 30%,100% 0,100% 100%,6% 80%)}
+.parier{left:54px;top:33px;width:6px;height:31px;background:#3e4f77;clip-path:polygon(20% 0,100% 4%,80% 100%,0 96%)}
+.schwert2{left:150px;top:46px;width:92px;height:6px;background:#3e4f77;clip-path:polygon(0 0,90% 0,100% 50%,90% 100%,0 100%)}
+.feld{background:#dae5f2}
+.lb{font:400 10px var(--etikett);letter-spacing:.06em;color:#3e4f77}
+.hand{font:400 12px/1 'Segoe Print','Bradley Hand','Comic Sans MS',cursive;color:#1c2a52}
+.tab{background:#3e4f77;color:#fff;font:700 7px/1 var(--etikett);letter-spacing:.05em;display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.tab small{font-weight:400;font-size:6.5px;margin-left:2px}
+.balken{background:#3e4f77;color:#fff;font:400 10px var(--etikett);letter-spacing:.05em;display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.balken b{font-weight:700;margin-left:3px}
+.tx{font:400 7.6px/1.38 var(--text);color:#231f20;text-align:justify;hyphens:auto}
+.tx b{font-weight:700}
+.st{font:700 6.6px/1 var(--etikett);color:#fff;background:#3e4f77;padding:6px 4px 5px 5px;width:52px}
+.sw{background:#dae5f2;width:22px;height:15px;font:400 10px/15px var(--titel);color:#1c2a52;text-align:center}
+.tri{width:0;height:0;border-left:7px solid #3e4f77;border-top:4px solid transparent;border-bottom:4px solid transparent}
+.fort{font:400 7.4px/1.35 var(--text);color:#231f20}
+.fort b{font:700 6.6px var(--etikett);letter-spacing:.04em}
+.seitl{padding-top:24px}
+.seitl h3{font:400 30px var(--titel);margin-bottom:12px;color:var(--tinte)}
+.seitl .kl{display:flex;flex-direction:column;gap:6px;margin-bottom:20px}
+.seitl .kl span{font:700 12.5px var(--etikett);letter-spacing:.1em;color:#56688f;padding:9px 14px;background:#e3eaf4;clip-path:polygon(0 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.seitl .kl span.on{background:#3e4f77;color:#fff}
+.seitl .kn{display:flex;flex-direction:column;gap:8px}
+.seitl .kn span{font:700 12px var(--etikett);letter-spacing:.1em;padding:11px 14px;border:2px solid #3e4f77;color:#3e4f77;text-align:center}
+.seitl .kn span.voll{background:var(--tinte);border-color:var(--tinte);color:#fff}
+.hinweis{font:400 14.5px/1.5 var(--text);color:#3e4f77;margin-top:22px;border-left:3px solid #3e4f77;padding-left:12px}
+.hinweis b{font:700 12px var(--etikett);letter-spacing:.08em;display:block;margin-bottom:4px}
+.wahl{margin-top:20px}
+.wahl h4{font:700 12px var(--etikett);letter-spacing:.12em;color:#56688f;margin-bottom:8px}
+.wahl div{font:400 14px/1.4 var(--text);padding:6px 10px;margin-bottom:4px;background:#fff;color:#231f20;display:flex;gap:8px}
+.wahl div.on{background:#3e4f77;color:#fff}
+.wahl div i{font-style:normal;font:700 11px var(--etikett);letter-spacing:.06em;white-space:nowrap;padding-top:2px}
+</style></head>
+<body data-reiter="Klassen" data-unter="Klinge|Revolverheld|Arkanist|Taktiker|Charakterbögen" data-unter-on="Charakterbögen">
+<div class="wrap">
+  <div class="seitl">
+    <h3>Charakterbogen</h3>
+    <div class="kl"><span class="on">KLINGE</span><span>REVOLVERHELD</span><span>ARKANIST</span><span>TAKTIKER</span></div>
+    <div class="kn"><span>LEER DRUCKEN</span><span class="voll">PDF HERUNTERLADEN</span><span>ALS LINK TEILEN</span><span>JSON SICHERN / LADEN</span></div>
+  </div>
+  <div class="halter"><div class="blatt">
+    <div class="ecke"><img src="img/logo-weiss.webp"><span>TÖTEN ODER GETÖTET WERDEN.</span></div>
+    <div class="schwert1"></div><div class="parier"></div><div class="titel">Klinge</div><div class="schwert2"></div>
+    <div class="feld" style="left:0;top:77px;width:253px;height:17px;clip-path:polygon(0 0,100% 0,99% 100%,0 100%)"></div><div class="lb" style="left:63px;top:81px">NAME</div><div class="hand" style="left:100px;top:79px">Mira Asch</div>
+    <div class="feld" style="left:0;top:105px;width:360px;height:18px;clip-path:polygon(0 0,99% 6%,100% 100%,0 100%)"></div><div class="lb" style="left:63px;top:109px">STIL</div><div class="hand" style="left:100px;top:107px;font-size:10.5px">Zerschlissener Mantel, Zopf, lacht im Kampf</div>
+    <div class="tab" style="left:50px;top:131px;width:90px;height:13px;clip-path:polygon(0 4%,100% 0,97% 100%,0 96%)">LP<small>– AKTUELL/MAX</small></div>
+    <div class="tab" style="left:144px;top:131px;width:60px;height:13px">TEMPO</div>
+    <div class="tab" style="left:215px;top:131px;width:70px;height:13px">WAFFENWÜRFEL</div>
+    <div class="tab" style="left:292px;top:130px;width:59px;height:14px;clip-path:polygon(0 8%,100% 0,100% 100%,2% 96%)">SCHADEN</div>
+    <div class="feld" style="left:54px;top:144px;width:80px;height:28px;clip-path:polygon(0 0,100% 0,98% 100%,3% 97%)"></div><div class="hand" style="left:72px;top:151px;font-size:15px">8 / 10</div>
+    <div class="feld" style="left:144px;top:144px;width:60px;height:28px"></div><div class="hand" style="left:162px;top:151px;font-size:15px">W8</div>
+    <div class="feld" style="left:215px;top:144px;width:70px;height:28px;clip-path:polygon(2% 0,100% 0,97% 100%,0 100%)"></div><div class="hand" style="left:236px;top:151px;font-size:15px">1W6</div>
+    <div class="feld" style="left:295px;top:144px;width:56px;height:28px"></div><div class="hand" style="left:318px;top:151px;font-size:15px">2</div>
+    <div class="balken" style="left:47px;top:180px;width:311px;height:16px;clip-path:polygon(0 4%,100% 0,100% 100%,1% 100%)">BEREIT-AKTION – <b>HALTUNG EINNEHMEN</b></div>
+    <div class="feld" style="left:51px;top:196px;width:300px;height:27px;clip-path:polygon(0 0,100% 0,100% 100%,0 96%)"></div>
+    <div class="tx" style="left:58px;top:199px;width:288px">Wähle eine deiner Haltungen (Fluss, Parade oder Gemetzel), in der du den Kampf beginnst.</div>
+    <div class="st" style="left:48px;top:233px;clip-path:polygon(0 0,100% 4%,96% 100%,2% 100%)">GEWANDT</div><div class="sw" style="left:102px;top:235px">W8</div>
+    <div class="st" style="left:49px;top:259px;clip-path:polygon(0 4%,96% 0,100% 100%,0 96%)">KRAFT</div><div class="sw" style="left:103px;top:261px">W6</div>
+    <div class="st" style="left:48px;top:285px;clip-path:polygon(2% 0,100% 0,98% 96%,0 100%)">TÄUSCHEN</div><div class="sw" style="left:102px;top:287px">W6</div>
+    <div class="st" style="left:49px;top:311px;clip-path:polygon(0 0,94% 4%,100% 100%,2% 98%)">JAGEN</div><div class="sw" style="left:103px;top:313px">W10</div>
+    <div class="st" style="left:49px;top:337px;clip-path:polygon(0 3%,100% 0,97% 100%,0 100%)">HEILEN</div><div class="sw" style="left:103px;top:339px">W6</div>
+    <div class="st" style="left:48px;top:363px;width:58px;clip-path:polygon(0 0,100% 2%,98% 100%,2% 97%)">VERHANDELN</div><div class="sw" style="left:106px;top:365px;width:20px">W6</div>
+    <div class="st" style="left:48px;top:389px;clip-path:polygon(2% 0,96% 4%,100% 100%,0 100%)">HEIMLICH</div><div class="sw" style="left:102px;top:391px">W8</div>
+    <div class="st" style="left:48px;top:415px;clip-path:polygon(0 0,100% 0,96% 100%,2% 96%)">STRASSE</div><div class="sw" style="left:102px;top:417px">W6</div>
+    <div class="st" style="left:49px;top:441px;clip-path:polygon(0 4%,98% 0,100% 98%,2% 100%)">STUDIEREN</div><div class="sw" style="left:103px;top:443px">W6</div>
+    <div class="st" style="left:49px;top:467px;clip-path:polygon(2% 0,100% 3%,98% 100%,0 98%)">TAKTIK</div><div class="sw" style="left:103px;top:469px">W6</div>
+    <div class="balken" style="left:130px;top:234px;width:230px;height:18px;clip-path:polygon(0 0,100% 6%,99% 100%,1% 96%)">ANGRIFFSAKTION – <b>KOMBO</b></div>
+    <div class="feld" style="left:134px;top:252px;width:226px;height:68px;clip-path:polygon(0 0,100% 0,100% 100%,0 97%)"></div>
+    <div class="tx" style="left:142px;top:258px;width:208px">Wähle ein Monster in Nahkampf-Reichweite und würfle deine Waffenwürfel. Jeder Treffer löst eine Kombo aus, und du würfelst einen weiteren Würfel. Du setzt die Kombo fort, bis du keinen Treffer mehr erzielst. Verursache Schaden für die Gesamtzahl der Treffer.</div>
+    <div class="balken" style="left:131px;top:338px;width:229px;height:20px;clip-path:polygon(0 4%,100% 0,100% 100%,0 100%)">SCHNELLAKTION – <b>HALTUNG</b></div>
+    <div class="feld" style="left:136px;top:358px;width:222px;height:128px;clip-path:polygon(0 0,100% 0,99% 100%,0 98%)"></div>
+    <div class="tx" style="left:142px;top:363px;width:208px">Du darfst deine Kampfhaltung wechseln. Die Wirkung deiner Haltung bleibt bestehen, bis du mit einer weiteren Schnellaktion die Haltung wechselst.</div>
+    <div class="tri" style="left:152px;top:408px;transform:rotate(-160deg)"></div><div class="tx" style="left:166px;top:405px;width:180px;text-align:left"><b>Fluss:</b> Nachdem du ein Monster getötet hast, darfst du eine freie Bewegung ausführen.</div>
+    <div class="tri" style="left:152px;top:434px;transform:rotate(180deg)"></div><div class="tx" style="left:166px;top:431px;width:180px;text-align:left"><b>Parade:</b> Monster brauchen eine 5+, um dich zu treffen, statt 4+.</div>
+    <div class="tri" style="left:152px;top:458px;transform:rotate(-20deg)"></div><div class="tx" style="left:166px;top:455px;width:180px;text-align:left"><b>Gemetzel:</b> +1 Schaden pro Treffer, aber Monster verursachen +1 Schaden pro Treffer.</div>
+    <div class="balken" style="left:44px;top:497px;width:156px;height:16px;clip-path:polygon(0 0,100% 6%,100% 100%,0 96%)">BASIS-FORTSCHRITTE</div>
+    <div class="balken" style="left:206px;top:496px;width:157px;height:17px;clip-path:polygon(0 4%,100% 0,100% 100%,1% 100%)">EXPERTEN-FORTSCHRITTE</div>
+    <div class="feld" style="left:46px;top:513px;width:151px;height:68px;clip-path:polygon(0 0,100% 0,99% 100%,0 98%)"></div>
+    <div class="feld" style="left:211px;top:513px;width:148px;height:68px;clip-path:polygon(0 0,100% 0,100% 98%,1% 100%)"></div>
+    <div class="fort" style="left:52px;top:518px;width:140px"><b>SCHARFSINN:</b> Der erste Wurf deines Angriffs hat immer Vorteil.<br><b>VERACHTUNG:</b> Greift dich ein Monster an, hat dein nächster Angriff gegen es Vorteil.</div>
+  </div></div>
+  <div class="seitl">
+    <div class="wahl"><h4>FERTIGKEITEN</h4><div style="background:#e3eaf4">1 × W10 · 2 × W8 · Rest W6 – ✓</div></div>
+    <div class="wahl"><h4>BASIS-FORTSCHRITTE · 2 GEWÄHLT</h4>
+      <div class="on"><i>SCHARFSINN</i> Erster Wurf mit Vorteil</div><div><i>STANDFEST</i> Erste 1 wiederholen</div><div><i>VERTEIDIGER</i> Parade für Verbündete</div><div><i>KILLER</i> Gemetzel +1</div><div><i>QUECKSILBER</i> Tempo W10</div><div><i>ZÄH</i> +4 LP beim Aufstieg</div><div class="on"><i>VERACHTUNG</i> Vorteil nach Angriff</div></div>
+    <div class="hinweis"><b>EXPERTEN</b>erst ab 5 Basis-Fortschritten wählbar</div>
+  </div>
+</div>
+<div class="ann" style="left:640px;top:150px"><b>1</b>Bogen S. 90 originalgetreu nachgebaut (Schiefer-Balken, Eisblau-Felder, schräge Kanten, Schwert-Titel, Logo-Ecke) – komplett deutsch, alle Felder ausfüllbar.</div>
+<div class="ann" style="left:40px;top:470px"><b>2</b>Klasse wählen, leer drucken, ausgefülltes PDF, Link, JSON – wie bei den anderen Bögen.</div>
+<div class="ann" style="left:1080px;top:110px"><b>3</b>Fertigkeitswürfel nach der Erschaffungsregel (S. 16) mit Prüfung; Fortschritte aus der Liste der Klasse anklicken, sie erscheinen im Bogen.</div>
+<script src="sl.js"></script></body></html>

@@ -1,0 +1,99 @@
+/* SLAYERS – Design-System der Entwürfe (Ausgangspunkt für slayers/style.css)
+   Farben direkt aus dem Corebook gemessen (Flächen- und Textfarben). */
+@font-face{font-family:SlRocks;src:url(fonts/sl-rocks.woff2)}
+@font-face{font-family:SlBebas;src:url(fonts/bebas-neue-latin-400-normal.woff2)}
+@font-face{font-family:SlJohn;font-weight:400;src:url(fonts/sl-john-r.woff2)}
+@font-face{font-family:SlJohn;font-weight:700;src:url(fonts/sl-john-b.woff2)}
+@font-face{font-family:SlAbhaya;font-weight:400;src:url(fonts/abhaya-libre-latin-400-normal.woff2)}
+@font-face{font-family:SlAbhaya;font-weight:700;src:url(fonts/abhaya-libre-latin-700-normal.woff2)}
+@font-face{font-family:SlAbhaya;font-weight:800;src:url(fonts/abhaya-libre-latin-800-normal.woff2)}
+:root{
+  /* Nacht (Cover, Kopfzeile, Bezirks-Seiten) */
+  --nacht:#141a31; --nacht2:#1d2546; --nacht3:#2a355f; --mond:#bfe6f0; --mondglut:#7fd0e6;
+  /* Papier (Regelseiten) */
+  --papier:#f6fafd; --eis:#dae5f2; --schiefer:#3e4f77; --tinte:#231f20;
+  /* Kampf-Kapitel */
+  --lavendel:#eee7f3; --lav2:#dfd9ec; --lav3:#5b5470;
+  /* Klassen-Seiten */
+  --salbei:#6f846f; --salbei-h:#f6fbf8; --sand:#ddcfaf; --sand2:#cebca4;
+  /* Jagden */
+  --gruft:#160f1b; --gruft2:#231a29; --asche:#847e8b; --gold:#ebc92a;
+  /* Schriften */
+  --titel:SlRocks,SlBebas,Impact,sans-serif;   /* Chinese Rocks – große Titel */
+  --etikett:SlJohn,SlBebas,sans-serif;          /* Big John PRO – Etiketten, Leisten, Werte */
+  --text:SlAbhaya,Georgia,serif;                 /* Abhaya Libre – Lesetext */
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font:400 16px/1.5 var(--text);color:var(--tinte);background:var(--papier);position:relative;min-height:100vh}
+button{font:inherit;border:0;background:none;color:inherit;cursor:pointer;padding:0}
+h1,h2,h3,h4{margin:0;font-weight:400}
+
+/* ---------- Kopfzeile ---------- */
+.kopf{height:58px;background:var(--nacht);display:flex;align-items:stretch;padding:0 0 0 22px;position:relative;z-index:5}
+.kopf .logo{display:flex;align-items:center;margin-right:26px}
+.kopf .logo img{height:27px;display:block}
+.kopf .logo .dd{width:14px;height:14px;margin-left:8px;opacity:.55;border-right:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(45deg) translate(-3px,-3px);transform-origin:center}
+.reiter{display:flex;align-items:stretch;gap:2px}
+.reiter a{display:flex;align-items:center;padding:0 19px;font:700 14px var(--etikett);letter-spacing:.09em;color:#c9d3ea;text-decoration:none;position:relative}
+.reiter a:hover{color:#fff}
+.reiter a.on{color:var(--schiefer);background:var(--eis);clip-path:polygon(9px 0,100% 0,calc(100% - 0px) 100%,0 100%)}
+.kopf .sp{flex:1}
+.knoepfe{display:flex;align-items:center;gap:6px;padding-right:16px}
+.knoepfe span{width:36px;height:36px;display:flex;align-items:center;justify-content:center;color:#d6def0}
+.knoepfe svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* Unterleiste: gleiche Farbe wie der aktive Reiter, unten ausgerissene Papierkante */
+.unter{height:44px;background:var(--eis);display:flex;align-items:center;gap:4px;padding:0 22px;position:relative;z-index:4}
+.unter a{font:400 13.5px var(--etikett);letter-spacing:.08em;color:#56688f;padding:6px 13px;text-decoration:none}
+.unter a.on{color:var(--tinte);font-weight:700;position:relative}
+.unter a.on::after{content:"";position:absolute;left:10px;right:10px;bottom:0;height:3px;background:var(--schiefer);transform:skewX(-20deg)}
+.unter .rechts{margin-left:auto;display:flex;gap:4px}
+.riss{position:absolute;left:0;right:0;height:9px;pointer-events:none}
+.riss.u{bottom:-8px}
+.riss svg{display:block;width:100%;height:100%}
+
+/* Etikett-Schild wie im Buch (schräg angeschnittener heller Balken) */
+.schild{display:inline-block;font:400 13px var(--etikett);letter-spacing:.1em;text-transform:uppercase;color:var(--schiefer);background:var(--eis);padding:5px 22px 5px 14px;clip-path:polygon(0 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.schild b{font-weight:700;color:var(--tinte)}
+.schild.dunkel{background:var(--schiefer);color:#fff}
+.schild.dunkel b{color:#fff}
+.schild.gold{background:var(--gold);color:var(--gruft)}
+/* Dreieck-Aufzählung wie im Buch */
+ul.dr{list-style:none;margin:0;padding:0}
+ul.dr li{position:relative;padding-left:20px;margin:4px 0}
+ul.dr li::before{content:"";position:absolute;left:2px;top:.42em;width:0;height:0;border-left:9px solid var(--schiefer);border-top:5px solid transparent;border-bottom:5px solid transparent}
+ul.dr li:nth-child(3n+2)::before{transform:rotate(-18deg)}
+ul.dr li:nth-child(3n)::before{transform:rotate(14deg)}
+
+/* Seitenleiste (Regeln, Spielleitung) */
+.seite{display:grid;grid-template-columns:250px 1fr;min-height:calc(100vh - 102px)}
+.sl{padding:30px 0 0 22px;position:sticky;top:0;align-self:start}
+.sl a{display:block;font:400 13px var(--etikett);letter-spacing:.07em;color:#6a7795;padding:8px 14px 8px 14px;text-decoration:none;border-left:2px solid transparent}
+.sl a+a{border-top:1px solid rgba(62,79,119,.13)}
+.sl a.on{color:var(--tinte);font-weight:700;border-left:3px solid var(--schiefer)}
+.sl .unterp{font:400 13px/1.5 var(--text);color:#8a93a8;padding:0 0 8px 17px}
+.sl .ein{float:right;color:#8a93a8;font:700 15px var(--etikett)}
+
+/* Seitenzahl-Link */
+.sz{font:400 12px var(--etikett);letter-spacing:.06em;color:#8a96b3;text-decoration:none;margin-left:8px;white-space:nowrap}
+.stift{display:inline-flex;width:28px;height:28px;align-items:center;justify-content:center;color:#7d8aa8}
+.stift svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8}
+
+/* Monsterkarte im Buch-Look (Bestiarium S. 74 ff.) */
+.mk{background:#fff;border:2px solid var(--tinte);padding:0 0 10px;font-size:14.5px;line-height:1.42;break-inside:avoid;position:relative}
+.mk .kz{display:flex;flex-wrap:wrap;align-items:stretch;justify-content:space-between;margin:-2px -2px 8px;gap:0 6px}
+.mk .name{background:var(--tinte);color:#fff;font:400 24px/1 var(--titel);padding:7px 14px 5px 12px;letter-spacing:.01em;clip-path:polygon(0 0,100% 0,calc(100% - 9px) 100%,0 100%);padding-right:24px}
+.mk .wt{display:flex;align-items:center;gap:9px;border:2px solid var(--tinte);border-top:0;border-right:0;margin:8px 10px 0 auto;padding:2px 8px;font:400 11.5px var(--etikett);letter-spacing:.05em;height:26px;align-self:flex-start;white-space:nowrap}
+.mk .wt b{font-weight:700;font-size:15px;margin-left:4px}
+.mk p{margin:0 12px 6px}
+.mk .lb{display:inline-block;font:400 12.5px var(--etikett);letter-spacing:.09em;border:1.5px solid var(--tinte);padding:2px 10px;margin:6px 12px 4px;background:#fff}
+.mk .lb small{font-size:9.5px;letter-spacing:.06em}
+.mk .ak{margin:2px 12px 4px}
+.mk .ak b{font-weight:700}
+.mk .plus{position:absolute;right:8px;bottom:6px;font:700 11px var(--etikett);letter-spacing:.08em;color:var(--schiefer);border:1.5px solid var(--schiefer);padding:3px 8px}
+
+/* Erklär-Kästen (nur Entwurf) */
+.ann{display:none;position:absolute;z-index:99;background:#1f6feb;color:#fff;font:600 12.5px/1.32 system-ui,sans-serif;padding:6px 9px;border-radius:6px;max-width:270px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.ann b{display:inline-flex;align-items:center;justify-content:center;width:19px;height:19px;border-radius:50%;background:#e5352b;color:#fff;font-size:11px;margin-right:6px;vertical-align:-1px}
+body.erklaert .ann{display:block}

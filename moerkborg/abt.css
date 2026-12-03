@@ -18,7 +18,7 @@
 .ab-sp{position:relative;container-type:inline-size;width:100%;background:#fff top left/100% auto no-repeat}
 .ab-b{position:absolute;--k:1;--z:1.55;--zb:#fff;font-size:calc(var(--fs) * var(--k) * 100cqw / 1190.55);line-height:1.3;color:#141414;transform-origin:top left;transition:transform .18s,box-shadow .18s,background .18s;cursor:default}
 .ab-b.re{transform-origin:top right}.ab-b.un{transform-origin:bottom left}.ab-b.re.un{transform-origin:bottom right}
-.ab-b.rot{transform:rotate(var(--rot))}
+.ab-b.rot{transform:rotate(var(--rot));transform-origin:top left!important}
 .ab-b:hover{transform:scale(var(--z));z-index:20;background:var(--zb);box-shadow:0 0 0 .5cqw var(--zb),0 0 0 .65cqw #111}
 .ab-b.rot:hover{transform:rotate(var(--rot)) scale(var(--z))}
 .ab-b p{margin:0}
@@ -119,7 +119,7 @@
 .f-plakat{font-family:var(--plakat)}
 .ab-k.plakat{font:400 1.6em/1.05 var(--plakat);margin-bottom:.2em}
 .ab-mono{font-family:AbMono,monospace;font-size:.95em}
-.ab-flails .ab-k.plakat{margin-left:.95em}
+.ab-flails .ab-k.plakat{margin:.12em 0 .15em 1.4em;font-size:1.5em;line-height:1.1;text-transform:none}
 /* Buskstätt */
 .ab-pk{color:#f6489c;font-weight:700}
 .ab-bel{display:inline-block;font:400 1.05em/1 AbMagu,serif;background:#111;color:#fff;padding:.12em .5em .1em;border-radius:1em;letter-spacing:.14em}
@@ -130,7 +130,7 @@
 .f-aver{font-family:AbAver,sans-serif;line-height:1.18}
 .f-aver p+p{margin-top:.35em}
 .md-t{display:block;font:400 2.5em/1 AbMagu,serif;white-space:nowrap}
-.md-t b{font-weight:400;font-size:1.5em;vertical-align:-.12em;margin-right:.08em}
+.md-t b{font:400 1.9em/.8 var(--text);vertical-align:-.18em;margin-right:.1em}
 .md-g{display:block;font:700 1.22em/1.1 var(--text);font-variant:small-caps;letter-spacing:.02em;margin:.25em 0 .1em}
 p:first-child>.md-g{margin-top:0}
 .md-zt{display:inline-block;background:#f4f1ea;padding:.05em .35em .15em;transform:rotate(-1deg);box-shadow:.15em .15em 0 rgba(0,0,0,.25)}
@@ -146,3 +146,11 @@ p:first-child>.md-g{margin-top:0}
 .br-tor{display:block;font:400 1em/1.25 var(--text);letter-spacing:.32em;padding-left:.32em;border:1px solid #111;padding-top:.2em;padding-bottom:.15em}
 .br-keil{float:left;width:52%;height:11em;shape-outside:polygon(0 0,100% 0,0 100%);clip-path:polygon(0 0,100% 0,0 100%)}
 .br-keil.r{float:right;width:22%;height:9em;shape-outside:polygon(0 0,100% 0,100% 100%);clip-path:none}
+/* Überschriften auf Original-Etiketten (bar = gemessenes Etikett: Mitte, Länge, Höhe, Winkel) */
+@font-face{font-family:AbHand;src:url(../assets/fonts/mb-covered-by-your-grace-latin-400-normal.woff2)}
+.f-hand{font-family:AbHand,cursive}
+.ab-b.bar{display:flex;align-items:flex-end;line-height:.92;padding-left:.12em}
+.ab-b.rot.bar{transform-origin:center!important}
+.ab-b.bar .ab-nr{font-size:.62em;vertical-align:.25em;margin-right:.3em}
+.ab-b.bar.f-brush{text-transform:uppercase}
+.ab-cleaving .ab-nr{background:none;color:#111;font:700 1.25em/1 var(--mono);padding:0;margin-right:.3em;vertical-align:0;font-style:normal}.ab-cleaving .ab-nr::after{content:"."}

@@ -16,11 +16,13 @@ var MB_VERL = window.MB_VERL || [];
  function mdl(s){ return md(s).replace(/&lt;(\/?)(u|span|sc|br|i|b|small)([^&]*)&gt;/g, function(m, sl, t, r){ return "<" + sl + (t === "sc" ? "span" : t) + (t === "sc" && !sl ? ' class="ab-sc"' : r.replace(/&quot;/g, '"')) + ">"; }); }
  function block(b, A, i){
   var W = A.W, H = A.H;
+  if(b.bar){ var q = b.bar, ob = b.ob != null ? b.ob : (b.fs || 16) * .5; var bw = b.bw || 1; b = Object.assign({}, b, {x:q[0] - q[2] / 2, y:q[1] - q[3] / 2 - ob, w:q[2] * bw, h:q[3] + ob - (b.ub != null ? b.ub : 1.5), rot:q[4] || 0, kl:"bar"}); }
+  if(A.bb && b.rot && !b.nobb && b.kl !== "bar"){ var sn = Math.abs(Math.sin(b.rot * Math.PI / 180)) * b.w; b = Object.assign({}, b, {y:b.rot < 0 ? b.y + sn : b.y, h:Math.max(b.h - sn, b.h * .5)}); }
   var st = "left:" + (b.x / W * 100).toFixed(3) + "%;top:" + (b.y / H * 100).toFixed(3) + "%;width:" + (b.w / W * 100).toFixed(3) + "%;--hh:" + (b.h / W * 100).toFixed(3) + "cqw;--fs:" + (b.fs || 8) + ";" + (b.c ? "color:" + b.c + ";" : "") + (b.rot ? "--rot:" + b.rot + "deg;" : "") + (b.a ? "text-align:" + b.a + ";" : "") + (b.z ? "--zb:" + b.z + ";" : "") + (b.lh ? "line-height:" + b.lh + ";" : "");
-  var cls = "ab-b f-" + (b.f || "mono") + (b.x + b.w / 2 > W * .62 ? " re" : "") + (b.y > H * .62 ? " un" : "") + (b.rot ? " rot" : "") + (b.frei ? " frei" : "") + (b.nw ? " nw" : "");
+  var cls = "ab-b f-" + (b.f || "mono") + (b.x + b.w / 2 > W * .62 ? " re" : "") + (b.y > H * .62 ? " un" : "") + (b.rot ? " rot" : "") + (b.frei ? " frei" : "") + (b.nw ? " nw" : "") + (b.kl ? " " + b.kl : "");
   var h = "";
   if(b.k) h += '<div class="ab-k ' + (b.ks || A.ks || "") + '">' + (b.nr ? '<i class="ab-nr">' + b.nr + '</i>' : "") + mdl(b.k) + (b.p ? pgl(b.p, 0, A.buch) : "") + '</div>';
-  if(b.html) h += b.html;
+  if(b.html) h += b.kl === "bar" ? "<span>" + b.html + "</span>" : b.html;
   if(b.t) h += b.t.map(function(t){
    if(/^• /.test(t)) return '<p class="li">' + mdl(t.slice(2)) + '</p>';
    if(/^\d+(–\d+)?\. /.test(t)){ var m = /^(\S+) (.*)$/.exec(t); return '<p class="nu"><b>' + m[1] + '</b> ' + mdl(m[2]) + '</p>'; }
@@ -37,8 +39,9 @@ var MB_VERL = window.MB_VERL || [];
   document.querySelectorAll(".ab-sp .ab-b:not(.frei)").forEach(function(el){
    var k = 1; el.style.setProperty("--k", 1); el.style.height = "var(--hh)";
    var soll = el.clientHeight;
-   while((el.scrollHeight > soll + 1 || el.scrollWidth > el.clientWidth + 1) && k > .5){ k -= .03; el.style.setProperty("--k", k.toFixed(2)); }
-   el.style.height = "";
+   var bar = el.classList.contains("bar");
+   while(((!bar && el.scrollHeight > soll + 1) || el.scrollWidth > el.clientWidth + 1) && k > .5){ k -= .03; el.style.setProperty("--k", k.toFixed(2)); }
+   el.style.height = el.classList.contains("bar") ? "var(--hh)" : "";
   });
  }
  window.abtEinpassen = einpassen;

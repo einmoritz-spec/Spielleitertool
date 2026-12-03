@@ -6,8 +6,8 @@ var MB_VERL = window.MB_VERL || [];
  MB_VERL.push({id:"cleaving", t:"The Cleaving in Buskstätt", de:"Die Spaltung von Buskstätt", kurz:"Buskstätt", von:"Nils Koopmann", buch:"mb_adv", s:92, s2:93,
  W:1190.55, H:841.89, bild:"abt/cleaving-doppelseite", ks:"typ", bl:[
  {x:140, y:106, w:396, h:24, fs:6, lh:1.35, html:"<span style='font:700 1.9em/1 var(--mono)'>E</span>ine dunkel schimmernde " + W + " hat die Stadt überwuchert. Dinge und Wesen verschmelzen, die verdorbene Flora breitet sich aus. Nach nur einer Handvoll Wochen herrscht die " + W + " vor …"},
- {x:133.2, y:131.4, w:118, h:46, fs:6, t:["<span class='ab-kt'>Wirkung bei Berührung der " + W + "</span>","**1. Zähigkeit SG12 oder " + B + " werden:**","**2. Sie meidet die Berührung.**","**3. Halluzinationen.**","**4. Stechender Schmerz (W2).**"]},
- {x:252.7, y:140.3, w:224, h:24, rot:1.5, fs:6, t:["W3 Tage Ruhe, dann breitet sie sich über den Körper aus und lässt ihn mit Dingen und Wesen verschmelzen; nach [W4 × 3 Wochen] wird man einer der **GESPALTENEN,** ein Teil der " + W + "."]},
+ {x:133.2, y:131.4, w:156, h:46, fs:6, t:["<span class='ab-kt'>Wirkung bei Berührung der " + W + "</span>","**1. Zähigkeit SG12 oder " + B + " werden:**","**2. Sie meidet die Berührung.**","**3. Halluzinationen.**","**4. Stechender Schmerz (W2).**"]},
+ {x:292, y:140.3, w:186, h:28, rot:1.5, fs:6, t:["W3 Tage Ruhe, dann breitet sie sich über den Körper aus und lässt ihn mit Dingen und Wesen verschmelzen; nach [W4 × 3 Wochen] wird man einer der **GESPALTENEN,** ein Teil der " + W + "."]},
  {x:247.4, y:211.2, w:90, h:31, rot:1.5, fs:6, t:["<span class='ab-kt'>Sägewerk</span>","5 **GEHÖRNTE HUNDE.** 2 **SPALTEN** sich zusammen, die übrigen kläffen sie an."]},
  {x:246.9, y:246.5, w:90, h:16, rot:1.5, fs:6, t:["*(Geschicklichkeit SG12), um die Hunde zu überfallen oder zu meiden.*"]},
  {x:474, y:174.6, w:118, h:38, rot:1.5, fs:6, t:["<span class='ab-kt'>Der " + BEL + "-Bau</span>","Zerstörte Gebäude, Bäume und Büsche, ein Haufen Menschen- und Viehleichen."]},

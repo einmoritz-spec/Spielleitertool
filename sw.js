@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1532sq";
+const VERSION = "v1533sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -3149,16 +3149,13 @@ const FILES = [
   "blood/img/r-unten.webp",
   "blood/img/squat.webp",
   "blood/img/t-daten.webp",
-  "blood/img/t-lust.webp",
   "blood/img/t-magie.webp",
   "blood/img/t-muell.webp",
   "blood/img/t-regeln.webp",
   "blood/img/t-rudel.webp",
-  "blood/img/t-ruinen.webp",
   "blood/img/t-unterwegs.webp",
   "blood/img/t-vampire.webp",
   "blood/img/t-zeug.webp",
-  "blood/img/titel.webp",
   "blood/index.html",
   "blood/js/ansichten.js",
   "blood/js/app.js",

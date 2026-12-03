@@ -34,7 +34,7 @@ var MB_BIB = {
   {t:"Porkin the Void", f:"p", buch:"mb_z5"},{t:"Solitary Depths", f:"k", g:"wide", buch:"mb_z3"},{t:"Innistrad × Mörk Borg", f:"w", g:"wide", sub:"Ausrüstung", buch:"mb_z7"},{t:"Gutter PVNKS", f:"y", sub:"Cy_Borg", buch:"mb_z6", status:"bereit", route:"../cyborg/"}
  ],
  hacks:[
-  {t:"Cy_Borg", c:"h1", buch:"mb_h8", status:"bereit", route:"../cyborg/"},{t:"Ronin", c:"h2", buch:"mb_h1"},{t:"Bork Borg", c:"h3", buch:"mb_h2", status:"bereit", route:"../bork/"},{t:"Orc Borg", c:"h4", buch:"mb_h4", status:"bereit", route:"../orc/"},
+  {t:"Cy_Borg", c:"h1", buch:"mb_h8", status:"bereit", route:"../cyborg/"},{t:"Ronin", c:"h2", buch:"mb_h1", status:"bereit", route:"../ronin/"},{t:"Bork Borg", c:"h3", buch:"mb_h2", status:"bereit", route:"../bork/"},{t:"Orc Borg", c:"h4", buch:"mb_h4", status:"bereit", route:"../orc/"},
   {t:"Fisk Borg", c:"h5", buch:"mb_h5", status:"bereit", route:"../fisk/"},{t:"Star Borg", c:"h6", buch:"mb_h6", status:"bereit", route:"../star/"},{t:"Blood Borg", c:"h7", buch:"mb_h7", status:"bereit", route:"../blood/"},{t:"Dukk Borg", c:"h8", buch:"mb_h3", status:"bereit", route:"../dukk/"}
  ],
  material:[{t:"Charakterbogen", buch:"mb_m1", route:"bogen"},{t:"Cy-Karte", buch:"mb_m2"}]

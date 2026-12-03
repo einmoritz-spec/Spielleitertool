@@ -137,48 +137,64 @@
   return lay(sideHtml("regeln", id), b);
  };
 
- /* ---------- Ausrüstung ---------- */
- var ZB = {"Schweinesack":"a-sack","Pökelfleisch":"a-fleisch","Laserschneider":"a-laser","Mahlzeitpille":"a-mahlzeit","Schweineohr":"a-ohr","Stinkhübsch":"a-stink","Swinetech-Streichholz":"a-streichholz","Swinetech-Magnetenterhaken":"a-haken","Swinetech-Riechvisionsbrille":"a-brille","Swinetech-Fackel":"a-fackel"};
+  var ZB = {"Schweinesack":"a-sack","Pökelfleisch":"a-fleisch","Laserschneider":"a-laser","Mahlzeitpille":"a-mahlzeit","Schweineohr":"a-ohr","Stinkhübsch":"a-stink","Swinetech-Streichholz":"a-streichholz","Swinetech-Magnetenterhaken":"a-haken","Swinetech-Riechvisionsbrille":"a-brille","Swinetech-Fackel":"a-fackel"};
  var WB = {"Fritteuse":"w-fritteuse","Schinder":"w-schinder","Grazooka":"w-grazooka","Nadler":"w-nadler","Hacker":"w-hacker","Schweinespieß":"w-spiess","Ringelschwanz":"w-ringel","Picker":"w-picker","Kotelett":"w-kotelett","Schwartenschneider":"w-schwarten","Borstenrücken-Rasiermesser":"w-rasier","Schweinepiekser":"w-piekser","Vibroklinge":"w-vibrodolch"};
  var XB = {"Amp-Kanone":"x-amp","Todesscheibe":"x-scheibe","Augenficker":"x-augen","Harfendraht":"x-harfe","Heißhand-Bumm":"x-bumm","M42A-Impulswaffe":"x-m42","Phasenplasma-Waffe":"x-plasma","Railgun":"x-railgun","Schreipistole":"x-schrei","Sprazer-Gewehr":"x-sprazer"};
- function preisKarten(L){ return '<div class="pr">' + L.map(function(x){ return '<div><span>' + esc(x[0]) + '</span><i>' + esc(x[1]) + '</i></div>'; }).join("") + '</div>'; }
- function gk(n, t, bild, k){ return '<div class="cd gk">' + (bild ? '<img class="gi" src="' + IMG(bild) + '" alt="" onclick="zoom(this.src)">' : "") + '<div><h3>' + esc(n) + '</h3>' + (t ? '<p>' + esc(t) + '</p>' : "") + (k ? '<ul class="ul">' + k.map(function(x){ return '<li>' + esc(x) + '</li>'; }).join("") + '</ul>' : "") + '</div></div>'; }
+
+ function pf(P2, keys){ /* Preise zu einer Karte: alle Einträge, die mit einem der Schlüssel beginnen */
+  var out = [];
+  P2.forEach(function(x){ keys.forEach(function(k){ if(x[0].indexOf(k) === 0 && !out.some(function(o){ return o[2] === x[0]; })){ var l = x[0].slice(k.length).replace(/^[,\s]+/, ""); out.push([l, x[1], x[0]]); } }); });
+  return out;
+ }
+ function chips(L){ return L && L.length ? '<div class="chp">' + L.map(function(x){ return '<span>' + (x[0] ? '<em>' + esc(x[0]) + '</em>' : "") + '<b>' + esc(x[1]) + '</b></span>'; }).join("") + '</div>' : ""; }
+ function gk(n, t, bild, k, ch, kl){ return '<div class="cd gk ' + (kl || "") + '">' + (bild ? '<img class="gi" src="' + IMG(bild) + '" alt="" onclick="zoom(this.src)">' : "") + '<div><h3>' + esc(n) + '</h3>' + chips(ch) + (t ? '<p>' + esc(t) + '</p>' : "") + (k ? '<ul class="ul">' + k.map(function(x){ return '<li>' + esc(x) + '</li>'; }).join("") + '</ul>' : "") + '</div></div>'; }
+ function pk(x){ return x[1] ? [["Preis", x[1] + " Schlempe"]] : []; }
  VIEWS.zeug = function(a){
   var it = navItems("zeug"), id = sec(a[0], it), b = "";
   window.TH = "weiss";
   if(id === "munition"){
-   var M = PV.munition;
-   b = ti(M.t, M.p) + '<p class="lead">' + esc(PV.zeugIntro.text) + '</p><div class="zw2"><div>' + P(M.text) + '<div class="por2">' + img("m-kugeln") + img("m-nadler") + img("m-rakete") + '</div></div><div>' + h2("Preise", "Schlempe") + preisKarten(M.preise) + '</div></div>' +
-    '<div class="mas">' + M.arten.map(function(x){ return card(x.n, nl(x.l)); }).join("") + '</div>';
+   var M = PV.munition, MK = {"Kugeln":["Kugelmagazin","Lenkgeschoss"],"Hamiumstäbe":["Hamiumstab-Magazin"],"Nadeln":["Nadelmagazin"],"Plasma":["Plasma"],"Raketen":["Rakete"]};
+   b = ti(M.t, M.p) + '<div class="zw2"><div>' + P(PV.zeugIntro.text, "lead") + '</div><div>' + P(M.text) + '</div></div><div class="mas">' + M.arten.map(function(x){
+    var pr = pf(M.preise, MK[x.n]);
+    return '<div class="cd"><h3>' + esc(x.n) + '</h3><div class="nl">' + x.l.map(function(e){
+     var p = pr.filter(function(q){ var l = q[0].toLowerCase(), n = e[0].toLowerCase(); return l === n || (n === "vergiftet" && l.indexOf("vergiftet") >= 0) || (n === "lenkgeschoss" && q[2] === "Lenkgeschoss") || (n === "panzerbrechend" && l === "panzerbrechend"); })[0];
+     return '<div><b>' + esc(e[0]) + (p ? '<u>' + esc(p[1]) + '</u>' : "") + '</b><span>' + esc(e[1]) + '</span></div>'; }).join("") + '</div></div>'; }).join("") + '</div><div class="por2">' + img("m-kugeln") + img("m-nadler") + img("m-rakete") + '</div>';
   }else if(id === "ruestung"){
-   var R = PV.ruestung;
-   b = ti(R.t, R.p) + '<div class="zw2"><div>' + P(R.text, "lead") + '</div><div>' + preisKarten(R.preise) + '</div></div><div class="zw2">' + card("Rüstungsstufen", '<ul class="ul">' + R.stufen.map(function(s){ return '<li>' + esc(s) + '</li>'; }).join("") + '</ul>') + card("Besondere Verbesserungen", nl(R.besonders)) + '</div>' +
-    '<div class="cg zw">' + R.schilde.map(function(x, i){ return gk(x[0], x[1], i ? "" : "r-bubbler"); }).join("") + '</div>';
+   var R = PV.ruestung, grp = [["Tierhaut",["Tierhaut"]],["Hamium",["Hamium"]],["Netz & Technik",["Mark-I-Netz","Mark-II-Netz","Mark-III-Netz","Mark-IV"]],["SIS-Anzüge",["SIS-Anzug"]],["Krawall & Stase",["Krawall","SCHWEINS"]],["Leerenanzüge",["Leerenanzug"]]];
+   b = ti(R.t, R.p) + '<div class="zw2"><div>' + P(R.text, "lead") + '</div><div>' + card("Rüstungsstufen", '<ul class="ul">' + R.stufen.map(function(s){ return '<li>' + esc(s) + '</li>'; }).join("") + '</ul>') + '</div></div>' +
+    '<div class="cg">' + grp.map(function(g){ var L = []; R.preise.forEach(function(x){ if(g[1].some(function(k){ return x[0].indexOf(k) === 0; })) L.push(x); });
+     return '<div class="cd"><h3>' + g[0] + '</h3><div class="pr1">' + L.map(function(x){ return '<div><span>' + esc(x[0]) + '</span><i>' + esc(x[1]) + '</i></div>'; }).join("") + '</div></div>'; }).join("") + '</div>' +
+    h2("Besondere Verbesserungen") + '<div class="cg zw">' + R.besonders.map(function(x){ return gk(x[0], x[1]); }).join("") + '</div>' +
+    h2("Schilde") + '<div class="cg zw">' + R.schilde.map(function(x, i){ return gk(x[0], x[1], i ? "" : "r-bubbler", null, pk(R.preise.filter(function(p){ return p[0] === x[0]; })[0] || [])); }).join("") + '</div>';
   }else if(id === "ausruestung"){
-   window.TH = "gelb"; var A = PV.ausruestung;
-   b = ti(A.t, A.p) + preisKarten(A.preise) + '<div class="cg" style="margin-top:18px">' + A.items.map(function(x){ return gk(x.n, x.t, ZB[x.n]); }).join("") + '</div>';
+   window.TH = "gelb"; var A = PV.ausruestung, SK = {"Pökelfleisch":["Pökelfleisch"],"Schwebekarren":["Schwebekarren"],"Hyposprüher":["Hyposprüher"],"Reparaturset":["Reparaturset"],"Laserschneider":["Laserschneider"],"Saustrick":["Saustrick"],"Magnethandschellen":["Magnethandschellen"],"Mahlzeitpille":["Mahlzeitpille"],"Stimmungspille":["Stimmungspille"],"Schweinesack":["Schweinesack"],"Schweineohr":["Schweineohr"],"Braunes Gift":["Braunes Gift"],"Stinkhübsch":["Stinkhübsch"],"SCHWEINS-Weste":["SCHWEINS-Weste"],"Swinetech-Magnetenterhaken":["Swinetech-Magnetenterhaken"],"Swinetech-Streichholz":["Swinetech-Streichholz"],"Swinetech-Riechvisionsbrille":["Swinetech-Riechvisionsbrille"],"Swinetech-Fackel":["Swinetech-Fackel"]};
+   b = ti(A.t, A.p) + '<div class="cg">' + A.items.map(function(x){ var ch = pf(A.preise, SK[x.n] || []); if(x.n === "Stinkhübsch") ch = ch.map(function(c){ return [c[0].replace("„Kaum von Kacke zu unterscheiden“","kaum von Kacke zu unterscheiden"), c[1]]; });
+    return gk(x.n, x.t, ZB[x.n], null, ch.map(function(c){ return [c[0], c[1]]; })); }).join("") + '</div>';
   }else if(id === "batterie"){
    window.TH = "gelb"; var A2 = PV.ausruestung, B = A2.batterie, O = A2.ueberladen, T = A2.truffel, S = T.schnueffler;
-   b = '<div class="kl-kopf er"><div>' + ti(B.t, 130) + P(B.text, "lead") + nl(B.l) + '</div>' + img("a-batterie", "kbild") + '</div>' +
+   var pp = function(n){ return (A2.preise.filter(function(x){ return x[0] === n; })[0] || ["", ""])[1]; };
+   b = '<div class="kl-kopf er"><div>' + ti(B.t, 130) + chips([["Preis", pp("Batterie") + " Schlempe"]]) + P(B.text, "lead") + nl(B.l) + '</div>' + img("a-batterie", "kbild") + '</div>' +
     h2(O.t) + '<div class="sp2">' + P(O.text) + '</div>' + card("Überladungsboni", '<ul class="ul">' + O.boni.map(function(s){ return '<li>' + esc(s) + '</li>'; }).join("") + '</ul>') +
-    ti(T.t, T.p) + '<div class="zw2"><div>' + P(T.text, "lead") + '</div><div>' + nl(T.essen) + '<p class="warn">' + esc(T.tod) + '</p></div></div>' +
+    ti(T.t, T.p) + chips([["Information", pp("Datentrüffel, Information")], ["Akademie", pp("Datentrüffel, Akademie")], ["Fähigkeit", pp("Datentrüffel, Fähigkeit")], ["Psionik", pp("Datentrüffel, Psionik")]]) + '<div class="zw2"><div>' + P(T.text, "lead") + '</div><div>' + nl(T.essen) + '<p class="warn">' + esc(T.tod) + '</p></div></div>' +
     '<p>' + esc(T.minimum) + '</p><div class="cg zw">' + T.marken.map(function(s){ return '<div class="cd"><p>' + esc(s) + '</p></div>'; }).join("") + '</div>' +
-    '<div class="kl-kopf er">' + '<div>' + h2(S.t) + P(S.text) + '</div>' + img("a-schnueffler", "kbild") + '</div>';
+    '<div class="kl-kopf er"><div>' + h2(S.t) + chips([["Preis", pp("Datentrüffel-Schnüffler") + " Schlempe"]]) + P(S.text) + '</div>' + img("a-schnueffler", "kbild") + '</div>';
   }else if(id === "hackerset"){
    window.TH = "gelb"; var H = PV.hackerset;
-   b = '<div class="kl-kopf er"><div>' + ti(H.t, H.p) + P(H.text, "lead") + '</div>' + img("a-hacker", "kbild") + '</div>' +
-    '<div class="zw2"><div>' + h2("Die Mark hacken") + P(H.mark.text) + '<p class="warn">' + H.mark.l.map(esc).join(" · ") + '</p><p class="kl">' + esc(H.mark.beispiel) + '</p></div><div>' + P(H.tab.text) + '</div></div>' +
-    '<table class="tab hk"><tr>' + H.tab.spalten.map(function(s){ return '<th>' + esc(s) + '</th>'; }).join("") + '</tr>' + H.tab.l.map(function(r){ return '<tr><th>' + esc(r[0]) + '</th><td>' + esc(r[1]) + '</td><td>' + esc(r[2]) + '</td></tr>'; }).join("") + '</table>';
+   b = '<div class="kl-kopf er"><div>' + ti(H.t, H.p) + chips([["Preis", "100 Schlempe"]]) + P(H.text, "lead") + '</div>' + img("a-hacker", "kbild") + '</div>' +
+    '<div class="zw2"><div>' + h2("Die Mark hacken") + P(H.mark.text) + '<p class="warn">' + H.mark.l.map(esc).join(" · ") + '</p><p class="kl">' + esc(H.mark.beispiel) + '</p></div><div>' + h2("Gegenstände hacken") + P(H.tab.text) + '</div></div>' +
+    '<div class="hkg">' + H.tab.l.map(function(r){ return '<div class="hk1' + (r[2] === "Ja" ? " ja" : "") + '"><b>' + esc(r[0]) + '</b><span>' + esc(r[1]) + '</span>' + (r[2] === "Ja" ? '<u>Mark änderbar</u>' : "") + '</div>'; }).join("") + '</div>';
   }else if(id === "fahrzeuge"){
    var F = PV.fahrzeuge;
-   b = ti(F.t, F.p) + preisKarten(F.preise) + '<div class="cg zw" style="margin-top:18px">' + F.l.map(function(x){ return gk(x.n, x.t, "", x.k); }).join("") + '</div>';
+   b = ti(F.t, F.p) + '<div class="cg zw">' + F.l.map(function(x){ return gk(x.n, x.t, "", x.k, pf(F.preise, [x.n]).map(function(c){ return [c[0], c[1]]; })); }).join("") + '</div>';
   }else if(id === "waffen"){
-   var W = PV.waffen;
-   b = ti(W.t, W.p) + '<p class="sub">' + esc(W.hinweis) + '</p><table class="tab wf"><tr>' + W.w.map(function(s){ return '<th>' + esc(s) + '</th>'; }).join("") + '</tr>' + W.l.map(function(r){ return '<tr><td><b>' + esc(r[0]) + '</b></td><td>' + esc(r[1]) + '</td><td>' + esc(r[2]) + '</td><td>' + esc(r[3]) + '</td></tr>'; }).join("") + '</table>' +
-    '<div class="cg">' + W.b.map(function(x){ return gk(x[0], x[1], WB[x[0]]); }).join("") + '</div>';
+   var W = PV.waffen, AL = {"Vibroklinge":["Vibromesser","Vibroschwert"]};
+   b = ti(W.t, W.p) + '<p class="sub">' + esc(W.hinweis) + '</p><div class="cg">' + W.b.map(function(x){
+    var keys = AL[x[0]] || [x[0]], rows = W.l.filter(function(r){ return keys.some(function(k){ return r[0] === k || r[0].indexOf(k + ",") === 0; }); });
+    var tb = '<table class="mt">' + rows.map(function(r){ var nm = r[0].indexOf(",") > 0 ? r[0].slice(r[0].indexOf(",") + 1).trim() : r[0]; return '<tr>' + (rows.length === 1 ? "" : '<td>' + esc(nm) + '</td>') + '<td>' + esc(r[1]) + (r[1] === "1" || r[1] === "2" ? (r[1] === "1" ? " Hand" : " Hände") : "") + '</td><td>' + esc(r[2]) + '</td><td>' + esc(r[3]) + '</td></tr>'; }).join("") + '</table>';
+    return '<div class="cd gk w"><div><h3>' + esc(x[0]) + '</h3>' + '<div class="wkopf">' + (WB[x[0]] ? '<img class="gi" src="' + IMG(WB[x[0]]) + '" alt="" onclick="zoom(this.src)">' : "") + tb + '</div><p>' + esc(x[1]) + '</p></div></div>'; }).join("") + '</div>';
   }else if(id === "waffenplus"){
-   var X = PV.waffenPlus;
-   b = ti(X.t, X.p) + preisKarten(X.preise) + '<div class="cg" style="margin-top:18px">' + X.b.map(function(x){ return gk(x.n, x.t, XB[x.n], x.k); }).join("") + '</div>';
+   var X = PV.waffenPlus, XK = {"Amp-Kanone":["Amp-Kanone"],"Todesscheibe":["Todesscheibe"],"Augenficker":["Augenficker"],"Flammenwerfer":["Flammenwerfer"],"Granate":["Granate"],"Harfendraht":["Harfendraht"],"Heißhand-Bumm":["Heißhand-Bumm"],"M42A-Impulswaffe":["M42A-Impuls"],"Mini-Atombombe":["Mini-Atombombe"],"Neutronen-Pack":["Neutronen-Pack"],"Phasenplasma-Waffe":["Phasenplasma"],"Railgun":["Railgun"],"Schreipistole":["Schreipistole"],"Sprazer-Pistole":["Sprazer-Pistole"],"Sprazer-Gewehr":["Sprazer-Gewehr"]};
+   b = ti(X.t, X.p) + '<div class="cg">' + X.b.map(function(x){ return gk(x.n, x.t, XB[x.n], x.k, pf(X.preise, XK[x.n] || []).map(function(c){ return [c[0].replace(/^(Pistole|Gewehr)\s*/, "$1 ").trim(), c[1]]; })); }).join("") + '</div>';
   }
   return lay(sideHtml("zeug", id), b);
  };

@@ -370,3 +370,9 @@ body{font:400 15px/1.5 var(--mono)}
 .hk1{background:var(--cb);padding:8px 12px;display:flex;flex-direction:column;gap:2px;font-size:13px}.hk1 b{font:400 18px Anton;letter-spacing:.03em;text-transform:uppercase}.hk1.ja{border-left:4px solid var(--ak)}.hk1 u{text-decoration:none;font:700 11px var(--mono);text-transform:uppercase;letter-spacing:.06em;opacity:.7}
 .mas .cd .nl div{grid-template-columns:minmax(110px,auto) 1fr}
 .wkopf{flex-direction:column;align-items:flex-start}.wkopf .gi{width:100px;max-height:90px}.mt{width:100%}.mt td{white-space:nowrap}.mt td:first-child{white-space:normal}
+
+.cg.cm{display:block;columns:3 300px;column-gap:16px}.cg.cm.zw{columns:2 360px}
+.cg.cm>.cd{break-inside:avoid;margin:0 0 16px;display:inline-block;width:100%}
+.cd.gk{display:block}.cd.gk>.gi{float:left;margin:0 12px 4px 0}.cd.gk::after{content:"";display:block;clear:both}
+.gi.fr{float:right;margin:2px 0 4px 12px;width:84px;max-height:90px}
+.cd.gk.w .gi.fr{width:84px}

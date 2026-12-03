@@ -59,6 +59,7 @@ function sBuild(){
   MB_ORTE.tafeln.zettel.forEach(function(z){ sAdd(z.h || z.v || "Auftragstafel", "Tabellen › Auftragstafeln", "tabellen/tafeln", z.p, z, "mb_apo"); });
   MB_ORTE.besch.e.forEach(function(e){ sAdd(e.t, "Tabellen › Beschwörungen (" + e.n + ")", "tabellen/besch", e.p, e, "mb_apo"); });
  });
+ sTry(function(){ if(!window.MB_BOX) return; MB_BOX.orte.forEach(function(o){ sAdd(o.t, "Abenteuer › Box of Shadows", "abenteuer/box/" + o.k, o.p, o, "mb_z11"); (o.raeume || []).forEach(function(r){ sAdd(r.t, "Box of Shadows › " + o.nav, "abenteuer/box/" + o.k, r.p, r, "mb_z11"); }); }); });
  sTry(function(){ MB_HEIMSUCHUNG.forEach(function(h){ sAdd("Heimsuchung " + h.id, "Spieltisch › Kalender", "spiel", 17, h); }); });
  sTry(function(){ sAdd(MB_KALENDER.titel, "Spieltisch › Kalender", function(){ go("spiel"); setTimeout(function(){ SP.verse(); }, 60); }, MB_KALENDER.p, [MB_KALENDER.einleitung, MB_KALENDER.frage, MB_KALENDER.wuerfel, MB_KALENDER.quelle, MB_KALENDER.psalmen]); });
  sTry(function(){ sAdd("Ausgestoßene", "Kreaturen", function(){ KR.gr("aus"); }, MB_AUSGEST.p, MB_AUSGEST); });

@@ -3,7 +3,7 @@
    Ausnahmen: Bilder in Knöpfen/Links, Karten mit eigenen Hotspots, Buchseiten-Viewer, Icons. */
 (function(){
   if(window.Zeigen) return;
-  var SKIP_IN = ".topbar,.mobile-menu,.mm-panel,.tm-dd,.zg,#pvStage,.pv-stage,#mapScroll,#mapModal,.city-map,.mapbox,.eis-wrap,.ov-img,.bv-overlay,#bvOverlay,.book-tab,.pl-lb,.kat-lb,.os-lightbox,.map-lb";
+  var SKIP_IN = ".topbar,.mi-head,.mobile-menu,.mm-panel,.tm-dd,.zg,#pvStage,.pv-stage,#mapScroll,#mapModal,.city-map,.mapbox,.eis-wrap,.ov-img,.bv-overlay,#bvOverlay,.book-tab,.pl-lb,.kat-lb,.os-lightbox,.map-lb";
   var css = ".zg{position:fixed;inset:0;z-index:99999;background:#000;display:none;touch-action:none;user-select:none;-webkit-user-select:none}.zg.on{display:block}"
    +".zg-st{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden}"
    +".zg-st img{max-width:100vw;max-height:100vh;max-height:100dvh;object-fit:contain;will-change:transform;-webkit-user-drag:none;pointer-events:none}"

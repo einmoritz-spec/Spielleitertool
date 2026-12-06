@@ -111,6 +111,13 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
         return '<div class="kmrw ' + w.art + '"><h4>' + inl(w.n) + "</h4><div class=\"kmrc\">" + svg + w.q.map(function(q, i){ return '<span class="kmq q' + i + '">' + esc(q) + "</span>"; }).join("") +
           w.m.map(function(m){ var a = (m.a - 90) * Math.PI / 180, x = 50 + m.r * Math.cos(a), y = 50 + m.r * Math.sin(a);
             return '<a class="kmm' + (m.r ? "" : " gott") + '" style="left:' + x.toFixed(2) + "%;top:" + y.toFixed(2) + '%" onclick="kapZu(\'' + m.id + '\')"><i style="background-image:url(img/start/metall-' + m.img + '.webp)"></i><b>' + esc(m.n) + "</b><em>" + inl(m.w) + "</em></a>"; }).join("") + "</div>" + (w.leg ? '<div class="kmleg">' + inl(w.leg) + "</div>" : "") + "</div>"; }).join("") + "</div>";
+      case "igrid": window.__IGD = window.__IGD || {}; b.S = {cat:"", rng:"", tr:"", srt:"", view:b.art === "a" ? "l" : "k", q:""}; __IGD[b.id] = b;
+        return '<div class="ig ' + b.art + '" id="ig-' + b.id + '"><div class="igbar" id="igbar-' + b.id + '">' + igBar(b) + '</div><div class="igb" id="igb-' + b.id + '">' + igBody(b) + "</div></div>";
+      case "kits": return '<div class="kkit">' + b.x.map(function(k){ return '<div class="kki2"><div class="kkh"><b>' + inl(k.n) + '</b>' + (k.de ? "<em>" + inl(k.de) + "</em>" : "") + '</div><dl>' +
+          [["Waffen", k.w], ["Rüstung", k.r], ["Ausrüstung", k.a]].map(function(r){ return "<dt>" + r[0] + "</dt><dd>" + inl(r[1]) + "</dd>"; }).join("") +
+          '</dl><div class="kkc">' + (k.c ? '<span><i>Ära 1</i><b>' + inl(k.c[0]) + ' bx</b></span><span><i>Ära 2</i><b>' + inl(k.c[1]) + ' bx</b></span>' : '<span class="kein">Kein Startgeld</span>') + "</div>" +
+          (k.h ? '<div class="kkb"><b>' + inl(k.h[0]) + "</b><p>" + inl(k.h[1]) + "</p></div>" : "") + "</div>"; }).join("") + "</div>";
+      case "muenzen": return '<div class="kmz' + (b.img ? " mi" : "") + '">' + (b.img ? '<div class="kmzi"><img src="img/' + b.img + '.webp" alt=""></div>' : "") + b.x.map(function(m){ return '<div class="kmzc"><div class="kmzw"><b>' + inl(m.w) + "</b><small>bx</small></div><h4>" + inl(m.n) + "</h4><p>" + inl(m.t) + '</p><div class="kmzs">' + (m.s || []).map(function(x){ return "<span>" + inl(x) + "</span>"; }).join("") + "</div></div>"; }).join("") + "</div>";
       case "mtab": return '<div class="kmt"><div class="kmth"><span></span><span>Metall</span><span>Allomantie</span><span>Feruchemie</span></div>' + b.x.map(function(m){
           return '<a class="kmtr" onclick="kapZu(\'' + m.id + '\')"><i style="background-image:url(img/start/metall-' + m.img + '.webp)"></i><span class="kmtn"><b>' + esc(m.n) + "</b><small>" + esc(m.en) + "</small></span>" +
             [m.a, m.f].map(function(x){ return '<span class="kmtx"><span>' + inl(x[0]) + '</span><small><span class="nm">' + esc(x[1]) + "</span> · " + inl(x[2]) + "</small></span>"; }).join("") + "</a>"; }).join("") + "</div>";
@@ -123,6 +130,53 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     }
     return "";
   }
+
+  /* Filterbare Gegenstands-Ansicht (Waffen, Rüstungen, Ausrüstung): Karten oder Tabelle */
+  function igBase(t){ return String(t).replace(/ ?\[.*$/, "").replace(/^Unique.*/, ""); }
+  function igFilter(b){ var S = b.S, q = (S.q || "").toLowerCase();
+    var r = b.items.filter(function(o){
+      if(S.cat && o.cat !== S.cat) return false;
+      if(b.art === "a" && !S.cat && !q && o.nur) return false;
+      if(S.rng === "n" && !(o.rng === "n" && !o.fw)) return false;
+      if(S.rng === "f" && !(o.rng === "f" && !o.fw)) return false;
+      if(S.rng === "g" && !o.fw) return false;
+      if(S.tr && (o.tr || []).concat(o.ex || []).map(igBase).indexOf(S.tr) < 0) return false;
+      if(q && (o.n + " " + (o.en || "") + " " + (o.b || "")).toLowerCase().indexOf(q) < 0) return false;
+      return true; });
+    var k = S.srt; if(k) r = r.slice().sort(function(a, c){ return k === "n" ? a.n.localeCompare(c.n, "de") : k === "p" ? (a.pn - c.pn) : k === "g" ? (a.wn - c.wn) : 0; });
+    return r; }
+  function igChip(b, k, v, lab){ return '<span class="' + (b.S[k] === v ? "on" : "") + '" onclick="igSet(\'' + b.id + "','" + k + "','" + v + '\')">' + lab + "</span>"; }
+  function igBar(b){ var h = "", S = b.S;
+    if(b.cats) h += '<div class="igr1">' + igChip(b, "cat", "", "Alle") + b.cats.map(function(c){ return igChip(b, "cat", c[0], inl(c[1])); }).join("") + "</div>";
+    if(b.art === "w") h += '<div class="igr1 s">' + igChip(b, "rng", "", "Nah und Fern") + igChip(b, "rng", "n", "Nahkampf") + igChip(b, "rng", "f", "Fernkampf") + igChip(b, "rng", "g", "Feuerwaffen") + "</div>";
+    var ctl = "";
+    if(b.art !== "a"){
+      var tr = {}; b.items.forEach(function(o){ (o.tr || []).concat(o.ex || []).forEach(function(t){ var x = igBase(t); if(x) tr[x] = 1; }); });
+      ctl += '<label>Eigenschaft <select onchange="igSet(\'' + b.id + "','tr',this.value)\"><option value=\"\">alle</option>" + Object.keys(tr).sort().map(function(x){ return '<option' + (S.tr === x ? " selected" : "") + ">" + x + "</option>"; }).join("") + "</select></label>" +
+        '<label>Sortierung <select onchange="igSet(\'' + b.id + "','srt',this.value)\">" + [["", "wie im Buch"], ["n", "Name"], ["p", "Preis"], ["g", "Gewicht"]].map(function(x){ return '<option value="' + x[0] + '"' + (S.srt === x[0] ? " selected" : "") + ">" + x[1] + "</option>"; }).join("") + "</select></label>" +
+        '<span class="igv">' + igChip(b, "view", "k", "Karten") + igChip(b, "view", "t", "Tabelle") + "</span>";
+    } else ctl += '<input type="search" placeholder="Suchen …" value="' + esc(S.q) + '" oninput="igQ(\'' + b.id + "',this.value)\">";
+    return h + '<div class="igr2">' + ctl + "</div>"; }
+  function igTr(b, o){ return (o.tr || []).map(function(t){ var k = igBase(t); return '<span class="igt' + (b.S.tr === k ? " on" : "") + '"' + (k ? ' onclick="igSet(\'' + b.id + "','tr','" + k + '\')" title="Nur Einträge mit dieser Eigenschaft"' : "") + ">" + inl(t) + "</span>"; }).join(""); }
+  function igEx(b, o){ return (o.ex || []).map(function(t){ var k = igBase(t); return '<span class="ige' + (b.S.tr === k ? " on" : "") + '"' + (k ? ' onclick="igSet(\'' + b.id + "','tr','" + k + '\')" style="cursor:pointer" title="Nur Einträge mit dieser Eigenschaft"' : "") + ">" + inl(t) + "</span>"; }).join(""); }
+  function igBody(b){ var L = igFilter(b), S = b.S, w = b.art === "w", a = b.art === "a";
+    if(!L.length) return '<div class="igleer">Nichts gefunden.</div>';
+    if(a) return '<div class="igz">' + L.map(function(o){ return '<div class="igzr' + (o.nur ? " nur" : "") + '"><div class="igzn"><b>' + inl(o.n) + "</b>" + (o.en ? "<em>" + inl(o.en) + "</em>" : "") + '</div><div class="igzt">' + (o.b ? inl(o.b) : (o.nur ? "nur zur Ausschmückung, keine eigenen Regeln" : "")) + '</div><div class="igzw">' + inl(o.w) + '</div><div class="igzp">' + inl(o.p) + "</div></div>"; }).join("") + "</div>";
+    if(S.view === "t"){
+      var hd = w ? ["Name", "Skill", "Schaden", "Reichweite", "Eigenschaften", "Mit Expertise", "Gewicht", "Preis"] : ["Name", "Deflect", "Eigenschaften", "Mit Expertise", "Gewicht", "Preis"];
+      return '<div class="ktbl igt2 w"><table><thead><tr>' + hd.map(function(x){ return "<th>" + x + "</th>"; }).join("") + "</tr></thead><tbody>" + L.map(function(o){
+        var c = w ? [o.sk, o.m ? o.m[0] + " " + o.m[1] : "—", o.rt, igTr(b, o) || "—", igEx(b, o) || "—", o.w, o.p] : [o.m[0], igTr(b, o) || "—", igEx(b, o) || "—", o.w, o.p];
+        return "<tr><td><b>" + inl(o.n) + "</b>" + (o.era ? " " + inl("{ERA" + o.era + "}") : "") + "</td>" + c.map(function(x){ return "<td>" + (typeof x === "string" && x.indexOf("<span") === 0 ? x : inl(x)) + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>"; }
+    return '<div class="igg">' + L.map(function(o){
+      return '<div class="igc' + (o.img ? (o.wide ? " wd" : "") : " ni") + '">' + (o.img ? '<div class="igi"><img src="img/gal/mb-handbook/full/' + o.img + '.webp" alt="" loading="lazy"></div>' : "") +
+        '<div class="igk"><div class="igh"><b>' + inl(o.n) + "</b>" + (o.en ? "<em>" + inl(o.en) + "</em>" : "") + (o.era ? inl(" {ERA" + o.era + "}") : "") + (o.nur ? '<span class="ignur">nur als Belohnung</span>' : "") + "</div>" +
+        '<div class="igm">' + (w ? '<span class="igd"><b>' + inl(o.m ? o.m[0] : "—") + "</b><small>" + esc(o.m ? o.m[1] || "" : "") + "</small></span><span class=\"igrg\">" + inl(o.rt) + "</span>" + (o.sk ? '<span class="igsk">' + inl(o.sk) + "</span>" : "") : '<span class="igd def"><small>Deflect</small><b>' + inl(o.m[0]) + "</b></span>") + "</div>" +
+        '<div class="igtr">' + (igTr(b, o) || '<span class="igk0">keine Eigenschaften</span>') + "</div>" +
+        (o.ex && o.ex.length ? '<div class="igtr x"><i>mit Expertise</i>' + igEx(b, o) + "</div>" : "") +
+        (o.b ? '<p class="igp">' + inl(o.b) + "</p>" : "") +
+        '<div class="igf"><span>' + inl(o.w) + "</span><b>" + inl(o.p) + "</b></div></div></div>"; }).join("") + "</div>"; }
+  window.igSet = function(id, k, v){ var b = __IGD[id]; b.S[k] = (k !== "view" && b.S[k] === v) ? "" : v; document.getElementById("igbar-" + id).innerHTML = igBar(b); document.getElementById("igb-" + id).innerHTML = igBody(b); };
+  window.igQ = function(id, v){ var b = __IGD[id]; b.S.q = v; document.getElementById("igb-" + id).innerHTML = igBody(b); };
   window.kapBl = bl; window.kapInl = inl;
   /* Darstellung eines Kapitels: Seitenleiste (Abschnitte) + alle Abschnitte flach untereinander */
   window.kapHtml = function(K, buch){

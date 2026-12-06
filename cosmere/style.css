@@ -504,6 +504,7 @@ body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);bor
 .klg.medaille .klb img{height:100%;width:auto;aspect-ratio:1;max-height:204px;border-radius:50%;filter:none;
   box-shadow:0 0 0 3px #c9a24a,0 0 0 5px rgba(255,255,255,.9),0 0 0 6px rgba(201,162,74,.6),0 8px 18px rgba(20,30,60,.35),inset 0 0 0 1px rgba(255,255,255,.15)}
 .klg.q.medaille .klb img{max-height:300px;height:auto;width:min(100%,300px)}
+@media(max-width:560px){.klg.q.medaille .klb{height:auto;padding:18px 10px}.klg.q.medaille .klb img{width:min(100%,240px)}}
 /* quer: Bild links, Text rechts */
 .klg.q .klt{flex-direction:row}
 .klg.q .klb{width:34%;height:auto;min-height:220px;align-items:center;border-bottom:0;border-right:3px solid #c9a24a;padding:16px 10px}

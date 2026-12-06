@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1593sq";
+const VERSION = "v1594sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -261,6 +261,27 @@ const FILES = [
   "cosmere/img/fs/ralanat.webp",
   "cosmere/js/data/sl/sl-handbook-erschaffung.js",
   "cosmere/js/data/mb/mb-handbook-erschaffung.js",
+  "cosmere/js/data/mb/mb-handbook-herkunft-a.js",
+  "cosmere/js/data/mb/mb-handbook-herkunft-b.js",
+  "cosmere/img/mb/herkunft-auftakt.webp",
+  "cosmere/img/gal/mb-handbook/full/s035-choosing-human-ancestry-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s036-origins-melaan-reveals-her-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s040-guise-lord-renoux-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s042-origins-koloss-blooded-family-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s042-origins-koloss-blooded-family-02.webp",
+  "cosmere/img/gal/mb-handbook/full/s043-origins-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s043-origins-skizze-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s044-origins-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s044-origins-luthadel-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s045-origins-outer-dominances-names-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s045-origins-terris-dominance-expertise-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s046-origins-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s046-origins-koloss-blooded-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s048-origins-left-right-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s048-origins-left-right-02.webp",
+  "cosmere/img/gal/mb-handbook/full/s048-origins-left-right-03.webp",
+  "cosmere/img/gal/mb-handbook/full/s049-origins-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s049-origins-terris-artist-left-01.webp",
   "cosmere/img/gal/mb-handbook/full/s023-young-spook-01.webp",
   "cosmere/img/gal/mb-handbook/full/s027-more-than-tineye-01.webp",
   "cosmere/img/gal/mb-handbook/full/s031-survivor-flames-01.webp",

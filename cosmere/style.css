@@ -671,3 +671,78 @@ body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);bor
 .fausr{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}.fausr .fr1{min-width:140px}
 
 .era{display:inline-block;font-size:.66em;line-height:1.5;padding:0 7px;margin:0 2px;border-radius:9px;border:1px solid var(--gold);color:var(--gold-dunkel);vertical-align:.12em;white-space:nowrap}.era.e2{background:rgba(197,158,87,.18)}
+
+/* ===== Mistborn-Kapitelbausteine: Tore, Figurenreihe, Kulturen, Talentbaum, Raster ===== */
+.kras{display:grid;grid-template-columns:repeat(var(--sp,2),minmax(0,1fr));gap:0 20px;align-items:start;clear:both}
+.kras>.ktal{margin:10px 0}
+@media(max-width:900px){.kras{grid-template-columns:1fr}}
+.blink{animation:kBlink 1.6s ease-out}
+@keyframes kBlink{0%{box-shadow:0 0 0 3px rgba(197,158,87,.9)}100%{box-shadow:0 0 0 14px rgba(197,158,87,0)}}
+
+.ktore{display:grid;grid-template-columns:repeat(var(--sp,3),minmax(0,1fr));gap:14px;margin:20px 0 28px;clear:both}
+.kto{position:relative;display:block;height:380px;overflow:hidden;cursor:pointer;background:#1d1c1f;border:1px solid rgba(197,158,87,.55);outline:1px solid rgba(197,158,87,.25);outline-offset:4px;margin:5px;text-decoration:none}
+.ktob{position:absolute;inset:0;background-size:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .6s;filter:saturate(.85)}
+.kto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,19,22,0) 30%,rgba(20,19,22,.82) 68%,rgba(20,19,22,.96))}
+.kto:hover .ktob{transform:scale(1.06);filter:saturate(1.05)}
+.ktot{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:0 22px 20px;display:flex;flex-direction:column;align-items:flex-start;gap:6px;color:#e9e4dc}
+.ktot small{font:600 10.5px Laski,Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.ktot b{font:400 30px/1 var(--titel);letter-spacing:.05em;color:#f3eee6}
+.ktot i{font:italic 15px/1.4 var(--serif,Georgia),serif;color:#cfc8bd;max-width:34ch}
+.ktot .era{margin:0}
+.ktot::before{content:"";position:absolute;left:22px;top:-14px;width:46px;height:1px;background:var(--gold)}
+
+.kreihe{position:relative;display:flex;align-items:flex-end;justify-content:center;gap:2px;margin:18px 0 30px;padding:30px 18px 0;clear:both;
+  background:radial-gradient(ellipse at 50% 115%,rgba(197,158,87,.25),transparent 62%),linear-gradient(180deg,#2c2b30,#18171a);border-top:1px solid rgba(197,158,87,.6);border-bottom:1px solid rgba(197,158,87,.6);overflow:hidden}
+.kreihe::before{content:"";position:absolute;inset:0;background:url(img/start/nebel-2.webp) center 30%/cover no-repeat;opacity:.16;mix-blend-mode:screen;pointer-events:none;animation:cosNebel 18s ease-in-out infinite alternate}
+.krf{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;flex:1 1 0;min-width:0;cursor:pointer;text-decoration:none}
+.krf:hover{z-index:2}
+.krb{height:290px;display:flex;align-items:flex-end;justify-content:center;width:100%}
+.krb img{height:270px;width:auto;max-width:none;filter:drop-shadow(0 6px 10px rgba(0,0,0,.6)) brightness(.92);transition:transform .45s cubic-bezier(.2,.7,.2,1),filter .45s;transform-origin:50% 100%}
+.krf:hover .krb img{transform:translateY(-8px) scale(1.04);filter:drop-shadow(0 10px 16px rgba(0,0,0,.7)) brightness(1.05)}
+.krf b{display:block;width:100%;margin-top:-2px;padding:8px 2px 12px;text-align:center;font:600 9.5px/1.25 Laski,Inter,sans-serif;letter-spacing:.1em;hyphens:manual;text-transform:uppercase;color:#d9d2c6;background:linear-gradient(180deg,rgba(29,28,31,0),rgba(29,28,31,.9) 40%);transition:color .3s}
+.krf:hover b{color:var(--gold-hell)}
+.krg{position:relative;z-index:1;align-self:stretch;writing-mode:vertical-rl;transform:rotate(180deg);display:flex;align-items:center;justify-content:center;padding:0 10px;margin:0 8px 12px;font:600 10px Laski,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);border-left:1px solid rgba(197,158,87,.45)}
+
+.kkul{display:grid;grid-template-columns:230px minmax(0,1fr) 300px;gap:0;margin:22px 0;background:rgba(255,255,255,.5);border:1px solid var(--linie);border-top:2px solid var(--gold);clear:both;scroll-margin-top:120px}
+.kkul.ohne{grid-template-columns:minmax(0,1fr) 300px}
+.kkf{position:relative;display:flex;align-items:flex-start;justify-content:center;padding:26px 10px 20px;background:url(img/gal/mb-handbook/full/s043-origins-skizze-01.webp) 50% 14px/120% auto no-repeat,linear-gradient(180deg,rgba(60,58,62,.04),rgba(60,58,62,.12));border-right:1px solid var(--linie);overflow:hidden}
+.kkf img{position:sticky;top:130px;max-height:480px;max-width:100%;filter:drop-shadow(0 5px 8px rgba(30,25,20,.3))}
+.kkm{padding:16px 24px 8px}
+.kkm p{margin:0 0 10px}
+.kkh{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid var(--linie)}
+.kkh b{font:400 26px/1.05 var(--titel);letter-spacing:.04em;color:var(--tinte)}
+.kkh small{flex-basis:100%;font:600 10.5px Laski,Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#9c7420}
+.kka{padding:16px 18px 10px;background:linear-gradient(180deg,#26252a,#1d1c1f);color:#ddd6cb;font-size:14.5px;line-height:1.48}
+.kka h5{margin:0 0 7px;font:600 10px Laski,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.kka p{margin:0 0 9px}
+.kkn2{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 16px}
+.kkn2 span{padding:2px 7px;font:12.5px/1.4 Inter,sans-serif;color:#efe9df;background:rgba(197,158,87,.13);border:1px solid rgba(197,158,87,.28);border-radius:2px}
+@media(max-width:1000px){.kkul{grid-template-columns:170px minmax(0,1fr)}.kkul .kka{grid-column:1/-1}.kkul.ohne{grid-template-columns:1fr}}
+@media(max-width:600px){.kkul{grid-template-columns:1fr}.kkf{height:300px;border-right:0}.kkf img{max-height:290px}}
+
+.ktree{position:relative;margin:18px 0 26px;padding:16px 18px 20px;background:radial-gradient(ellipse at 50% 0%,rgba(197,158,87,.16),transparent 55%),linear-gradient(180deg,#2c2b30,#18171a);border:1px solid rgba(197,158,87,.55);outline:1px solid rgba(197,158,87,.22);outline-offset:4px;clear:both}
+.ktree h4{margin:0 0 12px;text-align:center;font:400 20px var(--titel);letter-spacing:.08em;text-transform:uppercase;color:var(--gold-hell)}
+.ktf{position:relative;height:calc(var(--rows) * var(--rh))}
+.ktf svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ktf path{fill:none;stroke:rgba(197,158,87,.7);stroke-width:2;vector-effect:non-scaling-stroke}
+.ktf path.oder{stroke-dasharray:5 4}
+.ktn{position:absolute;transform:translateX(-50%);width:calc(100% / var(--cols) - 22px);max-width:300px;height:calc(var(--rh) - 22px);margin-top:11px;display:flex;flex-direction:column;gap:3px;padding:9px 12px;overflow:hidden;cursor:pointer;
+  background:linear-gradient(180deg,#f3eee6,#e4ddd2);border:1px solid #b99a5c;box-shadow:0 4px 12px rgba(0,0,0,.4);color:#2a2627;font-size:13px;line-height:1.35;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.ktn:hover{transform:translateX(-50%) translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.5)}
+.ktn.key{background:linear-gradient(180deg,#3c3a3e,#29282c);color:#e9e4dc;border-color:var(--gold)}
+.ktnh{display:flex;align-items:center;gap:7px}
+.ktnh b{font:700 14px/1.15 Laski,sans-serif}
+.ktn.key .ktnh b{color:var(--gold-hell)}
+.ktn .vor{font:600 10px/1.25 Laski,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#9c7420}
+.ktn.key .vor{color:var(--gold)}
+body.mb .kkg.dunkel .kki{background:linear-gradient(180deg,#2f2e33,#1d1c1f);border-color:rgba(197,158,87,.45)}
+.kkm{font-size:16.5px;line-height:1.55}
+.kkul.ohne .kkm{padding-top:14px}
+.kras>.kkul{margin:10px 0;grid-template-columns:1fr;height:calc(100% - 20px);display:flex;flex-direction:column}
+.kras>.kkul .kkm{flex:1}
+.kras>.kkul .kka{padding:14px 18px 8px}
+.kfig.b{width:44%;max-width:470px}
+.kfig.v.auftakt img{max-height:440px;width:100%;object-position:50% 35%;border-radius:0;box-shadow:0 10px 30px rgba(20,19,22,.25)}
+body.mb .kgi b{color:var(--tinte)}
+body.mb .kgi{border-left-color:var(--gold)}
+.kab h2 .era{font:500 12px/1 Inter,sans-serif;letter-spacing:.02em;text-transform:none;vertical-align:.45em;margin-left:4px}

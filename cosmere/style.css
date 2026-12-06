@@ -24,9 +24,9 @@
   --titel:PenumbraSans,Penumbra,Plantin,Georgia,serif;
 }
 *{box-sizing:border-box}
-html{scrollbar-width:thin}
-body{margin:0;font-family:Plantin,Georgia,serif;-webkit-font-smoothing:antialiased;background:var(--papier) url(img/start/sl-papier.webp) center top/1440px auto;color:var(--tinte);min-height:100vh}
-body.mb{--kopf:#1d1c1f;--kopf2:#3c3a3e;--papier:#efebe6;--tinte:#2a2627;--tinte2:#6d6560;--linie:rgba(42,38,39,.18);background:var(--papier) url(img/start/mb-papier.webp) center top/1440px auto}
+html{scrollbar-width:thin;scrollbar-color:rgba(29,53,96,.35) transparent}
+body{margin:0;font-family:Plantin,Georgia,serif;-webkit-font-smoothing:antialiased;background:url(img/start/sl-papier-kopf.webp) center top/1440px auto no-repeat,url(img/start/sl-papier-kachel.webp) center top/1076px auto repeat,var(--papier);color:var(--tinte);min-height:100vh}
+body.mb{--kopf:#1d1c1f;--kopf2:#3c3a3e;--papier:#efebe6;--tinte:#2a2627;--tinte2:#6d6560;--linie:rgba(42,38,39,.18);background:url(img/start/mb-papier-kopf.webp) center top/1440px auto no-repeat,url(img/start/mb-papier-kachel.webp) center top/1060px auto repeat,var(--papier)}
 img{display:block}
 a{color:inherit}
 button{font:inherit;color:inherit}
@@ -71,9 +71,9 @@ body.weg .topbar,body.weg .unterleiste{display:none!important}
 /* Burger-Menü */
 .mm-backdrop{position:fixed;inset:0;z-index:90;background:rgba(5,8,15,.5);display:none}
 .mm-backdrop.on{display:block}
-.mm-panel{position:fixed;top:0;right:0;bottom:0;z-index:91;width:330px;max-width:92vw;overflow:auto;background:var(--kopf);color:#dfe4ee;padding:18px 0 30px;transform:translateX(100%);transition:transform .22s;box-shadow:-10px 0 40px rgba(0,0,0,.4)}
+.mm-panel{position:fixed;top:0;right:0;bottom:0;z-index:91;width:330px;max-width:92vw;overflow:auto;background:var(--kopf);color:#dfe4ee;padding:18px 0 30px;transform:translateX(100%);transition:transform .22s,box-shadow .22s;box-shadow:none}
 body.mb .mm-panel{background:#232226}
-.mm-panel.on{transform:none}
+.mm-panel.on{transform:none;box-shadow:-10px 0 40px rgba(0,0,0,.4)}
 .mm-panel h3{margin:16px 22px 6px;font:600 10.5px Laski,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
 .mm-panel button{display:flex;justify-content:space-between;gap:10px;width:100%;text-align:left;background:none;border:0;padding:7px 22px;font:14px Laski,sans-serif;cursor:pointer;color:#dfe4ee}
 .mm-panel button:hover{background:rgba(255,255,255,.06)}

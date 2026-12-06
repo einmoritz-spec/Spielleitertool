@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1573sq";
+const VERSION = "v1574sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -190,7 +190,8 @@ const FILES = [
   "cosmere/img/start/mb-legacy-medaillon.webp",
   "cosmere/img/start/mb-luthadel.webp",
   "cosmere/img/start/mb-medaillon.webp",
-  "cosmere/img/start/mb-papier.webp",
+  "cosmere/img/start/mb-papier-kopf.webp",
+  "cosmere/img/start/mb-papier-kachel.webp",
   "cosmere/img/start/mb-regeln.webp",
   "cosmere/img/start/mb-spielleitung.webp",
   "cosmere/img/start/mb-welt.webp",
@@ -226,7 +227,8 @@ const FILES = [
   "cosmere/img/start/sl-figuren.webp",
   "cosmere/img/start/sl-firststep.webp",
   "cosmere/img/start/sl-medaillon.webp",
-  "cosmere/img/start/sl-papier.webp",
+  "cosmere/img/start/sl-papier-kopf.webp",
+  "cosmere/img/start/sl-papier-kachel.webp",
   "cosmere/img/start/sl-regeln.webp",
   "cosmere/img/start/sl-s209.webp",
   "cosmere/img/start/sl-spielleitung.webp",

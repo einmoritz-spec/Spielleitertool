@@ -7,8 +7,8 @@ COS.abs("sl", "roshar", [
       {n:"Gärten", b:"Die Menschen Roshars haben gelernt, Pflanzen zu züchten, die sich weniger bereitwillig zurückziehen. Zusammen mit Techniken zur Wachstumslenkung schaffen Gärtner prächtige Ziergärten oder einzelne Zimmerpflanzen."},
       {n:"Regionale Unterschiede", b:"Am Ostrand des Kontinents, wo die Highstorms am stärksten sind, wachsen die meisten Pflanzen in gut geschützten Senken, den Laits. Nur wenige zähe Arten sprießen auf offenem Gelände, etwa Knobweed, das seine Samen vom Sturmwind verbreiten lässt. Im Westen, wo die Stürme viel milder sind, ist die Vegetation weniger empfindlich und zieht sich langsam oder gar nicht zurück."}
     ]},
-    {t:"spalten", x:[[
-      {t:"h4", x:"Rockbuds"},
+    {t:"bild", src:"welt/lait", r:"r", x:"Eine herausgerissene Tagebuchseite mit roten und weißen Pflanzen unter einem Felsvorsprung: „Die obere Lippe der Formation, die den Lait bildet, zeigt deutliche Crem-Ablagerungen … Die Pflanzen hier sind längst nicht so üppig wie auf Vaters Gütern oder auch nur in Kharbranth, doch sie wachsen mit verbissener Entschlossenheit.“"},
+    {t:"h4", x:"Rockbuds"},
       "Der rosharische Begriff *Rockbud* bezeichnet sowohl eine bestimmte Pflanze (die echte oder gemeine Rockbud) als auch viele Arten mit felsartiger Außenschale. Viele davon werden so groß wie ein Fass.",
       "Für ihre Schalen ziehen Rockbuds Minerale aus Cremwasser und Umgebung. Rockbuds, die auf Steinbauten Wurzeln schlagen, müssen sorgfältig entfernt werden, sonst zerfressen sie den Stein und machen ihn brüchig.",
       {t:"h4", x:"Shalebark"},
@@ -17,10 +17,7 @@ COS.abs("sl", "roshar", [
       {t:"h4", x:"Bäume"},
       "Auch Roshars Bäume haben sich ihrer Umwelt angepasst. Die Dalewillows mit ihrer Steinrinde haben lange Wedel, die sich im Wind drehen. Jella-Bäume nehmen Crem auf, um Stamm und Äste zu verstärken (deren rote, nadelartige Blätter sich zum Schutz zurückziehen); das Crem verleiht ihnen ihre hellbraune Farbe und raue Struktur. Makam-Bäume liefern ein starkes, aber leichtes Holz, aus dem etwa die beweglichen Brücken der Alethi-Kriegslager gebaut werden.",
       {t:"h4", x:"Feldfrüchte"},
-      "Grundnahrungsmittel Roshars sind Lavis, Tallew und Clema, arbeitsintensive Getreide, die überall angebaut werden. Aus Clema wird das körnige Clemabrot gebacken. Tallew lässt sich monatelang lagern, eignet sich also für Rationen und wird meist gekocht oder gedämpft und gewürzt. Lavis-Körner werden zerstoßen und mit Gewürzen zu Kuma verarbeitet oder als Beilage gedämpft. Aus Tallew und Lavis lassen sich auch alkoholische Getränke brauen oder brennen."
-    ],[
-      {t:"bild", src:"welt/lait", r:"v", x:"Eine herausgerissene Tagebuchseite mit roten und weißen Pflanzen unter einem Felsvorsprung: „Die obere Lippe der Formation, die den Lait bildet, zeigt deutliche Crem-Ablagerungen … Die Pflanzen hier sind längst nicht so üppig wie auf Vaters Gütern oder auch nur in Kharbranth, doch sie wachsen mit verbissener Entschlossenheit.“"}
-    ]]},
+      "Grundnahrungsmittel Roshars sind Lavis, Tallew und Clema, arbeitsintensive Getreide, die überall angebaut werden. Aus Clema wird das körnige Clemabrot gebacken. Tallew lässt sich monatelang lagern, eignet sich also für Rationen und wird meist gekocht oder gedämpft und gewürzt. Lavis-Körner werden zerstoßen und mit Gewürzen zu Kuma verarbeitet oder als Beilage gedämpft. Aus Tallew und Lavis lassen sich auch alkoholische Getränke brauen oder brennen.",
     {t:"h4", x:"Heilpflanzen"},
     "Manche Pflanzen Roshars haben heilende Wirkung. Kapitel 7 des Stormlight Handbook beschreibt ihre Regeleffekte, Kapitel 3 das Sammeln von Ressourcen mit Survival.",
     {t:"glos", sp:3, x:[
@@ -56,15 +53,12 @@ COS.abs("sl", "roshar", [
       ["Yu-nerig","Eine halb im Wasser lebende Greatshell der Nordküste Roshars."],
       ["Lanceryn","Eine heute ausgestorbene Greatshell, einst heimisch auf den Inseln von Aimia."]
     ]},
-    {t:"spalten", x:[[
-      {t:"h4", x:"Andere Schalentiere"},
+    {t:"bild", src:"welt/cremlinge", r:"r", x:"Cremlings und Lifespren."},
+    {t:"h4", x:"Andere Schalentiere"},
       "Abgesehen von den Greatshells sind die meisten heimischen Tiere kleinere Arten mit harter Schale oder biegsamem Panzer.",
       "Zahllose winzige Aasfresser werden als **Cremlings** zusammengefasst. Sie gelten als Plage und fressen alles von Pflanzen und Aas bis zu lebender Beute.",
       "Viele größere Krebstiere sind domestiziert oder gelten sogar als Haustiere. **Chulls** sind große Schalentiere, die Karawanen ziehen und andere schwere Arbeit leisten. **Gumfrem** sind Weidetiere, die wegen ihrer Gemhearts gehalten werden, mit denen man Fleisch soulcastet.",
-      "In den Regionen leben noch andere Wildtiere. **Whitespines** sind listige, tödliche und sehr bewegliche Raubtiere. **Axehinds** sind schlanke, vierbeinige Pflanzenfresser mit wenig Panzer; man jagt sie wegen ihres Fleisches, doch sie sind scheu und mit schnellen, kraftvollen Sprüngen schwer zu fangen."
-    ],[
-      {t:"bild", src:"welt/cremlinge", r:"v", x:"Cremlings und Lifespren."}
-    ]]},
+      "In den Regionen leben noch andere Wildtiere. **Whitespines** sind listige, tödliche und sehr bewegliche Raubtiere. **Axehinds** sind schlanke, vierbeinige Pflanzenfresser mit wenig Panzer; man jagt sie wegen ihres Fleisches, doch sie sind scheu und mit schnellen, kraftvollen Sprüngen schwer zu fangen.",
     {t:"h4", x:"Tiere ohne Schale"},
     "Selten im Vergleich zu den Krebstieren, gibt es doch einige heimische Arten ohne Schale oder Panzer, darunter verschiedene Wasserbewohner (etwa Süß- und Salzwasserfische) und mehrere Landtiere.",
     {t:"glos", sp:3, x:[

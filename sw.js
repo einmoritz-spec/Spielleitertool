@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1596sq";
+const VERSION = "v1597sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -272,6 +272,27 @@ const FILES = [
   "cosmere/js/data/mb/mb-handbook-pfade-leader.js",
   "cosmere/js/data/mb/mb-handbook-pfade-scholar.js",
   "cosmere/js/data/mb/mb-handbook-pfade-warrior.js",
+  "cosmere/js/data/mb/mb-handbook-metallgeborene-a.js",
+  "cosmere/js/data/mb/mb-handbook-metallgeborene-misting.js",
+  "cosmere/js/data/mb/mb-handbook-metallgeborene-mistborn.js",
+  "cosmere/js/data/mb/mb-handbook-metallgeborene-feruchemist.js",
+  "cosmere/js/data/mb/mb-handbook-metallgeborene-ferring.js",
+  "cosmere/js/data/mb/mb-handbook-metallgeborene-twinborn.js",
+  "cosmere/img/gal/mb-handbook/full/s129-ganzseitig-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s133-metalborn-paths-zane-lands-pewter-fueled-blow-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s135-metalborn-paths-clubs-creates-coppercloud-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s140-ganzseitig-misting-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s140-misting-snap-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s144-metalborn-paths-mistborn-riots-obligators-fear-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s146-ganzseitig-mistborn-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s146-mistborn-snap-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s150-feruchemist-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s150-ganzseitig-feruchemist-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s151-metalborn-paths-gold-ferring-taps-health-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s154-ferring-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s154-ganzseitig-ferring-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s156-metalborn-paths-building-twinborn-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s160-ganzseitig-deandra-scicluna-logan-feliciano-01.webp",
   "cosmere/img/mb/werte-auftakt.webp",
   "cosmere/img/gal/mb-handbook/full/s053-character-statistics-strong-characters-excel-01.webp",
   "cosmere/img/gal/mb-handbook/full/s055-character-statistics-twinborn-performer-01.webp",

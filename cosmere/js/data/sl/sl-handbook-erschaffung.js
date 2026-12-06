@@ -61,13 +61,13 @@ COS.kap("sl", {
       {t:"h", x:"Zugehörige Werte festhalten"},
       "Deine Attributwerte bestimmen, wie gut du in verwandten Bereichen bist, unter anderem in den folgenden:",
       {t:"ul", x:[
-        "Deine Strength bestimmt deine Tragkraft, also das schwerste Gewicht, das du heben kannst.",
+        "Deine Strength bestimmt deine Hebekraft, also das schwerste Gewicht, das du heben kannst.",
         "Dein Speed bestimmt deine Bewegungsrate, also wie schnell und weit du dich unter Druck bewegen kannst.",
         "Deine Willpower bestimmt deinen Recovery Die, also wie wirksam du Health und Focus wiederherstellst.",
         "Deine Awareness bestimmt deine Sinnesreichweite. Wenn dein Hauptsinn überfordert ist (etwa in einem donnernden Großsturm oder in einem lichtlosen Raum), legt die Sinnesreichweite fest, wie weit du mit anderen Fähigkeiten (etwa Geruch, Tastsinn oder Intuition) wahrnehmen kannst."
       ]},
       "Intellect und Presence sind genauso wichtig wie die obigen Attribute, doch du musst dazu jetzt noch nichts auf deinem Charakterbogen festhalten.",
-      "**Auf deinem Charakterbogen.** Sieh zunächst in der Tabelle „Lifting and Carrying Capacity“ im Abschnitt „Strength“ in Kapitel 3 nach und trage die angegebene Tragkraft auf die Vorderseite deines Bogens ein. Ist deine Strength zum Beispiel 2, beträgt deine Tragkraft 200 Pfund.",
+      "**Auf deinem Charakterbogen.** Sieh zunächst in der Tabelle „Hebe- und Tragkraft“ im Abschnitt „Strength“ in Kapitel 3 nach und trage die angegebene Hebekraft auf die Vorderseite deines Bogens ein. Ist deine Strength zum Beispiel 2, beträgt deine Hebekraft 200 Pfund.",
       "Sieh dann in der Tabelle „Movement Rate“ im Abschnitt „Speed“ in Kapitel 3 nach und trage die angegebene Bewegungsrate auf die Vorderseite deines Bogens ein. Ist dein Speed zum Beispiel 3, beträgt deine Bewegungsrate 30 Fuß pro Aktion.",
       "Sieh als Nächstes in der Tabelle „Recovery Die“ im Abschnitt „Willpower“ in Kapitel 3 nach und trage die angegebene Würfelgröße auf die Vorderseite deines Bogens ein. Ist deine Willpower zum Beispiel 2, ist dein Recovery Die ein W6.",
       "Sieh schließlich in der Tabelle „Senses Range“ im Abschnitt „Awareness“ in Kapitel 3 nach und trage die angegebene Reichweite auf die Vorderseite deines Bogens ein. Ist deine Awareness zum Beispiel 3, kannst du bis zu 20 Fuß mühelos wahrnehmen, selbst wenn dein Hauptsinn beeinträchtigt ist."

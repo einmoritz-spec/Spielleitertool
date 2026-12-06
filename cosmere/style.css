@@ -746,3 +746,81 @@ body.mb .kkg.dunkel .kki{background:linear-gradient(180deg,#2f2e33,#1d1c1f);bord
 body.mb .kgi b{color:var(--tinte)}
 body.mb .kgi{border-left-color:var(--gold)}
 .kab h2 .era{font:500 12px/1 Inter,sans-serif;letter-spacing:.02em;text-transform:none;vertical-align:.45em;margin-left:4px}
+
+/* ===== Mistborn Werte: Reiche, Attributkarten, Pools, Skills, Beispiele ===== */
+.r-p{--rc:#a33a2c;--rc2:rgba(163,58,44,.1)}
+.r-g{--rc:#3c5f7d;--rc2:rgba(60,95,125,.1)}
+.r-s{--rc:#a87b2c;--rc2:rgba(168,123,44,.11)}
+.kreiche{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 26px;clear:both}
+.krei{background:rgba(255,255,255,.6);border:1px solid var(--linie);border-top:4px solid var(--rc);padding:14px 16px 10px}
+.kreih{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:10px}
+.kreih b{font:400 24px/1 var(--titel);letter-spacing:.05em;text-transform:uppercase;color:var(--rc)}
+.kreih small{font:600 10px Laski,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--tinte2)}
+.kreia{display:flex;gap:6px;margin-bottom:8px}
+.kreia span{flex:1;text-align:center;padding:7px 4px;background:var(--rc);color:#fff;font:600 13px Laski,sans-serif;letter-spacing:.06em}
+.kreis{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:10px}
+.kreis span{padding:2px 8px;background:var(--rc2);border:1px solid color-mix(in srgb,var(--rc) 30%,transparent);font:13px/1.45 Inter,sans-serif;color:var(--tinte)}
+.krei dl{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:0;font-size:14.5px}
+.krei dt{font:600 10.5px/1.9 Laski,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--tinte2)}
+.krei dd{margin:0}
+
+.katt{position:relative;background:rgba(255,255,255,.6);border:1px solid var(--linie);border-left:4px solid var(--rc);padding:14px 18px 12px;margin:10px 0;overflow:hidden;font-size:15.5px;line-height:1.5}
+.katt p{margin:0 0 8px}
+.kath{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.katk{display:inline-flex;align-items:center;justify-content:center;width:50px;height:50px;border-radius:50%;background:var(--rc);color:#fff;font:700 14px Laski,sans-serif;letter-spacing:.06em;box-shadow:0 0 0 3px #fff,0 0 0 4px var(--rc)}
+.kath b{display:block;font:400 25px/1 var(--titel);letter-spacing:.05em;text-transform:uppercase;color:var(--tinte)}
+.kath small{display:block;margin-top:4px;font:600 10px Laski,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--rc)}
+.katt .ktbl{margin:8px 0 10px}
+.katt .ktbl table{font-size:13.5px}
+.katt h4{margin:12px 0 4px;font-size:14px}
+.katfx{margin-top:10px;padding-top:9px;border-top:1px dashed var(--linie);display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.katfx h5{width:100%;margin:0 0 3px;font:600 10px Laski,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--tinte2)}
+.katfx span{padding:2px 8px;background:var(--rc2);font:12.5px/1.45 Inter,sans-serif}
+.kati{float:right;max-height:250px;max-width:42%;margin:-4px -6px 6px 12px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.25))}
+
+.kpool{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0 24px;clear:both}
+.kpo{background:rgba(255,255,255,.6);border:1px solid var(--linie);padding:0 18px 10px;font-size:15.5px;line-height:1.5}
+.kpo p{margin:0 0 8px}
+.kpoh{margin:0 -18px 0;padding:14px 18px 10px;background:linear-gradient(180deg,var(--rc),color-mix(in srgb,var(--rc) 80%,#000));color:#fff}
+.kpoh small{display:block;font:600 10px Laski,sans-serif;letter-spacing:.22em;text-transform:uppercase;opacity:.85}
+.kpoh b{font:400 30px/1.1 var(--titel);letter-spacing:.05em;text-transform:uppercase}
+.kpof{margin:0 -18px 12px;padding:10px 18px;background:var(--rc2);border-bottom:1px solid var(--linie);font:600 15px/1.35 Laski,Inter,sans-serif;color:var(--rc);text-align:center}
+@media(max-width:900px){.kpool,.kreiche{grid-template-columns:1fr}}
+
+.kskl{background:rgba(255,255,255,.62);border:1px solid var(--linie);border-top:3px solid var(--rc);padding:12px 16px 10px;margin:10px 0;font-size:15px;line-height:1.5;scroll-margin-top:120px}
+.kskl p{margin:0 0 8px}
+.ksklh{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.ksklh b{font:400 22px/1 var(--titel);letter-spacing:.05em;text-transform:uppercase;color:var(--tinte)}
+.ksa{display:inline-block;padding:3px 9px;background:var(--rc);color:#fff;font:600 10.5px/1.3 Laski,sans-serif;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.kgv{margin-top:8px;padding:8px 12px 4px;background:var(--rc2);border-left:3px solid var(--rc)}
+.kgv h5{margin:0 0 4px;font:600 10px Laski,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--rc)}
+.kgv ul{margin:0;padding-left:18px;font-size:14.5px}
+.kgv li{margin:0 0 4px}
+.kras>.kbox{margin:10px 0}
+
+.kbsp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0 26px;clear:both}
+.kbs{background:rgba(255,255,255,.62);border:1px solid var(--linie);border-top:3px solid var(--rc);padding:12px 14px 12px;font-size:14px;line-height:1.45}
+.kbsh{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.kdc{font:400 20px/1 var(--titel);letter-spacing:.04em;color:var(--rc)}
+.kbsa{margin:0 0 10px;font:italic 15.5px/1.45 var(--serif,Georgia),serif;color:var(--tinte)}
+.kbsg{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.kbsg>div{padding:7px 10px;background:rgba(42,38,39,.04);border-left:3px solid #999}
+.kbsg h5{display:flex;align-items:center;gap:6px;margin:0 0 3px;font:600 10px Laski,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.kbsg p{margin:0}
+.kbsg .e{border-left-color:#4d7a4a}.kbsg .e h5{color:#3f6a3c}
+.kbsg .m{border-left-color:#8a3a30}.kbsg .m h5{color:#8a3a30}
+.kbsg .o{border-left-color:var(--gold)}.kbsg .o h5{color:#8f7136}
+.kbsg .k{border-left-color:#5a5560}.kbsg .k h5{color:#4a4550}
+.kbsg .ak{transform:scale(.85)}
+@media(max-width:900px){.kbsp{grid-template-columns:1fr}}
+.katt .ktbl table{width:100%}
+.kdc{font:700 17px/1 Laski,Inter,sans-serif;letter-spacing:.06em}
+.kras:has(>.kkarte){align-items:stretch}
+body.mb .kras>.kkarte{margin:10px 0;padding:12px 16px 8px;font-size:15px;line-height:1.5;background:rgba(255,255,255,.6);border-top:3px solid var(--gold)}
+body.mb .kras>.kkarte .kth b{font:400 21px/1 var(--titel);letter-spacing:.05em;text-transform:uppercase}
+body.mb .kras>.kkarte p{margin:0 0 8px}
+.kras:has(>.kskl){align-items:stretch}
+.kras>.kskl{display:flex;flex-direction:column}
+.kras>.kskl .kgv{margin-top:auto}
+.kras>.kskl .kgv{margin-top:auto;position:relative;top:0}
+.kras>.kskl>p:last-of-type{margin-bottom:10px}

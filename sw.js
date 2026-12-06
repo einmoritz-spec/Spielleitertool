@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1594sq";
+const VERSION = "v1595sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -263,6 +263,16 @@ const FILES = [
   "cosmere/js/data/mb/mb-handbook-erschaffung.js",
   "cosmere/js/data/mb/mb-handbook-herkunft-a.js",
   "cosmere/js/data/mb/mb-handbook-herkunft-b.js",
+  "cosmere/js/data/mb/mb-handbook-werte-a.js",
+  "cosmere/js/data/mb/mb-handbook-werte-b.js",
+  "cosmere/img/mb/werte-auftakt.webp",
+  "cosmere/img/gal/mb-handbook/full/s053-character-statistics-strong-characters-excel-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s055-character-statistics-twinborn-performer-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s058-around-gun-like-ranette-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s060-mistborn-tries-hide-pursuing-inquisitor-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s062-skilled-iron-misting-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s064-kelsier-intimidates-hazekiller-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s067-changing-die-size-01.webp",
   "cosmere/img/mb/herkunft-auftakt.webp",
   "cosmere/img/gal/mb-handbook/full/s035-choosing-human-ancestry-01.webp",
   "cosmere/img/gal/mb-handbook/full/s036-origins-melaan-reveals-her-01.webp",

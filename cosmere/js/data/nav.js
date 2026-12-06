@@ -41,6 +41,7 @@ var COS_SET = {
         ["shadesmar","Shadesmar","Shadesmar","sl-world-guide",169,[
           ["Geografie","Geography",169],["Spren in Shadesmar","Shadesmar Spren",173],["Reisen nach Shadesmar","Traveling to Shadesmar",175],
           ["Abenteuer in Shadesmar","Adventuring in Shadesmar",177],["Szenen in Shadesmar","Shadesmar Scenes",179]]],
+        ["aussprache","Aussprache","Pronunciation Guide","sl-world-guide",268],
         ["karte","Karte","Map of Roshar","sl-welcome",12]
       ]},
       {id:"figuren", t:"Figuren", bild:"start/sl-figuren", unter:[

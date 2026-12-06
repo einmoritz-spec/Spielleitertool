@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1605sq";
+const VERSION = "v1606sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -315,6 +315,10 @@ const FILES = [
   "cosmere/js/data/mb/mb-handbook-kampf-c.js",
   "cosmere/js/data/mb/mb-handbook-gespraeche-a.js",
   "cosmere/js/data/mb/mb-handbook-gespraeche-b.js",
+  "cosmere/js/data/mb/mb-handbook-endeavors-a.js",
+  "cosmere/js/data/mb/mb-handbook-endeavors-b.js",
+  "cosmere/js/data/mb/mb-handbook-endeavors-c.js",
+  "cosmere/js/data/mb/mb-handbook-endeavors-d.js",
   "cosmere/img/gal/mb-handbook/full/s326-targeting-range-01.webp",
   "cosmere/img/gal/mb-handbook/full/s330-combat-variant-using-grid-01.webp",
   "cosmere/img/gal/mb-handbook/full/s331-corners-01.webp",
@@ -322,6 +326,11 @@ const FILES = [
   "cosmere/img/gal/mb-handbook/full/s336-conversations-shan-elariel-converses-other-01.webp",
   "cosmere/img/gal/mb-handbook/full/s338-conversations-grifter-talks-his-way-01.webp",
   "cosmere/img/gal/mb-handbook/full/s339-conversations-scheme-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s341-ganzseitig-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s346-endeavors-steel-inquisitor-investigates-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s347-inals-they-attack-pcs-investigative-web-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s349-mission-endeavors-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s351-inquisitor-pursues-her-01.webp",
   "cosmere/img/gal/mb-handbook/ico-kaempfer.webp",
   "cosmere/img/gal/mb-handbook/ico-feuer.webp",
   "cosmere/img/gal/mb-handbook/ico-sturz.webp",
@@ -332,6 +341,10 @@ const FILES = [
   "cosmere/img/gal/mb-handbook/ico-rastes.webp",
   "cosmere/img/gal/mb-handbook/ico-wayne.webp",
   "cosmere/img/gal/mb-handbook/ico-delphette.webp",
+  "cosmere/img/gal/mb-handbook/ico-marasi.webp",
+  "cosmere/img/gal/mb-handbook/ico-inquisitor.webp",
+  "cosmere/img/gal/mb-handbook/ico-laterne.webp",
+  "cosmere/img/gal/mb-handbook/ico-vin.webp",
   "cosmere/img/gal/mb-handbook/full/s319-ganzseitig-01.webp",
   "cosmere/img/gal/mb-handbook/full/s318-lessie-wax-said-lessie-she-01.webp",
   "cosmere/img/gal/mb-handbook/full/s303-jak-elizandra-llama-01.webp",

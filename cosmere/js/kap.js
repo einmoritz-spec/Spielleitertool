@@ -1,0 +1,52 @@
+/* Cosmere – Kapiteltexte: Registry (COS.kap / COS.abs) und Darstellung der Blöcke.
+   Datenformat: plan/cosmere/DATENFORMAT.md. Kapitel-id = Unterpunkt-id in nav.js (z. B. "erschaffung"). */
+window.COS = window.COS || {K:{}};
+COS.kap = function(set, o){ (COS.K[set] = COS.K[set] || {})[o.id] = o; };
+COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschnitte = k.abschnitte.concat(arr); };
+
+(function(){
+  var AK = {A1:["1","1 Aktion"], A2:["2","2 Aktionen"], A3:["3","3 Aktionen"], FREI:["F","Freie Aktion"], REAKT:["R","Reaktion"], PASSIV:["∞","Immer aktiv"], SPEZ:["S","Sonderaktivierung"], OPP:["O","Opportunity"], KOMP:["K","Complication"]};
+  function ak(k){ var a = AK[k]; return a ? '<span class="ak ' + k + '" title="' + a[1] + '">' + a[0] + "</span>" : ""; }
+  function inl(s){
+    return esc(s).replace(/\{(A1|A2|A3|FREI|REAKT|PASSIV|SPEZ|OPP|KOMP)\}/g, function(m, k){ return ak(k); })
+      .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*(.+?)\*/g, "<i>$1</i>");
+  }
+  function bl(arr){ return (arr || []).map(blk).join(""); }
+  function blk(b){
+    if(typeof b === "string") return "<p>" + inl(b) + "</p>";
+    switch(b.t){
+      case "h": return "<h3>" + inl(b.x) + "</h3>";
+      case "h4": return "<h4>" + inl(b.x) + "</h4>";
+      case "ul": return "<ul>" + b.x.map(function(x){ return "<li>" + inl(x) + "</li>"; }).join("") + "</ul>";
+      case "ol": return "<ol>" + b.x.map(function(x){ return "<li>" + inl(x) + "</li>"; }).join("") + "</ol>";
+      case "dl": return '<dl class="kdl">' + b.x.map(function(x){ return "<dt>" + inl(x[0]) + "</dt><dd>" + inl(x[1]) + "</dd>"; }).join("") + "</dl>";
+      case "box": return '<aside class="kbox">' + (b.h ? "<h4>" + inl(b.h) + "</h4>" : "") + bl(b.b) + "</aside>";
+      case "vl": return '<blockquote class="kvl">' + inl(b.x) + "</blockquote>";
+      case "zitat": return '<blockquote class="kzit">' + inl(b.x) + (b.wer ? "<cite>" + inl(b.wer) + "</cite>" : "") + "</blockquote>";
+      case "tbl": return '<div class="ktbl">' + (b.h ? "<h4>" + inl(b.h) + "</h4>" : "") + "<table><thead><tr>" + b.head.map(function(x){ return "<th>" + inl(x) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+        b.rows.map(function(r){ return "<tr>" + r.map(function(c){ return "<td>" + inl(c) + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>";
+      case "talent": return '<div class="ktal"><div class="kth"><b>' + inl(b.n) + "</b>" + (b.akt ? ak(b.akt) : "") + (b.vor ? '<span class="vor">' + inl(b.vor) + "</span>" : "") + "</div>" + (b.fl ? '<p class="fl">' + inl(b.fl) + "</p>" : "") + bl(b.b) + "</div>";
+      case "karte": return '<div class="ktal kkarte"><div class="kth"><b>' + inl(b.n) + "</b>" + (b.k ? '<span class="vor">' + inl(b.k) + "</span>" : "") + "</div>" + bl(b.b) + "</div>";
+      case "baum": return '<div class="kbaum"><h4>' + inl(b.n) + "</h4>" + b.x.map(function(r){ return '<div class="kbn">' + ak(r[0]) + "<b>" + inl(r[1]) + "</b>" + (r[2] ? '<span class="vor">' + inl(r[2]) + "</span>" : "") + (r[3] ? "<span>" + inl(r[3]) + "</span>" : "") + "</div>"; }).join("") + "</div>";
+    }
+    return "";
+  }
+  /* Darstellung eines Kapitels: Seitenleiste (Abschnitte) + alle Abschnitte flach untereinander */
+  window.kapHtml = function(K, buch){
+    var A = K.abschnitte;
+    var side = '<nav class="skap" id="skap"><button class="fold" title="Einklappen" onclick="kapFold()">‹</button>' +
+      A.map(function(a){ return '<a data-id="' + a.id + '" onclick="kapZu(\'' + a.id + '\')">' + esc(a.t) + "</a>"; }).join("") + "</nav>";
+    var txt = A.map(function(a){
+      return '<section class="kab" id="kab-' + a.id + '"><h2>' + inl(a.t) + (a.p ? pgl(buch, a.p) : "") + "</h2>" + bl(a.b) + "</section>";
+    }).join("");
+    return '<div class="kap' + (window.__kapZu ? " zu" : "") + '">' + side + '<div class="ktext">' + txt + "</div></div>";
+  };
+  window.kapZu = function(id){ var e = document.getElementById("kab-" + id); if(e) scrollTo({top:e.getBoundingClientRect().top + scrollY - 110, behavior:"smooth"}); };
+  window.kapFold = function(){ window.__kapZu = !window.__kapZu; var k = document.querySelector(".kap"); if(k) k.classList.toggle("zu", window.__kapZu); };
+  window.kapSpy = function(){
+    var secs = [].slice.call(document.querySelectorAll(".kab")); if(!secs.length) return;
+    function on(){ var cur = secs[0]; secs.forEach(function(s){ if(s.getBoundingClientRect().top < 140) cur = s; });
+      [].forEach.call(document.querySelectorAll("#skap a"), function(a){ a.classList.toggle("on", "kab-" + a.dataset.id === cur.id); }); }
+    window.onscroll = on; on();
+  };
+})();

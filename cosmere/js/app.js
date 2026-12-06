@@ -55,6 +55,11 @@ function viewBereich(set, bid, uid){
   if(teile) ende = Math.max(ende, teile[teile.length - 1][2] + 1);
   if(u[0] === "karte") ende = u[4] + 1;
   var h = '<div class="kkopf"><div><h1>' + esc(u[1]) + '</h1><div class="en">' + esc(u[2]) + " · " + esc(COS_BUECHER[buch].name) + "</div></div>" + pgl(buch, u[4]) + "</div>";
+  var KK = window.COS && COS.K[set] && COS.K[set][u[0]];
+  if(KK){
+    h += kapHtml(KK, buch) + bildStreifen(buch, u[4], ende, "Bilder aus dem Kapitel");
+    return {html:h, unter:B.unter.map(function(x){ return [set + "/" + bid + "/" + x[0], x[1], x === u]; }), tab:bid, kap:1};
+  }
   if(teile){
     h += '<div class="kacheln ' + art + '">' + teile.map(function(t, i){
       var bis = bisSeite(teile, i, ende), img = t[3] ? "img/" + t[3] + ".webp" : erstesBild(buch, t[2], bis);
@@ -117,6 +122,7 @@ function render(){
   APP.className = start ? "" : "inhalt";
   APP.innerHTML = r.html; scrollTo(0, same ? y : 0);
   kopf(v, r);
+  window.onscroll = null; if(r.kap) kapSpy();
   if(v === "sl" && !h[1]) streifenInit();
   document.title = v === "sl" ? "Stormlight" : v === "mb" ? "Mistborn" : "Cosmere";
 }

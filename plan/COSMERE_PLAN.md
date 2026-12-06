@@ -160,3 +160,8 @@ Design-Grundlagen: Buch-Schriften aus den PDFs (`build_fonts.py`; Plantin, Laski
 - Galerien: 1.462 Bilder aus allen 9 PDFs (`img/gal/<buch>/full|thumb`, `js/data/bilder-<buch>.js`, Skripte `plan/cosmere/scripts/` + `galerie.py` in /home/claude/cos).
 - Titelschrift: U und Ü in Penumbra ergänzt (aus Kapitälchen-u bzw. Ä-Punkten); Titel werden groß gesetzt (ß → SS).
 - Nächster Schritt: Etappe 3 (Stormlight Charaktere übersetzen) – Gerüstseiten werden dann durch echten Inhalt ersetzt.
+
+## 13. Stand Etappe 3 (6. Dez. 2026) – läuft
+- Baustein `cosmere/js/kap.js` (COS.kap/COS.abs, Blockdarstellung, Seitenleiste mit Abschnitten, ‹ einklappbar); Kapitel-id = Unterpunkt-id aus nav.js; Datei je Kapitel unter `cosmere/js/data/sl/`.
+- Fertig: Handbook Kap. 1 „Erschaffung“ (11 Abschnitte, übersetzt). Rohtext aller Handbook-Kapitel mit `plan/cosmere/scripts/rohtext.py` erzeugbar (landet in `quellen/`).
+- Offen: Kap. 2 Herkunft, 3 Werte, 4 Heroische Pfade, 5 Radiantenpfade, 6 Wogen, 7 Gegenstände, 8 Ziele.

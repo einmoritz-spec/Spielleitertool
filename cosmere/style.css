@@ -1,0 +1,257 @@
+/* Cosmere RPG – Stormlight (Roshar) und Mistborn (Scadrial). Schriften aus den Buch-PDFs (Umlaute ergänzt). */
+@font-face{font-family:Plantin;src:url(fonts/cos-plantin.woff2);font-display:swap}
+@font-face{font-family:Plantin;font-weight:700;src:url(fonts/cos-plantin-bold.woff2);font-display:swap}
+@font-face{font-family:Plantin;font-style:italic;src:url(fonts/cos-plantin-italic.woff2);font-display:swap}
+@font-face{font-family:Laski;src:url(fonts/cos-laski.woff2);font-display:swap}
+@font-face{font-family:Laski;font-weight:600;src:url(fonts/cos-laski-bold.woff2);font-display:swap}
+@font-face{font-family:Laski;font-weight:700;src:url(fonts/cos-laski-bold.woff2);font-display:swap}
+@font-face{font-family:Penumbra;src:url(fonts/cos-penumbra-serif.woff2);font-display:swap}
+@font-face{font-family:PenumbraSans;src:url(fonts/cos-penumbra-sans.woff2);font-display:swap}
+/* ß fehlt in den Buch-Teilsätzen */
+@font-face{font-family:Plantin;src:url(../assets/fonts/eb-garamond-latin-400-normal.woff2);unicode-range:U+00DF}
+@font-face{font-family:Plantin;font-weight:700;src:url(../assets/fonts/eb-garamond-latin-700-normal.woff2);unicode-range:U+00DF}
+@font-face{font-family:Plantin;font-style:italic;src:url(../assets/fonts/eb-garamond-latin-400-italic.woff2);unicode-range:U+00DF}
+@font-face{font-family:Laski;src:url(../assets/fonts/figtree-latin-400-normal.woff2);unicode-range:U+00DF}
+@font-face{font-family:Laski;font-weight:600;src:url(../assets/fonts/figtree-latin-600-normal.woff2);unicode-range:U+00DF}
+@font-face{font-family:Laski;font-weight:700;src:url(../assets/fonts/figtree-latin-600-normal.woff2);unicode-range:U+00DF}
+
+:root{
+  --gold:#c59e57; --gold-hell:#e2c58a; --gold-dunkel:#8f7136;
+  --navy:#121a2e; --navy2:#1a2642; --navy3:#24345a; --sl-blau:#3f6db5;
+  --graphit:#1d1c1f; --graphit2:#323134; --mb-rot:#a33a2c;
+  --TOP:56px; --UNTER:42px;
+  --kopf:var(--navy); --kopf2:var(--navy2); --papier:#eef0f3; --tinte:#16233f; --tinte2:#55617a; --linie:rgba(22,35,63,.16);
+  --titel:PenumbraSans,Penumbra,Plantin,Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scrollbar-width:thin}
+body{margin:0;font-family:Plantin,Georgia,serif;-webkit-font-smoothing:antialiased;background:var(--papier) url(img/start/sl-papier.webp) center top/1440px auto;color:var(--tinte);min-height:100vh}
+body.mb{--kopf:#1d1c1f;--kopf2:#3c3a3e;--papier:#efebe6;--tinte:#2a2627;--tinte2:#6d6560;--linie:rgba(42,38,39,.18);background:var(--papier) url(img/start/mb-papier.webp) center top/1440px auto}
+img{display:block}
+a{color:inherit}
+button{font:inherit;color:inherit}
+
+/* ---------- Kopfzeile ---------- */
+.topbar{position:sticky;top:0;z-index:60;height:var(--TOP);display:flex;align-items:center;gap:0;padding:0 18px;background:var(--kopf);color:#d8dce6}
+body.mb .topbar{background:#1d1c1f url(img/start/mb-graphit.webp) center/1440px auto}
+.topbar .brand{flex:none;display:flex;align-items:center;height:var(--TOP);background:none;border:0;padding:0 6px 0 0;cursor:pointer}
+.topbar .br-img{display:flex;align-items:center;gap:10px}
+.topbar .br-img img{height:30px;width:auto}
+.topbar .br-img img.wm{height:17px;opacity:.95}
+.topbar .tm-caret{margin-right:18px!important}
+.ktabs{display:flex;align-items:stretch;height:var(--TOP);margin-left:10px}
+.ktabs a{display:flex;align-items:center;padding:0 19px;font-family:Laski;font-weight:600;font-size:13.5px;letter-spacing:.09em;text-transform:uppercase;color:#c9cfdc;text-decoration:none;cursor:pointer;transition:color .15s}
+.ktabs a:hover{color:#fff}
+.ktabs a.on{color:var(--gold-hell);background:var(--kopf2)}
+.topbar .sp{flex:1}
+.topbar .ik,.topbar .tm-sg,.topbar .tm-book,.topbar .tm-info{flex:none;width:38px;height:38px;padding:0;margin:0 0 0 4px!important;display:inline-flex;align-items:center;justify-content:center;background:none!important;border:0!important;border-radius:8px;color:#d8dce6!important;cursor:pointer;opacity:.88;position:relative}
+.topbar .ik:hover,.topbar .tm-sg:hover,.topbar .tm-book:hover,.topbar .tm-info:hover{opacity:1;background:rgba(255,255,255,.07)!important}
+.topbar .ik svg,.topbar .tm-sg svg,.topbar .tm-book svg{width:20px!important;height:20px!important}
+.topbar .tm-sg svg,.topbar .ik svg{stroke-width:1.7}
+/* kleiner grauer Hinweis beim Hovern */
+.topbar [data-tip]:hover::after{content:attr(data-tip);position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:2px;white-space:nowrap;font:500 10.5px Laski,sans-serif;letter-spacing:.03em;color:#9aa1ae;pointer-events:none}
+
+.unterleiste{position:sticky;top:var(--TOP);z-index:59;display:none;flex-wrap:wrap;align-items:stretch;min-height:var(--UNTER);padding:0 18px 0 32px;background:var(--kopf2)}
+body.mb .unterleiste{background:rgba(60,58,62,.98)}
+body.mitunter .unterleiste{display:flex}
+.unterleiste a{display:flex;align-items:center;height:var(--UNTER);padding:0 14px;font-family:Laski;font-size:13.5px;color:#cdd3df;text-decoration:none;position:relative;cursor:pointer}
+.unterleiste a:hover{color:#fff}
+.unterleiste a.on{color:var(--gold-hell);font-weight:600}
+.unterleiste a.on::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:2px;background:var(--gold)}
+
+/* Startseiten: Kopfzeile durchsichtig, Logo + Pfeil am PC erst beim Überfahren */
+body.start .topbar{position:fixed;left:0;right:0;background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,0))!important}
+body.start .ktabs{display:none}
+@media (hover:hover){
+  body.start .topbar .brand,body.start .topbar .tm-caret{opacity:0;transition:opacity .2s}
+  body.start .topbar:hover .brand,body.start .topbar:hover .tm-caret{opacity:1}
+}
+body.weg .topbar,body.weg .unterleiste{display:none!important}
+
+/* Burger-Menü */
+.mm-backdrop{position:fixed;inset:0;z-index:90;background:rgba(5,8,15,.5);display:none}
+.mm-backdrop.on{display:block}
+.mm-panel{position:fixed;top:0;right:0;bottom:0;z-index:91;width:330px;max-width:92vw;overflow:auto;background:var(--kopf);color:#dfe4ee;padding:18px 0 30px;transform:translateX(100%);transition:transform .22s;box-shadow:-10px 0 40px rgba(0,0,0,.4)}
+body.mb .mm-panel{background:#232226}
+.mm-panel.on{transform:none}
+.mm-panel h3{margin:16px 22px 6px;font:600 10.5px Laski,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.mm-panel button{display:flex;justify-content:space-between;gap:10px;width:100%;text-align:left;background:none;border:0;padding:7px 22px;font:14px Laski,sans-serif;cursor:pointer;color:#dfe4ee}
+.mm-panel button:hover{background:rgba(255,255,255,.06)}
+.mm-panel button i{font-style:normal;opacity:.45;font-size:12px}
+
+/* ---------- Cosmere-Startseite: zwei Tore ---------- */
+body.cos{background:#07080d;color:#e4e0d6}
+.cos-buehne{position:relative;min-height:100vh;overflow:hidden}
+.cos-buehne .himmel{position:absolute;inset:0;background:url(img/start/cos-sterne.webp) center 70%/cover;opacity:.9}
+.cos-buehne .himmel::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 38%,rgba(7,8,13,0) 0,rgba(7,8,13,.55) 70%),linear-gradient(180deg,rgba(7,8,13,.2),rgba(7,8,13,0) 40%,rgba(7,8,13,.35))}
+.cos-buehne .nebel{-webkit-mask:linear-gradient(transparent,#000 45%);mask:linear-gradient(transparent,#000 45%);position:absolute;left:-5%;right:-5%;bottom:-40px;height:330px;background:url(img/start/nebel-3.webp) center bottom/cover no-repeat;opacity:.35;pointer-events:none;animation:cosDrift 40s ease-in-out infinite alternate}
+@keyframes cosDrift{from{transform:translateX(-30px)}to{transform:translateX(30px)}}
+.cos-titel{position:relative;z-index:2;display:flex;justify-content:center;padding-top:40px}
+.cos-titel img{width:360px;filter:drop-shadow(0 4px 18px rgba(0,0,0,.6))}
+.tore{position:relative;z-index:2;display:flex;justify-content:center;align-items:flex-start;gap:110px;margin-top:22px}
+.tor{position:relative;cursor:pointer;transition:transform .4s cubic-bezier(.2,.7,.2,1),filter .4s;text-decoration:none}
+.tor:hover{transform:translateY(-8px)}
+.tor:hover .rahmen{filter:drop-shadow(0 0 18px rgba(197,158,87,.5))}
+.tor .grund{position:absolute;inset:1.2% 1.5%}
+.tor.sl .grund{background:radial-gradient(ellipse at 50% 30%,#1c2a4a,#101729 70%)}
+.tor.mb .grund{background:url(img/start/mb-graphit.webp) center/cover;inset:5.9% 7.9% 3.9% 7.9%}
+.tor .bild{position:absolute;border-radius:50%;overflow:hidden;background-size:cover;background-position:center;transition:box-shadow .4s}
+.tor:hover .bild{box-shadow:0 0 0 2px rgba(226,197,138,.5) inset}
+.tor .rahmen{position:relative;height:100%;width:100%;display:block}
+.tor .name{position:absolute;z-index:3;left:0;right:0;text-align:center;font-family:var(--titel);color:var(--gold);letter-spacing:.06em;font-size:30px}
+.tor .welt{position:absolute;z-index:3;left:0;right:0;text-align:center;font:600 11.5px Laski,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#d8cfbd}
+.tor.mb .bild.oben{z-index:2}
+.cos-fuss{position:relative;z-index:2;display:flex;justify-content:center;gap:46px;padding:22px 0 30px}
+.cos-fuss a{font:600 12px Laski,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#bfb39b;text-decoration:none;display:flex;align-items:center;gap:10px;cursor:pointer;transition:color .2s}
+.cos-fuss a:hover{color:var(--gold-hell)}
+.cos-fuss a::before{content:"";width:5px;height:5px;transform:rotate(45deg);border:1px solid var(--gold)}
+
+/* ---------- Untersetting-Startseiten ---------- */
+body.slstart{background:var(--navy);color:#dfe4ee}
+body.mbstart{background:#1d1c1f url(img/start/mb-graphit.webp) center top/1440px auto;color:#e4ded6}
+.held{position:relative;height:560px;overflow:hidden}
+.held.sl{background:url(img/start/sl-sturm.webp) 50% 38%/cover}
+.held.sl::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,26,46,.35) 0,rgba(18,26,46,0) 22%,rgba(18,26,46,0) 55%,var(--navy) 100%),linear-gradient(90deg,rgba(18,26,46,.75) 0,rgba(18,26,46,0) 45%)}
+.held .marke{position:absolute;left:84px;bottom:74px;z-index:2;display:flex;align-items:center;gap:26px}
+.held .marke img.em{width:104px;filter:drop-shadow(0 4px 14px rgba(0,0,0,.6))}
+.held .marke img.wm{height:58px;width:auto;filter:drop-shadow(0 3px 14px rgba(0,0,0,.6))}
+.held .uz{display:flex;align-items:center;gap:14px;margin-top:14px;font:600 13px Laski,sans-serif;letter-spacing:.36em;color:#d9cfb8;text-transform:uppercase}
+.held .uz::before{content:"";width:46px;height:1px;background:var(--gold)}
+.held.mb{display:flex;height:580px}
+.held.mb .h{flex:1;position:relative;background-size:cover;transition:flex .6s cubic-bezier(.2,.7,.2,1)}
+.held.mb .h1{background-image:url(img/start/mb-luthadel.webp);background-position:50% 30%}
+.held.mb .h2{background-image:url(img/start/mb-elendel.webp);background-position:50% 42%}
+.held.mb .h1::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(29,28,31,.55),rgba(29,28,31,0) 50%)}
+.held.mb .h2::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(29,28,31,.55),rgba(29,28,31,0) 50%)}
+.held.mb .boden{position:absolute;inset:auto 0 0 0;height:260px;background:linear-gradient(180deg,rgba(29,28,31,0),#1d1c1f);z-index:2;pointer-events:none}
+.held.mb .naht{position:absolute;left:50%;top:0;bottom:0;width:340px;transform:translateX(-50%);z-index:3;background:url(img/start/nebel-2.webp) center/contain no-repeat;opacity:.55;mix-blend-mode:screen;pointer-events:none;animation:cosNebel 14s ease-in-out infinite alternate}
+@keyframes cosNebel{from{transform:translateX(-52%) scale(1)}to{transform:translateX(-48%) scale(1.06)}}
+.held.mb .naht2{position:absolute;left:50%;top:-40px;width:1px;bottom:0;background:linear-gradient(transparent,var(--gold) 30%,var(--gold) 70%,transparent);z-index:3;opacity:.7;pointer-events:none}
+.held.mb .marke{left:0;right:0;bottom:66px;flex-direction:column;gap:14px;pointer-events:none}
+.held.mb .marke img.em{width:92px}
+.held.mb .marke img.wm{height:60px}
+.held .aera{position:absolute;z-index:4;bottom:84px;font:600 12px Laski,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#e6dccb;pointer-events:none}
+.held .aera b{display:block;font-family:var(--titel);font-weight:normal;font-size:26px;letter-spacing:.06em;color:var(--gold-hell);margin-bottom:4px;text-transform:none}
+
+.ss{padding:0 84px 70px;max-width:1600px;margin:0 auto}
+.kz{display:flex;align-items:center;gap:16px;font:600 12px Laski,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin:46px 0 22px}
+.kz::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(197,158,87,.6),transparent)}
+.bereiche{display:grid;grid-template-columns:repeat(5,1fr);gap:26px}
+.ber{cursor:pointer}
+.ber h3{font-family:var(--titel);font-weight:normal;color:var(--gold);font-size:25px;letter-spacing:.05em;margin:22px 0 10px;text-align:center;transition:color .2s}
+.ber:hover h3{color:var(--gold-hell)}
+.ber ul{list-style:none;margin:0;padding:0;font:13px/1.75 Laski,sans-serif;text-align:center}
+.ber li a{text-decoration:none;cursor:pointer;transition:color .15s}
+.sl .ber ul,.bereiche.sl ul{color:#b7c1d6}
+.ber li a:hover{color:var(--gold-hell)}
+.bereiche.sl .bogen{position:relative;height:300px;border-radius:999px 999px 0 0;background-size:cover;background-position:center;outline:1px solid var(--gold);outline-offset:6px;transition:filter .3s,outline-color .3s}
+.bereiche.sl .bogen::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(180deg,transparent 55%,rgba(18,26,46,.7))}
+.bereiche.sl .ber:hover .bogen{outline-color:var(--gold-hell);filter:brightness(1.12)}
+.bereiche.mb .ber{position:relative;border:1px solid rgba(197,158,87,.75);padding:9px;background:rgba(20,19,22,.55);transition:border-color .3s,box-shadow .3s}
+.bereiche.mb .ber::before,.bereiche.mb .ber::after{content:"";position:absolute;width:14px;height:14px;border:1px solid var(--gold);border-radius:50%;background:#1d1c1f;top:-8px}
+.bereiche.mb .ber::before{left:-8px}.bereiche.mb .ber::after{right:-8px}
+.bereiche.mb .b{height:230px;background-size:cover;background-position:center 30%;filter:saturate(.85);transition:filter .3s}
+.bereiche.mb .ber:hover{border-color:var(--gold-hell);box-shadow:0 0 24px rgba(197,158,87,.25)}
+.bereiche.mb .ber:hover .b{filter:none}
+.bereiche.mb h3{margin:16px 0 8px;font-size:24px}
+.bereiche.mb ul{color:#c3bcb3;padding-bottom:10px}
+
+/* Abenteuer Stormlight: lückenloser Hover-Bildstreifen */
+.gruppen{display:flex;margin-bottom:10px;font:600 11px Laski,sans-serif;letter-spacing:.26em;text-transform:uppercase;color:#9fb0cf}
+.gruppen div{border-top:1px solid rgba(197,158,87,.5);padding-top:8px}
+.streifen{display:flex;height:400px}
+.st{position:relative;flex:1;background-size:cover;background-position:center;overflow:hidden;cursor:pointer;transition:flex .5s cubic-bezier(.2,.7,.2,1)}
+.st::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,26,46,.1),rgba(18,26,46,.25) 50%,rgba(10,15,28,.92))}
+.st .t{position:absolute;z-index:2;left:0;right:0;bottom:22px;padding:0 6px;text-align:center;font-family:var(--titel);color:var(--gold-hell);font-size:10.5px;letter-spacing:0;line-height:1.25;transition:all .4s;overflow-wrap:anywhere;hyphens:auto}
+.st .t small{display:block;font:11px/1.3 Laski,sans-serif;color:#aeb9cf;letter-spacing:0;margin-top:3px;opacity:0;transition:opacity .3s}
+.st .art{position:absolute;z-index:2;left:30px;bottom:96px;font:600 11.5px Laski,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#d9cfb8;opacity:0;transition:opacity .3s;white-space:nowrap}
+.st + .st{box-shadow:-1px 0 0 rgba(0,0,0,.35)}
+.streifen .lk{width:22px;flex:none}
+.st.offen{flex:4.2}
+.st.offen .t{text-align:left;left:30px;right:30px;bottom:30px;font-size:34px;padding:0}
+.st.offen .t small{opacity:1;font-size:13px}
+.st.offen .art{opacity:1}
+.st.zweig::before{content:"";position:absolute;z-index:3;right:-1px;top:50%;width:12px;height:18px;background:var(--gold);clip-path:polygon(0 0,100% 50%,0 100%);opacity:.85}
+
+/* Abenteuer Mistborn: Legacy als Zeitstrahl */
+.legacy{display:flex;gap:26px;align-items:stretch}
+.lmed{width:250px;flex:none;text-align:center;cursor:pointer}
+.lmed .k{width:220px;height:220px;margin:6px auto 0;border-radius:50%;background:url(img/start/mb-legacy-medaillon.webp) center/cover;outline:1px solid var(--gold);outline-offset:6px;transition:outline-color .3s,filter .3s}
+.lmed:hover .k{outline-color:var(--gold-hell);filter:brightness(1.1)}
+.lmed .t{font-family:var(--titel);font-size:30px;letter-spacing:.06em;color:var(--gold);margin-top:22px}
+.lmed .d{font:13px Laski,sans-serif;color:#a69e94;margin-top:2px}
+.lmed .s{font:600 11px Laski,sans-serif;letter-spacing:.26em;color:#c9bfae;text-transform:uppercase;margin-top:8px}
+.zeit{flex:1;display:flex;flex-direction:column}
+.baender{display:flex;font:600 11px Laski,sans-serif;letter-spacing:.26em;text-transform:uppercase;color:#d9cfbd;margin-bottom:10px;gap:8px}
+.baender div{border-top:2px solid;padding-top:7px}
+.kapitel{display:grid;grid-template-columns:repeat(9,1fr);gap:8px;flex:1}
+.kp{position:relative;background-size:cover;background-position:center;min-height:300px;cursor:pointer;transition:outline-color .2s}
+.kp::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,19,22,0) 35%,rgba(20,19,22,.95))}
+.kp .n{position:absolute;z-index:2;top:10px;left:10px;font-family:var(--titel);font-size:22px;color:var(--gold-hell);text-shadow:0 2px 8px #000}
+.kp .t{position:absolute;z-index:2;left:8px;right:8px;bottom:12px;font-family:var(--titel);font-size:11.5px;line-height:1.2;color:#efe6d6;letter-spacing:.02em}
+.kp .t small{display:block;font:10.5px/1.25 Laski,sans-serif;color:#b5ab9f;margin-top:3px}
+.kp:hover{outline:1px solid var(--gold-hell);outline-offset:3px}
+
+/* ---------- Inhaltsseiten (Gerüst) ---------- */
+main.inhalt{max-width:1500px;margin:0 auto;padding:30px 60px 70px}
+.kkopf{display:flex;align-items:flex-end;gap:22px;padding-bottom:16px;margin-bottom:24px;border-bottom:1px solid rgba(197,158,87,.7)}
+.kkopf h1{margin:0;font-family:var(--titel);font-weight:normal;font-size:44px;letter-spacing:.03em;line-height:1.05;color:var(--tinte)}
+.kkopf .en{font:13px Laski,sans-serif;color:var(--tinte2);margin-top:6px}
+.pg{font:12px Laski,sans-serif;color:var(--tinte2);cursor:pointer;text-decoration:none;white-space:nowrap;opacity:.8}
+.pg:hover{color:var(--gold-dunkel);opacity:1;text-decoration:underline}
+.kkopf .pg{margin-left:auto;padding-bottom:6px}
+.bald{font:12.5px Laski,sans-serif;color:var(--tinte2);opacity:.75;margin:-12px 0 22px}
+
+/* Teile als Kachelraster */
+.kacheln{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.kachel{position:relative;background:rgba(255,255,255,.62);border:1px solid var(--linie);border-top:3px solid var(--navy3);cursor:pointer;transition:transform .2s,box-shadow .2s;overflow:hidden}
+body.mb .kachel{border-top-color:#5a5355;background:rgba(255,255,255,.55)}
+.kachel:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(18,26,46,.18)}
+.kachel .kb{height:150px;background:#d9dde5 center/cover no-repeat}
+body.mb .kachel .kb{background-color:#d8d2ca}
+.kachel .kb.leer{background:linear-gradient(135deg,var(--navy2),var(--navy3))}
+body.mb .kachel .kb.leer{background:linear-gradient(135deg,#3c3a3e,#262428)}
+.kachel .kt{padding:11px 14px 12px}
+.kachel h3{margin:0;font-family:var(--titel);font-weight:normal;font-size:18px;letter-spacing:.03em;line-height:1.2;color:var(--tinte)}
+.kachel .ko{display:flex;justify-content:space-between;gap:8px;margin-top:4px;font:12px Laski,sans-serif;color:var(--tinte2)}
+.kachel .era{position:absolute;top:8px;right:8px;font:600 10px Laski,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:3px 7px;background:rgba(29,28,31,.82);color:#e8dcc4}
+.kachel .era.e1{border-left:3px solid var(--mb-rot)}.kachel .era.e2{border-left:3px solid #7d8fa6}
+/* Ordensbanner / Metalltafel */
+.kacheln.banner{grid-template-columns:repeat(10,1fr);gap:14px;align-items:end}
+.kacheln.banner .kachel{background:none;border:0;text-align:center}
+.kacheln.banner .kachel:hover{box-shadow:none}
+.kacheln.banner .kb{height:150px;background:none center/contain no-repeat;filter:drop-shadow(0 4px 6px rgba(0,0,0,.2))}
+.kacheln.banner .kt{padding:8px 0 0}
+.kacheln.banner h3{font:600 12.5px Laski,sans-serif;letter-spacing:.05em}
+.kacheln.banner .ko{justify-content:center}
+.kacheln.banner .kachel.aus{opacity:.45;filter:grayscale(.6)}
+.kacheln.metall{grid-template-columns:repeat(6,1fr);gap:14px}
+.kacheln.metall .kachel{border-top-width:1px}
+.kacheln.metall .kb{height:auto;aspect-ratio:1.3}
+
+/* Bilder eines Kapitels */
+.bilderzeile{margin-top:34px}
+.bilderzeile h2{display:flex;align-items:center;gap:14px;margin:0 0 14px;font:600 11px Laski,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-dunkel)}
+.bilderzeile h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(197,158,87,.55),transparent)}
+.bz{display:flex;flex-wrap:wrap;gap:10px}
+.bz img{height:190px;width:auto;cursor:zoom-in;box-shadow:0 3px 10px rgba(18,26,46,.18);transition:transform .2s}
+.bz img.tr{box-shadow:none;filter:drop-shadow(0 3px 6px rgba(0,0,0,.2))}
+.bz img:hover{transform:scale(1.03)}
+
+/* Abenteuer-Übersicht */
+.aheld{position:relative;height:380px;margin:-30px -60px 28px;background:#111 center 30%/cover no-repeat}
+.aheld::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(8,10,18,.85))}
+body.mb .aheld::after{background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(20,19,22,.9))}
+.aheld .at{position:absolute;z-index:2;left:60px;bottom:30px;color:#f1e9d8}
+.aheld .at small{display:block;font:600 11.5px Laski,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#d9cfb8;margin-bottom:8px}
+.aheld h1{margin:0;font-family:var(--titel);font-weight:normal;font-size:50px;letter-spacing:.04em;color:var(--gold-hell);line-height:1}
+.aheld .de{font:15px Laski,sans-serif;color:#d0c8b8;margin-top:8px}
+.aheld .pg{position:absolute;z-index:2;right:60px;bottom:34px;color:#e8dcc4}
+.zoom{position:fixed;inset:0;z-index:200;background:rgba(6,8,14,.9);display:flex;align-items:center;justify-content:center;cursor:zoom-out}
+.zoom img{max-width:94vw;max-height:92vh;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+/* Titelschrift hat Kapitälchen statt Kleinbuchstaben: groß setzen, damit ß zu SS wird */
+.kachel h3,.kkopf h1,.aheld h1,.ber h3,.tor .name,.st .t,.kp .t,.lmed .t,.held .aera b{text-transform:uppercase}
+.st .t small,.kp .t small{text-transform:none}
+.kachel .kb{background-position:center 22%}
+.unterleiste.dicht a{padding:0 9px;font-size:13px}
+.unterleiste.dicht a.on::after{left:7px;right:7px}

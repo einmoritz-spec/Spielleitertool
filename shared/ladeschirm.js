@@ -18,6 +18,7 @@
     var m = rel.match(/^([^\/?#]+)\//);
     if(!m) return "litm";
     var s = m[1];
+    if(s === "cosmere") return /^#sl/.test(h) ? "cos_sl" : /^#mb/.test(h) ? "cos_mb" : "cosmere";
     if(s === "tftl") return /^#flood/.test(h) ? "flood" : /^#es/.test(h) ? "es" : "tftl";
     return s;
   }
@@ -54,6 +55,9 @@
     intotheodd: {bg:"linear-gradient(#0e1033,#2b1d4f)", logo:L("into-the-odd.webp"), lh:190, a:'<div class="bar thin pink"><i></i></div>', x:'<div class="meteors">' + n(4) + '</div>'},
     cairn: {bg:"#1b0f26", logo:L("cairn.webp"), lh:130, a:'<div class="stones">' + n(4) + '</div>'},
     mausritter: {bg:"#121b22", logo:L("mausritter.webp"), lh:60, a:'<div class="steps">' + n(6) + '</div>'},
+    cosmere: {bg:"radial-gradient(ellipse at 50% 40%,#151a2c,#07080d 70%)", logo:BASE + "cosmere/img/logo/cosmere.webp", lh:110, a:'<div class="cosstern">' + n(3) + '</div>'},
+    cos_sl: {bg:"radial-gradient(ellipse at 50% 45%,#1f2f52,#121a2e 70%)", logo:BASE + "cosmere/img/logo/stormlight-emblem.webp", lh:150, a:'', x:'<div class="cossturm"></div>'},
+    cos_mb: {bg:"radial-gradient(ellipse at 50% 45%,#36343a,#1d1c1f 70%)", logo:BASE + "cosmere/img/logo/mistborn-emblem.webp", lh:150, a:'', x:'<div class="cosasche">' + n(14) + '</div><div class="cosnebel"></div>'},
     discworld: {bg:"radial-gradient(#3a1912,#2a110c)", logo:L("discworld.webp"), lh:70, a:'<div class="orbit"><div class="disc"><i></i></div><b></b></div>'}
   };
   var C = T[S]; if(!C) return;
@@ -132,6 +136,9 @@
     /* Mausritter */
     "#ls .steps{display:flex;gap:26px}#ls .steps i{width:12px;height:16px;border-radius:50%;background:#e8a33b;opacity:.1;animation:ls-pan 2.4s infinite}" + (function(){ var s = ""; for(var i = 0; i < 6; i++) s += "#ls .steps i:nth-child(" + (i + 1) + "){animation-delay:" + (i * .25).toFixed(2) + "s;transform:translateY(" + (i % 2 ? -8 : 8) + "px)}"; return s; })(),
     /* Discworld */
+    "#ls .cosstern{display:flex;gap:22px}#ls .cosstern i{width:9px;height:9px;transform:rotate(45deg);border:1px solid #c59e57;animation:ls-pan 1.8s infinite}#ls .cosstern i:nth-child(2){animation-delay:.3s}#ls .cosstern i:nth-child(3){animation-delay:.6s}",
+    "#ls .cossturm{position:absolute;top:0;bottom:0;width:60%;left:-60%;background:linear-gradient(90deg,transparent,#9fc4ff22 40%,#e2ecff55 50%,#9fc4ff22 60%,transparent);filter:blur(8px);animation:ls-sturm 2.2s cubic-bezier(.5,0,.5,1) infinite}@keyframes ls-sturm{to{left:110%}}",
+    "#ls .cosasche i{position:absolute;top:-10px;width:4px;height:4px;border-radius:50%;background:#bdb5ac;opacity:.6;animation:ls-asche 3.4s linear infinite}" + (function(){ var s = ""; for(var i = 0; i < 14; i++) s += "#ls .cosasche i:nth-child(" + (i + 1) + "){left:" + (4 + i * 7) + "%;animation-delay:" + ((i * 0.37) % 3).toFixed(2) + "s;animation-duration:" + (2.8 + (i % 4) * 0.5).toFixed(1) + "s}"; return s; })() + "@keyframes ls-asche{to{transform:translate(-40px,110vh)}}#ls .cosnebel{position:absolute;left:-20%;right:-20%;bottom:0;height:45%;background:radial-gradient(ellipse 50% 60% at 30% 100%,#d9d4cc33,transparent),radial-gradient(ellipse 50% 60% at 70% 100%,#d9d4cc2a,transparent);animation:ls-drift 6s ease-in-out infinite alternate}",
     "#ls .orbit{position:relative;width:300px;height:200px;display:flex;align-items:center;justify-content:center}#ls .disc{position:absolute;width:260px;height:260px;transform:perspective(600px) rotateX(70deg)}#ls .disc i{position:absolute;inset:0;border-radius:50%;border:4px solid #c99a3e;background:repeating-conic-gradient(#c99a3e33 0 10deg,transparent 10deg 30deg);animation:ls-spin 3s linear infinite}",
     "#ls .orbit b{position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px;border-radius:50%;background:#ffcf6b;box-shadow:0 0 24px #ffcf6b;animation:ls-sun 2.4s linear infinite}@keyframes ls-sun{0%{transform:translate(-150px,0) scale(.8);z-index:0}25%{transform:translate(0,-40px) scale(.6)}50%{transform:translate(150px,0) scale(.8)}75%{transform:translate(0,45px) scale(1.1);z-index:3}100%{transform:translate(-150px,0) scale(.8)}}"
   ].join("\n");

@@ -152,3 +152,11 @@ Unter `plan/cosmere/mockups/` (je Bild eine saubere Fassung und eine `-erklaert`
 - `m5-mistborn-metalle` – Charaktere › Metallkünste: Metalltafel 4×4, Stahl mit Allomantie/Ferochemie nebeneinander, Ären-Schalter in der Unterleiste.
 
 Design-Grundlagen: Buch-Schriften aus den PDFs (`build_fonts.py`; Plantin, Laski Sans, Penumbra, Cosmere Dingbats; Umlaute ergänzt, ß über EB Garamond/Figtree), Logos/Embleme/Rahmen als Vektor aus den Covern (`plan/cosmere/scripts/vecclip.py`). Begriffsliste: `plan/cosmere/BEGRIFFE.md`.
+
+## 12. Stand Bau (6. Dez. 2026) – Etappe 1 + 2 fertig
+- Gerüst `cosmere/` (index.html, style.css, js/app.js Router, js/start.js, js/suche.js), Daten `js/data/nav.js` (Bücher mit Seitenversatz, alle Bereiche/Unterpunkte/Teile mit Buchseiten, Abenteuer).
+- Dropdown: Cosmere (Weitere Systeme) mit Untersettings Stormlight/Mistborn, Ladeschirme (Sternraute, Sturmwand, Ascheregen), i-Knopf (`shared/info/cos_sl.js`, `cos_mb.js`).
+- Startseiten nach Entwurf m1–m3; Inhaltsseiten = Gerüst: Kapitelkopf mit S.-Link, Teile als Kachelraster (Klick öffnet die Buchseite), darunter alle Bilder des Kapitels. Ordensbanner und Metalltafel als besondere Raster.
+- Galerien: 1.462 Bilder aus allen 9 PDFs (`img/gal/<buch>/full|thumb`, `js/data/bilder-<buch>.js`, Skripte `plan/cosmere/scripts/` + `galerie.py` in /home/claude/cos).
+- Titelschrift: U und Ü in Penumbra ergänzt (aus Kapitälchen-u bzw. Ä-Punkten); Titel werden groß gesetzt (ß → SS).
+- Nächster Schritt: Etappe 3 (Stormlight Charaktere übersetzen) – Gerüstseiten werden dann durch echten Inhalt ersetzt.

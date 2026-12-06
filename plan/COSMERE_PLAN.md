@@ -164,4 +164,5 @@ Design-Grundlagen: Buch-Schriften aus den PDFs (`build_fonts.py`; Plantin, Laski
 ## 13. Stand Etappe 3 (6. Dez. 2026) – läuft
 - Baustein `cosmere/js/kap.js` (COS.kap/COS.abs, Blockdarstellung, Seitenleiste mit Abschnitten, ‹ einklappbar); Kapitel-id = Unterpunkt-id aus nav.js; Datei je Kapitel unter `cosmere/js/data/sl/`.
 - Fertig: Handbook Kap. 1 „Erschaffung“ (11 Abschnitte, übersetzt). Rohtext aller Handbook-Kapitel mit `plan/cosmere/scripts/rohtext.py` erzeugbar (landet in `quellen/`).
-- Offen: Kap. 2 Herkunft, 3 Werte, 4 Heroische Pfade, 5 Radiantenpfade, 6 Wogen, 7 Gegenstände, 8 Ziele.
+- Fertig: Kap. 2 „Herkunft“ (Abstammung, Singer-Talente mit allen Formen, 13 Kulturen als Karten, Singer in menschlichen Kulturen). Titelschrift PenumbraSans um J, Q (gezeichnet) und K, X, Y (aus Kleinbuchstaben) ergänzt; Ziffern 3–9 fehlen weiterhin (Fallback).
+- Offen: Kap. 3 Werte, 4 Heroische Pfade, 5 Radiantenpfade, 6 Wogen, 7 Gegenstände, 8 Ziele.

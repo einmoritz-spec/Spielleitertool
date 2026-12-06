@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1599sq";
+const VERSION = "v1600sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -280,6 +280,24 @@ const FILES = [
   "cosmere/js/data/mb/mb-handbook-metallgeborene-twinborn.js",
   "cosmere/js/data/mb/mb-handbook-metallkuenste-a.js",
   "cosmere/js/data/mb/mb-handbook-metallkuenste-aluminium.js",
+  "cosmere/js/data/mb/mb-handbook-metallkuenste-atium.js",
+  "cosmere/js/data/mb/mb-handbook-metallkuenste-bendalloy.js",
+  "cosmere/js/data/mb/mb-handbook-metallkuenste-messing.js",
+  "cosmere/js/data/mb/mb-handbook-metallkuenste-bronze.js",
+  "cosmere/js/data/mb/mb-handbook-metallkuenste-cadmium.js",
+  "cosmere/js/data/mb/mb-handbook-metallkuenste-chrom.js",
+  "cosmere/js/data/mb/mb-handbook-metallkuenste-kupfer.js",
+  "cosmere/js/data/mb/mb-handbook-metallkuenste-duralumin.js",
+  "cosmere/js/data/mb/mb-handbook-metallkuenste-elektrum.js",
+  "cosmere/js/data/mb/mb-handbook-metallkuenste-gold.js",
+  "cosmere/js/data/mb/mb-handbook-metallkuenste-eisen.js",
+  "cosmere/js/data/mb/mb-handbook-metallkuenste-nicrosil.js",
+  "cosmere/js/data/mb/mb-handbook-metallkuenste-weissblech.js",
+  "cosmere/js/data/mb/mb-handbook-metallkuenste-stahl.js",
+  "cosmere/js/data/mb/mb-handbook-metallkuenste-zinn.js",
+  "cosmere/js/data/mb/mb-handbook-metallkuenste-zink.js",
+  "cosmere/js/data/mb/mb-handbook-metallkuenste-haemalurgie.js",
+  "cosmere/img/gal/mb-handbook/full/s254-hemalurgic-spike-01.webp",
   "cosmere/img/gal/mb-handbook/full/s129-ganzseitig-01.webp",
   "cosmere/img/gal/mb-handbook/full/s133-metalborn-paths-zane-lands-pewter-fueled-blow-01.webp",
   "cosmere/img/gal/mb-handbook/full/s135-metalborn-paths-clubs-creates-coppercloud-01.webp",

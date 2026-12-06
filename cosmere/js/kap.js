@@ -84,6 +84,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     }
     return "";
   }
+  window.kapBl = bl; window.kapInl = inl;
   /* Darstellung eines Kapitels: Seitenleiste (Abschnitte) + alle Abschnitte flach untereinander */
   window.kapHtml = function(K, buch){
     var A = K.abschnitte;

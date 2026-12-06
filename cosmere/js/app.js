@@ -78,6 +78,7 @@ function viewAbenteuer(set, aid, ti){
   var held = '<div class="aheld" style="background-image:url(img/' + A.bild + '.webp)"><div class="at"><small>' + esc(A.art) + "</small><h1>" + esc(A.en) + '</h1><div class="de">' + esc(A.de) + "</div></div>" + pgl(buch, A.p || A.teile[0][2]) + "</div>";
   if(!A.teile) return {html:held + bildStreifen(buch, A.p, A.bis, "Bilder und Karten")};
   var i = ti != null && ti !== "" ? parseInt(ti, 10) : -1;
+  if(i >= 0 && A.teile[i] && A.id === "firststep" && window.FS) return FS.view(set, A, i);
   if(i >= 0 && A.teile[i]){
     var t = A.teile[i], bis = bisSeite(A.teile, i, last);
     var h = '<div class="kkopf"><div><h1>' + esc(t[1].replace(/^(Chapter|Part|Appendix) [\dA-Z]+: /, "")) + '</h1><div class="en">' + esc(t[0]) + " · " + esc(A.en) + "</div></div>" + pgl(buch, t[2]) + "</div>";

@@ -353,3 +353,38 @@ body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);bor
 .wg.og{height:1.15em;vertical-align:-.22em}
 .nw{white-space:nowrap}
 .nw .wg{margin-right:.25em}
+/* Gegenstandskarten (Kap. 7) */
+.kdg{display:grid;grid-template-columns:repeat(var(--sp),minmax(0,1fr));gap:12px;margin:12px 0 24px;clear:both}
+.kd{display:flex;flex-direction:column;background:rgba(255,255,255,.6);border:1px solid var(--linie);border-radius:6px;overflow:hidden}
+.kd.l{flex-direction:row}
+.kdb{display:flex;align-items:center;justify-content:center;padding:14px 14px 6px;background:radial-gradient(ellipse at 50% 55%,rgba(197,158,87,.18),transparent 70%)}
+.kdb img{display:block;max-width:100%;max-height:var(--bh,150px);object-fit:contain;filter:drop-shadow(0 3px 5px rgba(0,0,0,.22))}
+.kd.l .kdb{width:32%;flex:none;padding:12px 6px 12px 12px}
+.kdk{flex:1;padding:10px 14px 13px}
+.kdh{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.kdh b{font:400 18px var(--titel);letter-spacing:.04em;text-transform:uppercase;color:var(--tinte)}
+.kdhl{font:600 12.5px Laski,Inter,sans-serif;color:var(--gold-hell);background:var(--navy);padding:3px 9px;border-radius:11px;white-space:nowrap}
+.kdu{font:12.5px Laski,Inter,sans-serif;color:var(--tinte2);margin-top:2px}
+.kdw{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:9px 0 0;font:13px/1.35 Laski,Inter,sans-serif}
+.kdw dt{color:var(--tinte2)} .kdw dd{margin:0;color:var(--tinte)}
+.kd p{font-size:15.5px;line-height:1.45;margin:7px 0 0}
+.kd ul{margin:5px 0 0;padding-left:18px;font-size:15px}
+.kdg.waffen{--bh:58px}
+.kdg.waffen .kdb{height:78px;padding:10px 16px 4px}
+.kdg.ruestung{--bh:190px}
+.kdg.fabrial{--bh:170px}
+.kfig{margin:4px 0 12px;max-width:300px;width:32%}
+.kfig.r{float:right;margin-left:24px} .kfig.l{float:left;margin-right:24px}
+.kfig img{display:block;width:100%;height:auto;filter:drop-shadow(0 4px 8px rgba(0,0,0,.25))}
+.kfig figcaption{font:italic 13px var(--serif,Georgia);color:var(--tinte2);text-align:center;margin-top:6px}
+.ksp{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.kab{display:flow-root}
+@media (max-width:900px){.kdg{grid-template-columns:repeat(2,minmax(0,1fr))}.ksp{grid-template-columns:1fr}}
+@media (max-width:560px){.kdg{grid-template-columns:1fr}.kd.l{flex-direction:column}.kd.l .kdb{width:auto}}
+.kdg.waffen .kdb.leer{background:radial-gradient(ellipse at 50% 55%,rgba(197,158,87,.10),transparent 70%)}
+.kdg:not(.waffen):not(.fabrial) .kd.l .kdb{width:28%;--bh:120px}
+.kdg:not(.waffen):not(.ruestung) .kdb img{max-height:var(--bh,150px)}
+.kdk{min-width:0}
+.kdg:not(.waffen):not(.ruestung):not(.fabrial) .kdb{height:118px;padding:12px}
+.kdg:not(.waffen):not(.ruestung):not(.fabrial) .kdb img{max-height:100px}
+.kdg:not(.waffen):not(.ruestung){align-items:start}

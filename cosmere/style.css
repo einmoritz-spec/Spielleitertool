@@ -565,3 +565,46 @@ body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);bor
 .kgct{margin-top:auto;padding-top:10px}
 .kgct span span{border:0;background:none;padding:0;border-radius:0}
 .kgct img.wg{height:14px;width:auto;margin:0}
+
+/* Gegner-Werteblock (World Guide Kap. 8) */
+.gw{--rc:#2a4a7c;position:relative;margin:18px 0 26px;clear:both;background:linear-gradient(180deg,#fbf8f1,#f4efe3);border:1px solid #c9b78c;border-radius:8px;box-shadow:0 1px 0 #fff inset,0 6px 18px rgba(15,26,48,.10);overflow:hidden}
+.gw.minion{--rc:#5f6b7d}.gw.boss{--rc:#8a2a2a}
+.gwk{display:flex;align-items:center;gap:14px;padding:12px 18px;background:linear-gradient(100deg,#0f1a30 0%,#1c2c4d 70%,#25395f 100%);border-bottom:3px solid var(--gold)}
+.gwk>div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.gwk b{font:400 23px/1.1 var(--titel);letter-spacing:.06em;text-transform:uppercase;color:var(--gold-hell)}
+.gwk>div>span{font:13.5px Laski,Inter,sans-serif;color:#c9d2e3;letter-spacing:.02em}
+.gwk em{font-style:normal;font-weight:700;color:#fff;background:var(--rc);padding:1px 8px;border-radius:9px;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-right:2px}
+.gwt{flex:none;width:46px;height:46px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 30%,#f3dca6,#c59e57 55%,#8f7136);color:#0f1a30;font:400 22px/1 var(--titel);box-shadow:0 0 0 2px #0f1a30,0 0 0 3px var(--gold)}
+.gwt i{font:700 8px Laski,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-style:normal;margin-bottom:1px}
+.gwb{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.gwl{padding:14px 16px 14px 18px;border-right:1px solid rgba(143,113,54,.25);background:rgba(255,255,255,.35)}
+.gwr{padding:6px 20px 16px 18px}
+.gwa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:10px}
+.gwa>div{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;border:1px solid rgba(42,74,124,.25);border-radius:6px;overflow:hidden;background:#fff}
+.gwa i{grid-column:1/-1;font:700 9.5px Laski,Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-style:normal;color:#fff;background:#2a4a7c;padding:3px 0}
+.gwa span{display:flex;flex-direction:column;align-items:center;padding:4px 0 6px}
+.gwa em{font:600 9px Laski,Inter,sans-serif;font-style:normal;letter-spacing:.1em;color:#7a8296}
+.gwa b{font:400 19px/1.15 var(--titel);color:var(--tinte)}
+.gwa .d{background:rgba(42,74,124,.09)}
+.gwa .d b{color:#2a4a7c;font-size:21px}
+.gwv{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:6px;margin-bottom:10px}
+.gwv span{display:flex;flex-direction:column;align-items:center;padding:6px 4px;border-radius:6px;background:#0f1a30;color:#e9dfc6}
+.gwv span.hp{background:linear-gradient(135deg,#7a1f1f,#a33a2a)}
+.gwv span.inv{background:linear-gradient(135deg,#1f4f86,#3d7ab8)}
+.gwv em{font:700 9px Laski,Inter,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.gwv b{font:400 22px/1.1 var(--titel);color:#fff}
+.gwv small{font:11px Laski,Inter,sans-serif;opacity:.8}
+.gwd{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:0;font-size:14.5px;line-height:1.35}
+.gwd dt{font:700 10.5px/1.9 Laski,Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-dunkel)}
+.gwd dd{margin:0}
+.gwr h5{margin:12px 0 6px;font:700 11.5px Laski,Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--rc);display:flex;align-items:center;gap:8px}
+.gwr h5:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(143,113,54,.5),transparent)}
+.gwr p{margin:4px 0 7px;font-size:15px;line-height:1.42}
+.gwx{display:grid;grid-template-columns:28px 1fr;align-items:start}
+.gwx>.ak{margin-top:3px;justify-self:start}
+.gwx>p>b:first-child{margin-left:2px}
+.gwx p{margin:3px 0 8px}
+.gwc{font:600 11px Laski,Inter,sans-serif;color:#8f7136;background:rgba(197,158,87,.18);border:1px solid rgba(143,113,54,.3);padding:0 6px;border-radius:8px;white-space:nowrap}
+.ak.OPP{background:#1f5fa8}.ak.KOMP{background:#a8201a}
+@media(max-width:860px){.gwb{grid-template-columns:1fr}.gwl{border-right:0;border-bottom:1px solid rgba(143,113,54,.25)}}
+@media(max-width:560px){.gwk b{font-size:19px}.gwr{padding:6px 14px 14px}.gwl{padding:12px 14px}}

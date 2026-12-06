@@ -99,7 +99,9 @@ var COS_SET = {
           ["Erste Schritte","Getting Started",337],["Proben verlangen","Calling for Skill Tests",338],["Der Plot Die","Using the Plot Die",338],["Opportunities und Complications","Using Opportunities and Complications",340],
           ["Erzählerische Vor- und Nachteile","Narrative Advantages and Disadvantages",342],["Aufbau einer Spielsitzung","Structuring a Game Session",342],["Gegner einsetzen","Using Adversaries",342],
           ["Kampfszenen bauen","Building Combat Scenes",347],["Abenteuer","Adventures",350],["Kanon und Kontinuität","Canon and Continuity",358],["Der nächste Schritt","The Next Step",366]]],
-        ["gegner","Gegner und Bestiarium","Adversaries and Bestiary","sl-world-guide",183],
+        ["gegner","Gegner und Bestiarium","Adversaries and Bestiary","sl-world-guide",183,[
+          ["Gegner einsetzen","Using Adversaries",183],["Wo man Gegnern begegnet","Where to Encounter Adversaries",184],["Werteblöcke lesen","Reading Stat Blocks",185],["Ardent","Ardent",187],["Assassine","Assassin",188],["Axehound","Axehound",189],["Bandit","Bandit",190],["Brightlord","Brightlord",191],
+          ["Chasmfiend","Chasmfiend",192],["Chull","Chull",194],["Bürger","Citizen",195],["Cremlingschwarm","Cremling Swarm",197],["Kriminelle","Criminal",198],["Dustbringer","Dustbringer",200]]],
         ["massenkampf","Massenkämpfe","Mass Warfare","sl-handbook",351],
         ["kampagnen","Kampagnen","Structuring a Campaign","sl-handbook",355,[
           ["Eine Kampagne aufbauen","Structuring a Campaign",355],["Aufstieg vergeben","Awarding Advancement",355],["Start auf höherer Stufe","Starting at Higher Levels",357]]],

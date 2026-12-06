@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1585sq";
+const VERSION = "v1586sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -319,6 +319,8 @@ const FILES = [
   "cosmere/js/data/sl/sl-wg-gegner-a.js",
   "cosmere/js/data/sl/sl-wg-gegner-b.js",
   "cosmere/js/data/sl/sl-wg-gegner-c.js",
+  "cosmere/js/data/sl/sl-wg-gegner-d.js",
+  "cosmere/js/data/sl/sl-wg-gegner-e.js",
   "cosmere/img/welt/gg-ardent.webp",
   "cosmere/img/welt/gg-assassine.webp",
   "cosmere/img/welt/gg-axehound.webp",
@@ -341,6 +343,25 @@ const FILES = [
   "cosmere/img/welt/fu-masked.webp",
   "cosmere/img/welt/fu-masked2.webp",
   "cosmere/img/welt/fu-masked3.webp",
+  "cosmere/img/welt/gg-ghostblood.webp",
+  "cosmere/img/welt/gg-guard.webp",
+  "cosmere/img/welt/gg-khornak.webp",
+  "cosmere/img/welt/gg-larkin.webp",
+  "cosmere/img/welt/gg-larkin2.webp",
+  "cosmere/img/welt/gg-essence.webp",
+  "cosmere/img/welt/gg-essence2.webp",
+  "cosmere/img/welt/gg-direform.webp",
+  "cosmere/img/welt/gg-nightform.webp",
+  "cosmere/img/welt/gg-ryshadium.webp",
+  "cosmere/img/welt/gg-ryshadium2.webp",
+  "cosmere/img/welt/gg-angerspren.webp",
+  "cosmere/img/welt/gg-duellist.webp",
+  "cosmere/img/welt/gg-shardplate.webp",
+  "cosmere/img/welt/gg-elite.webp",
+  "cosmere/img/welt/gg-shellmite.webp",
+  "cosmere/img/welt/gg-stormform.webp",
+  "cosmere/img/welt/gg-yelignar.webp",
+  "cosmere/img/welt/gg-painspren.webp",
   "cosmere/img/welt/og-amaram.webp",
   "cosmere/img/welt/og-fused.webp",
   "cosmere/img/welt/og-hoid.webp",

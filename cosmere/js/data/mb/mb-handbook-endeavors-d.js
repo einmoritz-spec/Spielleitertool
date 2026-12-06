@@ -46,6 +46,7 @@ COS.abs("mb", "endeavors", [
     ]}
   ]},
   { id: "beispiel", t: "Beispiel", p: 350, ico: "gal/mb-handbook/ico-zug", b: [
+    {t:"bild", src:"gal/mb-handbook/full/s354-endeavors-01", r:"v"},
     "Dieses Spielbeispiel zeigt den Fluss eines Endeavors. Ardashwy, Rubble Roger und Harven wurden von einem Botschafter aus Malwish angeheuert, gestohlene Technologie von zwei Dieben in Elendel zurückzuholen.",
     {t:"glos", sp:1, x:[
       ["Spielleitung (SL)","Das Automobil der Diebe rast die belebte Straße im Achten Oktanten entlang. Die Fahrerin hat den Kopf gesenkt, doch der bullige Beifahrer beobachtet euch. Wir spielen das als Pursuit-Endeavor aus. Die Startdistanz ist 3, die Fluchtdistanz 6. Was tut ihr?"],

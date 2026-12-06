@@ -101,7 +101,7 @@ var COS_SET = {
           ["Kampfszenen bauen","Building Combat Scenes",347],["Abenteuer","Adventures",350],["Kanon und Kontinuität","Canon and Continuity",358],["Der nächste Schritt","The Next Step",366]]],
         ["gegner","Gegner und Bestiarium","Adversaries and Bestiary","sl-world-guide",183,[
           ["Gegner einsetzen","Using Adversaries",183],["Wo man Gegnern begegnet","Where to Encounter Adversaries",184],["Werteblöcke lesen","Reading Stat Blocks",185],["Ardent","Ardent",187],["Assassine","Assassin",188],["Axehound","Axehound",189],["Bandit","Bandit",190],["Brightlord","Brightlord",191],
-          ["Chasmfiend","Chasmfiend",192],["Chull","Chull",194],["Bürger","Citizen",195],["Cremlingschwarm","Cremling Swarm",197],["Kriminelle","Criminal",198],["Dustbringer","Dustbringer",200]]],
+          ["Chasmfiend","Chasmfiend",192],["Chull","Chull",194],["Bürger","Citizen",195],["Cremlingschwarm","Cremling Swarm",197],["Kriminelle","Criminal",198],["Dustbringer","Dustbringer",200],["Die Fused","The Fused",204],["Altered One","Altered One",204],["Deepest One","Deepest One",206],["Devastating One","Devastating One",208],["Flowing One","Flowing One",210],["Focused One","Focused One",212],["Heavenly One","Heavenly One",214],["Husked One","Husked One",216],["Magnified One","Magnified One",218],["Masked One","Masked One",220]]],
         ["massenkampf","Massenkämpfe","Mass Warfare","sl-handbook",351],
         ["kampagnen","Kampagnen","Structuring a Campaign","sl-handbook",355,[
           ["Eine Kampagne aufbauen","Structuring a Campaign",355],["Aufstieg vergeben","Awarding Advancement",355],["Start auf höherer Stufe","Starting at Higher Levels",357]]],

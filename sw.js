@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1584sq";
+const VERSION = "v1585sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -318,6 +318,7 @@ const FILES = [
   "cosmere/js/data/sl/sl-wg-organisationen-b.js",
   "cosmere/js/data/sl/sl-wg-gegner-a.js",
   "cosmere/js/data/sl/sl-wg-gegner-b.js",
+  "cosmere/js/data/sl/sl-wg-gegner-c.js",
   "cosmere/img/welt/gg-ardent.webp",
   "cosmere/img/welt/gg-assassine.webp",
   "cosmere/img/welt/gg-axehound.webp",
@@ -329,6 +330,17 @@ const FILES = [
   "cosmere/img/welt/gg-dieb.webp",
   "cosmere/img/welt/gg-dustbringer.webp",
   "cosmere/img/welt/gg-santhid.webp",
+  "cosmere/img/welt/fu-altered.webp",
+  "cosmere/img/welt/fu-deepest.webp",
+  "cosmere/img/welt/fu-devastating.webp",
+  "cosmere/img/welt/fu-flowing.webp",
+  "cosmere/img/welt/fu-focused.webp",
+  "cosmere/img/welt/fu-heavenly.webp",
+  "cosmere/img/welt/fu-husked.webp",
+  "cosmere/img/welt/fu-magnified.webp",
+  "cosmere/img/welt/fu-masked.webp",
+  "cosmere/img/welt/fu-masked2.webp",
+  "cosmere/img/welt/fu-masked3.webp",
   "cosmere/img/welt/og-amaram.webp",
   "cosmere/img/welt/og-fused.webp",
   "cosmere/img/welt/og-hoid.webp",

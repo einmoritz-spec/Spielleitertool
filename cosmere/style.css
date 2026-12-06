@@ -669,3 +669,5 @@ body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);bor
 .feg1 button small{display:block;opacity:.6;font-size:.78em}
 .fenr{margin:14px 0;padding:10px 14px;border-radius:10px;border:1px solid rgba(128,128,128,.3)}.fenr.ok{border-color:#3e7c4f;background:rgba(62,124,79,.1)}.fenr.fail{border-color:#9a3b3b;background:rgba(154,59,59,.1)}.fenrh{font-weight:600}.fsm{font-size:.86em;opacity:.8}
 .fausr{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}.fausr .fr1{min-width:140px}
+
+.era{display:inline-block;font-size:.66em;line-height:1.5;padding:0 7px;margin:0 2px;border-radius:9px;border:1px solid var(--gold);color:var(--gold-dunkel);vertical-align:.12em;white-space:nowrap}.era.e2{background:rgba(197,158,87,.18)}

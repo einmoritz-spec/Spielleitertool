@@ -8,7 +8,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   var AK = {A1:["1","1 Aktion"], A2:["2","2 Aktionen"], A3:["3","3 Aktionen"], FREI:["F","Freie Aktion"], REAKT:["R","Reaktion"], PASSIV:["∞","Immer aktiv"], SPEZ:["S","Sonderaktivierung"], OPP:["O","Opportunity"], KOMP:["K","Complication"]};
   function ak(k){ var a = AK[k]; return a ? '<span class="ak ' + k + '" title="' + a[1] + '">' + a[0] + "</span>" : ""; }
   function inl(s){
-    return esc(s).replace(/\{(A1|A2|A3|FREI|REAKT|PASSIV|SPEZ|OPP|KOMP)\}/g, function(m, k){ return ak(k); })
+    return esc(s).replace(/\{ERA([12])\}/g, '<span class="era e$1">Ära $1</span>').replace(/\{(A1|A2|A3|FREI|REAKT|PASSIV|SPEZ|OPP|KOMP)\}/g, function(m, k){ return ak(k); })
       .replace(/\{W:(\w+)\} ?([^\s,·<]*)/g, '<span class="nw"><img class="wg" src="img/wogen/$1.webp" alt="">$2</span>').replace(/\{O:(\w+)\} ?([^\s,·<]*)/g, '<span class="nw"><img class="wg og" src="img/orden/$1-glyphe.webp" alt="">$2</span>').replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*(.+?)\*/g, "<i>$1</i>");
   }
   function bl(arr){ return (arr || []).map(blk).join(""); }

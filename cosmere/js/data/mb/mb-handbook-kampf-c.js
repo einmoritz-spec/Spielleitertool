@@ -72,7 +72,6 @@ COS.abs("mb", "kampf", [
     ]}
   ]},
   { id: "beritten", t: "Berittener Kampf", p: 329, ico: "gal/mb-handbook/ico-reiter", b: [
-    {t:"bild", src:"gal/mb-handbook/full/s333-ganzseitig-01", r:"r k"},
     "Wenn du willst, kannst du im Kampf ein Reittier reiten. Dazu muss das Reittier größer sein als du und logisch in der Lage, dich zu tragen. Der SL entscheidet endgültig, was du als Reittier nutzen kannst.",
     {t:"dinge", sp:3, x:[
       {n:"Reittiere reiten", b:["Um sicher auf- oder abzusitzen, musst du {A2} ausgeben. Reitest du ein Reittier, belegst du denselben Platz wie das Reittier, und wenn du dich in deinem Zug bewegst, nutzt du seine Bewegungsrate statt deiner eigenen.","Unter normalen Bedingungen brauchst du keine Fertigkeitsprobe, um das Reittier zu bewegen. Für schwierige Manöver verlangt der SL vielleicht eine Survival-Probe zum Lenken deines Reittiers und erhöht die Einsätze, wenn das Reittier sich widersetzt. Der SL kann aus dieser Probe – oder aus anderen Proben, die du beim Reiten machst – eine {KOMP} ausgeben, damit du vom Reittier fällst und Prone am Boden landest."]},

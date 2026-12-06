@@ -123,7 +123,7 @@ function render(){
   APP.className = start ? "" : "inhalt";
   APP.innerHTML = r.html; scrollTo(0, same ? y : 0);
   kopf(v, r);
-  window.onscroll = null; if(r.kap) kapSpy();
+  window.onscroll = null; if(r.kap){ kapSpy(); if(window.mradInit) mradInit(); }
   if(v === "sl" && !h[1]) streifenInit();
   document.title = v === "sl" ? "Stormlight" : v === "mb" ? "Mistborn" : "Cosmere";
 }

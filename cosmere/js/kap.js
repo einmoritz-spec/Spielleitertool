@@ -101,6 +101,11 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
             (r.pf||[]).map(function(x){return '<span class="kfp '+x[1]+'" style="left:'+x[0]+'%"></span>';}).join("")+
             (r.lab||[]).map(function(x){return '<span class="kfl '+x[2]+'" style="left:'+x[0]+'%">'+x[1]+'</span>';}).join("")+'</div>';
         }).join("")+'</div>';
+      case "mrad": window.__MR = b; var qa = ["Physisch","Mental","Zeitlich","Verstärkung"];
+        return '<div class="kmb a" id="kmb"><div class="kmbt"><span class="on" onclick="mradArt(\'a\')">Allomantie</span><span onclick="mradArt(\'f\')">Feruchemie</span></div><div class="kmbr" onmouseleave="mradL()"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42"/><circle cx="50" cy="50" r="27.5"/><g class="xa"><line x1="12" y1="12" x2="88" y2="88"/><line x1="88" y1="12" x2="12" y2="88"/></g><g class="xf"><line x1="50" y1="2" x2="50" y2="98"/><line x1="2" y1="50" x2="98" y2="50"/></g></svg>' +
+          qa.map(function(q, i){ return '<span class="kmbq q' + i + '" data-a="' + q + '" data-f="' + ["Physisch","Kognitiv","Hybrid","Spirituell"][i] + '">' + q + "</span>"; }).join("") +
+          b.m.map(function(m){ return '<a class="kmbc" data-id="' + m.id + '" style="--c:' + m.c + '" onmouseenter="mradH(\'' + m.id + '\')" onclick="kapZu(\'' + m.id + '\')"><i style="background-image:url(img/start/metall-' + m.img + '.webp)"></i><b>' + esc(m.n) + "</b></a>"; }).join("") +
+          '<div class="kmbm"><div class="kmbi"></div></div></div></div>';
       case "metallrad": return '<div class="kmr">' + b.x.map(function(w){ var r = w.art === "a";
         var svg = '<svg viewBox="0 0 100 100" class="kmrl"><circle cx="50" cy="50" r="40" /><circle cx="50" cy="50" r="26" />' + (r ? '<line x1="14" y1="14" x2="86" y2="86"/><line x1="86" y1="14" x2="14" y2="86"/>' : '<line x1="50" y1="4" x2="50" y2="96"/><line x1="4" y1="50" x2="96" y2="50"/>') + "</svg>";
         return '<div class="kmrw ' + w.art + '"><h4>' + inl(w.n) + "</h4><div class=\"kmrc\">" + svg + w.q.map(function(q, i){ return '<span class="kmq q' + i + '">' + esc(q) + "</span>"; }).join("") +
@@ -133,6 +138,17 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     if (eins) return '<div class="kap ohne"><div class="ktext">' + txt + "</div></div>";
     return '<div class="kap' + (window.__kapZu ? " zu" : "") + '">' + side + '<div class="ktext">' + txt + "</div></div>";
   };
+  function mrPos(){ var r = document.getElementById("kmb"); if(!r) return; var art = r.classList.contains("f") ? "f" : "a";
+    __MR.m.forEach(function(m){ var p = m[art], e = r.querySelector('.kmbc[data-id="' + m.id + '"]'); if(!p){ e.style.left = "50%"; e.style.top = "50%"; return; } var a = (p[0] - 90) * Math.PI / 180; e.style.left = (50 + p[1] * Math.cos(a)).toFixed(2) + "%"; e.style.top = (50 + p[1] * Math.sin(a)).toFixed(2) + "%"; });
+    [].forEach.call(r.querySelectorAll(".kmbq"), function(q){ q.textContent = q.dataset[art]; }); }
+  window.mradArt = function(art){ var r = document.getElementById("kmb"); r.classList.remove("a", "f"); r.classList.add(art); [].forEach.call(r.querySelectorAll(".kmbt span"), function(s, i){ s.classList.toggle("on", (i ? "f" : "a") === art); }); mrPos(); mradL(); };
+  window.mradH = function(id){ var r = document.getElementById("kmb"), m = __MR.m.filter(function(x){ return x.id === id; })[0], f = r.classList.contains("f");
+    r.classList.add("hov"); [].forEach.call(r.querySelectorAll(".kmbc"), function(e){ e.classList.toggle("on", e.dataset.id === id); e.classList.toggle("pair", e.dataset.id === m.paar); });
+    var A = '<div class="kmbk">Allomantie · ' + esc(m.ma) + "</div><p>" + inl(m.wa) + "</p>", F = '<div class="kmbk f">Feruchemie · ' + esc(m.mf) + "</div><p>" + inl(m.wf) + "</p>";
+    var i = r.querySelector(".kmbi"); i.style.setProperty("--c", m.c);
+    i.innerHTML = "<h3>" + esc(m.n) + '</h3><div class="kmbs">' + esc(m.en) + (m.paar ? " · Paar: " + esc(__MR.m.filter(function(x){ return x.id === m.paar; })[0].n) : " · Gottmetall") + "</div>" + (f ? F + A : A + F); };
+  window.mradL = function(){ var r = document.getElementById("kmb"); if(!r) return; r.classList.remove("hov"); [].forEach.call(r.querySelectorAll(".kmbc"), function(e){ e.classList.remove("on", "pair"); }); r.querySelector(".kmbi").innerHTML = ""; };
+  window.mradInit = function(){ if(document.getElementById("kmb")){ mrPos(); mradL(); } };
   window.kapZu = function(id){ var e = document.getElementById("kab-" + id); if(e) scrollTo({top:e.getBoundingClientRect().top + scrollY - 110, behavior:"smooth"}); };
   window.kapEl = function(id){ var e = document.getElementById(id); if(e){ scrollTo({top:e.getBoundingClientRect().top + scrollY - 120, behavior:"smooth"}); e.classList.remove("blink"); void e.offsetWidth; e.classList.add("blink"); } };
   window.kapFold = function(){ window.__kapZu = !window.__kapZu; var k = document.querySelector(".kap"); if(k) k.classList.toggle("zu", window.__kapZu); };

@@ -41,6 +41,9 @@
     ["atium","atium","Atium","Atium",["Zeigt die unmittelbar möglichen Zukünfte anderer","Seer","Gottmetall {ERA1}"],["Speichert Jugend","Timewinder","Gottmetall {ERA1}"]]
   ].map(function(r){ return {id:r[0],img:r[1],n:r[2],en:r[3],a:r[4],f:r[5]}; });
 
+  var R = T.map(function(t){ var p = {"eisen": "stahl", "stahl": "eisen", "zinn": "weissblech", "weissblech": "zinn", "zink": "messing", "messing": "zink", "kupfer": "bronze", "bronze": "kupfer", "chrom": "nicrosil", "nicrosil": "chrom", "aluminium": "duralumin", "duralumin": "aluminium", "cadmium": "bendalloy", "bendalloy": "cadmium", "gold": "elektrum", "elektrum": "gold"}, a = {"eisen": [332, 42], "stahl": [298, 42], "zinn": [342, 27.5], "weissblech": [288, 27.5], "zink": [28, 42], "messing": [62, 42], "kupfer": [18, 27.5], "bronze": [72, 27.5], "cadmium": [152, 42], "bendalloy": [118, 42], "gold": [162, 27.5], "elektrum": [108, 27.5], "chrom": [208, 42], "nicrosil": [242, 42], "aluminium": [198, 27.5], "duralumin": [252, 27.5]}, f = {"eisen": [18, 42], "stahl": [342, 42], "zinn": [28, 27.5], "weissblech": [332, 27.5], "zink": [72, 42], "messing": [108, 42], "kupfer": [62, 27.5], "bronze": [118, 27.5], "bendalloy": [162, 42], "cadmium": [198, 42], "elektrum": [152, 27.5], "gold": [208, 27.5], "chrom": [252, 42], "nicrosil": [288, 42], "aluminium": [242, 27.5], "duralumin": [298, 27.5]}, c = {"eisen": "#6f8fb8", "stahl": "#9cc3ea", "zinn": "#cfd8dc", "weissblech": "#8a95a3", "zink": "#b9ae98", "messing": "#d6a648", "kupfer": "#d8743c", "bronze": "#b0672e", "chrom": "#b493ff", "nicrosil": "#8f7cc0", "aluminium": "#a8c0cf", "duralumin": "#9fd0ee", "cadmium": "#4f86a6", "bendalloy": "#c9d6dc", "gold": "#f2c443", "elektrum": "#f6dc7a", "atium": "#8c86d8"};
+    return {id:t.id, img:t.img, n:t.n, en:t.en, c:c[t.id], paar:p[t.id], a:a[t.id], f:f[t.id], wa:t.a[0], ma:t.a[1], wf:t.f[0], mf:t.f[1]}; });
+
   COS.kap("mb", {
     id: "metallkuenste", buch: "mb-handbook", en: "Metallic Arts", de: "Metallkünste", p: 161,
     abschnitte: [
@@ -50,10 +53,7 @@
           ["Feruchemie","Du speicherst eine Eigenschaft in einem Metalmind und schwächst dich dabei. Später zapfst du sie an und steigerst dich dafür umso stärker."],
           ["Hämalurgie","Metalldornen rauben einem Opfer eine Eigenschaft oder Kraft, meist tödlich, und verleihen sie einem neuen Träger. SC nutzen sie nur als Belohnung (Kap. 8)."]
         ]},
-        {t:"metallrad", x:[
-          {art:"a", n:"Allomantie", q:["Physisch","Mental","Zeitlich","Verstärkung"], m:A, leg:"Außenring extern · Innenring intern · Gottmetall in der Mitte"},
-          {art:"f", n:"Feruchemie", q:["Physisch","Kognitiv","Hybrid","Spirituell"], m:F, leg:"Jedes Metall speichert genau eine Eigenschaft"}
-        ]},
+        {t:"mrad", m:R},
         {t:"mtab", x:T},
         "Zu jedem Metall gehören eine Allomantische und eine Feruchemische Kraft. Die Paare aus reinem Metall und Legierung wirken entgegengesetzt: Das reine Metall *Pullt*, die Legierung *Pusht*."
       ]},

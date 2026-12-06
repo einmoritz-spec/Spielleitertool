@@ -80,7 +80,7 @@ window.FS = (function(){
           if(c.k === "fx") add(c.fx, k, k);
           else if(c.k === "q"){ var v = S.ch[k]; if(v && v.o != null && c.o[v.o]) add(c.o[v.o].fx, k, k); }
           else if(c.k === "t"){ var r = S.ch[k]; if(r && r.r) add(c[r.r].fx, k + ":" + r.r, k + ":" + r.r); }
-          else if(c.k === "end"){}
+          else if(c.k === "en"){ ((S.ch["en@" + p] || {}).l || []).forEach(function(at, i){ var ap = enAp(at); if(!ap) return; [ap[0] ? "P:" + ap[0] : "", ap[1] ? "I:" + ap[1] : ""].forEach(function(t, j){ if(t) L.push({t:t, pk:"en@" + p + "." + i + "#" + j, grp:false, src:"en@" + p + "." + i + "." + j}); }); }); }
         });
       });
     }
@@ -96,6 +96,19 @@ window.FS = (function(){
     return {k:"?", v:t};
   }
   function resolved(tk, pk){ var o = tk.v && String(tk.v).split("|"); if(o && o.length > 1) return S.pick[pk] && o.indexOf(S.pick[pk]) >= 0 ? S.pick[pk] : null; return tk.v; }
+
+  /* Endeavor */
+  function enCard(){ var D = FS.D.teil2, r = null; if(D) D.tree.forEach(function(c){ if(c.k === "en") r = c; }); return r; }
+  var EN = {g:[
+    ["Überlebende sammeln",[["Befehle erteilen","Leadership","Leader","Potential"],["Überzeugen","Persuasion","Envoy","Freedom"],["Unter verhohlener Drohung zwingen","Intimidation","Warrior","Justice"]],1],
+    ["Vorräte plündern",[["Brauchbare Rüstung und Waffen finden","Light Weaponry oder Heavy Weaponry","Warrior","Protection"],["Nahrung und Wasser finden","Survival","Hunter","SelfMastery"],["Unterschlupf bauen","Crafting","Leader","Tenacity"]],0],
+    ["Verwundete heilen",[["Medizinisch versorgen","Medicine","Scholar","Remembrance"],["Mit ruhiger Hand behandeln","Discipline","Warrior","Truth"],["Seelische Wunden erkennen","Insight","Envoy","Secrecy"]],0],
+    ["Feinde auskundschaften",[["Die Schluchtwand erklimmen","Athletics","Warrior","Freedom"],["Vorsichtig schleichen","Stealth","Agent","Secrecy"],["Mit scharfem Blick Annäherndes erspähen","Perception","Hunter","Justice"]],1]
+  ]};
+  function enAp(at){ if(at.a === "x") return [at.pa || "", at.id || ""]; var a = String(at.a).split("."); var g = EN.g[a[0]]; var r = g && g[1][a[1]]; return r ? [r[2], r[3]] : null; }
+  function enSeq(){ var ok = 0, fail = 0, res = null, mx = 0, i, j; for(i = 0; i < S.n; i++) mx = Math.max(mx, ((S.ch["en@" + i] || {}).l || []).length);
+    for(j = 0; j < mx && !res; j++) for(i = 0; i < S.n && !res; i++){ var at = ((S.ch["en@" + i] || {}).l || [])[j]; if(!at || !at.r) continue; if(at.r === "ok") ok++; else fail++; if(ok >= 6) res = "ok"; else if(fail >= 4) res = "fail"; }
+    return {ok:ok, fail:fail, res:res}; }
 
   /* Gesamtauswertung */
   function tally(){
@@ -117,8 +130,10 @@ window.FS = (function(){
       });
       pl.push(s);
     }
+    var E = enSeq(); pl.forEach(function(s2){ s2.cond = []; if(E.res === "ok"){ s2.cond.push("Determined"); s2.exps.push("Expertise nach Wahl (Anhang C)"); } else if(E.res === "fail") s2.cond.push("Exhausted [−1]"); });
+    if(E.res === "ok") R.n += S.n; else if(E.res === "fail") R.n -= S.n;
     var man = 0; Object.keys(S.man).forEach(function(k){ man += S.man[k] || 0; });
-    return {pl:pl, res:S.n + R.n + man, resTok:R.n, man:man};
+    return {pl:pl, res:Math.max(0, S.n + R.n + man), resTok:R.n, man:man};
   }
   FS.tally = tally;
 
@@ -157,6 +172,10 @@ window.FS = (function(){
   function card(set, c, p, grp){
     var D = FS.D[set], k = c.id ? key(c, p, grp) : "";
     switch(c.k){
+      case "h": return '<h3 class="fh3">' + esc(c.x) + "</h3>";
+      case "b": return '<div class="ktext fs-text">' + kapBl(c.b) + "</div>";
+      case "en": return encard(p);
+      case "enr": return enres();
       case "p": return '<p class="fpa">' + pt(c.x) + "</p>";
       case "vl": return '<blockquote class="kvl fvl">' + pt(c.x) + "</blockquote>";
       case "end": return '<div class="fend">' + esc(c.x) + "</div>";
@@ -191,6 +210,26 @@ window.FS = (function(){
     if(any){ var R = c[any]; h += '<div class="fresl ' + any + '">' + (R.x ? "<p>" + pt(R.x) + "</p>" : "") + (grp ? "" : chips(R.fx, c.id + "@" + p + ":" + any, true)) + (grp ? groupChips(c, others(p, 3)) : "") + "</div>"; }
     return h + "</div>";
   }
+  function encard(p){
+    var E = enSeq(), L = (S.ch["en@" + p] || {}).l || [], h = '<div class="fen"><div class="fenh"><span>Überlebens-Endeavor</span><b>' + E.ok + ' Erfolge · ' + E.fail + ' Fehlschläge</b><small>6 Erfolge vor 4 Fehlschlägen</small></div>';
+    h += '<div class="fenl"><div class="fwer">Beiträge von <b>' + esc(nm(p)) + "</b></div>";
+    L.forEach(function(at, i){
+      var ap = enAp(at), nmx = at.a === "x" ? "Eigener Ansatz" : (function(){ var a = String(at.a).split("."); return EN.g[a[0]][1][a[1]][0] + " · " + EN.g[a[0]][1][a[1]][1]; })();
+      h += '<div class="fea"><span class="fet">' + esc(nmx) + "</span>" + (at.a === "x" ? enSel(p, i, at) : '<span class="fchs"><span class="fc fp">Pfad <b>' + ap[0] + '</b></span><span class="fc fi">Ideal <b>' + esc(ID[ap[1]][1]) + "</b></span></span>") +
+        '<button class="fok' + (at.r === "ok" ? " on" : "") + '" onclick="FS.enRes(' + p + "," + i + ',\'ok\')">Erfolg</button><button class="ffl' + (at.r === "fail" ? " on" : "") + '" onclick="FS.enRes(' + p + "," + i + ',\'fail\')">Misserfolg</button><button class="fdel" title="Entfernen" onclick="FS.enDel(' + p + "," + i + ')">×</button></div>';
+    });
+    h += '<div class="feg">' + EN.g.map(function(g, gi){ return '<div class="feg1"><em>' + esc(g[0]) + (g[2] ? " · Einsatz erhöhen" : "") + "</em>" + g[1].map(function(a, ai){ return '<button onclick="FS.enAdd(' + p + ",'" + gi + "." + ai + "')\">" + esc(a[0]) + "<small>" + esc(a[1]) + " · SG 12</small></button>"; }).join("") + "</div>"; }).join("") + '<div class="feg1"><em>Andere Vorgehensweise</em><button onclick="FS.enAdd(' + p + ",'x')\">Eigener Ansatz<small>SG 12 · Pfad und Ideal wählen</small></button></div></div></div></div>";
+    return h;
+  }
+  function enSel(p, i, at){
+    return '<span class="fchs"><select onchange="FS.enOth(' + p + "," + i + ',\'pa\',this.value)"><option value="">Pfad</option>' + PATHS.map(function(x){ return '<option' + (at.pa === x[0] ? " selected" : "") + ">" + x[0] + "</option>"; }).join("") + '</select><select onchange="FS.enOth(' + p + "," + i + ',\'id\',this.value)"><option value="">Ideal</option>' + IDEALS.map(function(x){ return '<option value="' + x[0] + '"' + (at.id === x[0] ? " selected" : "") + ">" + esc(x[1]) + "</option>"; }).join("") + "</select></span>";
+  }
+  function enres(){
+    var E = enSeq();
+    return '<div class="fenr ' + (E.res || "") + '"><div class="fenrh">Ausgang des Endeavors: ' + (E.res === "ok" ? "Geschafft" : E.res === "fail" ? "Misslungen" : "offen · " + E.ok + " : " + E.fail) + "</div>" +
+      (E.res === "ok" ? "<p>Die Charaktere überleben die Nacht und erwachen mit neuer Hoffnung. Jeder SC erhält den Zustand <b>Determined</b> und wählt eine Expertise aus Anhang C. Die Gruppe erhält Ressourcen +1 für jeden SC.</p><p class=\"fsm\">Determined: Scheitert eine Probe, während du Determined bist, kannst du dem Ergebnis eine Opportunity hinzufügen. Danach entfällt der Zustand.</p>" :
+       E.res === "fail" ? "<p>Die Charaktere überleben die Nacht, doch mehrere Überlebende erliegen ihren Wunden, und andere haben die Gruppe mit wertvollen Vorräten verlassen. Die Gruppe verliert Ressourcen −1 für jeden SC. Durch die schlechten Schlafbedingungen erhält außerdem jeder Charakter den Zustand <b>Exhausted [−1]</b>.</p><p class=\"fsm\">Exhausted: Solange du erschöpft bist, ziehst du die Zahl in den Klammern von jeder Probe ab. Nach der nächsten vollen Nacht Schlaf sinkt der Malus um 1.</p>" : "") + "</div>";
+  }
   function groupChips(c, W){
     return W.map(function(i){ var r = S.ch[c.id + "@" + i]; if(!r || !r.r) return ""; var fx = c[r.r].fx; return fx.length ? '<div class="fgl"><span class="fpn">' + esc(nm(i)) + "</span>" + chips(fx, c.id + "@" + i + ":" + r.r, true) + "</div>" : ""; }).join("");
   }
@@ -199,6 +238,10 @@ window.FS = (function(){
   FS.opt = function(k, i){ var v = S.ch[k]; if(v && v.o === i) delete S.ch[k]; else S.ch[k] = {o:i}; redraw(); };
   FS.res = function(k, r){ var v = S.ch[k]; if(v && v.r === r) delete S.ch[k]; else S.ch[k] = {r:r}; redraw(); };
   FS.pick = function(pk, x){ if(S.pick[pk] === x) delete S.pick[pk]; else S.pick[pk] = x; redraw(); };
+  FS.enAdd = function(p, a){ var k = "en@" + p, v = S.ch[k] = S.ch[k] || {l:[]}; v.l.push({a:a}); redraw(); };
+  FS.enRes = function(p, i, r){ var at = S.ch["en@" + p].l[i]; at.r = at.r === r ? "" : r; redraw(); };
+  FS.enDel = function(p, i){ S.ch["en@" + p].l.splice(i, 1); redraw(); };
+  FS.enOth = function(p, i, f, v){ S.ch["en@" + p].l[i][f] = v; redraw(); };
   FS.act = function(i){ S.act = i; redraw(); };
   FS.nm = function(i, t){ S.names[i] = (t || "").replace(/\s+/g, " ").trim().slice(0, 22); save(); };
   FS.n = function(d){ S.n = Math.max(1, Math.min(6, S.n + d)); if(S.act >= S.n) S.act = S.n - 1; redraw(); };
@@ -255,7 +298,7 @@ window.FS = (function(){
     IDEALS.forEach(function(I){ h += "<tr><th>" + esc(I[1]) + " <small>" + I[2] + "</small></th>"; for(j = 0; j < S.n; j++){ var n2 = Y.pl[j].ideals[I[0]] || 0; h += '<td class="' + (ti[j].L.indexOf(I[0]) >= 0 ? "max" : "") + '">' + pips(n2) + "</td>"; } h += "</tr>"; });
     h += "</tbody></table></div>";
     h += '<div class="fres2"><div class="fr1"><em>Ressourcen</em><b>' + Y.res + '</b><small>Start ' + S.n + " · Eintragungen " + (Y.resTok + Y.man >= 0 ? "+" : "") + (Y.resTok + Y.man) + '</small><span class="fadj"><button onclick="FS.man(\'adj\',-1)">−</button><button onclick="FS.man(\'adj\',1)">+</button></span></div>';
-    var en = endeavor();
+    var en = enSeq();
     h += '<div class="fr1"><em>Die Nacht überleben</em><b>' + en.ok + " : " + en.fail + "</b><small>6 Erfolge vor 4 Fehlschlägen</small></div></div>";
     /* Auswertung je Spieler */
     h += '<h2 class="fh2">Auswertung</h2><div class="fauw">';
@@ -286,6 +329,7 @@ window.FS = (function(){
     h += "<dt>Expertises</dt><dd>" + (s.exps.length ? s.exps.map(esc).join(" · ") : "—") + "</dd>";
     h += "<dt>Ziele</dt><dd>" + (s.goals.length ? s.goals.map(esc).join("<br>") : "—") + "</dd>";
     if(s.marks.length) h += "<dt>Marks</dt><dd>" + s.marks.map(esc).join(" · ") + "</dd>";
+    if(s.cond && s.cond.length) h += "<dt>Zustände</dt><dd>" + s.cond.map(esc).join(" · ") + "</dd>";
     if(s.open) h += '<dt class="op">Offen</dt><dd class="op">' + s.open + " Auswahl" + (s.open > 1 ? "en" : "") + " noch nicht getroffen</dd>";
     return h + "</dl></div>";
   }

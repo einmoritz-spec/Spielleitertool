@@ -656,3 +656,15 @@ body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);bor
 @media(max-width:700px){.fsbar{flex-wrap:wrap}.fnpc{flex-direction:column}}
 
 .ftb th:first-child{width:34%}
+
+.fh3{margin:30px 0 8px;font-size:1.25em;color:var(--gold);border-bottom:1px solid rgba(197,158,87,.5);padding-bottom:4px}
+.fen{margin:14px 0;border:1px solid rgba(128,128,128,.3);border-radius:10px;padding:12px 14px;background:rgba(128,128,128,.05)}
+.fenh{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}.fenh span{font-weight:600}.fenh b{color:var(--gold)}.fenh small{opacity:.65;margin-left:auto}
+.fea{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0;padding:6px 8px;border:1px solid rgba(197,158,87,.4);border-radius:8px}.fet{font-weight:600;flex:1 1 220px}.fea .fchs{margin:0}
+.fdel{border:0;background:none;color:inherit;font-size:1.2em;cursor:pointer;opacity:.6}
+.fea select{border:1px solid rgba(128,128,128,.4);border-radius:8px;background:none;color:inherit;padding:2px 6px}
+.feg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:10px}
+.feg1 em{display:block;font-style:normal;font-size:.8em;opacity:.7;margin-bottom:4px}
+.feg1 button{display:block;width:100%;text-align:left;margin:3px 0;padding:6px 10px;border:1px solid rgba(128,128,128,.35);border-radius:8px;background:none;color:inherit;cursor:pointer;font:inherit}
+.feg1 button small{display:block;opacity:.6;font-size:.78em}
+.fenr{margin:14px 0;padding:10px 14px;border-radius:10px;border:1px solid rgba(128,128,128,.3)}.fenr.ok{border-color:#3e7c4f;background:rgba(62,124,79,.1)}.fenr.fail{border-color:#9a3b3b;background:rgba(154,59,59,.1)}.fenrh{font-weight:600}.fsm{font-size:.86em;opacity:.8}

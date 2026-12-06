@@ -131,9 +131,9 @@ var COS_SET = {
     name:"Mistborn", welt:"Scadrial",
     bereiche:[
       {id:"welt", t:"Welt", bild:"start/mb-welt", unter:[
-        ["scadrial","Scadrial","The World","mb-world-guide",7,[
-          ["Ären Scadrials","Eras of Scadrial",7],["Kulturen","Cultures on Scadrial",8],["Die Nebel","The Mists",8],["Metallkünste","Metallic Arts",9],
-          ["Vor dem Reich","Before the Empire",20],["Die Welt des Obersten Herrschers","The Lord Ruler’s World",20,"",1],["Harmonies Welt","Harmony’s World",27,"",2],["Wissenschaft und Technik","Science and Technology",29]]],
+        ["scadrial","Scadrial","The World","mb-world-guide",3,[
+          ["Einführung","Introduction",3],["Ären Scadrials","Eras of Scadrial",7],["Völker und Nebel","Cultures and Mists",8],["Metallkünste","Metallic Arts",9],
+          ["Vor dem Reich","Before the Empire",20],["Die Welt des Obersten Herrschers","The Lord Ruler’s World",20,"",1],["Harmonys Welt","Harmony’s World",27,"",2],["Wissenschaft und Technik","Science and Technology",29]]],
         ["regionen","Regionen und Kulturen","Regions and Cultures","mb-world-guide",33,[
           ["Völker Scadrials","People of Scadrial",33],["Länder in Ära 1","Lands of Scadrial in Era 1",36,"",1],["Zentrale Dominanz","Central Dominance",40,"",1],["Östliche Dominanz","Eastern Dominance",45,"",1],
           ["Nördliche Dominanz","Northern Dominance",47,"",1],["Südliche Dominanz","Southern Dominance",49,"",1],["Westliche Dominanz","Western Dominance",50,"",1],["Äußere Dominanzen","Outer Dominances",52,"",1],

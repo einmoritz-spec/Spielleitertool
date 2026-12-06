@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1611sq";
+const VERSION = "v1612sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -327,6 +327,29 @@ const FILES = [
   "cosmere/js/data/mb/mb-handbook-spielleiten-d.js",
   "cosmere/js/data/mb/mb-handbook-sicherheit-a.js",
   "cosmere/js/data/mb/mb-handbook-tiere-a.js",
+  "cosmere/js/data/mb/mb-wg-welt-a.js",
+  "cosmere/js/data/mb/mb-wg-welt-b.js",
+  "cosmere/js/data/mb/mb-wg-welt-c.js",
+  "cosmere/img/gal/mb-world-guide/ico-kredik.webp",
+  "cosmere/img/gal/mb-world-guide/ico-elendel.webp",
+  "cosmere/img/gal/mb-world-guide/ico-kelsier.webp",
+  "cosmere/img/gal/mb-world-guide/ico-vin.webp",
+  "cosmere/img/gal/mb-world-guide/ico-tyrian.webp",
+  "cosmere/img/gal/mb-world-guide/ico-inquisitor.webp",
+  "cosmere/img/gal/mb-world-guide/ico-wurfel.webp",
+  "cosmere/img/gal/mb-world-guide/full/s005-ganzseitig-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s008-introduction-perpendicularities-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s009-ganzseitig-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s012-pursuer-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s017-sazeds-metalminds-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s022-world-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s024-final-empire-seeking-skaa-allomancers-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s026-world-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s028-mistwraith-crawling-over-ruined-building-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s031-scadrial-after-catacendre-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s032-world-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s033-world-primer-cube-southern-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s034-through-streets-elendel-01.webp",
   "cosmere/img/gal/mb-handbook/full/s326-targeting-range-01.webp",
   "cosmere/img/gal/mb-handbook/full/s330-combat-variant-using-grid-01.webp",
   "cosmere/img/gal/mb-handbook/full/s331-corners-01.webp",

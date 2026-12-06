@@ -388,3 +388,5 @@ body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);bor
 .kdg:not(.waffen):not(.ruestung):not(.fabrial) .kdb{height:118px;padding:12px}
 .kdg:not(.waffen):not(.ruestung):not(.fabrial) .kdb img{max-height:100px}
 .kdg:not(.waffen):not(.ruestung){align-items:start}
+.kfig.k{width:21%;max-width:230px}
+.kfig.w{width:64px;max-width:64px}

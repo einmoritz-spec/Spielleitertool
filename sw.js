@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1561sq";
+const VERSION = "v1562sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -78,6 +78,11 @@ const FILES = [
   "cosmere/img/orden/willshapers-glyphe.webp",
   "cosmere/img/orden/windrunners-glyphe.webp",
   "cosmere/img/gegenstaende/alerter.webp",
+  "cosmere/img/gegenstaende/ziele-opener.webp",
+  "cosmere/img/gegenstaende/ziele-obstacle.webp",
+  "cosmere/img/gegenstaende/ziele-wachen.webp",
+  "cosmere/img/gegenstaende/ziele-navani.webp",
+  "cosmere/img/gegenstaende/ziele-wappen.webp",
   "cosmere/img/gegenstaende/belohnung.webp",
   "cosmere/img/gegenstaende/bindrial.webp",
   "cosmere/img/gegenstaende/blade2.webp",
@@ -247,6 +252,8 @@ const FILES = [
   "cosmere/js/data/sl/sl-handbook-gegenstaende-ausruestung.js",
   "cosmere/js/data/sl/sl-handbook-gegenstaende-fabriale.js",
   "cosmere/js/data/sl/sl-handbook-gegenstaende-handwerk.js",
+  "cosmere/js/data/sl/sl-handbook-ziele-a.js",
+  "cosmere/js/data/sl/sl-handbook-ziele-b.js",
   "cosmere/js/data/bilder-mb-handbook.js",
   "cosmere/js/data/bilder-mb-legacy.js",
   "cosmere/js/data/bilder-mb-world-guide.js",

@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1581sq";
+const VERSION = "v1582sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -312,6 +312,18 @@ const FILES = [
   "cosmere/js/data/sl/sl-wg-schauplaetze-b.js",
   "cosmere/js/data/sl/sl-wg-shadesmar-a.js",
   "cosmere/js/data/sl/sl-wg-shadesmar-b.js",
+  "cosmere/js/data/sl/sl-wg-verbuendete-a.js",
+  "cosmere/js/data/sl/sl-wg-verbuendete-b.js",
+  "cosmere/img/welt/fg-ivory.webp",
+  "cosmere/img/welt/fg-jasnah.webp",
+  "cosmere/img/welt/fg-kaladin.webp",
+  "cosmere/img/welt/fg-lift.webp",
+  "cosmere/img/welt/fg-navani.webp",
+  "cosmere/img/welt/fg-renarin.webp",
+  "cosmere/img/welt/fg-shallan.webp",
+  "cosmere/img/welt/fg-szeth.webp",
+  "cosmere/img/welt/fg-urithiru.webp",
+  "cosmere/img/welt/fg-venli.webp",
   "cosmere/img/welt/sh-perlen.webp",
   "cosmere/img/welt/sh-manifest.webp",
   "cosmere/img/welt/sh-spannung.webp",

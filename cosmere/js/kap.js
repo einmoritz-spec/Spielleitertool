@@ -33,7 +33,8 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
           return '<div class="kd' + (o.lage === "l" ? " l" : "") + '">' + (o.bild ? '<div class="kdb"><img src="img/gegenstaende/' + o.bild + '.webp" alt="" loading="lazy"></div>' : (b.art === "waffen" ? '<div class="kdb leer"></div>' : "")) +
             '<div class="kdk"><div class="kdh"><b>' + inl(o.n) + "</b>" + (o.hl ? '<span class="kdhl">' + inl(o.hl) + "</span>" : "") + "</div>" + (o.k ? '<div class="kdu">' + inl(o.k) + "</div>" : "") +
             (o.w ? '<dl class="kdw">' + o.w.map(function(r){ return "<dt>" + inl(r[0]) + "</dt><dd>" + inl(r[1]) + "</dd>"; }).join("") + "</dl>" : "") +
-            (typeof o.b === "string" ? "<p>" + inl(o.b) + "</p>" : bl(o.b)) + "</div></div>"; }).join("") + "</div>";
+            (o.tg ? '<div class="kltg">' + o.tg.map(function(t){ return "<span>" + inl(t) + "</span>"; }).join("") + "</div>" : "") +
+            (o.b == null ? "" : typeof o.b === "string" ? "<p>" + inl(o.b) + "</p>" : bl(o.b)) + "</div></div>"; }).join("") + "</div>";
       case "bild": return '<figure class="kfig ' + (b.r || "r") + '"><img src="img/' + b.src + '.webp" alt="">' + (b.x ? "<figcaption>" + inl(b.x) + "</figcaption>" : "") + "</figure>";
       case "ereignis": return '<div class="kev' + (b.neg ? " neg" : "") + '"><div class="kevk"><span class="kevt">' + (b.neg ? "Negatives Ereignis" : "Positives Ereignis") + '</span><b>' + inl(b.n) + '</b><div class="kevs">' + b.s.map(function(x){ return '<span class="kevf">' + x + "</span>"; }).join("") + '</div><i>' + inl(b.x) + "</i></div>" + (b.b ? '<div class="kevb">' + bl(b.b) + "</div>" : "") + "</div>";
       case "skala": return '<div class="kska">' + (b.h ? "<h4>" + inl(b.h) + "</h4>" : "") + b.x.map(function(r, i){ return '<div class="kskr" style="--st:' + (r[3] != null ? r[3] : i) + '"><span class="ksk1">' + inl(r[0]) + '</span><b>' + inl(r[1]) + "</b><span>" + inl(r[2]) + "</span></div>"; }).join("") + "</div>";
@@ -50,10 +51,11 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
           (b.b ? bl(b.b) : "") + "</div>";
       case "statg": return '<div class="kstatg">' + bl(b.x) + "</div>";
       case "leute": return '<div class="klg' + (b.q ? " q" : "") + (b.art ? " " + b.art : "") + '" style="--sp:' + (b.sp || 3) + '">' + b.x.map(function(o){
-          return '<div class="klt"><div class="klb"><img src="img/' + o.img + '.webp" alt="" loading="lazy"></div><div class="klk"><div class="kdh"><b>' + inl(o.n) + "</b>" + (o.hl ? '<span class="kdhl">' + inl(o.hl) + "</span>" : "") + "</div>" + (o.k ? '<div class="kdu">' + inl(o.k) + "</div>" : "") +
+          return '<div class="klt' + (o.m ? " m" : "") + '"><div class="klb"><img src="img/' + o.img + '.webp" alt="" loading="lazy"></div><div class="klk"><div class="kdh"><b>' + inl(o.n) + "</b>" + (o.hl ? '<span class="kdhl">' + inl(o.hl) + "</span>" : "") + "</div>" + (o.k ? '<div class="kdu">' + inl(o.k) + "</div>" : "") +
             (o.w ? '<dl class="kdw">' + o.w.map(function(r){ return "<dt>" + inl(r[0]) + "</dt><dd>" + inl(r[1]) + "</dd>"; }).join("") + "</dl>" : "") +
-            (typeof o.b === "string" ? "<p>" + inl(o.b) + "</p>" : bl(o.b)) + "</div></div>"; }).join("") + "</div>";
-      case "band": return '<div class="kband">' + b.x.map(function(i){ return '<img src="img/' + i + '.webp" alt="" loading="lazy">'; }).join("") + "</div>";
+            (o.tg ? '<div class="kltg">' + o.tg.map(function(t){ return "<span>" + inl(t) + "</span>"; }).join("") + "</div>" : "") +
+            (o.b == null ? "" : typeof o.b === "string" ? "<p>" + inl(o.b) + "</p>" : bl(o.b)) + "</div></div>"; }).join("") + "</div>";
+      case "band": return '<div class="kband"' + (b.h ? ' style="--bh:' + b.h + 'px"' : "") + '>' + b.x.map(function(i){ return '<img src="img/' + i + '.webp" alt="" loading="lazy">'; }).join("") + "</div>";
       case "fluss":
         var fk=function(k){ if(!k) return "<div></div>"; return '<div class="kfk'+(k.ende?" ende":"")+(k.start?" start":"")+'">'+(k.start?'<em>Start</em>':"")+(k.ende?'<em>Ende</em>':"")+'<b>'+inl(k.n)+'</b><p>'+inl(k.b)+'</p>'+(k.x?'<ul>'+k.x.map(function(y){return "<li>"+inl(y)+"</li>";}).join("")+'</ul>':"")+'</div>'; };
         return '<div class="kfluss" style="background-image:linear-gradient(180deg,rgba(14,22,44,.55),rgba(14,22,44,.18) 30%,rgba(14,22,44,.30)),url(img/'+b.bg+'.webp)">'+(b.h?'<h4><span>'+inl(b.h)+'</span></h4>':"")+b.z.map(function(r){

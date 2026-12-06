@@ -26,14 +26,14 @@ COS.abs("sl", "einstieg", [
     {t:"bild", src:"welcome/azimir", r:"v"},
     {t:"leute", sp:2, q:1, x:[
       {n:"Das Azish-Reich", img:"welcome/azish-beamter", b:"Das Azish-Reich erstreckt sich über das südwestliche Roshar. Seine zehn Mitgliedstaaten haben einzigartige Kulturen und Regierungen, doch alle huldigen dem Prime Aqasix, der vom Bronzepalast in Azimir aus herrscht. Die Azish gelten als Experten für Bürokratie, Logistik und komplexe Rechtsregeln. Muster zeigen den Rang eines mittleren Azish-Beamten an; feine Liaforaner Schneiderkunst und ein traditionelles Messer, als Modeaussage getragen, vervollständigen das Bild."},
-      {n:"Shinovar", img:"welcome/shin2", b:"Shinovar ist eine Gebirgsenklave, in der Erde den Boden bedeckt und Pflanzen sich nicht zurückziehen, wenn man auf sie tritt. Ihre Bewohner züchten Pferde, verehren Stein und verabscheuen Gewalt."},
-      {n:"Der Reinsee", img:"welcome/reinsee", b:"Im riesigen, aber flachen Reinsee leben friedliche Menschen in Dörfern, die auf dem Wasser gebaut sind. Die Reinsee-Bewohner glauben, ihre Fische besäßen heilende Kräfte und brächten Glück."},
-      {n:"Religion", img:"welcome/azish-schreiber", b:"Nationen im westlichen Roshar praktizieren nicht den Vorinismus. Jede Azish-Nation verehrt einen Herold als ihren Gott. Die Reinsee-Bewohner preisen offen einen eifersüchtigen Gott namens Vun Makak, verehren aber heimlich seinen tugendhaften Bruder Nu Ralik. In Shinovar glaubt man, so heißt es, dass Stein heilig sei."}
+      {n:"Shinovar", img:"welcome/shin2", m:1, b:"Shinovar ist eine Gebirgsenklave, in der Erde den Boden bedeckt und Pflanzen sich nicht zurückziehen, wenn man auf sie tritt. Ihre Bewohner züchten Pferde, verehren Stein und verabscheuen Gewalt."},
+      {n:"Der Reinsee", img:"welcome/reinsee", m:1, b:"Im riesigen, aber flachen Reinsee leben friedliche Menschen in Dörfern, die auf dem Wasser gebaut sind. Die Reinsee-Bewohner glauben, ihre Fische besäßen heilende Kräfte und brächten Glück."},
+      {n:"Religion", img:"welcome/azish-schreiber", m:1, b:"Nationen im westlichen Roshar praktizieren nicht den Vorinismus. Jede Azish-Nation verehrt einen Herold als ihren Gott. Die Reinsee-Bewohner preisen offen einen eifersüchtigen Gott namens Vun Makak, verehren aber heimlich seinen tugendhaften Bruder Nu Ralik. In Shinovar glaubt man, so heißt es, dass Stein heilig sei."}
     ]},
     {t:"leute", sp:3, x:[
-      {n:"Rall Elorim", img:"welcome/rall-elorim", b:"In der iriali Stadt Rall Elorim leben die Einwohner in hängenden Stalaktiten und in Gebäuden, die in den Berg gehauen sind. Nach Highstorms ergießen sich Wasserfälle in Zisternen, die sich im riesigen Reservoir der Stadt sammeln."},
+      {n:"Rall Elorim", img:"welcome/rall-elorim", m:1, b:"In der iriali Stadt Rall Elorim leben die Einwohner in hängenden Stalaktiten und in Gebäuden, die in den Berg gehauen sind. Nach Highstorms ergießen sich Wasserfälle in Zisternen, die sich im riesigen Reservoir der Stadt sammeln."},
       {n:"Die Reshi-Inseln", img:"welcome/reshi-kaempfer", b:"Der Archipel der Reshi-Inseln ist Heimat einer Vielzahl von Stämmen und Monarchien. Manche liegen auf dem Rücken kolossaler Greatshells, den Tai-na. Ganze Dschungel, Hänge und Dörfer können auf einem Tai-na gedeihen. Reshi-Textilien verweben Gras, Perlen werden aus dem Panzer der Insel Relu-na geschnitzt, und Macheten bestehen aus Panzermaterial."},
-      {n:"Klima", img:"welcome/tai-na", b:"Das westliche Roshar reicht von den tropischen Reshi-Inseln bis zu den eisigen Ödländern von Tukar, doch jede Nation im Westen hat milderes Wetter als der Osten, weil ihre Länder besser vor Highstorms geschützt sind."}
+      {n:"Klima", img:"welcome/tai-na", m:1, b:"Das westliche Roshar reicht von den tropischen Reshi-Inseln bis zu den eisigen Ödländern von Tukar, doch jede Nation im Westen hat milderes Wetter als der Osten, weil ihre Länder besser vor Highstorms geschützt sind."}
     ]}
   ]},
   { id: "osten", t: "Östliches Roshar", p: 20, b: [
@@ -43,8 +43,8 @@ COS.abs("sl", "einstieg", [
     {t:"bild", src:"welcome/herdaz-hof", r:"v"},
     {t:"leute", sp:3, x:[
       {n:"Ein Paar aus Jah Keved", img:"welcome/veden-paar", b:"Der Mann trägt eine Weste aus Schweinsleder über einem Vakama. Die Frau trägt eine Havah, ein Kleid mit einem langen Ärmel, der ihre linke Hand bedeckt. Für Vorin-Frauen ist es tabu, die linke Hand, die „sichere Hand“, in der Öffentlichkeit zu zeigen. In weniger förmlichen Zusammenhängen oder niedrigeren Kasten bedecken Frauen sie stattdessen mit einem Handschuh."},
-      {n:"Kharbranth", img:"welcome/kharbranth", b:"Der geschützte Stadtstaat Kharbranth, regiert vom greisen König Taravangian, ist Heimat der größten Bibliothek der Welt, des Palanaeum. Er ist zudem berühmt für seine erstklassigen Hospitäler und Chirurgen."},
-      {n:"Frauen und Wissen", img:"welcome/gelehrte", b:"Im östlichen Roshar pflegen Männer die Kriegskunst, während Frauen ihre Berufung in der Gelehrsamkeit finden. Männer können sich Bücher vorlesen lassen oder in die Ardentia eintreten, wenn sie Gelehrte werden wollen. Ansonsten sind Bücher in der Schrift der Frauen geschrieben und enthalten Kommentare im Untertext, die nur von weiblichen Gelehrten gelesen werden."}
+      {n:"Kharbranth", img:"welcome/kharbranth", m:1, b:"Der geschützte Stadtstaat Kharbranth, regiert vom greisen König Taravangian, ist Heimat der größten Bibliothek der Welt, des Palanaeum. Er ist zudem berühmt für seine erstklassigen Hospitäler und Chirurgen."},
+      {n:"Frauen und Wissen", img:"welcome/gelehrte", m:1, b:"Im östlichen Roshar pflegen Männer die Kriegskunst, während Frauen ihre Berufung in der Gelehrsamkeit finden. Männer können sich Bücher vorlesen lassen oder in die Ardentia eintreten, wenn sie Gelehrte werden wollen. Ansonsten sind Bücher in der Schrift der Frauen geschrieben und enthalten Kommentare im Untertext, die nur von weiblichen Gelehrten gelesen werden."}
     ]},
     {t:"bild", src:"welcome/hornesser", r:"v"},
     {t:"leute", sp:2, q:1, x:[

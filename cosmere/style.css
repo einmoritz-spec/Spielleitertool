@@ -390,3 +390,29 @@ body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);bor
 .kdg:not(.waffen):not(.ruestung){align-items:start}
 .kfig.k{width:21%;max-width:230px}
 .kfig.w{width:64px;max-width:64px}
+
+/* Ereigniskarte (Event Track) */
+.kev{display:flex;gap:22px;align-items:center;margin:16px 0 22px;clear:both}
+.kevk{flex:none;width:250px;background:linear-gradient(160deg,#1b2a4a,#0f1a30);color:#e9dfc6;border-radius:10px;padding:16px 18px 14px;box-shadow:0 6px 16px rgba(0,0,0,.25);border:1px solid rgba(197,158,87,.55);text-align:center}
+.kevt{display:block;font:600 10.5px Laski,Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-hell);opacity:.85}
+.kevk b{display:block;font:400 21px var(--titel);letter-spacing:.04em;text-transform:uppercase;margin:6px 0 12px;color:#fff}
+.kevs{display:flex;justify-content:center;gap:10px;margin-bottom:12px}
+.kevf{width:34px;height:34px;border-radius:50%;border:2px solid var(--gold-hell);display:flex;align-items:center;justify-content:center;font:700 14px Laski,Inter,sans-serif;color:var(--gold-hell);background:rgba(197,158,87,.08)}
+.kevf:first-child{background:var(--gold-hell);color:#0f1a30}
+.kev.neg .kevk{background:linear-gradient(160deg,#4a1b22,#2a0f14);border-color:rgba(214,120,110,.6)}
+.kev.neg .kevf{border-color:#e39a8f;color:#e39a8f}.kev.neg .kevf:first-child{background:#e39a8f;color:#2a0f14}
+.kevk i{display:block;font:italic 12.5px var(--serif,Georgia);color:#cfc4aa}
+.kevb{flex:1;min-width:0}.kevb p:first-child{margin-top:0}
+/* Schweregrad-Skala */
+.kska{margin:14px 0 22px;clear:both}
+.kska h4{margin:0 0 8px}
+.kskr{display:grid;grid-template-columns:120px 190px 1fr;align-items:center;gap:14px;padding:9px 14px;margin-bottom:4px;border-radius:6px;
+  background:linear-gradient(90deg,hsla(calc(var(--st)*28),55%,42%,.20),rgba(255,255,255,.55) 60%);border-left:5px solid hsl(calc(var(--st)*28),55%,40%)}
+.ksk1{font:700 15px Laski,Inter,sans-serif;color:hsl(calc(var(--st)*28),55%,30%);white-space:nowrap}
+.kskr b{font:400 17px var(--titel);letter-spacing:.04em;text-transform:uppercase;color:var(--tinte)}
+.kskr span:last-child{font-size:15.5px}
+.kfig.v{float:none;width:100%;max-width:none;margin:6px 0 18px}
+.kfig.v img{max-height:420px;object-fit:cover;border-radius:4px}
+@media(max-width:760px){.kev{flex-direction:column;align-items:stretch}.kevk{width:auto}.kskr{grid-template-columns:90px 1fr}.kskr span:last-child{grid-column:1/-1}}
+.kap.ohne{grid-template-columns:minmax(0,1fr);margin-left:0}.kap.ohne .ktext{max-width:none}
+.ksp .kev{justify-content:center;margin:8px 0}

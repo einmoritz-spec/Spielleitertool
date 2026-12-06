@@ -1,0 +1,89 @@
+COS.kap("sl", {
+  id: "abenteuern", buch: "sl-handbook", en: "Adventuring", de: "Abenteuern", p: 287,
+  abschnitte: [
+    { id: "rollenspiel", t: "Rollenspiel", p: 287, b: [
+      {t:"bild", src:"regeln/ab-opener", r:"r", x:"Elhokar und Dalinar, beide volle Shardbearer, stürmen auf einen gewaltigen Chasmfiend zu."},
+      "Durch Höhen und Tiefen – von der Plackerei am Grund der Schluchten der Shattered Plains bis zum freien Flug durch die Wolken über Emul – erzählen deine Abenteuer auf Roshar eine Geschichte von persönlichen Kämpfen, Willensproben und Triumphen über uralten Groll. Die Regeln dieses Buches passen auf unzählige Situationen; nimm dir daraus, was hilft, aber behalte letztlich nur die Regeln, die deiner Geschichte dienen.",
+      "Dieses Kapitel behandelt die Grundlagen des Abenteuerns auf Roshar und wie dir die Regeln dieses Buches dabei helfen. Ein Teil davon dreht sich ums Rollenspiel, etwa wie du das Tempo deiner Geschichte steuerst und mit den drei Szenenarten spannende Abenteuer webst. Die späteren Abschnitte widmen sich Regeln, die du in allen Szenenarten häufig brauchst – etwa wie du mit Conditions umgehst, Schaden abhandelst und dich von Injuries erholst.",
+      "Jede Szene folgt einem festen Rhythmus, wie in der Einleitung dieses Buches beschrieben:",
+      {t:"ol", x:["Der SL beschreibt die Szene.","Die Spieler entscheiden, was sie tun.","Der SL erzählt die Ergebnisse."]},
+      "In diesem Kreislauf spielst du mit den anderen Spielern die Rollen eurer Charaktere. Deine Aufgabe ist es zu bestimmen, wie dein Charakter spricht, denkt und handelt.",
+      {t:"h", x:"Arten des Rollenspiels"},
+      "Wenn du deinen Charakter spielst, wirst du dich wahrscheinlich einer von zwei Stimmen zuneigen: dem Rollenspiel in der ersten oder in der dritten Person. Manche Spieler bleiben meist bei einer Art, andere wechseln je nachdem, was sich in einer Szene richtig anfühlt.",
+      "Keine der beiden Stimmen ist richtig oder falsch. Nutze, was sich für dich, den Charakter, den du darstellen willst, und die Dynamik deiner Gruppe gut anfühlt.",
+      {t:"dinge", sp:2, x:[
+        {n:"Erste Person", hl:"„Ich …“", b:[
+          "Beim Rollenspiel in der ersten Person versuchst du, deinen Charakter wirklich zu verkörpern. Du beschreibst seine Handlungen als Dinge, die du selbst tust. Oft sprichst du, als wärst du dein Charakter, ahmst vielleicht sogar seine Mimik nach, sprichst so, dass sein Stand oder Beruf anklingt, und spielst manche seiner Bewegungen mit (jene, die man am Tisch vernünftigerweise machen kann). Das kann sehr eintauchend sein und Spaß machen, wenn du die buchstäbliche Stimme deines Charakters findest und seine Gefühle voll auslebst. Und um deine Dialoge noch weiter zu heben, sammle ein paar kulturelle Bezugspunkte, die du einflechten kannst, wenn sie passen.",
+          "Denk wie immer daran, dass Rollenspiel andere einbeziehen und zum Mitspielen einladen soll, statt ihnen Unbehagen zu bereiten. Nutzt du ausdrucksstarke Gesten, achte den persönlichen Raum deiner Mitspieler; entwickelst du eine eigene Sprechweise, vermeide Akzente, die auf realen Kulturen beruhen. Mit Bedacht eingesetzt, schafft tiefes Eintauchen in den Charakter für alle am Tisch die Gelegenheit, es ebenso zu tun."
+        ]},
+        {n:"Dritte Person", hl:"„Sie …“", b:[
+          "Beim Rollenspiel in der dritten Person schilderst du die Handlungen deines Charakters in der dritten Person. Du nennst ihn beim Namen, beschreibst, was er tut und zu anderen sagt, und erzählst von seiner Stimmung und seinen Gedanken. Das hilft besonders in emotional aufgeladenen Szenen oder immer dann, wenn du etwas nicht ausspielen möchtest. Außerdem lässt die Erzählung in der dritten Person deine Mitspieler hinter den Vorhang blicken, während du Gedanken, Gefühle und Verfassung deines Charakters in Worte fasst.",
+          "Hat dein Charakter eine unsensible oder besonders streitbare Persönlichkeit, hilft das Rollenspiel in der dritten Person allen am Tisch, sein Verhalten von dem zu trennen, was du persönlich für annehmbar oder fair hältst. Du sagst etwa: „Weil der Obstacle meines Charakters Selbstsucht ist, wird er versuchen, von den Tallew-Bauern Bezahlung für seine Hilfe zu verlangen.“"
+        ]}
+      ]},
+      {t:"h", x:"Was dein Charakter weiß"},
+      "Wenn du deinen Charakter spielst, ist es wichtig zu unterscheiden, was du (als Spieler) weißt und was dein Charakter weiß. Zum Beispiel gibt es wahrscheinlich Unterschiede darin, worin du und dein Charakter geübt seid; vielleicht hast du sofort eine Schlussfolgerung gezogen, während dein wenig scharfsinniger Charakter ahnungslos bleibt. Ein andermal weißt du vielleicht mehr über Roshar und seine Geschichte als dein Charakter (oder umgekehrt); vielleicht erinnerst du dich an weltbewegende Ereignisse aus den Romanen, die dein Charakter noch gar nicht erlebt hat. In diesem Spiel ist es wichtig, diese Trennung zwischen Charakter- und Spielerwissen zu wahren.",
+      {t:"dinge", sp:2, x:[
+        {n:"Du weißt mehr als dein Charakter", b:[
+          "Manchen Spielern fällt es schwer, „Out-of-Character“-Wissen nicht zu ihrem Vorteil zu nutzen – vor allem, wenn ihr Charakter durch Unwissen in eine „schlechte“ Lage geraten könnte. Andere genießen den Kontrast zwischen ihrem Wissen und dem ihres Charakters und lenken ihren ahnungslosen Charakter damit in dramatische Situationen.",
+          "Weißt du etwas, das dein Charakter nicht weiß, konzentriere dich auf seine Geschichte und darauf, wie dein Wissen sie bereichern kann. Statt deinen Charakter nach unmöglichem Wissen über Kommendes handeln zu lassen, nutze diese Fakten für dramatische Ironie oder eine schöne Auflösung in seiner Geschichte."
+        ]},
+        {n:"Dein Charakter weiß mehr als du", b:[
+          "Bist du mit manchen (oder allen) Seiten des Settings nicht vertraut, heißt das nicht, dass dein Charakter es auch nicht ist! Wenn dein Charakter vernünftigerweise etwas wissen würde, das du nicht weißt (etwa Einzelheiten über seine Abstammung, Kultur, seinen Beruf oder seine Expertises), frag den SL nach den nötigen Informationen und Zusammenhängen.",
+          "Auch das Wissen des SL begrenzt deinen Charakter nicht. Es kann befriedigend und stimmungsvoll sein, wenn der SL beschreibt, wie dein Charakter eine Probe besteht, doch manchmal fasst er eine Situation nur zusammen (vielleicht, um die Geschichte in Gang zu halten, oder weil er nicht sicher ist, wie sich deine Handlungen auf Roshar entfalten würden). So oder so: Dein Charakter hat in der Geschichte trotzdem etwas sehr Cooles getan, auch wenn die Kamera nicht auf ihn gezoomt hat."
+        ]}
+      ]},
+      {t:"box", h:"Die Gruppe aufteilen", b:[
+        "Manchmal verlangt die Geschichte, dass sich eure Gruppe aufteilt. Vielleicht wollt ihr mehrere Dinge gleichzeitig erledigen, oder Charaktere verfolgen gegensätzliche Ziele.",
+        "Eine geteilte Gruppe kann das Erzähltempo jedoch sehr erschweren, weil die Szenen zwischen zwei oder mehr Gruppen wechseln müssen und jene, die gerade nicht in der Szene sind, am Tisch wenig zu tun haben. Kapitel 13 gibt SL Hinweise, wie man eine geteilte Gruppe leitet, doch euer Spiel läuft wahrscheinlich runder, wenn ihr zusammenbleibt, sofern es zur Geschichte passt. Am meisten Spaß macht das Spiel, wenn alle mitmachen können."
+      ]}
+    ]},
+    { id: "zeit", t: "Zeit und Szenen", p: 288, b: [
+      "Wie in jeder Geschichte steht der Fluss der Zeit im Zentrum des Rollenspiels. Manchmal bewegt sich die Geschichte schnell und überspringt große Zeiträume. Ein andermal zählt jeder Herzschlag, und die Handlung entfaltet sich Moment für Moment, mit jeder Bewegung deines Charakters.",
+      "Der SL bestimmt das Zeittempo zwanglos danach, wie sich die jeweilige Situation entwickelt. Das geschieht oft beiläufig, indem er den Zeitmaßstab seiner Beschreibung ändert. So wechselt ihr etwa rasch vom gemächlichen „Ihr reist mehrere Stunden durch den Purelake“ zum hektischen „Ihr springt in Deckung, als ihr die bedrohlichen Gestalten von Fused tief über dem Wasser fliegen seht“. Hier hat der SL nicht ausdrücklich verkündet, dass die Zeit anders verläuft – die Bedürfnisse der Geschichte haben das spontan verändert.",
+      "Während ihr ein Abenteuer spielt, ebbt und flutet die Geschichte auf diese Weise ganz natürlich. Mal „zoomt“ ihr heraus, um Zeit verstreichen oder Ereignisse ablaufen zu lassen, mal „zoomt“ ihr auf Ereignisse hinein, die sich im Detail abspielen. Solche detaillierten Momente nennt man Szenen.",
+      "Schneller fließende Teile eurer Geschichte sind flexibler. Dabei vergehen lange Zeiträume, in denen ihr euch zwischen harten Tagen ausruht, lange Strecken reist oder zwischen den aktiven Momenten eines Abenteuers Downtime-Tätigkeiten nachgeht. Die meisten dieser Momente lassen sich wie eine Montage im Film abhandeln, doch manches (etwa Rast und Downtime) hat Auswirkungen auf die Regeln, die später in diesem Kapitel beschrieben werden.",
+      {t:"h", x:"Szenen"},
+      {t:"bild", src:"regeln/ab-szenen", r:"r k"},
+      "Wenn die Handlung „hineinzoomt“ und deine einzelnen Aktionen Folgen haben, nennt man das eine Szene. Dazu gehören zermürbende Kämpfe, knifflige Verhandlungen, aufregende Erkundungen und vieles mehr.",
+      "Die Regeln dieses Spiels konzentrieren sich vor allem auf Szenen, weil diese meist mehr Anleitung brauchen als schnell fließendes Erzählen. Die meisten Szenen lassen sich einer der folgenden Arten zuordnen:",
+      {t:"dinge", sp:3, x:[
+        {n:"Combat", hl:"Kap. 10", b:"Kämpfe entstehen, wenn ein oder mehrere Charaktere in einen körperlich feindseligen Konflikt geraten. In Gefechten und Schlachten zählt jede Sekunde, die Position verlangt Präzision, und es geht um Leben und Tod."},
+        {n:"Conversation", hl:"Kap. 11", b:"Gespräche drehen sich um Momente, in denen du mit anderen Charakteren kommunizierst, der Ausgang ungewiss ist und bedeutsame Folgen für die Geschichte hat – hitzige Streitgespräche, angespannte Verhandlungen, raffinierte Täuschungen und Ähnliches."},
+        {n:"Endeavor", hl:"Kap. 12", b:"Unternehmungen stellen Momente in den Mittelpunkt, in denen du etwas durchqueren, erkunden, entdecken, verfolgen oder dich anschleichen willst. Dein Hauptgegner ist dabei meist kein anderer Charakter, sondern die Umgebung oder die Lage selbst."}
+      ]},
+      "Nicht jede Abfolge passt sauber in eine einzige Szenenart – ihr beginnt vielleicht mit einer Conversation, die rasch in einen Combat umschlägt. Und wie alle Regeln dieses Spiels sind die Szenenregeln Richtlinien. Der SL kann sie ändern, nur Teile einer Regel nutzen oder sie mischen, um die Geschichte eures Abenteuers bestmöglich zu erzählen. So nutzt ihr vielleicht eine Aktion aus den Kampfregeln, um in einer Conversation einen Hieb auszuteilen, oder widersteht während einer Verfolgungsjagd dem sozialen Einfluss eines NPC, mit dem ihr redet.",
+      {t:"h4", x:"Übergänge zwischen Szenen"},
+      "Schwung ist für gutes Spiel entscheidend. Ist das Hauptziel einer Szene erreicht (oder gescheitert), ist es meist Zeit, sie abzuschließen und zur nächsten überzugehen. So hält der SL die Spieler begeistert und motiviert, die Kampagne fortzusetzen.",
+      "Eine beantwortete Frage wirft oft eine neue auf. Die Charaktere feiern vielleicht, dass sie einen räuberischen Highlord durch soziale Ränke gestürzt haben – nur um zu erfahren, dass ein noch Schlimmerer seine Nachfolge angetreten hat. Oder nachdem sie erfolgreich ein neues Fabrial für die Kriegsanstrengungen gebaut haben, erfahren sie, dass die Rohstoffe für weitere knapp sind und sich nur durch das Eindringen in eine feindlich besetzte Schatzkammer beschaffen lassen.",
+      "Manchmal folgen Szenen rasch aufeinander, und was in einer geschieht, kann die Fähigkeiten und Mittel deines Charakters in der nächsten stark beeinflussen. Ein andermal, besonders nach sehr intensiven Szenen, braucht die Gruppe eine Pause zur Erholung, oder die Geschichte muss einfach bis zur nächsten wichtigen Entwicklung vorspulen. Diese Zeit zwischen bedeutsamen Szenen heißt Downtime (siehe unten).",
+      {t:"h4", x:"Werte über Szenen hinweg"},
+      "Geht eine Szene in die nächste über, bleiben die Werte deines Charakters im Allgemeinen so, wie sie in der vorigen Szene waren. Deine aktuelle Health, dein Focus und deine Investiture bleiben etwa gleich, bis du Gelegenheit hast, sie wiederherzustellen – sei es durch Fähigkeiten oder indem du eine nennenswerte Zeit rastest (siehe „Rast“ am Ende dieses Kapitels)."
+    ]},
+    { id: "ereignisse", t: "Ereignisse", p: 290, b: [
+      "Manchmal führt der SL in einer Szene ein Ereignis ein. Dieses optionale Werkzeug stellt bevorstehende Umstände dar, die auf einen Moment herunterzählen, der die Szene aufmischt. Diese wachsende Vorfreude kann jeder Szene mehr Tiefe geben. Ereignisse können positiv oder negativ sein; in jedem Fall wirken sie wie tickende Uhren, getrennt vom Hauptziel einer Szene.",
+      "Dein SL baut vielleicht zwei oder drei Ereignisse in eine Spielsitzung ein. Oft verteilen sie sich auf mehrere Szenen, doch wenn viel auf dem Spiel steht und vieles gleichzeitig geschieht, können mehrere Ereignisse in derselben Szene auftreten. Manche Sitzungen kommen dagegen ganz ohne Ereignisse aus; sie sollen sich nicht wie zufällige Wendungen in jeder Sitzung anfühlen, sondern wie bewusste Mittel, um die Spannung in wichtigen Szenen zu steigern.",
+      "Es hilft, sich ein Ereignis wie eine Opportunity oder Complication vorzustellen, nur mit größerer Tragweite. Ein Ereignis kann etwa einen Highstorm darstellen, der auf die Gruppe zurast, die wachsende Empörung einer Menge, die einem unfairen Duell zusieht, das Eintreffen der Stadtwache während eures Handgemenges mit einem Ghostblood-Agenten in einer Seitengasse oder die Momente, bevor Dalinar mitten in einer gewaltigen Schlacht eine Perpendicularity öffnet, um euer Stormlight aufzufüllen.",
+      "Führt der SL ein Ereignis ein, deutet er etwas an, das noch nicht im Spiel ist, sich aber wahrscheinlich im Lauf der Szene erfüllen wird. Meist wird ein Ereignis ausgelöst, sobald du, deine Mitspieler und der SL eine vorher festgelegte Zahl von Opportunities oder Complications dazu beigetragen habt.",
+      {t:"h", x:"Ereignisleisten"},
+      {t:"ereignis", n:"Verstärkung trifft ein", s:["O","O","O"], x:"Wird ausgelöst, wenn das letzte Opportunity-Feld gefüllt ist.", b:[
+        "Ereignisse werden immer vom SL geplant und ausgelöst, sofern nicht anders angegeben (etwa durch ein Talent). Will der SL ein Ereignis einführen, verkündet er, worum es geht und ob es positiv oder negativ ist, und legt eine Ereigniskarte in die Tischmitte; eine Karte ist nicht nötig, aber eine schöne sichtbare Erinnerung, dass das Ereignis im Spiel ist.",
+        "Jedes Ereignis hat eine Ereignisleiste mit mindestens zwei Opportunity- oder Complication-Feldern (oder beiden); ihre Zahl wählt der SL. Würfelt jemand einen Plot Die, während ein Ereignis auf dem Tisch liegt, kann das Ergebnis dem Ereignis beigetragen werden, um es voranzubringen."
+      ]},
+      {t:"h", x:"Zu Ereignissen beitragen"},
+      "Spieler und SL können zu Ereignisleisten beitragen, indem sie Opportunities und Complications ausgeben, um Felder zu füllen. Dann verzichten sie auf die anderen Effekte, die diese Ergebnisse sonst hätten. So müssen die Spieler strategisch abwägen: die unmittelbaren Folgen einer Opportunity oder Complication auf die übliche Weise – oder größere, langfristige Folgen durch einen Beitrag zur Ereignisleiste. Auf diese Weise können Ereignisse Szenen, in denen viel auf dem Spiel steht, erheblich Spannung verleihen.",
+      {t:"dinge", sp:3, x:[
+        {n:"Opportunities", hl:"{OPP}", b:"Erhältst du eine Opportunity, kannst du sie für ein positives Ereignis ausgeben und damit ein Feld füllen. Manchmal ist es sinnvoller, eine Opportunity für einen unmittelbaren Vorteil auszugeben, etwa um dringend für ein Talent benötigten Focus wiederherzustellen. Läuft aber ein Ereignis, willst du vielleicht auf einen Moment hinarbeiten, der eine ganze Schlacht zugunsten der Gruppe wenden kann."},
+        {n:"Complications", hl:"{KOMP}", b:"Erhältst du eine Complication, kann der SL sie für ein negatives Ereignis ausgeben und damit ein Feld füllen. Wie immer kann er sie stattdessen anders ausgeben; diese Flexibilität hilft ihm, dramatisch zu wählen, wann ein negatives Ereignis ausgelöst wird – etwa wenn ein Chasmfiend genau dann in die Szene bricht, als eure Charaktere ihre Gegner im Kampf zu bezwingen drohen."},
+        {n:"Beiträge von NPCs", b:"Wie ihr können auch NPCs zu Ereignissen beitragen. Sind sie nicht eure Verbündeten, denkt daran, dass ihre Opportunities Felder für Ereignisse mit negativen Folgen für euch füllen und ihre Complications Felder für Ereignisse mit positiven Folgen."}
+      ]},
+      {t:"h", x:"Ein Ereignis auslösen"},
+      "Sind alle Opportunity- oder Complication-Felder deiner Ereignisleiste gefüllt, wird das Ereignis ausgelöst, das mit jedem Wurf näher gerückt ist (etwa das unaufhaltsame Herannahen eines Highstorms).",
+      {t:"spalten", x:[
+        [{t:"ereignis", n:"Verbündete rücken an", s:["O","O","O","O"], x:"Opportunities füllen die Leiste."}],
+        [{t:"ereignis", neg:true, n:"Der Highstorm bricht los", s:["K","K","K"], x:"Complications füllen die Leiste."}]
+      ]},
+      "Die meisten Ereignisse zählen entweder Opportunities oder Complications, nicht beides. Für einen vielschichtigeren Ausgang kann der SL aber zwei Ereignisleisten gleichzeitig laufen lassen, die entweder auf einen positiven oder einen negativen Ausgang zulaufen. Wartet ihr etwa auf dringend benötigte Verstärkung, während ein Highstorm unaufhaltsam näher rückt, tragt ihr Opportunities zum Vorrücken eurer Verbündeten bei, während Complications zum Eintreffen des Highstorms zählen – was wird zuerst ausgelöst?"
+    ]}
+  ]
+});

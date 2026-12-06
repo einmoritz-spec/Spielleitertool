@@ -35,6 +35,8 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
             (o.w ? '<dl class="kdw">' + o.w.map(function(r){ return "<dt>" + inl(r[0]) + "</dt><dd>" + inl(r[1]) + "</dd>"; }).join("") + "</dl>" : "") +
             (typeof o.b === "string" ? "<p>" + inl(o.b) + "</p>" : bl(o.b)) + "</div></div>"; }).join("") + "</div>";
       case "bild": return '<figure class="kfig ' + (b.r || "r") + '"><img src="img/' + b.src + '.webp" alt="">' + (b.x ? "<figcaption>" + inl(b.x) + "</figcaption>" : "") + "</figure>";
+      case "ereignis": return '<div class="kev' + (b.neg ? " neg" : "") + '"><div class="kevk"><span class="kevt">' + (b.neg ? "Negatives Ereignis" : "Positives Ereignis") + '</span><b>' + inl(b.n) + '</b><div class="kevs">' + b.s.map(function(x){ return '<span class="kevf">' + x + "</span>"; }).join("") + '</div><i>' + inl(b.x) + "</i></div>" + (b.b ? '<div class="kevb">' + bl(b.b) + "</div>" : "") + "</div>";
+      case "skala": return '<div class="kska">' + (b.h ? "<h4>" + inl(b.h) + "</h4>" : "") + b.x.map(function(r, i){ return '<div class="kskr" style="--st:' + (r[3] != null ? r[3] : i) + '"><span class="ksk1">' + inl(r[0]) + '</span><b>' + inl(r[1]) + "</b><span>" + inl(r[2]) + "</span></div>"; }).join("") + "</div>";
       case "spalten": return '<div class="ksp">' + b.x.map(function(c){ return "<div>" + bl(c) + "</div>"; }).join("") + "</div>";
       case "baum": return '<div class="kbaum"><h4>' + inl(b.n) + "</h4>" + b.x.map(function(r){ return '<div class="kbn">' + ak(r[0]) + "<b>" + inl(r[1]) + "</b>" + (r[2] ? '<span class="vor">' + inl(r[2]) + "</span>" : "") + (r[3] ? "<span>" + inl(r[3]) + "</span>" : "") + "</div>"; }).join("") + "</div>";
     }
@@ -45,9 +47,12 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var A = K.abschnitte;
     var side = '<nav class="skap" id="skap"><button class="fold" title="Einklappen" onclick="kapFold()">‹</button>' +
       A.map(function(a){ return '<a data-id="' + a.id + '" onclick="kapZu(\'' + a.id + '\')">' + (a.ico ? '<img class="sico" src="img/' + a.ico + '.webp" alt="">' : "") + esc(a.t) + "</a>"; }).join("") + "</nav>";
+    var eins = A.length < 2;
     var txt = A.map(function(a){
+      if (eins) return '<section class="kab" id="kab-' + a.id + '">' + bl(a.b) + "</section>";
       return '<section class="kab" id="kab-' + a.id + '"><h2>' + (a.ico ? '<img class="hico" src="img/' + a.ico + '.webp" alt="">' : "") + inl(a.t) + (a.p ? pgl(buch, a.p) : "") + "</h2>" + bl(a.b) + "</section>";
     }).join("");
+    if (eins) return '<div class="kap ohne"><div class="ktext">' + txt + "</div></div>";
     return '<div class="kap' + (window.__kapZu ? " zu" : "") + '">' + side + '<div class="ktext">' + txt + "</div></div>";
   };
   window.kapZu = function(id){ var e = document.getElementById("kab-" + id); if(e) scrollTo({top:e.getBoundingClientRect().top + scrollY - 110, behavior:"smooth"}); };

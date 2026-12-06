@@ -1,0 +1,144 @@
+# Cosmere RPG – Integrationsplan (Stormlight + Mistborn)
+
+Stand: 6. Dez. 2026 · Phase 1 = Planung (dieses Dokument) · Phase 2 = Design/Mockups mit Opus · Phase 3 = Bau in Etappen (Sonnet/Agents)
+
+## 1. Ziel und Gerüst
+
+Ein System **Cosmere** mit gemeinsamer Startseite und zwei Untersettings – genau wie City of Mist:
+
+```
+Dropdown (Gruppe „Weitere Systeme“)
+  Cosmere            → cosmere/#start      (Übersicht, Logo Cosmere RPG)
+    Stormlight       → cosmere/#sl         (Roshar)
+    Mistborn         → cosmere/#mb         (Scadrial)
+```
+
+- **Ein Ordner `cosmere/`** (wie `tftl/` mit Flood und Electric State): ein Router, zwei Bereiche `sl/` und `mb/`, gemeinsame Bausteine (Stat-Block-Karte, Talentbaum, Zustände, Bogen-Gerüst) nur einmal.
+- Daten aufgeteilt: `cosmere/js/data/sl/…` und `cosmere/js/data/mb/…`, eine Datei pro Kapitel / Pfad / Abenteuerkapitel / Gegnergruppe.
+- Untersettings klappen im Dropdown erst nach 1,5 s Hover auf (Standard-Verhalten von `toolmenu.js`).
+- Ladeschirm: eigene Animation je Untersetting (Stormlight: aufziehende Sturmwand/Sphärenglühen; Mistborn: Nebelschwaden mit Ascheregen) – ohne Text.
+
+## 2. Quellen (9 PDFs, alle Englisch)
+
+| Kürzel | Buch | Seiten | Rolle im Tool |
+|---|---|---|---|
+| sl-handbook | Stormlight Handbook | 392 | Regeln + Charaktere Stormlight |
+| sl-world-guide | Stormlight World Guide | 280 | Welt, Gegner, Spielleitung Stormlight |
+| sl-welcome | Welcome to Roshar | 28 | Einstieg/Primer → i-Knopf + Welt › Einstieg |
+| sl-first-step | The First Step | 45 | Session-Zero-Abenteuer (Stufe 0→1) |
+| sl-stonewalkers | Stonewalkers | 173 | Kampagne, 7 Kapitel |
+| sl-scenarios | Stormlight Scenarios | 27 | 7 One-Shots (**komplett gerastert – Text per OCR**) |
+| mb-handbook | Mistborn Handbook | 410 | Regeln + Charaktere Mistborn |
+| mb-world-guide | Mistborn World Guide | 290 | Welt (Ära 1 / Ära 2), Gegner, Spielleitung |
+| mb-legacy | Mistborn: Legacy | 270 | Kampagne, 9 Kapitel über beide Ären |
+
+Befund Regelüberschneidung: Die Kernkapitel (Werte, Ziele, Abenteuer, Kampf, Gespräche, Unternehmungen, Spielleitung) sind in beiden Handbüchern gleich aufgebaut, aber nur zu ~55–68 % wortgleich – Beispiele, Namen und Details sind setting-eigen. **Entscheidung (Vorschlag): Regeln bleiben je Setting vollständig und buchtreu**; auf Cosmere-Ebene liegt nur echt Gemeinsames.
+
+PDF-Upload: alle 9 PDFs im Buch-Knopf-Menü (je Untersetting nur dessen Bücher), „S.“-Links öffnen die richtige Seite. Seitenversatz PDF↔Buchseite je Buch einmal bestimmen.
+
+## 3. Cosmere-Startseite (`#start`)
+
+Kein Regal, sondern ein „Tor zwischen zwei Welten“:
+- **Großes geteiltes Titelbild**: links Roshar (Sturm, Blau/Weiß/Gold, Hochsturm-Motiv), rechts Scadrial (Asche, Nebel, Messing/Rot), Trennung als schräger Riss bzw. Shardplate-Kante; oben mittig das echte Cosmere-RPG-Logo. Hover auf eine Hälfte schiebt sie breiter, Klick betritt das Untersetting.
+- **Darunter je Welt eine ruhige Leiste** mit den Bereichen (Welt · Charaktere · Regeln · Spielleitung) und den Abenteuer-Covern.
+- **Cosmere-weit** (klein, unten): „Über den Cosmere“ (Adonalsium, Splitter, Weltenwanderer – aus „About the Cosmere“ beider World Guides), die Ghostbloods (kommen in beiden Welten vor), „Inhalte aus anderen Settings nutzen“ (Mistborn Handbook Kap. 13).
+- Keine Seitenzahlen, keine Erklärtexte.
+
+## 4. Stormlight (`#sl`)
+
+### Kopfzeile (Reiter) und Unterleisten
+| Reiter | Unterleiste | Quelle |
+|---|---|---|
+| **Welt** | Einstieg · Roshar (Hochstürme, Flora, Fauna, Spren, Wogenbinden, Technik) · Nationen & Kulturen · Kosmologie & Religion · Geschichte · Schauplätze · Shadesmar · Karte | Welcome to Roshar; WG Kap. 1–4, 6, 7 |
+| **Figuren** | Verbündete & Organisationen (Koalition, Jasnah, Kaladin & Brücke Vier, Shallan, Szeth, Renarin, Lift, Venli, Navani, Odiums Kräfte, Diagramm, Ghostbloods, Himmelsbrecher, Söhne der Ehre, Weltensänger) | WG Kap. 5 |
+| **Charaktere** | Erschaffung · Herkunft · Werte · Heroische Pfade · Radiantenpfade · Wogen · Gegenstände & Fabriale · Ziele & Belohnungen · Tiergefährten · Charakterbogen | Handbook Kap. 1–8, Anhang |
+| **Regeln** | Grundlagen (Würfel, Plotwürfel, Aktionen) · Abenteuern · Kampf · Gespräche · Unternehmungen · Zustände | Handbook Einl., Kap. 9–12 |
+| **Spielleitung** | Spielleiten · Gegner & Bestiarium · Massenkämpfe · Kampagne · Sicherheit | Handbook Kap. 13; WG Kap. 8, Anh. B |
+
+Abenteuer stehen **auf der Startseite**, nicht als Reiter.
+
+### Startseite Stormlight
+Titelbild im Stil der Bücher (Marineblau, gerissene Farbkanten wie die „Pinselstriche“ der Kapitelköpfe, Gold-Ornamente, Glyphen). Bereichs-Einstiege als Bildkarten; Abenteuer als Cover-Reihe: **The First Step → Stonewalkers** (als Kampagnenstrang, verbunden) und **Stormlight Scenarios** (7 One-Shots als Fächer).
+
+### Besondere Ansichten
+- **Radiantenorden**: 10 Orden als Raster mit Glyphe, Spren, Wogen, Ideal-Philosophie; Detail mit Idealen, Talentbaum, Spren-Bindung. Bondsmith ausgegraut-markiert („nicht für SC“).
+- **Wogen (Surges)**: 10 Wogen als Karten, Verknüpfung Orden ↔ Wogen per Klick.
+- **Heroische Pfade**: Talentbäume als echte Baumgrafik (Schlüsseltalent oben, Spezialisierungen als Äste), Talente als Karten.
+- **Kulturen**: Figurenbilder (freigestellt) als Raster, Klick → Kulturkarte mit Namenslisten.
+- **Spren**: Bildraster (Emotions-/Natur-/Radiantenspren).
+- **Herolde**: 10 Porträts (Welcome to Roshar S. 17) als Reihe.
+- **Gegner**: Stat Blocks als Karten im Buch-Look, Filter nach Stufe/Rolle (Minion, Rival, Boss), Gegnerbild klein in der Karte; Gegner aus Stonewalkers/First Step/Scenarios mit Quellen-Abzeichen.
+- **Karte**: Roshar-Weltkarte (Doppelseite), Taste „m“; Schauplatzkarten (Kriegslager, Zerbrochene Ebenen, Urithiru, Rall Elorim) als Untereinträge.
+
+### Abenteuer
+- **The First Step** (Session Zero): Teile 1–3 als Szenen mit Entscheidungsbäumen (A1–D4) als klickbare Wahlkarten; **Leitstand = der Tracking-Bogen aus dem Buch** (Pfad- und Ideal-Striche je Spieler, Ressourcen, Endeavor-Erfolge/Fehlschläge) – am Ende automatische Auswertung „wahrscheinlicher heroischer Pfad + Radiantenorden“ je Spieler.
+- **Stonewalkers**: 7 Kapitel, je Kapitel Szenen-Liste links, rechts Text/Karten/Figuren gemeinsam; Kampagnenstrang mit Reiseroute als Karte; Notable/Minor Characters als Figurenkarten; Anhang A (33 Gegner) und B (Gegenstände) als Karten.
+- **Stormlight Scenarios**: 7 One-Shots (A Spark in the Supplies, The Great Herdazian Hog Heist, Reverent Light, The Stolen Masterpiece, Found in the Dark, Back from the Dead, The Cost of Redemption). PDF ist gerastert → Text per OCR (tesseract, eng) und gegen das Seitenbild prüfen.
+
+## 5. Mistborn (`#mb`)
+
+### Kopfzeile (Reiter) und Unterleisten
+| Reiter | Unterleiste | Quelle |
+|---|---|---|
+| **Welt** | Scadrial (Nebel, Metallkünste, Wissenschaft) · Regionen & Kulturen · Kosmologie & Religion · Geschichte · Schauplätze · Karte | WG Kap. 1–4, 6–7 |
+| **Figuren** | Verbündete & Organisationen (Elend, Kelsier & Bande, Sazed, Vin, Kandra, Marsh, Stahlministerium … / Wax, Wayne, Marasi, Steris, Ranette, das Set, Ghostbloods …) | WG Kap. 5 |
+| **Charaktere** | Erschaffung · Herkunft · Werte · Heroische Pfade · Metallgeborenen-Pfade · Metallkünste · Gegenstände · Ziele & Belohnungen · Tiergefährten · Charakterbogen | Handbook Kap. 1–8, Anhang |
+| **Regeln** | Grundlagen · Abenteuern · Kampf · Gespräche · Unternehmungen · Zustände | Handbook Kap. 9–12 |
+| **Spielleitung** | Spielleiten · Die Ären nutzen · Gegner & Gegner-Module · Kampagne · Sicherheit | Handbook Kap. 13; WG Kap. 8 |
+
+**Ären-Schalter** als zentrales Element: in der Unterleiste rechts „Ära 1 | Ära 2 | beide“ – filtert Welt, Figuren, Schauplätze und Gegner (die Bücher markieren alles mit Era 1/Era 2). Schauplätze sind schon im Buch getrennt (Kap. 6 Ära 1, Kap. 7 Ära 2), die Karte wechselt mit (Final Empire ↔ Elendel-Becken).
+
+### Startseite Mistborn
+Aschegrau mit Nebelschwaden (die Nebel-Ornamente aus den PDFs als Ebenen, leicht animiert), Messing-/Kupfertöne, roter Akzent. Bereichs-Einstiege als Bildkarten; Abenteuer: **Mistborn: Legacy** als Kampagnen-Zeitstrahl (Kapitel 1–9, Ära-Wechsel sichtbar).
+
+### Besondere Ansichten
+- **Metallkünste**: Metalltafel 4×4 (die 16 geprägten Metallplatten aus dem Handbuch als Kacheln) – Klick zeigt Allomantie / Ferochemie nebeneinander, Hämalurgie als eigene Karte; Filter Physisch/Geistig/Zeitlich/Erhöht, Ziehen/Drücken.
+- **Metallgeborenen-Pfade**: Nebeling, Nebelgeborener, Ferochemist, Ferring, Zwillingsgeborener – Talentbäume wie bei Stormlight.
+- **Gegner**: Stat Blocks + **Gegner-Module** (WG Kap. 8) als kombinierbare Bausteine; Legacy-Gegner mit Abzeichen.
+
+### Abenteuer: Mistborn: Legacy
+9 Kapitel (Echoes of the Lost … All Ends in Luthadel), je Kapitel Szenen links, rechts flach. Anhang D **Handouts** als echte Handout-Karten (Siegel, Zeitungsausschnitte), Anhang E **Downtime** (Luthadel/Elendel) als Raster, Anhang C Ewigkeitsstachel, Anhang F Wächter; Ablaufdiagramm (Adventure Flowchart) als sauber gesetzte Grafik.
+
+## 6. Charakterbögen
+- Stormlight: Bogen aus dem Handbook (S. 390–391), Mistborn: Bögen aus dem Handbook (S. 405–408, inkl. Metallseite Ära 1/2). Keine ausfüllbaren Felder im PDF → **Original-Look-Verfahren** (Seiten ohne Text als Hintergrund, deutsche Felder darüber, `plan/MIST_BOGEN_ORIGINALLOOK.md`).
+- Funktionsstand wie Discworld: Leeren, Teilen-Link (eine Seite, nur Bogen), JSON sichern/laden, PDF A4 quer, Dropdowns mit „i“ (Abstammung, Kultur, Pfad, Orden/Metall), Vorlagen + Zufallsbogen, Schriftstaffelung.
+- Querverbindung: Ergebnis von The First Step kann direkt einen Bogen vorbefüllen.
+- Bau ganz am Ende.
+
+## 7. Bilder
+- Extrahiert am 6. Dez. 2026: **1.385 Illustrationen** (inkl. Cover) + **960 Design-Elemente** (Texturen, Farbspritzer, Nebel-Ornamente, Rahmen). Inventar: `plan/cosmere/BILDINVENTAR.csv`, Skripte: `plan/cosmere/scripts/`.
+- Namensschema: `<buch>_S<pdf-seite>[-<2. seite>]_[doppelseite|ganzseitig]_<kapitel>_<motiv>_<nr>` – Motiv = Bildunterschrift oder nächste Überschrift.
+- Für den Bau: Bilder als WebP nach `cosmere/img/sl/…` bzw. `cosmere/img/mb/…` (full + thumb), Galerie je Buch (`Galerie.reg`), umbenennen ins Repo-Schema `<kapitel>-<motiv>.webp`.
+- Design-Elemente (Seitentexturen, blaue Pinselkanten, Nebel) sind das Rohmaterial für den Look – nicht in die Galerie.
+- Scenarios: Motive von Hand aus 300-dpi-Seiten geschnitten (15 Stück).
+
+## 8. Übersetzung
+- Fließtext komplett Deutsch. Setting-Begriffe nach den deutschen Romanübersetzungen (Sturmlicht-Chroniken, Die Nebelgeborenen/Kinder des Nebels): z. B. Sturmlicht, Hochsturm, Splitterklinge, Splitterpanzer, Strahlende Ritter, Windläufer, Himmelsbrecher, Staubbringer, Kantentänzer, Wahrheitsbeobachter, Lichtweber, Elsrufer, Willensformer, Steinwächter, Bindeschmiede; Allomantie, Ferochemie, Hämalurgie, Nebelgeborener, Nebeling, Stahlinquisitor, Koloss, Kandra.
+- Spielbegriffe (Plot die, Opportunity, Complication, Endeavor, Graze …) bekommen deutsche Begriffe – **Begriffsliste zur Freigabe vor dem Bau** (`plan/cosmere/BEGRIFFE.md`).
+- Eigennamen (Personen, Orte) bleiben wie im Original bzw. wie in den deutschen Romanen (vorher klären).
+
+## 9. Bauetappen
+0. Begriffsliste + Mockups (Cosmere-Start, Stormlight-Start, Mistborn-Start, eine Radiantenorden-Seite, eine Metallkunst-Seite, ein Abenteuerkapitel) → Freigabe.
+1. Gerüst `cosmere/`, Logos, Dropdown, Router, Ladeschirme, PDF-Upload (9 Bücher).
+2. Cosmere-Startseite + beide Untersetting-Startseiten.
+3. Stormlight Charaktere (Handbook Kap. 1–8) inkl. Orden, Wogen, Talentbäume.
+4. Stormlight Regeln + Spielleitung (Handbook Kap. 9–13).
+5. Stormlight Welt + Figuren + Gegner (World Guide), Karte, Welcome to Roshar.
+6. The First Step mit Tracking-Leitstand.
+7. Stonewalkers (7 Kapitel + Anhänge).
+8. Stormlight Scenarios (OCR → Übersetzung → 7 One-Shots).
+9. Mistborn Charaktere (Handbook Kap. 1–8) inkl. Metalltafel.
+10. Mistborn Regeln + Spielleitung.
+11. Mistborn Welt + Figuren + Gegner/Module (World Guide), Ären-Schalter, Karten.
+12. Mistborn: Legacy (9 Kapitel + Handouts, Downtime).
+13. Galerien, Suche („f“), i-Knopf je Untersetting, Tastenkürzel, Prüfung.
+14. Charakterbögen (beide Settings) – zuletzt.
+
+Umfang: ~1.900 Buchseiten Englisch → die Übersetzung ist der größte Posten; je Etappe Agents parallel (Sonnet), Layout/Design-Teile mit Opus.
+
+## 10. Offene Entscheidungen (mit Vorschlag)
+1. Dropdown-Gruppe: Cosmere unter „Weitere Systeme“ (Vorschlag) oder eigene Gruppe „Plotweaver“.
+2. Regeln je Setting vollständig (Vorschlag) oder einmal auf Cosmere-Ebene mit Setting-Weichen.
+3. Eigennamen: wie in den deutschen Romanen (z. B. „Brücke Vier“, „Zerbrochene Ebenen“, „Oberster Herrscher“) – Vorschlag – oder englisch lassen.
+4. Ären-Schalter bei Mistborn in der Unterleiste (Vorschlag) oder als eigene Untersettings „Ära 1 / Ära 2“.
+5. Reihenfolge: zuerst Stormlight komplett (Vorschlag), dann Mistborn.

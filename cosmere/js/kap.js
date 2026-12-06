@@ -48,6 +48,15 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
           (b.features && b.features.length ? '<h5>Features</h5>' + b.features.map(function(f){ return "<p><b>" + inl(f[0]) + ".</b> " + inl(f[1]) + "</p>"; }).join("") : "") +
           (b.actions && b.actions.length ? '<h5>Actions</h5>' + b.actions.map(function(a){ return "<p>" + (a[1] ? inl("{" + a[1] + "}") + " " : "") + "<b>" + inl(a[0]) + ".</b> " + inl(a[2]) + "</p>"; }).join("") : "") +
           (b.b ? bl(b.b) : "") + "</div>";
+      case "fluss":
+        var fk=function(k){ if(!k) return "<div></div>"; return '<div class="kfk'+(k.ende?" ende":"")+(k.start?" start":"")+'">'+(k.start?'<em>Start</em>':"")+(k.ende?'<em>Ende</em>':"")+'<b>'+inl(k.n)+'</b><p>'+inl(k.b)+'</p>'+(k.x?'<ul>'+k.x.map(function(y){return "<li>"+inl(y)+"</li>";}).join("")+'</ul>':"")+'</div>'; };
+        return '<div class="kfluss" style="background-image:linear-gradient(180deg,rgba(14,22,44,.55),rgba(14,22,44,.18) 30%,rgba(14,22,44,.30)),url(img/'+b.bg+'.webp)">'+(b.h?'<h4><span>'+inl(b.h)+'</span></h4>':"")+b.z.map(function(r){
+          if(r.m) return '<div class="kfr kfm">'+fk(r.m)+'</div>';
+          if(r.l||r.r) return '<div class="kfr">'+fk(r.l)+fk(r.r)+(r.quer?'<span class="kfq"><i>'+r.quer+'</i></span>':"")+'</div>';
+          return '<div class="kfv"><svg viewBox="0 0 100 10" preserveAspectRatio="none">'+(r.e?'<path class="e" d="'+r.e+'"/>':"")+(r.f?'<path class="f" d="'+r.f+'"/>':"")+'</svg>'+
+            (r.pf||[]).map(function(x){return '<span class="kfp '+x[1]+'" style="left:'+x[0]+'%"></span>';}).join("")+
+            (r.lab||[]).map(function(x){return '<span class="kfl '+x[2]+'" style="left:'+x[0]+'%">'+x[1]+'</span>';}).join("")+'</div>';
+        }).join("")+'</div>';
       case "spalten": return '<div class="ksp">' + b.x.map(function(c){ return "<div>" + bl(c) + "</div>"; }).join("") + "</div>";
       case "baum": return '<div class="kbaum"><h4>' + inl(b.n) + "</h4>" + b.x.map(function(r){ return '<div class="kbn">' + ak(r[0]) + "<b>" + inl(r[1]) + "</b>" + (r[2] ? '<span class="vor">' + inl(r[2]) + "</span>" : "") + (r[3] ? "<span>" + inl(r[3]) + "</span>" : "") + "</div>"; }).join("") + "</div>";
     }

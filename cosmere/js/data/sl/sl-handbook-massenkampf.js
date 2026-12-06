@@ -32,23 +32,17 @@ COS.kap("sl", { id: "massenkampf", buch: "sl-handbook", en: "Mass Warfare", de: 
     "Je nach Rolle der Gruppe in einer Phase bestimmen ihre Handlungen, wann sie endet, oder die Phase endet völlig unabhängig davon, was die SC tun. Spielen sie eine Schlüsselrolle, endet die Phase nicht, bevor die SC Erfolg oder Misserfolg haben (oder ein äußerer Faktor ihre Bemühungen überstimmt). Sind ihre Ziele für die Phase nicht entscheidend, kann sie mitten in ihren anderen Vorhaben sang- und klanglos enden und die Schlacht unerwartet in eine neue Richtung lenken.",
     {t:"h4", x:"Beispiel: Die Phasen einer Schlacht"},
     "Das Ablaufdiagramm zeigt die Phasen einer Schlacht zwischen der Armee eines Alethi-Highprinz und einer Armee von Warform-Singers um ein Gemheart auf den Shattered Plains. Jede Phase fasst zusammen, was die Armeen erreichen wollen und welche Rolle die Gruppe spielt, und wie Erfolg oder Misserfolg zur nächsten Phase führen.",
-    {t:"dinge", sp:2, x:[
-      {n:"Die Brücken legen", hl:"Start", b:"Eure Alethi-Armee will Brücken über eine Schlucht legen, die Parshendi-Truppen auf der anderen Seite bewachen.", w:[["Erfolg","→ Das Plateau einnehmen"],["Misserfolg","→ Durch die Schluchten schleichen"]]},
-      {n:"Das Plateau einnehmen", b:"Mit den Brücken an Ort und Stelle will eure Alethi-Armee sie überqueren und die Kontrolle über das Plateau übernehmen.", w:[["Erfolg","→ Das Gemheart bergen"],["Misserfolg","→ Durch die Schluchten schleichen"]]},
-      {n:"Durch die Schluchten schleichen", b:"Ohne Brücken versuchen die Alethi in einem letzten Anlauf, das Plateau zu erreichen, indem sie sich durch die Schluchten schleichen.", w:[["Erfolg","→ Das Gemheart bergen"],["Misserfolg","→ Rückzug"]]},
-      {n:"Rückzug", b:"In den Schluchten entdeckt, bleibt den Alethi nur der Rückzug vom Plateau."},
-      {n:"Das Gemheart bergen", b:"Mit dem gesicherten Plateau müssen die Alethi das Gemheart rasch bergen und zugleich das Plateau verteidigen.", w:[["Erfolg","→ Mit dem Gemheart entkommen"],["Misserfolg","→ Die Parshendi verfolgen"]]},
-      {n:"Mit dem Gemheart entkommen", b:"Das Gemheart in der Hand, müssen die Alethi es in Sicherheit bringen, während die Parshendi sie verfolgen."},
-      {n:"Die Parshendi verfolgen", b:"Weil sie das Gemheart nicht rechtzeitig herausbekamen, bevor sie zurückgedrängt wurden, haben nun die Parshendi die Beute! Die Alethi müssen sie verfolgen."}
-    ]},
-    {t:"dinge", sp:3, x:[
-      {n:"Die Brücken legen", b:["Eine Brücke zur Schlucht tragen.","Mit Kommandanten den Anmarsch planen.","Parshendi-Warpairs abwehren, die herüberspringen."].join(" · ")},
-      {n:"Das Plateau einnehmen", b:"Die Parshendi einschüchtern oder aus der Stellung locken · Die Schlachtlinien der Parshendi zurückschlagen · Durch die Linien zur Chrysalis schleichen."},
-      {n:"Durch die Schluchten", b:"Parshendi-Spähern in den Schluchten ausweichen · Einen Aufstieg auf den Rücken des Plateaus finden · Die Parshendi ablenken oder täuschen."},
-      {n:"Rückzug", b:"Einen Rückzug über die Plateaus koordinieren und ausführen · Parshendi-Verfolger abwehren · Verwundeten helfen, sicher herauszukommen."},
-      {n:"Das Gemheart bergen", b:"Das Gemheart aus der Chrysalis schneiden · Die Parshendi-Warpairs vom Plateau fernhalten · Einen sicheren Rückzug vorbereiten."},
-      {n:"Mit dem Gemheart entkommen", b:"Das Gemheart in Sicherheit bringen · Parshendi-Verfolger abwehren oder ablenken · Verwundeten helfen, sicher herauszukommen."},
-      {n:"Die Parshendi verfolgen", b:"Den Parshendi mit dem Gemheart nachsetzen · Versuchen, die Parshendi abzuschneiden · Gefangene nach ihrer Richtung verhören."}
+    {t:"fluss", h:"Ablauf einer Massenschlacht", bg:"regeln/sl-schlacht-bg", z:[
+      {m:{start:1, n:"Die Brücken legen", b:"Eure Alethi-Armee will Brücken über eine Schlucht legen, die Parshendi-Truppen auf der anderen Seite bewachen.", x:["Eine Brücke zur Schlucht tragen.","Mit Kommandanten den Anmarsch planen.","Parshendi-Warpairs abwehren, die herüberspringen."]}},
+      {f:"M50 0V5H25V10", e:"M50 5H75V10", pf:[[25,"f"],[75,"e"]], lab:[[37.5,"Misserfolg","f"],[62.5,"Erfolg","e"]]},
+      {l:{n:"Durch die Schluchten schleichen", b:"Ohne Brücken versuchen die Alethi in einem letzten Anlauf, das Plateau zu erreichen, indem sie sich durch die Schluchten schleichen.", x:["Parshendi-Spähern in den Schluchten ausweichen.","Einen Aufstieg auf den Rücken des Plateaus finden.","Die Parshendi ablenken oder täuschen."]},
+       r:{n:"Das Plateau einnehmen", b:"Mit den Brücken an Ort und Stelle will eure Alethi-Armee sie überqueren und die Kontrolle über das Plateau übernehmen.", x:["Die Parshendi einschüchtern oder aus der Stellung locken.","Die Schlachtlinien der Parshendi zurückschlagen.","Durch die Linien zur Chrysalis schleichen."]}, quer:"Misserfolg"},
+      {f:"M18 0V10", e:"M75 0V10M32 0V5H75", pf:[[18,"f"],[75,"e"]], lab:[[18,"Misserfolg","f"],[53,"Erfolg","e"],[75,"Erfolg","e"]]},
+      {l:{n:"Rückzug", ende:1, b:"In den Schluchten entdeckt, bleibt den Alethi nur der Rückzug vom Plateau.", x:["Einen Rückzug über die Plateaus koordinieren und ausführen.","Parshendi-Verfolger abwehren.","Verwundeten helfen, sicher herauszukommen."]},
+       r:{n:"Das Gemheart bergen", b:"Mit dem gesicherten Plateau müssen die Alethi das Gemheart rasch bergen und zugleich das Plateau verteidigen.", x:["Das Gemheart aus der Chrysalis schneiden.","Die Parshendi-Warpairs vom Plateau fernhalten.","Einen sicheren Rückzug vorbereiten."]}},
+      {f:"M75 0V5H25V10", e:"M75 5V10", pf:[[25,"f"],[75,"e"]], lab:[[50,"Misserfolg","f"],[75,"Erfolg","e"]]},
+      {l:{n:"Die Parshendi verfolgen", ende:1, b:"Weil sie das Gemheart nicht rechtzeitig herausbekamen, bevor sie zurückgedrängt wurden, haben nun die Parshendi die Beute! Die Alethi müssen sie verfolgen.", x:["Den Parshendi mit dem Gemheart nachsetzen.","Versuchen, die Parshendi abzuschneiden.","Gefangene nach ihrer Richtung verhören."]},
+       r:{n:"Mit dem Gemheart entkommen", ende:1, b:"Das Gemheart in der Hand, müssen die Alethi es in Sicherheit bringen, während die Parshendi sie verfolgen.", x:["Das Gemheart in Sicherheit bringen.","Parshendi-Verfolger abwehren oder ablenken.","Verwundeten helfen, sicher herauszukommen."]}}
     ]},
     {t:"h4", x:"Ereignisse in der Schlacht"},
     "In einer Schlacht umgibt die SC Handlung. Das Auf und Ab des Kampfes und die Entscheidungen anderer Charaktere auf dem Feld können die Pläne der Gruppe stark beeinflussen. Um das greifbar darzustellen, kannst du Ereignisse (siehe „Ereignisse“ in Kapitel 9) für positive wie negative Höhepunkte der Schlacht nutzen.",

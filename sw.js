@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1586sq";
+const VERSION = "v1587sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -321,6 +321,8 @@ const FILES = [
   "cosmere/js/data/sl/sl-wg-gegner-c.js",
   "cosmere/js/data/sl/sl-wg-gegner-d.js",
   "cosmere/js/data/sl/sl-wg-gegner-e.js",
+  "cosmere/js/data/sl/sl-wg-gegner-f.js",
+  "cosmere/js/data/sl/sl-wg-gegner-g.js",
   "cosmere/img/welt/gg-ardent.webp",
   "cosmere/img/welt/gg-assassine.webp",
   "cosmere/img/welt/gg-axehound.webp",
@@ -362,6 +364,21 @@ const FILES = [
   "cosmere/img/welt/gg-stormform.webp",
   "cosmere/img/welt/gg-yelignar.webp",
   "cosmere/img/welt/gg-painspren.webp",
+  "cosmere/img/welt/gg-skybreaker.webp",
+  "cosmere/img/welt/gg-sleepless.webp",
+  "cosmere/img/welt/gg-horde1.webp",
+  "cosmere/img/welt/gg-horde2.webp",
+  "cosmere/img/welt/gg-horde3.webp",
+  "cosmere/img/welt/gg-soldiers.webp",
+  "cosmere/img/welt/gg-archer.webp",
+  "cosmere/img/welt/gg-soulcaster.webp",
+  "cosmere/img/welt/gg-squire.webp",
+  "cosmere/img/welt/gg-thunderclast.webp",
+  "cosmere/img/welt/gg-yunerig.webp",
+  "cosmere/img/welt/gg-singer.webp",
+  "cosmere/img/welt/gg-skybreaker2.webp",
+  "cosmere/img/welt/gg-thunderclast2.webp",
+  "cosmere/img/welt/gg-yunerig2.webp",
   "cosmere/img/welt/og-amaram.webp",
   "cosmere/img/welt/og-fused.webp",
   "cosmere/img/welt/og-hoid.webp",

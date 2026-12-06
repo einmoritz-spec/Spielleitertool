@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1578sq";
+const VERSION = "v1579sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -306,6 +306,19 @@ const FILES = [
   "cosmere/js/data/sl/sl-wg-nationen-c.js",
   "cosmere/js/data/sl/sl-wg-kosmologie-a.js",
   "cosmere/js/data/sl/sl-wg-kosmologie-b.js",
+  "cosmere/js/data/sl/sl-wg-geschichte-a.js",
+  "cosmere/js/data/sl/sl-wg-geschichte-b.js",
+  "cosmere/img/welt/ges-emul.webp",
+  "cosmere/img/welt/ges-falsch.webp",
+  "cosmere/img/welt/ges-kaladin-szeth.webp",
+  "cosmere/img/welt/ges-krieg.webp",
+  "cosmere/img/welt/ges-orden.webp",
+  "cosmere/img/welt/ges-shinovar.webp",
+  "cosmere/img/welt/ges-tanavast.webp",
+  "cosmere/img/welt/ges-thaylen.webp",
+  "cosmere/img/welt/ges-urithiru.webp",
+  "cosmere/img/welt/ges-vergeltung.webp",
+  "cosmere/img/welt/ges-vorgeschichte.webp",
   "cosmere/img/welt/nat-alethi-dunkel.webp",
   "cosmere/img/welt/nat-alethi-hell.webp",
   "cosmere/img/welt/nat-alethkar.webp",

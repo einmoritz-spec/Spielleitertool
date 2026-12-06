@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1602sq";
+const VERSION = "v1603sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -306,6 +306,23 @@ const FILES = [
   "cosmere/js/data/mb/mb-handbook-ziele-staecheln.js",
   "cosmere/js/data/mb/mb-handbook-ziele-schoepfungen.js",
   "cosmere/js/data/mb/mb-handbook-ziele-goenner.js",
+  "cosmere/js/data/mb/mb-handbook-abenteuern-a.js",
+  "cosmere/js/data/mb/mb-handbook-abenteuern-b.js",
+  "cosmere/js/data/mb/mb-handbook-abenteuern-c.js",
+  "cosmere/js/data/mb/mb-handbook-zustaende.js",
+  "cosmere/img/gal/mb-handbook/full/s319-ganzseitig-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s318-lessie-wax-said-lessie-she-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s303-jak-elizandra-llama-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s300-clubs-woodshop-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s310-adventuring-downtime-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s312-her-houses-hazekillers-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s316-help-trained-medic-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s317-adventuring-vin-kelsier-recover-01.webp",
+  "cosmere/img/gal/mb-handbook/ico-rolle.webp",
+  "cosmere/img/gal/mb-handbook/ico-wax.webp",
+  "cosmere/img/gal/mb-handbook/ico-attic.webp",
+  "cosmere/img/gal/mb-handbook/ico-medic.webp",
+  "cosmere/img/gal/mb-handbook/ico-erholung.webp",
   "cosmere/img/gal/mb-handbook/full/s285-broke-kelsier-but-he-survived-01.webp",
   "cosmere/img/gal/mb-handbook/full/s288-goals-rewards-elends-01.webp",
   "cosmere/img/gal/mb-handbook/full/s289-goals-rewards-roughs-tracker-01.webp",

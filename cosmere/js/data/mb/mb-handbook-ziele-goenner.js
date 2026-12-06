@@ -23,6 +23,7 @@ COS.abs("mb", "ziele", [
     ]]}
   ]},
   { id: "verstecke", t: "Verstecke", p: 300, ico: "gal/mb-handbook/ico-versteck", b: [
+    {t:"bild", src:"gal/mb-handbook/full/s300-clubs-woodshop-01", r:"r k"},
     "Ein Versteck ist ein Ort, den du als Belohnung erhältst: ein sicherer Rückzug zwischen Abenteuern. Ein einfaches Versteck bietet bescheidene Unterkunft. Du kannst es mit Upgrades ausbauen oder, wenn es kompromittiert ist, mit Hilfe der SL verlegen.",
     {t:"tbl", h:"Hideout Upgrades", w:1, head:["Upgrade","Wirkung"], rows:[
       ["Armory","Munition auffüllen oder eine Waffe bzw. Rüstung bis 25 bx {ERA1} / 150 bx {ERA2} erhalten."],

@@ -177,4 +177,5 @@ Design-Grundlagen: Buch-Schriften aus den PDFs (`build_fonts.py`; Plantin, Laski
 - Kap. 11 Gespräche: fertig (sl-handbook-gespraeche-a/b.js; Abschnitte szene, ablauf, focus, arten, beispiel; Beitrags-/Probenkarten über `dinge`, Opp/Komp-Tabellen je Gesprächsart, Beispiel als `dl`-Dialog mit Wurf-Kästen; Bilder img/regeln/gespr-*.webp).
 - Kap. 12 Endeavors: fertig (sl-handbook-endeavors-a/b/c.js; Abschnitte szene, ablauf, entdeckung, erkundung, mission, verfolgung, beispiel; neuer Block `netz` für das Investigative Web (Spalten je Lead Line, Hintergrundbild); Bilder img/regeln/endeavors-*.webp).
 - Kap. 13 Spielleitung fertig (Spielleiten a/b/c, Massenkämpfe, Kampagnen, Sicherheit; Werteblock `stat`, `netz`).
-- Offen: Tiergefährten, Welt/Figuren.
+- Tiergefährten (Anhang) fertig: `tiere` mit `statg`-Raster, Tierbilder im Werteblock (`img`).
+- Offen: Welt/Figuren (Stat Blocks), Leitstand, Mistborn, Legacy, Charakterbögen.

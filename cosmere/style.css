@@ -478,3 +478,10 @@ body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);bor
 .kfq{position:absolute;left:50%;top:50%;width:70px;margin-left:-35px;height:3px;background:#e08a7e;box-shadow:0 1px 2px rgba(0,0,0,.4)}
 .kfq:before{content:"";position:absolute;left:-9px;top:-6px;border:7px solid transparent;border-left:0;border-right:10px solid #e08a7e}
 .kfq i{position:absolute;bottom:10px;left:50%;transform:translateX(-50%)}
+
+/* Werteblock-Raster und Tierbild */
+.kstatg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start;margin:14px 0 24px;clear:both}
+.kstatg .kstat{max-width:none;margin:0}
+.ksimg{float:right;width:120px;max-height:120px;object-fit:contain;margin:-4px 0 4px 10px;filter:drop-shadow(0 3px 5px rgba(20,30,60,.3))}
+.kstat:after{content:"";display:block;clear:both}
+@media(max-width:900px){.kstatg{grid-template-columns:1fr}}

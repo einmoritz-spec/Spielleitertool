@@ -40,7 +40,6 @@ COS.kap("mb", {
       ]]}
     ]},
     { id: "ereignisse", t: "Ereignisse", p: 305, ico: "gal/mb-handbook/ico-wax", b: [
-      {t:"bild", src:"gal/mb-handbook/full/s319-ganzseitig-01", r:"r k"},
       "Die SL kann in einer Szene ein Ereignis einführen. Dieses optionale Werkzeug stellt bevorstehende Umstände dar, die auf einen Moment zulaufen, der die Szene aufrüttelt, und wirkt wie ein tickender Countdown neben dem Hauptziel. Ereignisse können positiv oder negativ sein. Meist sind es zwei oder drei pro Spielsitzung, verteilt auf Szenen; stehen viel auf dem Spiel und viel gleichzeitig an, können mehrere in einer Szene laufen. Manche Sitzungen haben gar keine: Sie sollen keine zufälligen Wendungen sein, sondern bewusst Spannung in wichtigen Szenen erzeugen.",
       "Denk an ein Ereignis wie eine Opportunity oder Complication mit größerer Wirkung: der nahende Sonnenuntergang und der Nebel, die wachsende Wut einer Koloss-Bande, die Garde des Obersten Herrschers in einem Straßenkonflikt in Luthadel oder der Zug, den ihr bei einem Job in den Roughs beobachtet.",
       {t:"spalten", x:[[

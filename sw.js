@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1603sq";
+const VERSION = "v1604sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -310,6 +310,18 @@ const FILES = [
   "cosmere/js/data/mb/mb-handbook-abenteuern-b.js",
   "cosmere/js/data/mb/mb-handbook-abenteuern-c.js",
   "cosmere/js/data/mb/mb-handbook-zustaende.js",
+  "cosmere/js/data/mb/mb-handbook-kampf-a.js",
+  "cosmere/js/data/mb/mb-handbook-kampf-b.js",
+  "cosmere/js/data/mb/mb-handbook-kampf-c.js",
+  "cosmere/img/gal/mb-handbook/full/s326-targeting-range-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s330-combat-variant-using-grid-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s331-corners-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s333-ganzseitig-01.webp",
+  "cosmere/img/gal/mb-handbook/ico-kaempfer.webp",
+  "cosmere/img/gal/mb-handbook/ico-feuer.webp",
+  "cosmere/img/gal/mb-handbook/ico-sturz.webp",
+  "cosmere/img/gal/mb-handbook/ico-raster.webp",
+  "cosmere/img/gal/mb-handbook/ico-reiter.webp",
   "cosmere/img/gal/mb-handbook/full/s319-ganzseitig-01.webp",
   "cosmere/img/gal/mb-handbook/full/s318-lessie-wax-said-lessie-she-01.webp",
   "cosmere/img/gal/mb-handbook/full/s303-jak-elizandra-llama-01.webp",

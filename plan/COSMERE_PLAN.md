@@ -178,4 +178,4 @@ Design-Grundlagen: Buch-Schriften aus den PDFs (`build_fonts.py`; Plantin, Laski
 - Kap. 12 Endeavors: fertig (sl-handbook-endeavors-a/b/c.js; Abschnitte szene, ablauf, entdeckung, erkundung, mission, verfolgung, beispiel; neuer Block `netz` für das Investigative Web (Spalten je Lead Line, Hintergrundbild); Bilder img/regeln/endeavors-*.webp).
 - Kap. 13 Spielleitung fertig (Spielleiten a/b/c, Massenkämpfe, Kampagnen, Sicherheit; Werteblock `stat`, `netz`).
 - Tiergefährten (Anhang) fertig: `tiere` mit `statg`-Raster, Tierbilder im Werteblock (`img`).
-- Offen: Welt/Figuren (Stat Blocks), Leitstand, Mistborn, Legacy, Charakterbögen.
+- Welt›Einstieg (Welcome to Roshar) fertig. Offen: Welt-Kapitel + Figuren aus dem World Guide (Stat Blocks), Leitstand, Mistborn, Legacy, Charakterbögen.

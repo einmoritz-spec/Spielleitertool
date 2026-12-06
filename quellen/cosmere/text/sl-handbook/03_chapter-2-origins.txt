@@ -1,0 +1,1353 @@
+
+=== S. 29 (PDF 33) ===
+Y
+
+our character’s life story begins long
+before your game does. You certainly don’t
+need to write an epic novel about this
+backstory, but your campaign will feel more meaningful
+if you have a basic idea of where your character is
+coming from (and how they might be connected to the
+other player characters). This chapter helps you build
+that foundation, including some choices that are purely
+for flavor, and others that significantly impact your
+game statistics.
+Considering Your Origins
+
+As you begin character creation, think about the
+winding path that led your character to the moment
+your adventures start. Who and where do they come
+from? What have they spent their time learning, either
+voluntarily or under duress? How does their personality
+inform their interests? Most importantly, what story
+do you want to set up with their origins? During step 7
+of character creation, you’ll solidify these details,
+but thinking about them now can inspire your other
+character-building decisions.
+Most enjoyable and fulfilling stories tend to focus
+less on the cool things a character can do, and more on
+the sacrifices they make and challenges they overcome
+to accomplish those cool things. Whether your character
+is destined to bond a spren and become a Knight
+Radiant, or whether they’ll achieve greatness all on their
+own, their past likely includes some degree of hardship
+and perseverance. Keeping that in mind, it’s time to
+start crafting your character’s story, beginning with
+their origins.
+
+Ancestry and Culture
+
+During the first step of character creation, you choose
+your ancestry and the cultures that shaped you. The
+later sections of this chapter detail these choices and
+how they impact the rules of this game.
+
+Story Considerations
+
+You’ll decide more about your story during step 7 of
+character creation, but you can start considering the
+following factors now. These don’t affect your game
+statistics, but they certainly shape who you are and
+how you respond to your adventures.
+Occupation
+Depending on your character’s age and ability, you
+might decide on a past or present occupation. This
+experience doesn’t have to directly tie to your decisions
+or role in the party, but if you wish, it can inform many
+decisions. For example, your occupation might influence
+your later choice of talents. Your choice of starting
+equipment might reflect your occupation. And when
+you have a break between adventures, you might even
+ply your trade to earn spheres (see “Downtime”
+in chapter 9).
+Remember, your experience and prowess should
+correspond to your level. A 1st-level character wouldn’t
+yet be a battalionlord (see “Titles” in chapter 8), but
+you could tend a stable of royal Ryshadium with the
+appropriate expertise.
+Identity
+Your occupation might be part of your past, but you
+carry much of your identity with you wherever you go.
+How old are you? What’s your gender identity? Do you
+belong to any groups (by circumstance or by choice)
+that you consider part of your core identity?
+Friends and Factions
+No one is an island. Consider which relationships have
+most shaped you. This might include family (and chosen
+family), old friends, trusted colleagues, bitter rivals,
+and more. Is there anyone you’re responsible for, owe a
+debt to, or grieve? In addition to individual people, what
+factions do you owe allegiance to? Are you connected to
+any governments, religions, guilds, armies, crime rings,
+or secret organizations?
+
+Dalinar faces
+memories of his past.
+
+Chapter 2
+Origins
+
+=== S. 30 (PDF 34) ===
+Human Ancestry
+
+Most of Roshar is divided into human-ruled nations
+with majority-human populations.
+Many ethnic groups are represented within the
+human species, some of which include distant singer
+ancestry. Although each ethnic group shares common
+physical characteristics among many of its people, these
+characteristics can express themselves very differently
+across individuals. Due to the Vorin “right of travel,”
+international relations, and diasporas born of conflict,
+most nations have some degree of ethnic diversity
+among citizens.
+The “Culture” section of this chapter discusses the
+nations of Roshar and the most common ethnicities of
+the people who live there.
+Choosing Human Ancestry
+If you choose the human ancestry, your size is
+Medium, and you gain the following benefits at the
+specified levels:
+
+Ancestry Bonus Talents (Level 1, 6, 11, 16, and
+
+21). During step 5 of character creation, you gain
+one bonus talent. As a human, you must choose this
+talent from a heroic path (such as those in chapter 4).
+Whenever you reach a new tier (as indicated on the
+Character Advancement table in chapter 1), you again
+gain a bonus talent from a heroic path.
+
+As usual, you must meet the prerequisites for these
+talents (see the “Advancing Through a Path” section
+of chapter 4).
+Singer Ancestry
+
+Singers are the indigenous population of Roshar,
+though this knowledge was suppressed by the humans
+and lost for many Desolations. Singers can change
+forms by bonding spren during highstorms, altering
+the singer’s appearance and abilities. Their intellectual
+and emotional capacities are equal to those of humans—
+but unlike humans, whose abilities generally remain
+constant, singer forms have the remarkable ability
+to temporarily amplify some abilities while others
+lie dormant.
+Singers have skin marbled with black, white, or
+red. Singer hairstrands range in hue, including orange,
+red, and black. Protective carapace covers parts of their
+bodies, though certain forms have more substantial
+carapace, acting as biological armor. When a singer
+takes on a new form, it can influence their physicality,
+aspects of their personality, and their access (or lack
+thereof) to certain rhythms.
+
+Ancestry
+
+Your ancestry reflects who you’re descended from.
+When you choose an ancestry in step 1 of character
+creation, this affects your identity and general appearance, determines your size (see “Size and Space” in
+chapter 10), and grants you talents or other abilities
+to represent unique traits of your species.
+Though your ancestry may be an important part
+of your identity, it doesn’t define you. In a later section,
+you’ll choose the culture and society you were raised in,
+and possibly a different one you embrace today. These
+significantly impact how you view the world and what
+you want for yourself, which might completely diverge
+from what others expect of you.
+This section details the two species of sapient
+humanoids who live on Roshar: humans and singers.
+
+=== S. 31 (PDF 35) ===
+Singers use these rhythms—which suffuse all of
+Roshar—to add emotional context and depth to their
+words. Though most humans can’t comprehend the
+rhythms, singers associate rhythms with specific
+emotions. Each singer imbues their words with a
+cadence representing their mood. With concentration,
+they can even attune a false rhythm; sometimes singers
+do this to correct themselves, and other times, to
+mislead their audience. For example, a singer might
+attune the Rhythm of Peace to lessen their own
+anxiety—or hum to the Rhythm of Consideration to
+pretend they’re paying close attention to an argument
+they find boring. Other examples of common rhythms
+include the Rhythm of Determination, the Rhythm
+of the Terrors, the Rhythm of Joy, and the Rhythm
+of the Lost.
+
+The “Culture” section of this chapter describes the
+listeners—a culture of singers—and also summarizes
+the experiences of other singers who live in human-
+ruled lands. You can learn even more about singers
+in chapter 2 of the Stormlight World Guide.
+Choosing Singer Ancestry
+If you choose the singer ancestry, your size is
+Medium, and you gain the following benefits at the
+specified levels:
+
+Unique Talent Tree (Level 1). Whenever you choose
+
+a new talent, you can choose it from the Singer talent
+tree in this chapter (in addition to the other trees you
+have access to).
+Change Form (Level 1). You gain the Change Form
+
+(Singer Key) talent from the Singer tree, along with
+one bonus talent that’s connected to it. Decide which
+form to begin the game in, choosing from the forms in
+these two talents. As you gain levels, you can learn new
+forms from talents in the Singer tree.
+Ancestry Bonus Talents (Level 6, 11, 16, and 21).
+
+Each time you reach a new tier (as indicated on the
+Character Advancement table in chapter 1), you again
+gain a bonus talent. You must choose it from the Singer
+tree or from any heroic path (see chapter 4).
+
+As usual, you must meet the prerequisites for these
+talents (see the “Advancing Through a Path” section
+of chapter 4).
+Singer Talents
+
+The following talents are available to characters with
+singer ancestry. See “Using Talents” in chapter 4 for
+information on how to read and use these talents.
+Change Form (Singer Key)
+Prerequisite: Singer ancestry
+Activation: {A3}
+
+You learn to bond a spren during highstorms and change
+
+your form. This transformation alters not only your
+appearance, but your physical, cognitive, and spiritual
+strengths, and even your personality.
+
+When you acquire this talent, you begin with
+two singer forms, dullform and mateform:
+
+Dullform. Your form isn’t specialized, as your bonded
+
+spren grants no form. You can pass unnoticed as a
+“parshman” in most human societies, but you don’t
+gain other benefits from your form.
+Mateform. You have bonded with a lifespren, and your
+
+form is specialized for reproduction.
+
+a Singer in Nimbleform
+
+=== S. 32 (PDF 36) ===
+icon meaning
+{A1}
+1 action
+{A2}
+2 actions
+{A3}
+3 actions
+{FREI}
+Free action
+{REAKT}
+Reaction
+{SPEZ}
+Special activation
+{PASSIV}
+Always active
+
+Singer forms
+
+Change Form (Singer Key)
+Prerequisite: Singer ancestry
+During a highstorm, you can change into dullform,
+mateform, or another one of your singer forms.
+
+{PASSIV} Forms of Finesse
+Gain artform and nimbleform.
+
+Artform: Awareness +1, expertises in
+
+Painting and Music, advantage on
+Crafting tests and tests to entertain.
+
+Nimbleform: Speed +1, focus +2.
+
+{PASSIV} Forms of Wisdom
+Gain mediationform and scholarform.
+
+Mediationform: Presence +1. You can Aid
+
+without spending focus.
+
+Scholarform: Intellect +1. Temporarily gain
+
+a cultural or utility expertise and a rank
+in a non-surge cognitive skill.
+
+{PASSIV} Forms of Resolve
+Gain warform and workform.
+
+Warform: Strength +1, deflect +1.
+
+You can jump horizontally up to your
+movement rate and vertically up to
+half your movement rate.
+
+Workform: Willpower +1, ignore Exhausted.
+
+You can disguise yourself as a “parshman.”
+
+{PASSIV} Ambitious Mind
+Prerequisite: Discipline 3+
+Increase Cognitive defense by 2. You can
+bond a Voidspren, but once per day on
+
+{KOMP} , you must test Discipline (DC 15) or
+be Stunned.
+
+{PASSIV} Forms of Destruction
+Gain direform and stormform.
+
+Direform: Strength +2, deflect +2. You can
+
+use Reactive Strikes to Grapple instead
+of attacking.
+
+Stormform: Strength +1, Speed +1,
+
+deflect +1. You can use Unleash Light-
+ning as {A2}
+: Spend 1 focus or 1 Investiture
+to make a ranged Discipline attack
+(60 feet) vs. Physical. Roll 2d8 energy
+damage, and on a hit, the target is
+Disoriented.
+
+{PASSIV} Forms of Expansion
+Gain envoyform and relayform.
+
+Envoyform: Intellect +1, Presence +1.
+
+You know all languages and gain an
+advantage on Insight tests about the
+intentions of others.
+
+Relayform: Speed +2, ignore Slowed. Spend
+
+1 focus to gain an advantage when you
+test Agility, Stealth, or Thievery.
+
+{PASSIV} Forms of Mystery
+Gain decayform and nightform.
+
+Decayform: Willpower +2. You can spend
+
+1 focus or 1 Investiture to prevent a
+character within reach from recovering
+health or focus.
+
+Nightform: Awareness +1, Intellect +1,
+
+focus +2. You receive unpredictable
+glimpses of the future. Preroll two d20s
+each session, which you can use to
+replace enemy and ally d20 rolls.
+[Symbole ohne Zeile: {A3}]
+
+=== S. 33 (PDF 37) ===
+While outdoors during a highstorm, you can activate
+this talent either to change into dullform, or to take a
+spren into your gemheart and change into mateform
+or any form you’ve unlocked on the Singer talent tree.
+The type of spren bonded determines your new form.
+In most circumstances, you can automatically find and
+bond the type of spren required for that form. However,
+if the GM determines that current circumstances make
+the spren difficult to locate, you might need to roleplay
+or succeed on a test to do so.
+While in a form, you temporarily gain its actions,
+statistic increases, and other effects (even if this temporarily increases your statistics above the maximum);
+these effects only last until you assume a different
+form by using this talent again. You can only be in
+one form at a time.
+
+Forms of Finesse
+Prerequisite: Change Form key talent
+Activation: {PASSIV}
+
+You gain two new singer forms—artform and nimbleform—which you can transform into using your
+Change Form.
+Artform
+Artform specializes in creative expression. You gain a
+
+heightened awareness of the rhythms, colors, and other
+aspects of the world around you. If you have carapace,
+it’s purely cosmetic, representing radical self-expression.
+
+You’ve bonded with a creationspren. While in this form,
+you increase your Awareness by 1, and you gain utility
+expertises in Painting and Music.
+Additionally, you gain an advantage on Crafting tests
+and on tests related to entertaining, such as singing
+and dancing.
+Nimbleform
+Nimbleform specializes in physical and mental flexibility.
+Your protective carapace is minimal; instead, you have
+
+an increased range of motion and mental focus.
+
+You’ve bonded with a windspren. While in this form,
+your Speed increases by 1. When you change into this
+form, your maximum focus and current focus both
+increase by 2, and when you assume a different form,
+both decrease by 2.
+Forms of Resolve
+Prerequisite: Change Form key talent
+Activation: {PASSIV}
+
+You gain two new singer forms—warform and
+workform—which you can transform into using
+your Change Form.
+Warform
+Warform specializes in combat, increasing your strength
+
+and stamina. Your body is large and covered with fierce
+carapace, which protects you like armor. Any aversions
+you might usually have to violence, pain, and death
+become slightly less pronounced in warform.
+
+You’ve bonded with a painspren. While in this form,
+your Strength increases by 1 and your deflect value
+increases by 1. This deflect doesn’t stack with armor,
+so if you wear armor over your carapace, choose
+which value to use.
+Additionally, when you move, you can jump a
+horizontal distance up to your movement rate, or
+a vertical distance up to half your movement rate,
+without succeeding on an Athletics test.
+
+Warform
+
+ANTHONY AVON (LEFT); KATIE PAYNE (RIGHT)
+
+=== S. 34 (PDF 38) ===
+Workform
+Workform specializes in labor. This form helps you see
+
+tasks through to completion, granting you determination
+and stamina. You have a rugged body with modest
+carapace ridges.
+
+You’ve bonded with a gravitationspren. While in this
+form, your Willpower increases by 1, and you ignore
+the effects of the Exhausted condition.
+Additionally, you can easily disguise yourself to pass
+unnoticed as a “parshman” in most human societies,
+though people might begin noticing the differences in
+your form if you’re caught doing anything suspicious.
+Forms of Wisdom
+Prerequisite: Change Form key talent
+Activation: {PASSIV}
+
+You gain two new singer forms—mediationform and
+scholarform—which you can transform into using your
+Change Form.
+Mediationform
+Mediationform specializes in communication, whether
+
+you’re connecting with new people or teaching those you
+know well. Your carapace is smooth, and your facial
+features are well-defined and expressive.
+
+You’ve bonded with a bindspren. While in this form,
+your Presence increases by 1.
+Additionally, you don’t have to spend focus to use
+the Aid reaction.
+Scholarform
+Scholarform specializes in scholarship, enhancing your
+
+mental processes and memory. You become more patient
+and analytical, but you may also find yourself more
+inclined toward ambition. You have long hairstrands,
+and a cushioned lower body suited to sedentary work.
+
+You’ve bonded with a logicspren. While in this form,
+your Intellect increases by 1.
+Additionally, when you adopt this form, choose
+one cultural or utility expertise you don’t already have,
+and choose one cognitive skill that isn’t a surge skill.
+You temporarily gain that expertise, and you temporarily gain an additional rank in that skill.
+If you gain the Erudition talent from the Scholar
+path, the expertise and skill rank you gain from your
+scholarform count as being granted by Erudition; when
+Erudition allows you to reassign expertises and skills,
+your scholarform expertise and skill are also eligible for
+reassignment. You can’t choose the same skill for both
+scholarform and Erudition.
+
+scholarform
+
+workform
+
+=== S. 35 (PDF 39) ===
+You’ve bonded with a stormspren, a type of Voidspren.
+While in this form, your Strength increases by 1, your
+Speed increases by 1, and your deflect value increases
+by 1. This deflect doesn’t stack with armor, so if you wear
+armor over your carapace, choose which value to use.
+Additionally, you can use Unleash Lightning:
+
+{A2} Unleash Lightning. Your body crackles with the Everstorm’s unnatural red lightning, which you can unleash in a
+violent arc. Spend 1 focus or 1 Investiture to make a ranged
+Discipline attack against the Physical defense of a target
+within 60 feet of you. Roll 2d8 energy damage. On a hit,
+the target is also Disoriented until the end of their next turn.
+If you have recently taken on stormform, the GM might raise
+the stakes on this attack due to the unpredictability of the
+arcing lightning.
+As you gain ranks in Discipline, the size of this attack’s
+damage dice increases: at 4 ranks, you roll 2d10 damage
+(instead of 2d8), and at 5 ranks or more, you roll
+2d12 damage.
+
+Ambitious Mind
+Prerequisite: Discipline 3+; either the Forms
+
+of Finesse, Forms of Resolve, or Forms of
+Wisdom talent
+Activation: {PASSIV}
+
+Your growing thirst for power opens you to the influence
+
+of Odium.
+
+Though you haven’t yet bonded a Voidspren, Odium’s
+influence seeps into your mind, and your Cognitive
+defense increases by 2.
+If you later acquire a talent that grants you forms of
+power, you can then use your Change Form to attract
+a Voidspren. Bonding with this Voidspren follows the
+same rules as taking other forms.
+While bonded with a Voidspren, you become
+vulnerable to its influence; once per day when you gain
+a Complication on a test, you must succeed on a DC 15
+Discipline test or become Stunned until the end of
+your next turn as you struggle against the Voidspren’s
+influence. You automatically succeed on this test if
+you’ve sworn the First Ideal of a Radiant order.
+Forms of Destruction
+Prerequisite: Ambitious Mind talent
+Activation: {PASSIV}
+
+You gain two new forms of power—direform and
+stormform—which you can transform into using
+your Change Form.
+Direform
+Direform specializes in unyielding strength and
+
+persistence, and this form is commonly used to guard
+objects or prisoners. You have substantial carapace
+with a jagged crest of spikes running along your head
+and shoulders. You’re inclined toward obedience to your
+superiors but obstinacy with others.
+
+You’ve bonded with a callousspren, a type of Voidspren. While in this form, your Strength increases by
+2 and your deflect value increases by 2. This deflect
+doesn’t stack with armor, so if you wear armor over
+your carapace, choose which value to use.
+Additionally, when a character triggers a Reactive
+Strike from you, you can use that reaction to attempt
+to Grapple them instead of attacking; when you do,
+you must spend 1 focus as usual for Reactive Strike.
+Stormform
+Stormform is an elite battle form optimized for physical
+
+prowess and honed attacks. You’re covered in finesse-
+enhancing armored carapace that grows under your
+skin, poking through in ridges and spikes. You can
+manipulate and unleash powerful red lighting on
+your foes.
+
+Direform
+
+=== S. 36 (PDF 40) ===
+Forms of Expansion
+Prerequisite: Ambitious Mind talent
+Activation: {PASSIV}
+
+You gain two new forms of power—envoyform and
+relayform—which you can transform into using your
+Change Form.
+Envoyform
+Envoyform is an embellished form often used to serve the
+
+administrative needs of the Fused. Your tall form towers
+over others, and your ornate carapace is uniquely alluring.
+You comprehend any language after brief exposure and can
+
+grasp hidden context with the subtlest of cues.
+
+You’ve bonded with a zealspren, a type of Voidspren.
+While in this form, your Intellect increases by 1, your
+Presence increases by 1, and you can speak, read, write,
+and understand all languages.
+Additionally, you gain an advantage on Insight tests
+made to interpret the desires or intentions of others.
+
+relayform
+
+Decayform
+
+Relayform
+Relayform boasts speed and stamina ideal for scouts.
+Your agile and muscular body is protected in the front by
+
+light carapace with smooth edges, and aerodynamic spikes
+run along the backs of your forearms and calves. You can
+run great distances and avoid detection.
+
+You’ve bonded with a hastespren, a type of Voidspren.
+While in this form, your Speed increases by 2 and you
+ignore the effects of the Slowed condition.
+Additionally, when you make an Agility, Stealth,
+or Thievery test, you can spend 1 focus to gain an
+advantage on that test.
+
+=== S. 37 (PDF 41) ===
+Nightform
+Nightform grants unpredictable visions of the future,
+
+and your senses become more acute, especially at night.
+Petal-like carapace grows from your skull, framing your
+
+ears and enhancing your ability to perceive rhythms.
+In various lights, your carapace reflects different
+
+iridescent patterns.
+
+You’ve bonded with a nightspren, a type of Voidspren.
+While in this form, your Awareness increases by 1 and
+your Intellect increases by 1. When you change into
+this form, your maximum focus and current focus both
+increase by 2, and when you assume a different form,
+both decrease by 2.
+Additionally, your bond with a nightspren has
+granted you precognitive abilities—whether you
+wish them or not. While in this form, you gain the
+Intervening Premonitions and Sporadic Premonitions
+abilities:
+
+{REAKT} Intervening Premonitions. At the start of each session,
+roll two d20s and record both results. When an enemy
+or willing ally you can sense makes a test, you can use this
+reaction to replace the test’s d20 roll with one of your
+recorded numbers. You can replace that number after you
+see their die roll and after they apply any advantages, but
+you must do so before the effects of the test are resolved.
+You lose a recorded number when you use it to replace a
+
+d20 roll or when the session ends, whichever comes first.
+
+{SPEZ} Sporadic Premonitions. At the GM’s discretion, you might
+occasionally receive glimpses of the future at unpredictable
+times during gameplay. When this happens, the GM might
+describe vague flashes of imagery, sounds, and impressions
+in your mind, hinting at what may come.
+
+Forms of Mystery
+Prerequisite: Ambitious Mind talent
+Activation: {PASSIV}
+
+You gain two new forms of power—decayform and
+nightform—which you can transform into using your
+Change Form.
+Decayform
+The enigmatic decayform grants an insidious ability
+
+to sap the vitality of other beings. Your thin carapace
+is jagged, brittle, and asymmetrical. People you touch
+find themselves less resilient while you remain in contact
+with them. This spiritual decay affects not just their
+bodies, but their minds, leaving them with nightmares
+long after the fact.
+
+You’ve bonded with a blightspren, a type of Voidspren.
+While in this form, your Willpower increases by 2
+and you can use Decaying Touch:
+
+{SPEZ} Decaying Touch. Before a character within your
+reach recovers health or focus, you can spend 1 focus or
+1 Investiture to prevent them from doing so. The character
+does not regain that health or focus, but any actions, Investiture, or other resources they spent still remain spent.
+
+Rules Tip: Actions and Reactions
+
+Some forms of power grant unique actions, reactions, or
+other abilities: stormform gives you the Unleash Lightning
+action, nightform gives you the Intervening Premonitions
+reaction, and some other forms allow you to spend focus
+or Investiture on special effects without using an action.
+In chapter 9 (“Adventuring”) and chapter 10 (“Combat”),
+you’ll learn everything you need to know about using
+abilities like these—but if you’re not sure where to start,
+check out the “Terms from Later Chapters” sidebar in
+chapter 4.
+
+Voidspren and Forms of Power
+
+While most spren who bond with singers are connected to
+the Shards of Honor or Cultivation, Voidspren are powerful
+spren connected with Odium. Bonding a Voidspren
+makes you more susceptible to Odium’s influence—but
+it also grants you access to powerful forms. The Forms of
+Destruction, Forms of Expansion, and Forms of Mystery
+talents each grant you access to two of these forms of
+power (also known as Regal forms).
+In these forms, you can hum to new, malevolent
+rhythms, and you may find that ordinary rhythms feel
+distant. Your newfound power emboldens you, and
+depending on your personality, you might feel increased
+aggression or apathy toward others. If you have a Nahel
+bond with a Radiant spren, this helps you retain your usual
+disposition without a struggle.
+
+Forms of power. The ability
+to reshape the world.
+Strength beyond anything
+you’ve ever dreamed of having.
+
+=== S. 38 (PDF 42) ===
+Rosharan Cultural Expertises
+
+Each culture’s subsection begins with a brief description
+of that culture; these aren’t comprehensive, but they
+serve as a quick reference for the basic information
+you’d know with your cultural expertise. (If you’d like,
+you can learn much more about Roshar’s nations and
+cultures in chapter 2 of the Stormlight World Guide.)
+These summaries are followed by examples of common
+names from that culture. Each subsection concludes
+with the cultural expertise you gain if you choose that
+culture for your origins.
+Alethi
+Alethkar is ruled by a monarch and ten highprinces,
+and the nation is driven by war and conquest. The
+Vorin religion is practiced by proxy, with ardents acting
+as religious servants of the noble class. Gender roles are
+strictly enforced in Alethi society: women are expected
+to engage in scholarly and domestic pursuits, and men
+in warfare and physical labor. However, ardents have
+more flexibility to exist outside of the harsh gender
+binary imposed by Vorinism. The lightness of one’s eyes
+determines their social caste, with the privileged dahn
+system designated for lighteyes and persecuted nahn
+for darkeyes. Singers and some darkeyed humans suffer
+enslavement at the hands of the upper class.
+Most Alethi people are tall and have tan skin and
+dark hair. Men typically wear uniforms or work clothes.
+Women either wear silk dresses called havahs that
+cover their left hands for propriety, or less ornate work
+clothes with gloves to conceal their left hands. Due to
+Vorin custom, few men are literate, though most have
+a rudimentary understanding of glyphs.
+Alethi Names
+Adelar, Arin, Dannic, Elhamir, Ersha, Hilar, Janar,
+Kalith, Lanerin, Marith, Nar, Ravir, Rilin, Selith,
+Taren, Tel, Valerin, Varda, Yaladir, Zalith.
+Alethi Expertise
+As a character with the Alethi expertise, you know
+the names, locations, and highprinces of each princedom. Choose a princedom your character has lived in.
+You can replicate its regional dialect, and you know how
+to find vendors, public organizations, and noteworthy
+landmarks there. Choose how proficient you are in
+spoken Alethi, and reading and writing glyphs, as well
+as your literacy in women’s script (depending on your
+gender and regard for gender norms). Regardless of your
+religious beliefs, you’re familiar with the basic tenets of
+Vorinism, the Almighty, and the Heralds.
+
+Culture
+
+Your character’s culture isn’t determined by birth or
+any other single moment in time. Instead, cultural
+awareness can be shaped by nationality, ethnicity,
+migration, traveling experience, and more. The
+upcoming “Rosharan Cultural Expertises” section
+presents cultural expertises for player characters;
+in step 1 of character creation, you can choose two of
+these expertises. And if you’re playing a singer, the
+“Singers in Human Cultures” section helps you consider
+your connections to the human-majority cultures of
+the world. (To learn more about using expertises, see
+“Expertises” in chapter 3.)
+Your cultural expertises can be tied to your ancestry
+and ethnicities if you’d like them to be; this is common
+for characters who grew up in or spent significant time
+in cultures tied to their lineage. Alternatively, you might
+know little about any culture related to your lineage,
+but be well-versed in the culture of a nation you were
+raised in or studied abroad in. The cultures you choose
+aren’t meant to limit your character’s identity; rather,
+they highlight where your cultural awareness is most
+comprehensive.
+Either way, these expertises signify your character
+knows information about that culture and its place
+of origin, including potential fluency in an applicable
+language. Your level of proficiency in spoken, signed,
+and written language is up to you. Consider whether
+you adhere to social customs around language or
+not—for example, an Alethi man might have learned
+to read despite cultural discouragement. There are
+no right or wrong answers here.
+
+Culture as a Canvas, Not the Painting
+
+No group of people is a monolith. Rather than basing
+your character’s personality on the cultural details in the
+following sections, instead think of your culture as a series
+of stimuli you’ve been exposed to. Do you flourish in this
+cultural environment, or do you feel like an outsider? What
+aspects of social customs resonate with you, and which
+ones don’t? If you’re Herdazian, you might scoff at being
+called “cousin” by a stranger who only shares your general
+ancestry—or the term might bring you a profound sense
+of comfort and belonging in a foreign land. The one or two
+cultures you choose are merely a canvas, and your story is
+the painting; how you respond to the values and traditions
+of society is entirely up to you.
+
+=== S. 39 (PDF 43) ===
+Azish Expertise
+As a character with the Azish expertise, you know about
+the bureaucracy, Bronze Palace, Prime Aqasix, and the
+viziers. You can recall basic facts about each member
+state in the Azish Empire. Choose how proficient you
+are in Azish sign language, as well as in spoken and
+written Azish. You can easily navigate civic buildings
+to review current laws, request the help of a constable
+for law enforcement, file a complaint, or take the vizier
+exam. Regardless of your religious beliefs, you’re
+familiar with the Kadasixes and scions.
+Herdazian
+Herdaz is a verdant nation ruled by a monarch. Most
+of its territory is taken up by its two hundred and three
+hog ranches, for which Herdaz is famous. There are also
+large diasporas of Herdazians in neighboring nations,
+as nearly half of their population has left their ancestral
+land seeking opportunities or refuge from a long
+history of foreign occupation. It’s common for fellow
+Herdazians in foreign lands to warmly greet each other
+as cousins.
+Vorinism is popular in Herdaz, but the nation has
+fewer ardents, and people of any status and occupation
+can practice it personally. Most Herdazian Vorins
+care deeply about their individual connections to
+the Almighty and the Heralds, and they place little
+importance on what they consider outward posturing.
+Singer ancestry in their ancient history has bestowed
+nearly all Herdazians with crystalline fingernails that
+can function like flint when struck with a steel tool
+called a sparkflicker. They are also more resistant
+to poisons native to Roshar. Most Herdazians have
+medium brown skin tones and brown hair.
+Herdazian Names
+Aloro, Dunal, Duro, Erona, Hanol, Jonio, Kunor,
+Lurio, Luron, Palor, Pinola, Polino, Relio, Sulio,
+Torona, Yorino.
+Herdazian Expertise
+As a character with the Herdazian expertise, you
+know of the king and prominent ranching families.
+You know how to navigate between expansive ranches,
+including how to avoid the coastal areas inhabited by
+vicious greatshells. Choose how proficient you are in
+spoken and written Herdazian, along with reading
+and writing glyphs. You know about basic tools for
+ranching, including sparkflickers. Regardless of your
+religious beliefs, you’re familiar with the basic tenets
+of Herdazian Vorinism.
+
+Alethi
+Azish
+
+Azish
+The Prime Aqasix and a class of elite government
+scribes called viziers lead the bureaucratic nation of
+Azir and influence the Azish Empire’s member states.
+While independent thought is encouraged in friendly
+and official debates, most Azish look down on those
+who fail to uphold procedure. Following said procedure
+is made difficult by Azish legislature’s expansiveness.
+Most Azish people have very dark brown skin and
+black hair. They tend to be slightly shorter than people
+in Eastern Roshar. Large hats are a fixture of Azish
+uniforms and civilian fashion. Wraps and robes are worn
+by all genders, with vibrant colors and symbolic patterns
+indicating a person’s status. Azish is the official language
+and is spoken, signed, and written by most citizens. It is
+typically spoken in pleasant, agreeable tones.
+Azish Names
+Adebazik, Arnok, Baxtol, Chivik, Dalwa, Etosha, Falkir,
+Ganxir, Hauzir, Jirana, Koxi, Kunde, Maliq, Nineka,
+Raukir, Sigwir, Tama, Tigzir, Uju, Wolu, Yemzil.
+
+=== S. 40 (PDF 44) ===
+Iriali Names
+Byrle, Drin, Ilori, Imral, Jyste, Lalys, Lyre, Lysna,
+Myi, Rallin, Rellis, Ryli, Syderim, Palir, Ynne.
+Iriali Expertise
+As a character with the Iriali expertise, you know
+of the Iriali Triumvirate—the two kings and queen
+who rule together. Choose a city or rural area your
+character has lived in; you know how to find vendors,
+public organizations, and noteworthy landmarks there.
+Choose how proficient you are in spoken and written
+Iri. Regardless of your religious beliefs, you’re familiar
+with the basic tenets of the One and the Long Trail.
+You also know basic strategies for travel and journeys,
+such as management of supplies.
+Kharbranthian
+Kharbranth, the City of Bells, is an independent city-
+state that largely practices Vorinism. The mountain
+that borders the city largely absorbs the initial impact
+of highstorms, making them milder than in neighboring regions. Once a pirate town, Kharbranth
+has become a center of academic and medical
+achievement, supported by robust trade. Healthcare
+is free to all, including lower castes and foreigners.
+Prospective surgeons from all over Roshar compete
+for expensive educations at the Great Concourse of
+Kharbranth. Scholars of other subjects flock to the
+Palanaeum, the largest library in Roshar. Innovations
+like a plumbing system enhanced by heating fabrials
+earn the city a reputation of luxury.
+Ethnically similar to the Veden and Alethi, most
+Kharbranthians have tan skin and dark hair. Although
+human slavery is banned in Kharbranth, this basic right
+doesn’t extend to singers.
+Kharbranthian Names
+Arivian, Baranam, Dorval, Harnith, Kintar, Korventh,
+Larnish, Lervian, Lorvis, Navil, Ovelgian, Sartal,
+Sarvena, Telvar, Trilam, Zorlinth.
+Kharbranthian Expertise
+As a character with the Kharbranthian expertise,
+you’re familiar with the city’s major education systems
+and their designations. Even if you don’t know how
+to use common medicines, you know their names and
+functions, as well as basic hygiene measures to ward
+off rotspren. Choose how proficient you are in speaking
+Kharbranthian and reading and writing glyphs, as well
+as in women’s script (depending on your gender and
+regard for gender norms). Regardless of your religious
+beliefs, you’re familiar with the basic tenets of Vorinism,
+the Almighty, and the Heralds.
+
+Iriali
+Iri is ruled by three monarchs. The Iriali descended long
+ago from offworlders, and most follow the religion of the
+One. They believe their mission in life is to obtain a vast
+diversity of experiences so they can eventually merge
+their consciousnesses together at the end of the Long
+Trail and become one being of extensive knowledge
+and understanding. Their destined journey is said to
+consist of seven worlds, of which they consider Roshar
+the fourth. It is unknown when they must leave for the
+fifth, so they remain ever vigilant and prepared.
+Ethnic Iriali have golden skin and golden hair,
+which many foreigners consider auspicious. Ornamental body paint adds contrast to their metallic
+features. Iriali fashion favors pastel colors and flowy
+fabrics, and people of all genders and ages commonly
+wear wraps. Many Iriali forgo shirts altogether or wear
+just a simple bandeau. Due to their religious emphasis
+on journeying, items like practical shoes are considered
+indicators of personal preparedness and faith.
+
+Herdazian
+Iriali
+
+=== S. 41 (PDF 45) ===
+Natan
+The Vorin city-state of New Natanan is located near
+the Ocean of Origins. This meager landholding is a
+remnant of a much larger empire that was destroyed
+long ago. The ruins of its capital, once called Stormseat, were reclaimed by the listeners and called Narak.
+Today, some Natans live as nomads that travel the
+desolate lands previously contained in their empire.
+Ethnic Natans have pale blue skin and white hair.
+They mostly exist in isolation, either as nomads or
+as citizens confined to New Natanan by vigorous
+highstorms that make sea travel exceptionally perilous.
+Their sense of loss over their empire, particularly
+Stormseat and its Oathgate, persists.
+Natan Names
+Atarel, Balar, Cetsa, Farlar, Gerem, Linarat, Lortan,
+Nalina, Nathural, Oranat, Talinan, Tsalar, Tsorem,
+Valisha, Valten, Xaltor.
+
+Listener
+The listeners are a group of singers who defied Odium
+long ago and settled near the Shattered Plains. Through
+oral tradition, they retained their sense of identity
+during “the long sleep,” a time when they lost access
+to nearly all of their forms.
+When they learned King Gavilar of Alethkar
+intended to bring back the listener “gods”—the beings
+who could take away their agency—the listeners had
+him assassinated in an effort to retain their autonomy
+and freedom from Odium’s influence. The Alethi,
+who called the listeners “Parshendi,” waged the War
+of Reckoning as vengeance for the death of their king.
+Narak became the listeners’ home, and they slowly
+recovered more forms to fight the humans.
+The Song of Listing includes upward of ninety-
+one forms, but only five were recovered before the
+Everstorm: dullform, mateform, nimbleform, warform,
+and workform. Similar to other singers, the listeners
+are humanoid and typically have red and white or
+red and black marbled skin, along with red carapace,
+red or black hair strands, and dark gray eyes.
+Listener Names
+Bredol, Eldir, Fenral, Gromil, Istarin, Jarnak, Kethan,
+Koriel, Lurin, Nalim, Nirith, Orlan, Rishai, Saren,
+Tirith, Urlan, Varem, Welten.
+Listener Expertise
+The Listener expertise is generally only available to
+singer characters. If you’re a human who has lived or
+worked closely with the listener people, your GM can
+give you permission to choose this expertise.
+As a character with the Listener expertise, you’re
+aware of dullform, mateform, nimbleform, warform
+and workform (even if you’re human and can’t assume
+them yourself), and you’re familiar with the listener
+council known as the Five. Depending on your interests,
+you might know some of the songs of the listeners. You
+know basic facts about Shattered Plains ecology. Choose
+how proficient you are in the listener language and how
+familiar you are with the rhythms (though any singer
+instinctively knows all the rhythms). You know about
+the War of Reckoning and the Alethi armies that fight
+for gemhearts on the plateaus.
+
+Kharbranthian
+Listener
+
+=== S. 42 (PDF 46) ===
+Reshi Names
+Ashi, Avand, Calsi, Fashan, Hailor, Ilesh, Isna, Jersa,
+Lish, Naila, Neshor, Rifta, Sha, Tana, Trin, Vara, Wesh.
+Reshi Expertise
+As a character with the Reshi expertise, you know about
+the existence of Tai-na greatshells, spren deities, and
+tales of islands going to war. You’re familiar with the
+basic ecology of the Reshi Sea and the locations of major
+stationary islands. Choose how proficient you are in
+speaking and writing Reshi. You know which resources
+are unavailable in the Reshi Isles and which nations
+they are typically sourced from. Regardless of whether
+you choose to engage with the tradition yourself, you’re
+familiar with the Reshi inclination toward fierce but
+quickly resolved social conflicts.
+Shin
+The isolated nation of Shinovar is governed by Stone
+Shamans who believe that stone is sacred and that
+it shouldn’t be broken or walked on by commoners.
+A mountain range offers Shinovar significant protection
+from highstorms, which are already lighter so far west.
+Non-native crops and animals flourish here, even those
+that wouldn’t survive anywhere else on Roshar.
+Farmers are highly esteemed, while warriors are
+seen as lowly and destructive. Those people who
+commit especially grievous offenses are named
+Truthless. They must take a symbolic Oathstone
+and hand it over to a master who claims authority to
+command them and pass ownership as they please.
+Shin skin tones vary widely, including pale pink
+tones that are rarely seen outside Shinovar. Unlike most
+human ethnic groups on Roshar, their eyes don’t have
+epicanthic folds. Clothing customs assign vibrant colors
+to people who add to society (such as farmers), and
+duller colors to people who detract from it.
+Naming conventions include a given name followed
+by “son,” “daughter,” or “child,” and the name of a
+parent. If a child disgraces their parent, the child must
+add a degree of separation by repeating the middle part
+of their name and replacing the last with a grandparent’s
+name instead of their parent’s.
+
+Natan Expertise
+As a character with the Natan expertise, you’ve heard
+tales of the lands the Natan people lost and what
+they were like during their full glory. You know what
+highstorms are like at full potency, as well as defensive
+measures you can take to protect yourself and your property. Choose how proficient you are in Natan or another
+Vorin language. Regardless of your religious beliefs,
+you’re familiar with the basic tenets of Vorinism, as well
+as with the common Natan reverence for the moons.
+Reshi
+The Reshi Isles are a series of misty islands and
+inhabitable Tai-na greatshell carapaces, each ruled by
+a monarch. The Tai-na islands roam the Reshi Sea,
+occasionally colliding in brief conflicts. Reshi people
+worship these greatshell islands as their gods. Tourism
+is common on the stationary islands.
+Most Reshi have brown skin, black hair, and round
+faces. Unfamiliar with the horrors of devastating
+wars, they tend to fight fiercely with words but resolve
+disagreements quickly. The intonation of their language
+is sharp and spoken in quick bursts, making it difficult
+for foreigners to learn.
+
+Those who subtract are
+allowed to walk on stone,
+because their lives are
+blasphemy.
+
+Natan
+Reshi
+
+=== S. 43 (PDF 47) ===
+Shin Names
+Allo-daughter-Zethar, Ethsono-son-Alvo, Gesh-
+son-Nar, Lanethen-child-Gemth, Lorseth-son-
+son-Thalor, Nama-son-Elhlan, Shal-daughter-Xin,
+Szam-child-Lorn.
+Shin Expertise
+As a character with the Shin expertise, you’re familiar
+with the mild highstorms that reach the isolated
+western lands of Shinovar, as well as the ecology and
+architecture they support. You know how to barter
+by diminishing the perceived value of your offerings.
+Choose how proficient you are in speaking and writing
+Shin. Regardless of your religious beliefs, you’re familiar
+with the basic tenets of Stone Shamanism.
+Thaylen
+The island nation of Thaylenah is ruled by a monarch
+who is elected by merchant councils and naval officers.
+The nation thrives on international trade by land and
+sea, and it rewards particularly industrious merchants
+with increased social status. Although the nation is
+Vorin, Thaylens are more flexible with their faith
+and tend to ignore or relax customs rigidly upheld
+in Jah Keved and Alethkar.
+
+Shin
+Thaylen
+
+Ethnic Thaylens have tan skin and long white
+eyebrows that can be creatively styled as dictated by
+fashion trends and personal preferences. Their hair is
+usually brown or black, but some Thaylens dye their
+hair in bold colors. They favor tight vests with loose
+pants and skirts.
+Thaylen Names
+Alstrym, Bnlath, Brekmynv, Bryndal, Calkl, Cazmerk,
+Creyn, Dvalnm, Elcryn, Klazmn, Mralt, Pradlvk, Tlkry,
+Uvlost, Ylbedr.
+Thaylen Expertise
+As a character with the Thaylen expertise, you’re
+familiar with the elective monarchy and the merchant
+councils. You know the names and reputations of major
+artifabrian guilds, and you’ve likely experienced fabrials
+as a part of everyday life. You know tips to mitigate sea
+sickness and arrange travel between the three islands
+and outer islets. Choose how proficient you are in speaking and writing Thaylen. Regardless of your religious
+beliefs, you’re familiar with the basic tenets of Vorinism,
+as well as the Passions.
+Unkalaki
+The Horneater Peaks are each ruled by a patriarch
+called a nuatoma. Atop these steep and inhospitably icy
+mountains, warm crater lakes form cozy microclimates
+where crops flourish in balmy humidity. Unkalaki
+people refer to these lakes as oceans. Traditional family
+structures dictate each son’s occupation according
+to their birth order; the first two sons are assigned as
+hunters or farmers, the third as a craftsman, and the
+fourth as a warrior. Occupations for other genders tend
+to be more individualized and diverse.
+Ethnic Unkalaki get their nickname of Horneaters
+from their abnormally strong teeth that can crush cremling shells, a feature they receive through their ancient
+singer ancestry. They tend to be tall with red hair, and
+their skin ranges from pale to tan. A rare few Unkalaki
+can see spren that most humans can’t, earning the title
+of Sighted.
+In the Unkalaki tradition, a person’s full name is
+a poem. In less formal situations, they go by a single
+word or phrase from their name.
+Unkalaki Names
+Arluno’ratha’tu, Harlun’thaoka, Ina’larataka’noom,
+Kalorunel’ith, Luau’nun’iel, Tha’enithmonal’toko,
+Unla’biki’ai’karath, Yamloho’tamai’sinak.
+
+=== S. 44 (PDF 48) ===
+There are four major ethnic groups within the
+borders of Jah Keved: Bav, Siln, Veden, and Unkalaki,
+with Veden as the majority. Vedens comprise the
+majority; they share many physical traits with the Alethi,
+though they most commonly have black or red hair.
+Their language is close enough to Alethi to be mutually
+intelligible. Fashion trends are also closely tied between
+the two nations.
+In Jah Keved, sons are given a first name that
+indicates their birth order; the first four sons are named
+Nan, Tet, Asha, and Van. Second names are chosen by
+parents. Surnames are passed down from the parent of
+the highest dahn or nahn social order.
+Veden Names
+Nan Amallan, Bervash, Asha Cemdon, Dorlivana,
+Van Elnaha, Lerinda, Nan Qish, Tet Ridvish, Shulla,
+Varli, Tet Zashu.
+Veden Expertise
+As a character with the Veden expertise, you’re familiar
+with the king, the princedoms, and the four major
+ethnic groups in Jah Keved. Choose how proficient you
+are in speaking Veden and reading and writing glyphs,
+as well as your literacy in women’s script (depending on
+your gender and regard for gender norms). If relevant
+to your backstory, also choose how proficient you are in
+the Alethi, Bav, or Siln languages. Regardless of your
+religious beliefs, you’re familiar with the basic tenets of
+Vorinism and current events relevant to the church.
+Wayfarer
+Occupation, exile, or tourism may lead a person to live
+a life of traveling from one place to the next. You could
+be a traveling surgeon reluctant to return home to Jah
+Keved, a mercenary from Steen, or an Iriali tidereader
+sent to gain insights from the shores of faraway lands.
+Whatever the reason, the lifestyle of a perpetual
+traveler involves learning land and sea routes between
+major cities, remaining aware of bandit and pirate
+risks, and maintaining familiarity with mobile storm
+shelters, map-reading, and modes of long-distance
+transportation.
+Wayfarer Expertise
+As a character with the Wayfarer expertise, you know
+how to read international map keys. You can find trustworthy currency exchange hubs in major cities, which
+can be used to switch out dun spheres for infused ones.
+From your travels, you’ve learned basic greetings and
+a few cultural touchstones from various nations.
+
+Unkalaki Expertise
+As a character with the Unkalaki expertise, you know
+about the leadership, ecology, and myths of the oceans
+atop the peaks. Due to your lineage or lived experience,
+your body is familiar with breathing thin air, allowing
+you to keep your wits about you. Choose how proficient
+you are in speaking and writing Unkalaki. Regardless
+of your religious beliefs, you know of the gods of the
+waters, mountains, and trees, along with the practice
+of worshiping spren as gods. You also know of the
+phenomenon of strange offworld visitors emerging
+from the oceans.
+Veden
+Jah Keved is ruled by a king and highprinces. Social
+orders for lighteyes and darkeyes are maintained and
+endorsed by Vorinism, the primary religion of Vedens.
+The Holy Enclave in the city of Valath is the center of
+the faith. Despite border disputes with Alethkar, the
+two nations remain cordial.
+
+unkalaki
+Veden
+
+=== S. 45 (PDF 49) ===
+might include forced labor, permanent separation from
+loved ones, mockery, assault, malnourishment, and
+being treated and traded as property. This is by no
+means an exhaustive list; while many aspects of harm
+are universal for all enslaved singers, others are unique
+and deeply personal.
+You’ve been exposed to human culture as a mostly
+silent observer. What keen insights has your character
+made in the time since they awakened in the Everstorm?
+What cultural values and traditions have they internalized? Many of the singers in Azir sued their nation for
+back pay once they awakened, seeking acknowledgment
+through the legal system. Any human cultures your
+singer character has lived in are well within their
+understanding. Which parts of those cultures do they
+align with, and which harmed them or otherwise don’t
+align? How do they generally feel toward humans now?
+What do they see as the best way forward?
+Along with enslavement, consider how slaveform
+has affected your character. For example, discovering
+rhythms that were withheld from them in slaveform
+might be a heartbreaking experience that deepens their
+grief and sense of loss, even as they strive to reclaim
+their lives.
+Listeners
+A small enclave of singers known as the listeners
+lives in the Shattered Plains. They oppose the human
+Alethi who fight them for gemhearts under the guise
+of avenging the fallen Alethi king. These singers
+aren’t confined to what they know as “slaveform,”
+though the forms they can access are still limited
+compared to those of their forebearers. The listeners
+cling to precious clues about their heritage and lost
+forms through the keeping of songs. Humans call
+the listeners “Parshendi” to differentiate them from
+“slaveform” singers (who they know as “parshmen”),
+as most humans understand little about the singers
+and their cultures.
+What exposure to humans has your character had,
+if any? How do they generally feel about humans?
+Singer Characters in Campaigns
+Players of singer characters can work with their GM
+to determine how their character fits within the time
+period of their campaign. The Listener expertise
+requires singer ancestry or GM permission, as humans
+were largely unaware of the listener city of Narak and
+the culture of its people. All other cultural expertises
+listed are available to humans and singers, based on
+where they have lived or spent considerable time.
+
+Other Cultures
+Characters aren’t limited to the specific cultures defined
+above. With your GM’s approval, you can choose other
+cultural expertises, such as the following:
+
+Other Nations. You might decide to play a character
+
+who is from (or familiar with) a Rosharan culture
+that’s not detailed above. Feel free to create your
+own expertise for any culture your character would
+reasonably be an expert on. You can find information
+about many cultures in the Stormlight World Guide or
+another canon resource.
+Subcultures. Some subcultures have values and
+
+norms that transcend national or ethnic identity.
+You can choose an expertise in a subculture within
+society—for example, High Society, Military Life,
+or Underworld.
+Singers in Human Cultures
+
+If you’re playing a singer character, decide whether
+you’re a listener or have lived as a “parshman” in a
+majority-human society. In the case of the latter, it’s
+likely your character was enslaved and persecuted by
+the humans around them. Consider how the following
+elements have influenced your character.
+Previously Enslaved Singers
+Before the arrival of the Everstorm, most singers across
+Roshar were trapped in what they know as slaveform. In
+this form, a singer’s mind and spirit are suppressed; they
+speak only in terse phrases, apathetically follow orders,
+and withhold any type of self-expression. Humans in
+some nations enslaved singers in slaveform as “parshmen,” exploiting their inability to assert themselves or
+object to forced labor. These singers couldn’t process
+or consent to what was done to them, but they later
+awakened from this form to the nightmarish realization
+of all they had been through.
+After the arrival of the Everstorm, enslaved singers
+regained full access to their minds and the so-called
+slaveform was no more. Unfortunately, most humans
+who had enslaved these people continued to reject them
+as inferior beings. Some singers held onto hope that
+their human countryfolk would be honorable and work
+with them in good faith to figure out a way forward
+together. However, many joined Odium, seeing no other
+way to protect themselves from their human oppressors.
+Processing Enslavement
+What are some ways your character was harmed by
+their enslavement? There’s no such thing as an enslaved
+person who is treated fairly or well. Examples of harm
+
+=== S. 46 (PDF 50) ===
+

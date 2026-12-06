@@ -1,0 +1,2988 @@
+
+=== S. 368 (PDF 372) ===
+Animal Companion
+Stat Blocks
+
+The following stat blocks are available as animal companion rewards. The Stormlight World Guide contains
+additional stat blocks you can use as companions with
+your GM’s permission; see “Customizing Stat Blocks”
+for details on doing so.
+
+Tier 1 Companions
+
+The following companions are recommended for tier 1
+characters.
+
+Appendix
+Animal Companions
+T
+
+hroughout your adventures on Roshar,
+your player character can encounter many
+forms of fauna, from as small as cremlings to
+megafauna like greatshells (including the infamous
+chasmfiend). You might even befriend some of them.
+Using Animal Companions
+
+When you complete a goal, the GM can reward you
+with an animal companion; this reward allows you to
+befriend and train a particular animal. Having such an
+animal companion also meets the prerequisites for the
+Hunter path’s Animal Bond talent.
+The following section presents companion stat
+blocks for some of the most common Rosharan animals,
+organized by tier. Following these stat blocks, you can
+find guidance on modifying them to represent other
+animals. Finally, this appendix presents a special profile
+for a unique creature: the larkin.
+
+Reading a Stat Block
+
+Animal companions follow the “Using Adversaries”
+rules in chapter 13 of this book. Like other stat blocks,
+your companion can also use the actions, free actions,
+and reactions in chapter 10; for example, to move, they
+use the Move action.
+
+Your Companion’s Behavior
+
+As with other NPCs, an animal companion is
+controlled by the GM, unless an effect (like the
+Hunter’s Animal Bond talent) gives you some ability
+to dictate their actions. However, your animal
+companion generally acts in your best interests and
+as your character requests, though a companion
+won’t act against their own instincts.
+
+Dropping to 0 Health
+
+When your animal companion drops to 0 health,
+they fall Unconscious, much like a PC. Unlike a PC,
+however, your companion can’t voluntarily regain
+consciousness. Instead, your companion can only be
+revived by recovering at least 1 health from another
+source, or by rolling a recovery die during a short rest.
+If your companion falls Unconscious in a place where
+they can’t be safely recovered, it’s up to the GM what
+happens to them; depending on the circumstances,
+they might be permanently lost.
+
+Axehound
+Tier 1 Minion – Small Animal
+
+Physical
+Cognitive
+Spiritual
+str
+def
+spd
+int
+def
+wil
+awa
+def
+pre
+2
+14
+2
+0
+10
+0
+3
+13
+0
+
+Health: 12 (9–15)
+Focus: 2
+Investiture: 0
+
+Movement: 40 ft.
+Senses: 40 ft. (smell)
+Physical Skills: Agility +4 , Athletics +4, Stealth +3
+Spiritual Skills: Perception +5, Survival +4
+Languages: none
+
+Traits
+
+Enhanced Senses. The axehound gains an advantage on
+non-attack tests that rely on smell.
+
+Minion. The axehound’s attacks can’t critically hit, and
+they’re immediately defeated when they suffer an injury.
+
+Actions
+
+{A1} Strike: Bite. Attack +4, reach 5 ft., one target. Graze:
+2 (1d4) keen damage. Hit: 6 (1d4 + 4) keen damage, and
+if the target is Medium or smaller, the axehound can spend
+1 focus to knock the target Prone, then move up to 10 feet
+while dragging the target behind them.
+
+{FREI} Pack Instincts. While within 5 feet of an ally, the
+axehound can use the Gain Advantage action as {FREI} .
+
+{REAKT} On the Hunt. After an enemy within 30 feet of the
+axehound falls Prone, the axehound moves up to 15 feet
+toward them.
+
+=== S. 369 (PDF 373) ===
+Chull
+Tier 1 Rival – Large Animal
+
+Physical
+Cognitive
+Spiritual
+str
+def
+spd
+int
+def
+wil
+awa
+def
+pre
+4
+14
+0
+0
+11
+1
+3
+13
+0
+
+Health: 30 (23–37)
+Focus: 3
+Investiture: 0
+
+Deflect: 2 (shell)
+Movement: 10 ft.
+Senses: 20 ft. (sight)
+Physical Skills: Athletics +6
+Spiritual Skills: Perception +5
+Languages: none
+
+Features
+
+Beast of Burden. The chull’s carrying capacity is 1,500 lb.
+
+Plodding Pace. The chull can only use the Move action
+once per turn.
+
+Actions
+
+{A1} Strike: Pincer. Attack +4, reach 10 ft., one target. Graze:
+3 (1d6) keen damage. Hit: 9 (1d6 + 6) keen damage.
+
+{A2} Defense Curl. The chull retracts their head and legs
+to defend themself until the start of their next turn. While
+retracted, the chull’s deflect value increases to 6 and they
+can use the Brace action as if they were in cover; however,
+they can’t attack or move. The chull can spend 1 focus
+at the start of their turn to maintain this effect for an
+additional round.
+
+Mink
+Tier 1 Rival – Small Animal
+
+Physical
+Cognitive
+Spiritual
+str
+def
+spd
+int
+def
+wil
+awa
+def
+pre
+1
+14
+3
+1
+11
+0
+3
+14
+1
+
+Health: 10 (8–12)
+Focus: 2
+Investiture: 0
+
+Movement: 30 ft.
+Senses: 40 ft. (smell)
+Physical Skills: Agility +4, Stealth +5, Thievery +5
+Spiritual Skills: Perception +5, Survival +4
+Languages: none
+
+Features
+
+Enhanced Senses. The mink gains an advantage on non-
+attack tests that rely on smell.
+
+Furtive. Sneaking doesn’t cause the mink to become Slowed.
+
+Nimble. The mink can move through enemy spaces and
+can end their turn in the same space as a willing character.
+While occupying the same space as another character, the
+mink can’t be grazed and attacks against the mink gain a
+disadvantage.
+
+Actions
+
+{A1} Strike: Bite. Attack +4, reach 5 ft., one target. Graze:
+2 (1d4) keen damage. Hit: 6 (1d4 + 4) keen damage.
+
+{A1} Pickpocket. The mink makes a Thievery test against the
+Physical defense of a character within 5 feet of them. On a
+success, the mink secretly takes an object from the character
+that weighs less than 5 pounds and that the character isn’t
+wearing or holding. On a failure, the mink doesn’t take an
+object, and the target notices the attempted theft unless
+the mink spends an Opportunity or 1 focus to avoid notice.
+
+The mighty chull is
+
+Roshar’s most ubiquitous
+
+beast of burden.
+
+=== S. 370 (PDF 374) ===
+Tier 2 Companion
+
+The following companion is recommended for tier 2
+characters.
+
+skyeel
+
+Skyeel
+Tier 1 Minion – Medium Animal
+
+Physical
+Cognitive
+Spiritual
+str
+def
+spd
+int
+def
+wil
+awa
+def
+pre
+2
+15
+3
+0
+11
+1
+3
+13
+0
+
+Health: 12 (9–15)
+Focus: 3
+Investiture: 0
+
+Movement: 10 ft., fly 30 ft., swim 40 ft.
+Senses: 20 ft. (sight)
+Physical Skills: Agility +4, Stealth +4
+Spiritual Skills: Perception +5, Survival +4
+Languages: none
+
+Features
+
+Enhanced Senses. The skyeel gains an advantage on non-
+attack tests that rely on sight.
+
+Minion. The skyeel’s attacks can’t critically hit, and they’re
+immediately defeated when they suffer an injury.
+
+Slippery. The skyeel doesn’t trigger Reactive Strikes
+while swimming.
+
+Actions
+
+{A1} Bite. Attack +4, reach 5 ft., one target. Graze: 2 (1d4)
+keen damage. Hit: 6 (1d4 + 4) keen damage, and if the
+target is Medium or smaller, the skyeel can spend 1 focus
+to wrap their body around the target. If they do, the target
+becomes Restrained, the skyeel attaches to the target, and
+the skyeel can’t use their Bite against a different target until
+they release the current one. As {A1} , the Restrained target or a
+character within 5 feet of them can make a DC 12 Athletics
+test, forcing the skyeel to release the target on a success.
+
+{A2} Dive Bomb. The skyeel flies up to 60 feet toward a
+target they can sense on the ground, then uses their Bite
+against the target. This attack gains an advantage. After the
+skyeel uses this action, they can’t fly again until the end of
+the scene.
+
+Horse
+Tier 2 Rival – Small Animal
+
+Physical
+Cognitive
+Spiritual
+str
+def
+spd
+int
+def
+wil
+awa
+def
+pre
+3
+17
+4
+0
+11
+1
+3
+14
+1
+
+Health: 25 (19–31)
+Focus: 3
+Investiture: 0
+
+Movement: 40 ft.
+Senses: 20 ft. (sight)
+Physical Skills: Agility +7, Athletics +6
+Spiritual Skills: Perception +5
+Languages: none
+
+Features
+
+Beast of Burden. The horse’s carrying capacity is 500 lb.
+
+Actions
+
+{A1} Strike: Hooves. Attack +6, reach 5 ft., one target. Graze:
+3 (1d6) impact damage. Hit: 9 (1d6 + 6) impact damage.
+
+{A2} Kick. Attack +6, reach 10 ft., one target. Graze: 4 (1d8)
+impact damage. Hit: 10 (1d8 + 6) impact damage, and if the
+target is Medium or smaller, they are pushed back 10 feet.
+
+{A2} Charge (Costs 1 Focus). The horse moves up to their
+movement rate in a straight line without triggering Reactive
+Strikes. During this movement, the horse can pass through
+the spaces of Medium and smaller enemies, trampling them
+underfoot. Each Medium or smaller enemy whose space the
+horse enters must succeed on a DC 15 Athletics test or be
+knocked Prone and take 7 (2d6) impact damage.
+
+BEN MCSWEENEY & SAMI RYTKÖNEN
+
+=== S. 371 (PDF 375) ===
+Customizing Stat Blocks
+
+The animal profiles presented in the previous sections
+and within the World Guide are only a small sampling of
+iconic creatures from Roshar’s rich ecology. If you want
+to represent other beasts in your adventures, with your
+GM’s permission, you can modify an existing stat block
+from this chapter, or you can modify an adversary stat
+block from the Stormlight World Guide.
+To do so, rename the stat block to the desired
+animal, then work with your GM to either add new
+skills, features, and abilities, or to replace existing ones,
+sculpting statistics that are a good fit for that animal.
+Be sure to remove any features that aren’t a good fit
+for the desired animal. As a general rule, for each skill,
+beneficial feature, or custom action you add to your
+companion’s stat block, you should remove or decrease
+an existing one. Unless your GM says otherwise, the
+modified stat block should be roughly as powerful after
+the changes as it was before them. Additionally, if your
+animal companion uses an adversary stat block from the
+Stormlight World Guide, remove any Opportunities and
+Complications section, as that section doesn’t apply to
+companion stat blocks.
+Example Customizations
+
+The following sections suggest features and actions
+you could apply to your animal companion, followed
+by examples of how you could adapt specific stat blocks
+to represent another animal.
+Example Features
+The following features can aid in representing
+various Rosharan fauna. Some of these features offer
+multiple options to pick from; you can choose these
+features more than once, picking a different effect
+each time. For example, you could pick both the
+Aquatic and Climber features, which affects your
+companion both when swimming and climbing.
+These features are intended as inspiration and they
+aren’t all-encompassing, so feel free to work with
+your GM to create new ones.
+
+Aquatic/Climber/Furtive/Spry (choose one).
+
+Swimming/climbing/sneaking/difficult terrain (choose
+one) doesn’t cause the animal to become Slowed.
+Carapace/Shell. Increase the animal’s deflect
+
+value by +2.
+Enhanced Senses. The animal gains an advantage on
+
+non-attack tests that rely on their primary sense.
+
+Evasive/Skyborn/Slippery (choose one). The animal
+
+doesn’t trigger Reactive Strikes while moving/flying/
+swimming (choose one).
+Fleet. Increase one or more of the animal’s movement
+
+rate by 10 feet.
+Flight. Grant the animal a flying rate of 30 feet.
+Hearty. Increase the animal’s health by 10.
+Jumper. The animal can jump twice as far as usual
+
+without making a test.
+Nimble. The animal can move through enemy spaces
+
+and can end their turn in the same space as a willing
+character. While occupying the same space as another
+character, the animal can’t be grazed and attacks
+against the animal gain a disadvantage.
+Skilled. The animal gains an additional skill rank in one
+
+skill of your choice. This increases to two additional
+ranks when you reach tier 2, and to three additional
+ranks when you reach tier 3.
+Sleek. The animal counts as one size smaller when
+
+squeezing through smaller spaces.
+Example Actions
+If you’d like to adjust a stat block’s actions to better fit a
+different animal, that can be as simple as renaming the
+action or changing its damage type. For more significant
+changes, consider the following ideas:
+
+Powerful Attack. Increase the size of one attack’s
+
+damage dice (for example, from a d4 to a d6).
+Venomous Attack. Add the following effect to one
+
+attack: On a hit, the animal can spend 1 focus to cause
+the target to become Afflicted [1d4 vital] until the
+target regains at least 1 health.
+Example Stat Block Changes
+To inspire your own modifications, this section presents
+examples of how you could adjust the stat blocks
+presented earlier to create a new animal companion.
+All features added in these examples appear in
+“Example Features.”
+Axehind
+To create an axehind, make the following changes
+to the horse stat block:
+
+◆Add Carapace (+2 deflect).
+
+◆Add the Jumper feature (doubling the horse’s
+
+jump distance).
+
+◆Remove the Kick action.
+
+◆Reduce their movement rate by 10 feet (to 30 feet).
+
+=== S. 372 (PDF 376) ===
+Hunting Chicken (Hawk)
+To create a hunting chicken, make the following changes
+to the skyeel stat block:
+
+◆Change their size to Small.
+
+◆Add the Fleet feature (increasing their flying rate
+
+by 10 feet).
+
+◆Add the Skyborn feature (avoiding Reactive Strikes
+
+while flying).
+
+◆Make their Bite action more powerful by increasing
+
+the damage die from 1d4 to 1d6 (see “Example
+Actions”).
+
+◆Remove their ability to spend focus on their
+
+Bite action for an additional effect.
+
+◆Remove their swim movement rate.
+
+◆Remove the Slippery feature.
+
+◆Change the Dive Bomb action so the hunting chicken
+
+can spend 1 focus to continue flying.
+Poison Cremling
+To create a poison cremling, make the following changes
+to the mink stat block:
+
+◆Add Carapace (+2 deflect).
+
+◆Make their Bite action venomous (see “Example
+
+Actions”).
+
+◆Remove the Enhanced Senses feature.
+
+◆Remove the Furtive feature.
+Sarpenth
+To create a sarpenth, make the following changes
+to the mink stat block:
+
+◆Add the Aquatic feature (allowing them to swim
+
+without becoming Slowed).
+
+◆Add the Skilled feature (choosing Intimidation
+
+as the skill).
+
+◆Add the Sleek feature (helping them squeeze
+
+through smaller spaces).
+
+◆Remove the Agility skill ranks.
+
+◆Remove the Enhanced Senses feature.
+
+◆Remove the Furtive feature.
+
+Special Companion: Larkin
+
+Larkin are critically endangered creatures who were
+associated with the Knights Radiant before the Era of
+Solitude. These lithe crustaceans have narrow faces,
+eyes of pure silver, and wings that fold from their
+backs. Their most defining characteristic, though, is
+their ability to feed on Investiture: a larkin can drain
+Light from gems, fabrials, and even living beings (like
+Radiants and Fused). It is speculated that they may
+be able to consume other forms of Investiture as well.
+Though larkin are able to subsist for a short time on
+more standard foodstuffs, they become weak and sickly
+if they don’t consume Light for an extended period.
+Modern larkin are diminutive, generally between the
+length of an adult hand and forearm. However, once
+a larkin consumes enough Investiture in their lifetime,
+they can be returned to their ancestral homeland to
+attain the next stage of growth. This allows them to
+grow larger and stronger, and scholars believe that a
+larkin may be able to do this several times, though this
+hasn’t been proven.
+Gaining a Larkin
+
+A larkin can be given as a reward for a character of any
+tier. However, due to their extreme rarity, it’s highly
+unlikely that more than one character in a campaign
+could obtain a larkin companion.
+Growing Your Larkin
+
+If you are tier 3 or higher and you have a larkin
+companion, the GM can offer you the goal “Grow
+Your Larkin.” To complete this goal, you must brave
+the dangerous journey to the ruins of Aimia with
+your larkin, allow them to bond with a special type of
+luckspren, and return alive. The tier 3 reward for this
+is your larkin molting into a greater larkin.
+
+Larkin
+
+=== S. 373 (PDF 377) ===
+Larkin
+Special Companion – Small Animal
+
+Physical
+Cognitive
+Spiritual
+str
+def
+spd
+int
+def
+wil
+awa
+def
+pre
+1
+14
+3
+1
+13
+2
+3
+14
+1
+
+Health: 14 (12–16)
+Focus: 4
+Investiture: 5
+
+Deflect: 2 (carapace)
+Movement: 30 ft., fly 20 ft.
+Senses: 20 ft. (sight)
+Physical Skills: Agility +5
+Spiritual Skills: Insight +4, Perception +5, Survival +4
+Languages: understands every Rosharan language, but
+
+can’t speak
+
+Features
+
+Weak Wings. The larkin can’t fly further than their flying rate
+on a turn, even if they use the Move action again.
+
+Actions
+
+{A1} Bite. Attack +5, reach 5 ft., one target. Graze: 2 (1d4)
+keen damage. Hit: 7 (1d4 + 5) keen damage, and the
+larkin can spend 2 focus to use their Drain Light (no action
+
+required) on that target or an effect infusing them. The larkin
+automatically succeeds on their Agility test to do so.
+
+{A2} Drain Light. If the larkin isn’t at full Investiture, they
+choose one of the following targets within 5 feet of them,
+draining the chosen target of power:
+
+◆Object with Charges. A fabrial or other object with
+
+charges loses 2 (1d4) charges.
+
+◆Group of Spheres. Up to 2 (1d4) infused marks or
+
+broams within range lose the Stormlight or other Light
+infused in them.
+
+◆Infused Object or Character. The target (or effect
+
+infused in the target) loses 2 (1d4) Investiture.
+
+If the target is a character, or if it is an object worn or held by
+a character, the larkin must succeed on an Agility test against
+that character’s Spiritual defense or the target isn’t drained.
+The larkin regains the same amount of Investiture as
+they drained from the target. A character wearing Invested
+Shardplate can’t have their Investiture drained in this way,
+but the Shardplate itself can be drained of charges.
+
+{FREI} Invested Healing. The larkin can spend 1 Investiture to
+recover 5 (1d6 + 2) health.
+
+Greater Larkin
+Special Companion – Small Animal
+
+Physical
+Cognitive
+Spiritual
+str
+def
+spd
+int
+def
+wil
+awa
+def
+pre
+2
+17
+5
+2
+15
+3
+4
+16
+2
+
+Health: 42 (36–48)
+Focus: 5
+Investiture: 6
+
+Deflect: 2 (carapace)
+Movement: 40 ft., fly 40 ft.
+Senses: 20 ft. (sight)
+Physical Skills: Agility +8
+Cognitive Skills: Discipline +5
+Spiritual Skills: Insight +6, Perception +7, Persuasion +4,
+
+Survival +6
+Languages: understands every Rosharan language, and
+
+can speak short, simple sentences
+
+Features
+
+Skyborn. The larkin doesn’t trigger Reactive Strikes
+while flying.
+
+Actions
+
+{A1} Bite. Attack +8, reach 5 ft., one target. Graze: 7 (2d6)
+keen damage. Hit: 18 (2d6 + 11) keen damage, and the
+larkin can spend 1 focus to use their Drain Light (no action
+required) on that target or an effect infusing them. The larkin
+automatically succeeds on their Agility test to do so.
+
+{A1} Invested Enhancement (Costs 1 Investiture). The larkin
+becomes Enhanced [Strength +1] and Enhanced [Speed +1]
+until the end of their next turn. This temporarily increases
+each of their Physical skills by 1, including their Bite action’s
+attack and damage rolls. At the end of each of the larkin’s
+turns, they can spend 1 Investiture to maintain this effect for
+an additional round.
+
+{A2} Drain Light. If the larkin isn’t at full Investiture, they
+choose one of the following targets within 10 feet of them,
+draining the chosen target of power:
+
+◆Object with Charges. A fabrial or other object with
+
+charges loses 3 (1d6) charges.
+
+◆Group of Spheres. Up to 3 (1d6) infused marks or
+
+broams within range lose the Stormlight or other Light
+infused in them.
+
+◆Infused Object or Character. The target (or effect
+
+infused in the target) loses 3 (1d6) Investiture.
+If the target is a character, or if it is an object worn or held by
+a character, the larkin must succeed on an Agility test against
+that character’s Spiritual defense or the target isn’t drained.
+The larkin regains the same amount of Investiture as
+they drained from the target. A character wearing Invested
+Shardplate can’t have their Investiture drained in this way,
+but the Shardplate itself can be drained of charges.
+
+{FREI} Invested Healing. The larkin can spend 1 Investiture to
+recover 7 (1d6 + 4) health.
+
+=== S. 374 (PDF 378) ===
+Glossary and Index
+
+Abrasion (surge, talent tree, uses
+
+Speed): The surge that alters
+friction on surfaces. 212–214
+action (▶): A task you undertake on
+
+your turn by using the specified
+number of actions. 71, 302–304
+Adhesion (surge, talent tree, uses
+
+Presence): The surge that binds
+and connects. Commonly used to
+create Full Lashings that adhere two
+objects together. 215–216
+advantage: Positive circumstances
+
+can grant an advantage on a test,
+allowing a character to choose a die
+from the upcoming test and roll two
+of it, then choose which result to
+use. 58, 342
+adventure: A self-contained story
+
+within a campaign. 350
+adversary: An NPC who has a profile
+
+describing them and a stat block to
+use in gameplay. See also enemy.
+342–346
+adversary actions: 346
+adversary feature: 345
+adversary tier: 343, 347
+adversary role: 343–344, 348
+Afflicted (condition): You take damage
+
+over time. 293
+Agent (heroic path): A talented
+
+operative who solves problems with
+a keen mind or deft hand. 74–81
+Agility (skill, uses Speed): Maneuver
+
+your environment and perform
+acrobatic feats. 60
+Aid ↻ (reaction): Spend 1 focus to
+
+help an ally, granting them an
+advantage. 305
+ally: A character who considers you with
+
+friendliness or neutrality. You aren’t
+your own ally. 309
+always active ( {PASSIV}
+): A talent that’s
+always active doesn’t require
+an action or other means to
+activate it. 71
+
+ammunition: 244
+ancestry: Your ancestry can grant
+
+special talents and abilities. 16,
+30–31
+ancestry talent: See talent,
+ancestry.
+ancestry, human: Humans are one
+of two sapient humanoid species on
+Roshar. 30
+ancestry, singer: Singers are one of
+two sapient humanoid species on
+Roshar. 30–37, 45
+animal companion: See companion,
+
+animal.
+Archer (Hunter specialty): 94
+area attack: See attack, area.
+area effect: An effect that applies to all
+
+valid targets within a certain area.
+308–309, 312
+armor: 252–255
+
+armor expertise: See expertise,
+armor.
+armor trait: See trait, armor.
+Artifabrian (Scholar specialty): 107,
+
+108-109
+ashspren (Radiant spren): The spren
+
+bonded by Dustbringers. 134–135
+Assassin (Hunter specialty): 95–96
+Athletics (skill, uses Strength): Use
+
+your physical prowess and endurance to jump, climb, and perform
+other feats of strength. 60
+attack: An attempt to deal damage to
+
+a target by making an attack test.
+305–307
+attack multiple targets: 306
+attack test: A special skill test that
+includes both a d20 and damage
+dice. The d20 determines if the
+attack hits, while the damage dice
+determine how much damage the
+attack deals. 305–306
+attack, area: An attack that applies
+to all valid targets within a certain
+area. 307
+
+attack, improvised weapon: See
+weapon, improvised.
+attack, melee: An attack against
+a target within your reach using a
+non-ranged weapon. 306
+attack, ranged: An attack using
+a projectile or other means of
+attacking from a distance. 306
+attack, unarmed: 248, 306
+attack, weapon: 306
+attribute: A number that represents
+
+your innate characteristics in a
+certain area. The six attributes
+include Strength, Speed, Intellect,
+Willpower, Awareness, and Presence.
+18, 48-51
+automatic success: See success,
+
+automatic.
+Avoid Danger ↻ (reaction): Make an
+
+Agility test to evade an imminent
+threat. 305
+Awareness (attribute): A number that
+
+represents your wisdom and connection to the world. 50
+axehound (companion stat block): 368
+Banter ▷ (free action): Freely speak
+
+to characters near you. 304
+Basic Lashing: See Gravitation.
+battle, running a: See combat and
+
+mass warfare.
+Bondsmith (Radiant order): Three
+
+Knights Radiant who bond with
+unique spren and control the surges
+of Adhesion and Tension. 131,
+206–207
+Boss (adversary role): A challenging
+
+adversary who can threaten an
+entire party. 343–344
+Brace ▶ (action): Take cover against
+
+incoming attacks, giving them a
+disadvantage. 303
+Breathe Stormlight 2 (Stormlight
+
+action): Draw Stormlight from
+nearby spheres and regain Investiture up to your maximum. 124
+
+=== S. 375 (PDF 379) ===
+broam: The highest denomination
+
+of sphere for each gemstone.
+A diamond broam is worth
+4 diamond marks. See also
+mark and sphere. 242
+campaign: A long and evolving story
+
+that spans many sessions of
+gameplay. 11, 337, 355
+carrying capacity: Determined by
+
+Strength, this represents the
+heaviest weight you can comfortably
+carry. 48–49
+Champion (Leader specialty): 102–103
+character: A person, sapient creature,
+
+non-sapient creature, or similar
+entity who acts within the story, such
+as a player character (PC) or non-
+player character (NPC). 5–6, 309
+character advancement: PCs
+advance by completing goals and by
+gaining levels, increasing their power
+and granting them access to new
+abilities. 11, 24–27, 355–356
+character creation: 15–24
+character creation,
+higher-level: 357–358
+character sheet: A regularly updated
+record of your PC’s statistics and
+unique abilities. 15, 19, 22, 387
+character size: Represents the area
+your character occupies and controls
+in combat. 309–310, 312
+charge: Used to power item
+
+effects. Items with charges can
+be recharged by infusing them
+with Investiture. 241
+chip: The smallest denomination
+
+of sphere for each gemstone.
+A diamond chip is worth one-fifth
+of a diamond mark. See also mark
+and sphere. 242
+chull (companion stat block): 369
+climb: 310
+Cognitive defense: See defense.
+cognitive skill: See skill, cognitive.
+Cohesion (surge, talent tree, uses
+
+Willpower): The surge that alters the
+smallest particles of matter and can
+mold stone. Commonly known as
+Stoneshaping. 217–219
+
+combat (scene type): A scene where
+
+the PCs engage in a physically hostile
+conflict. 289, 301–313
+combat difficulty: 347–348
+combat, building: 347–349
+companion: An NPC who is devoted to a
+
+PC and generally acts to assist them.
+280–281
+companion, animal: 96, 281,
+368–373
+Complication ( {KOMP}
+): A negative narrative
+effect that applies to the current skill
+test. Usually gained via the plot die
+or a natural 1. 9–10, 58–59, 313, 317,
+340–342
+Complication bonus: A +2 or +4
+bonus to the current skill roll, gained
+when a Complication is rolled. 9
+Complication range: You gain a
+Complication if your d20 rolls within
+your Complication range; by default,
+this begins and ends at 1. 10
+Complication, adversary rolling
+a: 346–347
+condition: An effect, such as Deter­
+
+mined or Slowed, that affects a
+character for a specific duration.
+293–295
+connection: An NPC who a PC has an
+
+established relationship with and
+can likely call on for resources or
+help. Usually gained as a reward.
+24, 51, 279
+contribution: A meaningful addition
+
+to a conversation. 316–317
+conversation (scene type): A scene
+
+that focuses on communicating
+something that’s important and has
+uncertain outcomes. 289, 315–321
+corrupted spren: See spren,
+
+Enlightened.
+cover: A nearby obstacle you can
+
+use the Brace action to shelter
+behind. 311
+Crafting (skill, uses Intellect):
+
+Ingeniously design, build, and
+repair objects. 61
+crafting items: 61, 265–273
+crawl: 310
+critical hit: See hit, critical.
+
+Cryptic (Radiant spren): The spren
+
+bonded by Lightweavers. Also known
+as liespren. 158–159
+cultivationspren (Radiant spren): The
+
+spren bonded by Edgedancers.
+142–143
+cultural expertise: See expertise,
+
+cultural.
+Cumbersome (armor trait): If your
+
+Strength is lower than the specified
+value, you are Slowed and gain a
+disadvantage on tests that use
+Speed. 252
+Cumbersome (weapon trait): If your
+
+Strength is lower than the specified
+value, you are Slowed and gain a
+disadvantage on attacks. 245
+damage: Damage reduces your current
+
+health, but can be mitigated by your
+deflect value or other effects. 243,
+295–296, 305–306
+damage dice: Dice rolled with an
+attack test to determine how much
+damage it deals. 305–306
+damage type: 296
+Dangerous (armor trait): While wearing
+
+this armor, a Complication can cause
+you to hurt a nearby ally. 252
+Dangerous (weapon trait): While
+
+attacking with this weapon, a
+Complication can cause you to graze
+a nearby ally. 245
+dangerous terrain: Terrain that deals
+
+damage to characters within it. 311
+Deadly (weapon trait): While attacking
+
+with this weapon, you can spend an
+Opportunity to cause the target to
+suffer an injury. 245
+death of NPCs: 297, 344, 368
+death of PCs: 298, 355
+Deception (skill, uses Presence): Mis­
+
+lead and manipulate others through
+word or deed. 61
+Deduction (skill, uses Intellect): Under­
+
+stand the world through careful
+observation and logical analysis. 61
+defense: Represents your resilience
+
+against attacks, coercion, and other
+unwanted effects. A character’s
+three defense values (Physical,
+Cognitive, and Spiritual) set the DC
+for tests against them. 24, 51
+
+=== S. 376 (PDF 380) ===
+Defensive (weapon trait): You can Brace
+
+without cover while wielding this
+weapon. 245
+deflect value: Reduce all impact, keen,
+
+and energy damage by this value. 21,
+51, 252
+Determined (condition): You can add an
+
+Opportunity to a failed test. 293
+dice: 7–10
+
+die size: A die’s size is determined by
+how many sides it has. 59
+difficult terrain: Terrain that’s difficult to
+
+move through makes you Slowed. 311
+difficulty class (DC): To succeed on a
+
+skill test, your result must meet or
+exceed the roll’s DC. 56–57
+Diplomat (Envoy specialty): 86–87
+disabled characters: 55, 297–298,
+
+364–365
+disadvantage: Negative circumstances
+
+can add a disadvantage to a test,
+allowing the character’s opponent to
+choose a die from the upcoming test
+and force the character to roll two of
+it, then use the undesirable result.
+58, 342
+Discipline (skill, uses Willpower): Act
+
+with composure, self-control, and
+clarity. 61
+Discovery (endeavor type): A scene
+
+that focuses on investigating the
+mysteries of magic, history, and
+current events. 326–329
+Discreet (weapon trait): This
+
+subtle weapon is easy to disguise and
+hide. 245
+Disengage ▶ (action): Move 5 feet with­
+
+out triggering Reactive Stikes. 303
+Disoriented (condition): Your senses are
+
+disrupted, making it hard to perceive
+and react. 293
+distance track: Used in a Pursuit
+
+endeavor to represent the distance
+between pursuer and target. 333
+Division (surge, talent tree, uses
+
+Intellect): The surge that decays and
+destroys. 220–222
+Dodge ↻ (reaction): Spend 1 focus to
+
+evade an attack, giving it a disadvantage. 305
+
+downtime: In the downtime between
+
+scenes, PCs can engage in personal
+pursuits. 291–293
+Drop ▷ (free action): Let go of any num­
+
+ber of objects you’re holding. 304
+Duelist (Warrior specialty): 118–119
+dun sphere: See sphere, dun.
+duration: 210–211, 295
+Dustbringer (Radiant order, talent
+
+tree): An order of the Knights Radiant
+who bond with ashspren and control
+the surges of Abrasion and Division.
+131, 132–139
+Edgedancer (Radiant order, talent
+
+tree): An order of the Knights Radiant
+who bond with cultivationspren and
+control the surges of Abrasion and
+Progression. 131, 140–147
+Elsecaller (Radiant order, talent
+
+tree): An order of the Knights Radiant
+who bond with inkspren and control
+the surges of Transformation and
+Transportation. 131, 148–155
+Empowered (condition): You gain a
+
+burst of power after swearing an
+Ideal, making tests easier and rapidly
+refilling your Investiture. 127, 293
+endeavor (scene type): A scene that
+
+features the party sneaking, exploring, or similarly interacting with the
+environment more than with specific
+characters. 288, 323–335
+endeavor threshold: See threshold,
+collective and threshold, individual.
+enemy: A character who is inclined to
+
+oppose you. See also adversary. 309
+energy (damage type): Damage dealt by
+
+heat and energy; can be reduced by
+deflect. 296
+Enhance ▶ (Stormlight action): Spend
+
+Investiture to enhance your Strength
+and Speed. 125
+Enhanced (condition): One of your attri­
+
+butes gains a temporary bonus. 294
+Enlightened (talent tree): 182, 188–189
+Enlightened spren: See spren,
+
+Enlightened.
+Envoy (heroic path): An insightful
+
+negotiator who adeptly influences
+others. 82–89
+equipment: 256–260
+
+event: Storytelling tool used to count
+
+down to a dramatic moment by tracking Opportunities and Complications.
+290–291, 342
+Exhausted (condition): You suffer a
+
+penalty on all skill tests. 294
+expert trait: See trait, expert.
+expertise: Your expertises represent
+
+areas of niche knowledge. Each
+expertise can be categorized as an
+armor, cultural, utility, weapon, or
+specialist expertise. 20, 51–54
+expertise, armor: An expertise
+informing your knowledge of how to
+maintain, wear, and create a certain
+type of non-Invested armor. 53
+expertise, cultural: An expertise
+informing your languages known,
+cultural knowledge, and perspectives
+on the world. 16, 38–45, 53
+expertise, specialist: A unique
+expertise in a restricted field of
+knowledge that most people have
+no access to. 54
+expertise, utility: An expertise
+informing your knowledge of a trade,
+tool, or similar technical field. 53
+expertise, weapon: An expertise
+informing your knowledge of how to
+maintain, wield, and create a certain
+weapon. 53
+Exploration (endeavor type): A scene
+
+that focuses on traversing an unpredictable and precarious environment,
+usually in search of something.
+329–330
+fabrial: A marvelous device powered by
+
+Stormlight, which is infused into a
+gemstone containing a trapped spren.
+262–264, 281–282
+fabrial, crafting a: 267–273
+fabrial gemstone: 267–268,
+281–282
+fabrial, standard: 263
+fabrial, unique: 262, 267–273
+failing a test: See difficulty class (DC).
+Faithful (Envoy specialty): 87–88
+falling: 311
+fast turn: See turn, fast.
+First Ideal talent: See talent, First Ideal.
+
+=== S. 377 (PDF 381) ===
+flying rate: Some characters can move
+
+using a flying rate instead of their
+usual movement rate. 310
+focus (resource): Determined by Will­
+
+power, focus is a resource pool that
+represents mental resolve. Focus can
+be spent to fuel abilities and resist
+manipulation. 23, 54, 317–318
+focus, running out of: 318
+Focused (condition): Your abilities
+
+require less focus than usual. 294
+food: 295
+forage: 65, 299
+forced movement: 310
+forms, singer: Singers can bond with
+
+spren and change into special forms
+that grant unique abilities. 31–37
+Fragile (weapon trait): While attacking
+
+with this weapon, a Complication can
+cause the weapon to break. 245
+free action (▷): A task you undertake on
+
+your turn without spending an action.
+71, 304
+Full Lashing: See Adhesion.
+gain a level: See character advancement.
+Gain Advantage ▶ (action): Make a skill
+
+test to gain the upper hand, giving
+you an advantage on your next test
+against that enemy. 303
+game master (GM): The guiding story­
+
+teller who prepares an adventure,
+narrates the action, plays the roles of
+NPCs, and adjudicates outcomes as
+the story unfolds. 5–6, 337–365
+gemstone, fabrial: See fabrial gemstone.
+GM: See game master.
+goal: A tangible objective you’re
+
+personally working toward. Each goal
+unlocks a reward when accomplished.
+21, 276–278, 356
+goal, advancing a: 277–278, 356
+goal, choosing a: 21, 277, 356
+goal, concluding a: 278, 356
+goal, Ideal: A special goal that allows
+
+you to work toward swearing the
+next Ideal of your Radiant order. 126,
+278, 282
+Grapple 2 (action): Make an Athletics
+
+test against Physical defense to
+grab your opponent, making them
+Restrained. 304
+
+Gravitation (surge, talent tree,
+
+uses Awareness): The surge that
+manipulates gravitational attraction.
+Commonly used to create Basic
+Lashings, which temporarily attract
+an object to a different gravitational
+point. 223–225
+graze: When your attack misses, spend
+
+1 focus to instead deal damage equal
+to just your damage die. 306
+grid, using a: 311–312
+Growth: See Progression.
+hand free: 244
+health (resource): Determined by
+
+Strength, health is a resource
+pool that represents stamina and
+resistance to minor injuries. When
+your current health drops to 0, you
+become Unconscious and suffer an
+injury. 23, 54, 63, 295
+health, running out of: 295
+Heavy Weaponry (skill, uses
+
+Strength): Wield heavy weapons. 62
+helping with a test: See test, helping
+
+with a.
+heroic path: See path, heroic.
+hide: See Stealth.
+highspren (Radiant spren): The spren
+
+bonded by Skybreakers. 166–167
+hit: When your attack test succeeds,
+
+you deal damage equal to your damage die plus your skill modifier. 306
+hit, critical: When you hit with an attack
+
+and spend an Opportunity, you
+maximize the results of your damage
+dice. 306
+honorspren (Radiant spren): The spren
+
+bonded by Windrunners. 200–201
+horse (companion stat block): 370
+Hunter (heroic path): A skilled
+
+sharpshooter and outdoorsperson
+who seeks and eliminates problems.
+90–97
+Ideal: Each Radiant order has five Ideals,
+
+immortal Words that each member
+of the order swears and follows.
+126–128
+Ideal goal: See goal, Ideal.
+Ideals, forsaking: 128
+
+Illumination (surge, talent tree, uses
+
+Presence): The surge that creates
+illusions. Wielding this surge is
+commonly known as Lightweaving.
+226–228
+illusion: See Illumination.
+Immobilized (condition): You can’t
+
+move. 294
+impact (damage type): Damage dealt
+
+by crushing and bludgeoning; can be
+reduced by deflect. 296
+improvised weapon: See weapon,
+
+improvised.
+Indirect (weapon trait): This ranged
+
+weapon can be fired over cover and
+other obscuring terrain. 245
+influence: An attempt to change another
+
+character’s opinion or behavior
+through social tests or abilities. 308,
+317–318
+infused sphere: See sphere, infused.
+infusion: An ongoing effect fueled by
+
+Stormlight infused into a character
+or object. 210–211
+injury: A serious wound that hampers
+
+you in some way, gained from
+dropping to 0 hit points or other hazardous circumstances. 63, 296–298
+injury roll: When you’re injured,
+you make an injury roll to determine
+how serious the injury is. 296
+inkspren (Radiant spren): The spren
+
+bonded by Elsecallers. 150–151
+Inquiry (conversation type): A scene
+
+that focuses on one party trying to
+acquire information from another
+through conversation. 318
+Insight (skill, uses Awareness): Discern
+
+people’s feelings and see through
+deceptions. 62
+Intellect (attribute): A number
+
+representing your applied intelligence
+and wit. 49
+Interact ▶ (action): Quickly manipulate
+
+an object you can reach, no test
+required. 303
+Intimidation (skill, uses Will­
+
+power): Induce fear in someone to
+secure their compliance. 62
+
+=== S. 378 (PDF 382) ===
+Invested: A character or object is
+
+Invested if they’re infused by or
+drawing on Investiture, or if they’re
+otherwise connected to the Cognitive
+or Spiritual Realm. 124, 241
+investigative web: The GM’s map of a
+
+Discovery scene, including potential
+clues and leads. 326–327
+Investigator (Agent specialty): 78–79
+Investiture: An energy that suffuses the
+
+cosmere and fuels powerful abilities.
+On Roshar, Investiture manifests
+as Stormlight. See also Investiture
+(resource). 123–124
+Investiture (resource): Determined by
+
+Awareness or Presence, Investiture is
+a resource pool that represents ability
+to hold and channel Investiture.
+Investiture can be spent to fuel
+Radiant abilities. 54, 123–124
+Investiture, running out of: 124
+item drawback: 266, 269
+item upgrade: 266, 269
+jump: 60, 310
+keen (damage type): Damage dealt by
+
+slicing or puncturing; can be reduced
+by deflect. 296
+key talent: See talent, key.
+Knights Radiant: A human or singer
+
+who bonds with a spren becomes
+Radiant, able to breathe in and utilize
+Stormlight to fuel special powers.
+The Knights Radiant is an ancient
+organization divided into ten Radiant
+orders, reflecting the unique spren
+they bond, Ideals they follow, and
+surges they command. 3–4, 17,
+130–131.
+larkin (companion stat block): 373
+larkin, greater (companion stat
+
+block): 373
+Lashing, Basic: See Gravitation.
+Lashing, Full: See Adhesion.
+Leader (heroic path): A poised com­
+
+mander who directs and guides
+others to be their best. 98–105
+Leadership (skill, uses Presence):
+
+Inspire and command others. 62–63
+level: A number indicating how powerful
+
+you are; new PCs usually start at level
+1 and can eventually advance to level
+20 or higher. 24–26, 355–356
+
+level up: See character advancement.
+liespren: See Cryptic.
+lifting capacity: Determined by Strength,
+
+this represents the heaviest weight
+you can lift. 48
+Light Weaponry (skill, uses
+
+Speed): Wield light weapons. 63
+lightspren (Radiant spren): The spren
+
+bonded by Willshapers. Also known
+as Reachers. 192–193
+Lightweaver (Radiant order, talent
+
+tree): An order of the Knights Radiant
+who bond with Cryptics and control
+the surges of Illumination and Transformation. 131, 156–163
+Lightweaving: See Illumination.
+line of effect: Abilities that require
+
+line of effect can only be used if an
+imaginary straight line could connect
+you and your target. 308, 313
+lines and veils: Safety tool to help
+
+players communicate which topics
+should be avoided or only hinted at
+during play. 362
+Loaded (weapon trait): This weapon
+
+expends ammunition and must be
+reloaded after the number of shots
+specified by this trait. 245
+lodging: 261
+long range: See range, long and short.
+long rest: See rest, long.
+Lore (skill, uses Intellect): Recall
+
+information about science, history,
+religion, and other topics. 63
+main hand: See weapon, wielding a.
+mark: The currency used in this game,
+
+and the middle denomination of
+sphere for each gemstone. See
+also sphere. 242
+mass warfare: 351–355
+Medicine (skill, uses Intellect): Heal
+
+people or similarly utilize your understanding of the body and mind. 63
+melee attack: See attack, melee.
+melee weapon: See weapon, melee.
+Mentor (Envoy specialty): 88–89
+milestone: Achieved when your PC
+
+makes a significant decision that
+helps advance your goal. You need
+three milestones to complete a
+goal. 277
+miniatures, playing with: 311–312
+
+Minion (adversary role): A weak adver­
+
+sary who is easily defeated. 343
+mink (companion stat block): 369
+miss: When your attack test fails, you
+
+deal no damage. See also graze. 306
+Mission (endeavor type): A scene that
+
+focuses on urgent and tactically
+complex action such as infiltrations,
+heists, or rescues. 330–331
+mistspren (Radiant spren): The spren
+
+bonded by Truthwatchers. 182–183
+Momentum (weapon trait): If you move
+
+10 feet straight toward your target
+before attacking with this weapon,
+you gain an advantage. 245
+mount: 261, 313
+Move ▶ (action): Move a distance up to
+
+your movement rate. 303
+movement rate: Determined by
+Speed, this represents how fast and
+far you can move under pressure.
+49, 310
+moving: 309–312
+Nahel bond: See spren bond.
+natural 20 and natural 1: A d20 roll that
+
+shows the number 20 or 1 on the
+die. Natural 20s add an Opportunity,
+while natural 1s add a Complication. 10
+Negotiation (conversation type): A
+
+scene that focuses on multiple parties
+attempting to obtain something from
+each other through conversation and
+parleying. 319
+non-Invested: A character or object is
+
+non-Invested if they’re not infused
+by or similarly drawing on Investiture. 124
+non-player character (NPC): Any char­
+
+acter who isn’t a player character. 5
+NPC: See non-player character.
+object: Something that could reasonably
+
+be moved but that isn’t a character. 309
+obscured sense: See sense, obscured.
+obstacle: A phrase describing a personal
+
+challenge that stands in your
+character’s way time and time again.
+21, 275–276
+Offhand (weapon trait): Striking with
+
+this weapon in your offhand only
+costs 1 focus. 245
+
+=== S. 379 (PDF 383) ===
+offhand: See weapon, wielding a.
+Officer (Leader specialty): 103–104
+one-shot: A story that begins and ends
+
+in a single session of gameplay. 10
+Opportunity ( {OPP}
+): A beneficial narrative
+effect that applies to the current skill
+test. Usually gained via the plot die or
+a natural 20. 9–10, 58–59, 313, 317,
+340–342
+Opportunity range: You gain an
+Opportunity if your d20 rolls within
+your Opportunity range; by default,
+this begins and ends at 20. 10
+Opportunity, adversary rolling
+an: 346–347
+opposed test: See test, opposed.
+party: A group of PCs who adventure
+
+together. 5
+path: A themed collection of talents
+
+that can be progressively chosen to
+reflect your training, experiences,
+and abilities. 17, 69–72
+path, heroic: A path that grants
+mundane, non-Invested abilities. 17,
+69–121
+path, Radiant: A path that grants
+Radiant abilities, including the power
+to wield Stormlight. 123–207
+path, starting: When you choose
+a starting path during character
+creation, this determines your first
+heroic path and grants you a starting
+skill and key talent. 17, 70
+patron: A powerful NPC who provides
+
+support in exchange for a PC’s
+service. 282–283
+PC: See player character.
+peakspren (Radiant spren): The spren
+
+bonded by Stonewards. 174–175
+Perception (skill, uses Aware­
+
+ness): Notice details about your
+surroundings. 64
+Persuasion (skill, uses Presence):
+
+Appeal to others through charisma
+and reason. 64
+Physical defense: See defense.
+physical skill: See skill, physical.
+pickpocket: 65
+Pierce (weapon trait): This weapon’s
+
+damage can’t be reduced by
+deflect. 245
+
+player character (PC): A character
+
+created and controlled by a player.
+5, 15
+plot die: A custom six-sided die that can
+
+add unforeseen Opportunities or
+Complications to an important skill
+test. 8–9, 338–340
+Politico (Leader specialty): 104–105
+prerequisite: Criteria you must meet
+
+before selecting or benefiting from
+certain talents and other abilities.
+26, 70
+Presence (attribute): A number that
+
+represents your charisma and
+bearing. 51
+Presentable (armor trait): This armor is
+
+acceptable to wear in a non-military
+context. 252
+primary sense: See sense, primary.
+profile: A description of an adversary,
+
+including background information and
+combat tactics. 342
+Progression (surge, talent tree, uses
+
+Awareness): The surge that controls
+the growth and healing of living
+things. Commonly used for Growth
+(to sprout and mature plants) and
+Regrowth (to heal body and soul).
+229–230
+Prone (condition): You’re lying on the
+
+ground and can’t move quickly,
+making you vulnerable to melee
+attacks. 294
+purpose: A phrase describing your
+
+character’s drive and reason for
+being. 21, 275
+Pursuit (endeavor type): A scene that
+
+focuses on one party chasing another.
+332–333
+Quickdraw (weapon trait): You can draw
+
+this weapon as a free action. 245
+Radiant: A person with Radiant powers.
+
+See also Knights Radiant. 125–128
+Radiant order: See Knights Radiant.
+Radiant path: See path, Radiant.
+Radiant Shardblade: See Shardblade,
+Radiant.
+Radiant Shardplate: See Shardplate,
+Radiant.
+Radiant spren: See spren, Radiant.
+
+raise the stakes: Signify the narrative
+
+importance of a skill test by rolling a
+plot die with it. 8–9, 338–339
+range: The farthest distance an effect
+
+can reach from its origin. 245,
+308, 312
+range, long and short: 308
+ranged attack: See attack, ranged.
+ranged weapon: See weapon, ranged.
+reach: A special range that requires
+
+targets be in your line of effect and
+within 5 feet of you. Some weapons
+and effects can increase your reach.
+245, 308
+Reacher: See lightspren.
+reaction (↻): A response to a trigger
+
+that happens any time during a
+round. To react, you must spend
+your reaction. 71, 302, 304
+Reactive Strike ↻ (reaction): Spend
+
+1 focus to make a melee attack
+against a retreating enemy. 305
+Ready (action; ▶ varies): Prepare one
+
+of your other actions to respond to
+something else happening on the
+battlefield. 304
+Recover 2 (action): Take a break during
+
+combat, rolling your recovery die. 304
+recovery die: Determined by Willpower,
+
+this represents how efficiently you
+recover health and focus. 50, 299
+Regal: See forms, singer.
+Regenerate ▷ (Stormlight free
+
+action): Spend Investiture to recover
+health. 125
+Regrowth: See Progression.
+resist influence: When influenced by
+
+another character, spend 2 focus to
+remain unaffected by the attempt.
+308, 317–318
+rest, long: An 8-hour-long period of
+
+relaxation that restores all health and
+focus. 298
+rest, short: A 1-hour-long period of relax­
+
+ation, during which characters can roll
+their recovery die or undertake other
+activities. 298
+Restrained (condition): You can’t move
+
+willingly and your restraints make
+tests difficult. 294
+
+=== S. 380 (PDF 384) ===
+reward: When you conclude a goal, you
+
+gain a powerful reward such as a
+fabrial, traveling companion, or noble
+title. 21, 279–285, 356
+Rival (adversary role): An adversary
+
+with no special rules related to their
+role. 343
+roleplaying game (RPG): A collaborative
+
+experience of storytelling and
+imagination, joined by one or more
+player characters (PCs) and guided by
+a game master (GM). 5, 287–288
+roleplaying, first-person: Describing
+your character using first-person
+pronouns, subjectively narrating your
+actions and thoughts as if you are
+them. 288
+roleplaying, third-person: Describing
+your character using third-person
+pronouns, objectively narrating their
+actions and thoughts and referring to
+them by name. 288
+round: Each character in a scene can
+
+take one turn during each round.
+During combat, a round lasts
+approximately ten seconds.
+safety guide: 360–365
+safety tools: Resources to support a fun
+
+and safe roleplaying environment. 361
+scene: A scene focuses on a particular
+
+sequence of events and the outcomes
+of each PC’s actions during that
+time. Scene types include combats,
+conversations, and endeavors. 289,
+352–354
+Scheme (conversation type): A scene
+
+that focuses on one party trying to
+dupe another. 319–320
+Scholar (heroic path): An adroit thinker
+
+who excels at planning and building.
+106–113
+sensing a target: You sense someone or
+
+something if you can perceive it with
+your vision, hearing, smell, touch, or
+other senses, as determined by your
+primary sense and senses range.
+54–55, 308
+sense, obscured: When your primary
+sense is overwhelmed, such as by a
+roaring highstorm or pitch-black night,
+you can’t sense beyond your senses
+range. 54–55
+
+sense, primary: Your primary sense
+is the one you most heavily rely on to
+navigate the world, such as sight or
+hearing. 54
+senses range: Determined by Awareness, this represents how far you can
+perceive when your primary sense is
+obscured. 54–55
+session: A period of gameplay usually
+
+lasting around two to four hours.
+6, 342
+session zero: A game session before
+
+the launch of a campaign in which
+the players create characters, and
+in which the GM and players set
+expectations for the campaign to
+come. 360–361
+Shard: Shardblades and Shardplate are
+
+both sometimes called Shards for
+short. 284
+Shardbearer: A term referring to
+a person who wields a Shardblade
+and/or Shardplate.
+Shardblade: An immensely
+powerful Invested weapon that can
+be summoned from thin air. 248,
+249–251, 284
+Shardblade, Radiant: A Radiant
+can summon their bonded spren to
+physically manifest in the form of a
+living Shardblade. 248, 250–251
+Shardplate: An immensely powerful
+suit of Invested armor that enhances
+its wearer. 252, 254–255
+Shardplate, Radiant: A Radiant can
+cause common spren to physically
+manifest in the form of living Shardplate. 252, 255
+Shardbearer (Warrior
+
+specialty): 119–121
+short range: See range, long and short.
+short rest: See rest, short.
+Shove 2 (action): Make an Athletics
+
+test against Physical defense to
+attempt to forcibly move another
+character 5 feet. 304
+Singer (talent tree): 31–37
+singer forms: See forms, singer.
+
+skill: When you make a test, you use
+
+either one of eighteen basic skills or
+a remarkable surge skill to determine
+how skilled you are in that area.
+18–20, 55–67
+skill modifier: A number that
+represents your overall aptitude in a
+skill, determined by your associated
+attribute plus any ranks in that skill.
+18–20, 56
+skill rank: To represent your growing
+experience, you can eventually gain up
+to 5 ranks in a skill and increase that
+skill modifier accordingly. 18–20, 56
+skill rank, maximum: 25–26
+skill test: See test, skill.
+skill, cognitive: A skill that uses the
+Intellect or Willpower attribute. These
+appear in the second column of the
+character sheet. 47
+skill, physical: A skill that uses the
+Strength or Speed attribute. These
+appear in the first column of the
+character sheet. 47
+skill, spiritual: A skill that uses the
+Awareness or Presence attribute.
+These appear in the third column
+of the character sheet. 47
+skill, starting: Your starting path
+grants a free rank in that path’s
+starting skill. 18, 70
+skill, surge: A skill available only to
+characters who can access Investiture
+and wield the specified surge.
+209–211
+Skybreaker (Radiant order, talent
+
+tree): An order of the Knights Radiant
+who bond with highspren and control
+the surges of Division and Gravitation.
+131, 164–171
+skyeel (companion stat block): 370
+slow turn: See turn, slow.
+Slowed (condition): You move at half
+
+speed. 295
+sneak: 64, 310
+Social (conversation type): A scene
+
+that focuses on characters seeking
+to bond with each other and build
+relationships. 321
+Soldier (Warrior specialty): 121
+
+=== S. 381 (PDF 385) ===
+Soulcaster: A term that can refer
+
+either to a Radiant who wields the
+Transformation surge, to a fabrial that
+grants a non-Radiant limited access
+to that surge, or to a person who uses
+such a fabrial. 234–236, 264
+Soulcasting: See Transformation.
+space: Each character occupies a
+
+space corresponding to their size
+category. 310
+special activation (★): A talent with a
+
+special activation presents specific
+rules for activating it in the talent’s
+description. 71
+specialist expertise: See expertise,
+
+specialist.
+specialty: Each heroic path is divided
+
+into several specialties. 69
+Speed (attribute): A number represent­
+
+ing your quickness and dexterity. 49
+sphere: A gemstone encased in a glass
+
+bead, commonly used as currency.
+Spheres can be infused with Stormlight. See also mark. 242
+sphere, dun: A dark sphere that
+currently contains no Stormlight. 242
+sphere, infused: A glowing sphere
+that currently contains Stormlight.
+124, 242
+spirit (damage type): Damage that
+
+affects both the physical and spiritual
+self; can’t be reduced by deflect. 296
+Spiritual defense: See defense.
+spiritual skill: See skill, spiritual.
+spren: A fragment of Investiture that has
+
+gained sentience or even sapience;
+each spren usually inhabits the
+Cognitive Realm, but can be drawn
+into the Physical Realm by various
+phenomena. 3–4, 125–126, 129–130
+spren abilities: 130
+spren bond: A symbiotic bond
+between a Radiant spren and a human
+or singer. 125, 129
+spren bond range: If a Radiant spren
+moves too far from their bonded
+Radiant, the spren loses some of
+their abilities. This range begins at
+30 feet. 129
+
+spren, Enlightened: The Unmade
+Sja-anat injects Voidlight into spren,
+changing their appearance and
+properties. She calls these spren
+Enlightened, though some people
+call them corrupted spren. 182–183,
+188–189
+spren, Radiant: A sapient spren who
+can willingly bond with a human or
+singer, granting Radiant abilities to
+the person they bond with. 125–126,
+129–130
+Spy (Agent specialty): 79–80
+squeeze: Move through a space one size
+
+smaller than you. 310
+squire: A trusted ally of a Knight Radiant
+
+who gains a small measure of that
+Radiant’s powers. 128–129
+standard fabrial: See fabrial, standard.
+starting kit: A collection of equipment
+
+gained during character creation
+that reflects your background and
+interests. 20, 243
+starting path: See path, starting.
+starting skill: See skill, starting.
+stat block: The section of an adversary
+
+profile that contains their simplified
+rules and statistics. 342–347
+stat block, customizing a: 371–372
+statistics: The collection of numbers
+
+and unique rules that comprise your
+character’s abilities. 47
+Stealth (skill, uses Speed): Sneak, hide,
+
+or otherwise avoid attention. 64, 310
+Stoneshaping: See Cohesion.
+Stoneward (Radiant order, talent
+
+tree): An order of the Knights Radiant
+who bond with peakspren and control
+the surges of Cohesion and Tension.
+131, 172–179
+Stormlight: Investiture usually manifests
+
+on Roshar as Stormlight, a glowing
+energy replenished by the world’s
+highstorms. 123–125
+Strategist (Scholar specialty): 112
+Strength (attribute): A number
+
+representing your physical power,
+toughness, and athleticism. 48–49
+Strike ▶ (action): Make an attack against
+
+the Physical defense of a target in
+range. 303
+
+Stunned (condition): You can only
+
+manage the simplest of actions
+and can’t react. 295
+succeeding on a test: See difficulty
+
+class (DC).
+success, automatic: 57
+surge: Each surge controls a funda­
+
+mental force of nature through the
+use of Investiture. Each order of
+Knights Radiant can access two of
+the ten surges, and each surge is
+wielded by two orders. 209–239
+surge dice: Dice whose effects scale
+with your ranks in a certain surge,
+allowing you to roll a larger surge
+die as you gain ranks. 209
+surge size: The maximum area your
+surge can affect, determined by your
+ranks in that surge. 210
+surge skill: See skill, surge.
+Surgebinding: See surge.
+Surgeon (Scholar specialty): 113
+Surprised (condition): You’re caught off
+
+guard and can’t act immediately. 295
+Survival (skill, uses Awareness): Forage
+
+for resources and safely navigate your
+environment. 65
+swim: 310
+talent: A talent grants a special benefit
+
+or ability to represent a PC’s unique
+capabilities. 20, 69–72
+talent timing: 72
+talent tree: A series of branching
+talents which you can choose from
+and progress through to reflect your
+training and experience. 70
+talent, activating a: 71
+talent, ancestry: A bonus talent
+granted by your ancestry. 20, 30–31
+talent, First Ideal: The key talent
+of a Radiant path unlocks access to
+Investiture and grants you a goal to
+“Speak the First Ideal.” See also goal,
+Ideal. 123
+talent, key: The key talent at the top
+of each path unlocks access to the
+specialties within that path.
+talents, duplicate: 70, 72
+target: Anyone or anything you can
+
+apply an effect to. 307–309
+target types: 309
+
+=== S. 382 (PDF 386) ===
+Tension (surge, talent tree, uses
+
+Strength): The surge that alters
+the rigidity of objects. 231–233
+test, skill: A d20 roll to determine
+
+whether an attempted task succeeds
+or fails. 7–10, 55–59, 338
+test, helping with a: 59
+test, opposed: 57
+Thief (Agent specialty): 80–81
+Thievery (skill, uses Speed): Perform
+
+tasks that require dexterity and
+precision, such as pickpocketing,
+sleight of hand, and tying knots. 65
+threat value: Measures the danger an
+
+individual adversary adds to a combat
+scene. 348
+threshold, collective: Used in endeavors
+
+to track the group’s progress toward
+an objective. 324–325
+threshold, individual: Occasionally used
+
+in endeavors to track individual progress instead of group progress. 325
+Thrown (weapon trait): This melee
+
+weapon can be thrown as a ranged
+attack at a range specified by this
+trait. 245
+tier: As you advance from level 1 to 21+,
+
+you pass through five tiers, each with
+a different narrative focus and play
+experience. 24
+time, passage of: 288
+title: 284–285
+total threat: Measures the collective
+
+danger of all adversaries in a combat
+scene. 347–348
+Tracker (Hunter specialty): 96–97
+trait, armor: Rules that apply to any
+
+armor with that trait. 252
+trait, expert: A trait that only applies if
+
+a PC has an expertise in that weapon
+or armor. 52, 243, 252
+trait, unique (armor trait, weapon
+
+trait): Unique rules detailed in that
+armor or weapon’s entry on the table.
+245, 252
+
+trait, weapon: Rules that apply to any
+
+weapon with that trait. 245
+Transformation (surge, talent tree,
+
+uses Willpower): The surge that
+transforms materials into other
+materials in a process commonly
+known as Soulcasting. 234–236
+Transportation (surge, talent tree,
+
+uses Intellect): The surge that
+enables looking into and transporting
+characters between the Physical and
+Cognitive Realms. 237–239
+travel: 261
+Truthwatcher (Radiant order, talent
+
+tree): An order of the Knights Radiant
+who bond with mistspren and control
+the surges of Illumination and Progression. 131, 180–189
+turn: In combat, each character chooses
+
+whether to take a fast turn or slow
+turn each round, determining how
+many actions they can use on that
+turn. Out of combat, turns are much
+more flexible. 301–302
+turn, fast: Characters who take a fast
+turn only gain two actions, but they
+act before characters who take a slow
+turn. 301
+turn, slow: Characters who take a
+slow turn gain three actions, but they
+act after characters who take a fast
+turn. 301
+Two-Handed (weapon trait): This
+
+weapon must be wielded in two
+hands. 245
+unarmed attack: See attack, unarmed.
+Unconscious (condition): You’re
+
+unconscious and can’t do anything
+other than wake up. If you’re Radiant,
+you can also Breathe Stormlight or
+Regenerate. 295
+unique fabrial: See fabrial, unique.
+unique trait: See trait, unique.
+unstable footing: 306
+
+Use a Skill ▶ (action): Perform a
+
+challenging task that requires
+a skill test. 303
+utility expertise: See expertise, utility.
+vehicle: 261
+vital (damage type): Damage that taxes
+
+the constitution; can’t be reduced by
+deflect. 296
+Voidlight: A rare form of Investiture,
+
+primarily used by the forces of
+Odium. 124
+Warrior (heroic path): A fighter who
+
+relies on their skill, brute strength,
+or indomitable will. 114–121
+water: 295
+weapon: 243–251
+
+weapon attack: See attack, weapon.
+weapon expertise: See expertise,
+weapon.
+weapon trait: See trait, weapon.
+weapon, improvised: 248, 306
+weapon, melee: 245, 306
+weapon, ranged: 245, 306
+weapon, wielding a: To benefit from a
+weapon, it must currently be wielded
+in either your main hand or offhand.
+To Strike with a weapon in your
+offhand, you must spend focus. 244
+weight: 48
+Willpower (attribute): A number
+
+representing your determination
+and mental fortitude. 50
+Willshaper (Radiant order, talent
+
+tree): An order of the Knights Radiant
+who bond with lightspren and control
+the surges of Cohesion and Transportation. 131, 190–197
+Windrunner (Radiant order, talent
+
+tree): An order of the Knights Radiant
+who bond with windspren and control
+the surges of Adhesion and Gravitation. 131, 198–205
+
+=== S. 383 (PDF 387) ===
+Acknowledgments
+
+We are immensely grateful to our devoted playtesters who spent countless hours testing various
+iterations of the Cosmere RPG. Their passion and detailed insights were essential to our design
+process and helped shape the game into what it is today. The following names are the people behind
+
+the heroes and Radiants, the ones who paved the way for everyone to join us on Roshar.
+
+Nandini Abburi, Aidan Adams, Emily
+Adams, Kevin Adams, Steve Adams,
+Joe Luis Adgie, ADHD_Projects,
+Brianna Adkins, Jessi Agee, Sean
+Agnew, Agueman, Diego Alejandro,
+Thomas Alessi, Guillaume Allardice,
+Philippe Allardice, Jared Allcott, Jared
+Alleger, Alex Allen, Richard Allred,
+Miguel Ángel Ortiz Allué, Josep
+Famadas Alsamora, Megan Ament,
+Ioanna Anayiotou, Zachary Anderson,
+Bransen Angeley, Christina (TriAngel)
+Angle, Michael Ansley, Stelios Ansley,
+David Antolín, Ryan Apigian, Susan
+Araiza, Carlos Aranda, Jacob Arenstam,
+Drew Armstrong, Talin Armstrong,
+Jonny Arnold, Margery Arnold, Tyler
+Arnold, Stephen Arnsparger, Audrey,
+Aurian, Sarah Austin, Tait Avent,
+Kaylynn Azlin, Hayden B, Jon B.,
+Nick B., Ian Astor Badaracco, Ethan
+Baer, Teia Baer, Johnathan Bailey,
+Wyatt Balcer, ace baldwin, Bilner von
+Bappelfopple, Joshua Barclay, David
+Barenie, Lori Lee Barr, Zachary Barr,
+Max Barrand, Nolan Barringer,
+Brendan Batts, Alexander Baumann,
+Eric Bauser, Eric Beck, Michael W Bell,
+Vilas Arthur Bell, Noah Bemont,
+Andrew Bengelink, Nathan Bengelink,
+Ryan J Bennett, Nick “McLovin” Best,
+Mike Betzer, Luke Beveridge, Porter
+Biehler, Cheyne Birket, Sarah Birket,
+John Bishop, Morgan Bishop, Allen
+Black, Adam Blanchard, Bleidwox, John
+Bohman, Renzo Borges, Enrique
+Martínez Borja, Emma Boss, Agnieszka
+Bossowska, Whitney Bottorff, Garrison
+Bouchard-Ferdon, Harrison Boyce,
+Cam Bradley, Lily Branam, Kevin
+Brantley, Anyse Bray, Damon Bray,
+Lucian von Brevern, Bridget, Welden
+
+Bringhurst, Henry Brodey, Griffin
+Brodman, Max Brooke, Ben Brotman,
+Adam Brown, Matthew Brown, William
+Brown Jr., Jenny Brunner, Kyle Brunner,
+Danica S. Buchanan-Wollaston, Annina
+Bucher, Angie Buckendorf, Patrick
+Buckendorf, Kyler Buisson, Cameron
+Bunch, Timothy Bunn, Tamara Tonetti
+Buono, August Burden, Shane Burke,
+Billy Burnley, Joshua Burnley, William
+M. Burnley, Dave “Dr. Hirsute” Burrow,
+Messy Burrow, Clark Burrows, Lizzy
+Burton, Carlos Busto, Brandon Butler,
+Noah Butner, Walker Byrnes, Allie C,
+Miguel C, Poet C, Cabral, James Cairns,
+Sean H Cairns, El Call, Ryan Campbell,
+Alberto Campos, Lena Caride, Charles
+Carlson, Caro, Lise Carpentier, Tom
+Carpentier, Kason Carroll, Daniel
+Carter, Moss M. Bowen Cazorla, Phillip
+Cederstrom, Matthew Chapman, Nick
+Chastain, Jordan Chavis, Richard
+Chelminski, Marshall Cheshier,
+Stephen Chow, Kevin Chrisjohn, Logan
+Christiansen, Heather Claridge, Kyle
+Claridge, Philip Claussen, Clavicimbel,
+Evan Clendnning, Eric Cockman, PhD,
+Brandon “Colevander” Cole, Brandon
+Cole, Darci Cole, Trey Griffin Coleman,
+Benjamin Collins, Acorn Colours, Leo
+Columbus IV, Marcus Conti, Miguel
+Contreras-Cervantes, Rick Cook,
+Robyn Cook, Jonna Coombs, Cormroc,
+Ashley Cornell, Rebekka Cornell,
+Brandon Cornish, Coincidence Cosplay,
+Alexander Cowan, Caulin Cox, Mark
+Creamer, Jason Creighton, Kayleigh
+Creighton, Kirk Crooks, Raquel M. Cruz,
+Matthew R. Cunningham, Rodolfo de
+Curtis, Kayden Cutchins, Cam D.,
+Abby Daniel, Nicholas Daniel, John
+Danko, Halley Davenport, Ermani
+
+Davide, Nate Davidson, Maurice Jason
+“Jase” Davies, Steven Davis, Branden
+Day, Gregory Day, R.J. Day, Dayagon,
+Adam Dean-Haag, Camden Dear, Nick
+DeFilippis, Stephanie DeFilippis, Octa
+Delgado, Ozan Demir, Derek Denney,
+Sadie F. Denney, Richard Barr Dent,
+Steven R Dent, Tori Derenberger,
+Michael J DeRosa, Pratt Despain,
+Benjamin Devriendt, Dylan Dey,
+Antonio Molero Díaz, Hayden Dillard,
+Adrian Dole, Doug Domeyer, Tony
+Andrew Domeyer, Brady Doyle, Lindsay
+Droter, Tristan Dujarric, Aaron Dukes,
+Lisa Dukes, Martin Duus, Elodie E.,
+Justin Eads, Ellie Eddy, Joseph Eddy,
+Daniel Martínez Eito, Amber Elferink,
+Benjamin Ellis, Powerful God Enel,
+Matt F, Chris F., The Sams family, PJ
+Farr, David Pérez Faus, M C Felbrooke,
+Nico “Nikuma” Fernandez, Rolando
+“Ro” Fernandez, Pau Vidal Ferreté,
+Natasha Fetzer, Riley Field, Jan Filip,
+Brennan Filips, Justin Finger, Garimeth
+Firemane, Adam Fisher, Xander Fisher,
+Brittney Flanary, Dakota Flanary, Alex
+Fleming, Lauren Fleming, Meail
+Flowers, Jason Foca, Aaron H. Foley,
+Chloë de Fondaumiere, Kya Foster,
+Gabe Fountain, Georgios Fountoukidis,
+Noah J. Fowler, Greg Fox, Gregory M.
+Fox, Margo Franks, Troy B Frazier,
+Jared Freeman, Tajen Freeman, Tera
+Freeman, Jacob Fresh, Joseph Frey,
+Elisabeth Frischknecht, Corina Frost,
+Melissa Frost, Eric Fugal, Gene
+Fulgham, Emily Fuller, Grant Fuller,
+Jesse Fulton, Joshua Fulton,
+Levi Fulton, Tony Gagnon, Eric Gallo,
+Dominic Garcia, Mario De La Torre
+García, John Gardner, Ángel Lorenzo
+Garrido, Gasvti, Professor Ben Gaunt,
+
+=== S. 384 (PDF 388) ===
+George Georgopoulos, Kevin Gill (Val
+Ocar), Sebastian Gilling-Ulph, Parys
+Glenn, Kaylee Godley, Matt Golino,
+Garrison Gondek, Dylan Goodenow,
+Nathan Goodrich, Willie Ann
+Goodrode, Seth Gordon, Joshua
+Gorman, Gorundor, Ehren Graf, Will
+Graf, Grant, Louis S. Graves a.k.a
+“Bub,” Benjamin Richard Gray,
+DaKota Greer, Dakota Greer, Joshua
+Griffin, Lisa Marie Gruner, Enryan
+Gryphos, George Gu, Laura M Guebert,
+Giuseppe Gugliotta, Guldur, Leckie
+Gunter, William Guyaux, Xander
+Hacking, Matthew Haggard, Jessica
+Halbert, Ben Hall, Houston Hallman,
+John Wayne Hamilton, Nicole Marie
+Hamilton, Trish Hankins, Timothy
+Hanyes, Everett Harbaugh, Joshua
+Harkey, Charlotte Harland, Brendan
+Harlech-Jones, Leah Ester Harmony,
+Mike “Jaide” Harrington, Tonya
+Schartung Harrington, Christopher
+Harris, Irena Hartmann, Rob Harvey,
+Cole Harward, Joshua Hatfield, Eli
+Haun, Lukas Hawkins, Asa Haworth,
+Titus Haworth, Aaron Hayden, Daniel
+Hayden, Mark Hayden, Michael
+Hayden, Miles Hayden, Brandon Hayes,
+Joel Hays, Oliver Heady, Brandon
+Kikilaki Healey, Matt Heflin, Caitlin
+Heinjus, Peter Anthony Henenberg,
+Molly Rose Herbert, Jose Luis
+Cremades Herraiz, Jokin Herranz, Amy
+Herzberg, Chris Herzberg, Ron Herzog,
+Blaine Hewett, Jaden Hill, Jennifer Hill,
+Philipp “Phinomenon” Hinderer,
+Matthew Hodge, Mark Hoffman III, C.S.
+Hogen, David Holland, Matt Holland,
+Timothy Holloway, Tamara Holt, Alex
+Horner, Grant S. Hoskins (Njall
+Hreggvigja), Michael Hosp Jr, Orman
+House, Owen I House, Nikkaro Howe,
+Dylan Howell, Chris Hughes, Dan
+Hughes, Ned Hunter, Asá Hurd, Andrea
+Hvidtjørn, Edward Gonzales II, Donald
+Mustard III, Harold L. Walters III, Tim
+Inman, David Iooss, CJ Miles IV, Adam
+Jackman, Bradley Jackson, Justin
+Jackson, Tyler Jackson, Josh Jacobs,
+
+Laiba Jamal, Ammon James, Luke
+James, The Multiculturalist James
+(The MC James), JamieB, Sam Jarvis,
+Visakan Jayakumar, Devin Jefferies,
+Krista Rae Jefferies, Jordan Jensen,
+Keelan Jensen, Rune Hyldgaard
+Jensen, Brandon Job, Gunilla Johann,
+Andrew Johnson, Chuck Johnson,
+Joseph “Joey” Johnson, Joseph A
+Johnson IV, Michael Johnston, Caleb
+Jones, Jeremiah T Jones, Tyrrell Jones,
+Peter R. Jordahl, Charlie Jordan, Gatlin
+Jordan, Hannah Jordan, Jane Jordan,
+Curtis Joyner, Dick Judge, Junior,
+Devon Kaat, Bao Kastan, Brian
+Katchmer, James Kauffman, Katherine
+Kearney, Anna Rose Keefe, Taylor
+Keeley, Loic Keith, Ethan Kellaway,
+Ryan Kendig, Dylan Jeronimo Kennedy,
+KentuckyFriedJedi, Caleb Kerhin, Max
+Kight, Mikah Kilgore, Catie Kjorlien,
+Tyler Kjorlien, Anders Kleiman,
+Northlawn Knights, Grace Knott, Beth
+Koehler, David Koh, Jack Kohlin, Justin
+Van Koot, Andrew Korenic, Rachael
+Kornfeld, John Korsavidis, Marlon
+Kovarbasic, mr. krabs, Joseph “Rowen
+Sipe” Krieger, Joseph RowenStipe
+Krieger, Jonathan Kruyer, Turner Kuhn,
+Kuki Kukurelo, Emily Jayne Kunz,
+Samuel Kunz, Sarah Kunz, Isaac
+Kupetz, Ka'imi Kurzynowski, Michael
+Ladd, Christopher Lagoda, Ethan
+“Ishkibibble” Laisure, Daniel Lake,
+Tim Lam, Xander Landahl, Hillel
+Landman-Feldman, Adam Lane,
+Alexandrea Lane, Joshua Lane, Adam
+Lang, Connor Langenderfer, Larbon,
+Benjamin Larsen, Erik Larsen, Austin
+Lasota, Blake Lasota, Andrew Latham,
+LauchaBOT, Lavtiz29, Ray Lawler, Alan
+(Oathbringer) Layton, Jack Layton,
+Jared Layton, Jake Lazarus, Branden
+Leavens, Alexis LeBaron-Allcott, Adrian
+Leech, Forrest Lefebvre, Jacob
+LeFevre, LegendOfLP, Nick Leix, Adrian
+Leon, Christopher Leotta, Max
+Leung-Wagner, Dax Levine, C.J. Lewis,
+Emily Lewis, Joseph M Liechty, Kevin
+Lindsay, Caleb Ling, Leo Linning III,
+
+Gabe Lisonbee, Cale Little, Katie Little,
+Jack Lloyd, Johannah “Jojo” Lloyd,
+Griffith Locke, Joel Loesch, Andrew
+Long (the_yodanesss), Matthew Long,
+Taylor Lott, Jimmy Lu, Jeremie Lucas,
+Ashley Ludlum, Rach Luebcke, Luisal,
+Luke, Xandie Iti Lusakbi, Austin
+Lynema, Jacob Lynema, Kyle
+MacKinnon, Garrett Mahan, Rafaela
+Mantelli, Daniel Manzanedo, Luke
+Marcum, Paul Marino, The Mark, Azure
+Markham, Elanor Markham, Henry
+Markham, John Markham IV, John
+Markham V, Oliver Markham, Aaron
+Mars, Chris “Rek” Marsh, Justin
+Marshall, Andrew Martin, Dani Martin,
+Greg Martin, Alfredo Sánchez Martín,
+Los 5 Mataos, Kira Maxwell, Alex May,
+Luke Mays, Jackson Mazer, Francisco
+“Hotfix” Mazufri, Mason McCauley,
+Garrett McCormack, Mike McCoy,
+Brandon McCulloch, Alyssa McDonald,
+Patrick McGean, Bonnie McKnight,
+Caleb Jay McMasters, Ian McNatt,
+Jesse McWhorter, Macedonio J. Mejia,
+Caleb Mekelburg, Corey Mekelburg,
+Samuel Orjuela Melon, Brayden
+Mendez, Abigail Meredith, Jesse
+Michael, Brenton Miller, Lucy Miller,
+Madalyn Miller, Nathan Miller, Joe
+Mingoia, Cameron Mislivecek, Lexy
+Moddle, Kelly Mogk, Bret Mohler,
+Jen Moir, Meric Moir, Moisi123, Abel
+Serrano Montiel, Michelle Moon,
+Mooni, Brigham Moore, Drew Moore,
+Luke Moore, Sean Moore, Marina
+Moreno, Raúl “Yusaso” Moreno, Dave
+Morgan, Eric Morgan, Kinley Morgan,
+River Mori, Chris Mortimer, Ryan
+Mortix, Perry Morton, Joe Moynihan,
+Emma Mumford, Jess Mumma,
+Thomas Murphy, Nathan Myers, Scott
+Myers, Ricardo Nacarini, Brandon
+Nance, Ken Napper, Dídac Betoret
+Navarrete, Aaron Neal, Vanessa Neal,
+Will Neely, Glen Nelson, NeoJerod,
+Cameron Newberry, Caroline
+Newcomb-Mejia, Alex Newton, Daniel
+Ng, Eugene Nieves, Matt Nikols,
+Nora Norman, Brandon North,
+
+=== S. 385 (PDF 389) ===
+Michael North, Chris Nowack, Nugget,
+Brian Nulle, Matt Nulle, Amaya Nura,
+Mark Nussbaum, Bailey O’Brien,
+Charles O’Brien, Joshua O’Brien, Lane
+O’Bryant, O’Connor, Jack O’Dea, Alex
+O’Keeffe, Braeden O’Quinn, Jameson
+O’Quinn, Philipp Oberdorfer, Aleix
+Nicolás Olivé, John Olmos, Kyle Ontiveros, Cade Oost, Cole Oost, Roger
+Ordóñez, Rafa Ortiz, George Osborne,
+Oshi, Shaylee Ann Oster, Ethan
+Otterstrom, Megan Otterstrom, Justin
+Daniel Ottinger, Jason Owens, Morgan
+Owens, Ben P, Chandler P, Ciara Pace,
+Adam Packard, Matias Padron, Joseph
+Pagan, Sierra Paige, Cryptic Panda,
+Andrew Parent, Riley Parrott, Glenn
+Parys, Pedro Pastrana, Bhavika Patel,
+Tiger Paton, Chris Payne, Katie Payne,
+Dan Pelgrift, Mikel Pardo Perez, S
+Perks, Zac Perry, Jeremey Peter, Eric S
+Peterson, Phenrix, Miguel Domingo
+Piles, Curt Pilgrim, Charles Polk, Robert
+Pollard, James Poole, PhD, Kevin E
+Portuondo, Trey Powers, Devin
+Preston, Tristan Primus, HurriKane
+Project, Cameron Pujdak, Paul Quimby,
+Ibon Romero Quintanilla, Roy Radian,
+Rafeki97, RamblinManTV, Jesús
+Ramos, Gurshaun Randhawa, Raphe,
+Rasarr, Alpine Raven, Adrian Rawson,
+Alisha Reay, Crissia Reay, Kirsten Reay,
+Stephen Reay, Rechs, John Reed,
+Brandon Rencher, Brian Renner, Bianca
+Rexroth, M. “Rex” Rexroth, Spencer
+Richards, Holley Rider, Nelson
+Riemenschneider, Ryan “Tall Nasty”
+Rigney, Oli Rivarola, Bret Roberts, Alex
+Robinson, Álvaro Huerga Robles, Jorge
+V. Roca, Javier Domingo Rodríguez,
+Alanna “Rowan” Rogers, Robert Rollins,
+Blake Romrell, Juan Manuel Ronchetti,
+ODN RooK, Sergio Blanco Rosas, Jillian
+“Lead” Ross, Ross, Ross R. Rozell,
+
+Zachary Rubbico, Jonathan Ruholl,
+Paula Ruperez, Nick Ryan, Adrian
+Salazar, Dave Salinas, Jacob Salinas,
+Isaac Sandoval, Nano Bande Sanjuán,
+Polina Savitch, Joeann Scalone, Ben
+Schmidt, Oscar Schmidt, Cole
+Schneider, Heidi Schofield, Steven
+Schofield, Juan Schonewise, Cameron
+“Imhaad” Schultz, Jason Schutz,
+Craig Schwartz, Andrew Seaman,
+Marie Seeberger, John Seidler, Rhett
+Sellers, Areos Seoane, Xavier Serra,
+Nate Sharkey, Justin Shaw, Kyle
+Sheldon, Ben Shirley, Benjamin N.
+Shirley, Sara I. Shirley, Yannic Siegwart,
+Candi Lyn Siemens, John Siewert, Kisei
+Silverwater, Daniel Simkins, Stephen
+Skelly, Scotty Skidmore, Slam-Jamurai,
+Kaylyn Sly, Brennan Smeltzer, Cort
+Smeltzer, Brayden Smith, Mariah
+Smith, Michael Smith, Travis Snell,
+Byron Sollitt, Makenzie “Kiki”
+Sorensen, Neil Sorensen, Thomas
+“Munchkin” Sorensen, Sosuneki, Mario
+Cano Soto, Soulhammer, Priscilla
+Spencer, Jackson Spigner, Brian
+Splaine, Vladimir Spotten, Jessica
+Spurr, Bryan Standing, Dr. Jon Stanger,
+Ron Starr, Jarod Stec, Stein, Broden
+Ray Stepens, Chris Sterie, Travis
+Stevens, Chloe Stewart, Dallin Stewart,
+Mckay Stewart, Steven Stocz, Chad
+Stolper, Taylor Navi Stone, X4Xanthos
+(Campfyre Stories), Muniver
+Stormbow, Dylan Streets, Lydia Suen,
+Erik Swanson, Sam Tait, Duke Tanith,
+Giovanni Tavaniello, Matthew
+Alexander Taylor, Tahlla Taylor, Sean
+Teeter, Jones Thickman, Raphaël
+Thivierge, Collin Thomas, Jess Thomas,
+Noah Thompson, Peter Thompson,
+TKEE, Jeff Tobey, TokyoMozart,
+Zander Tolley, Marco Antiga Torres,
+Joshua Toulson, Lincoln Towers,
+
+Antoine Tran, TrickJester, Bram van
+Trigt, Alexi Tsakis, Yeshe Dölma
+Tsultrim, Oz Tugal, Seth Tye, Ulysses,
+Laura Ungar, Andrea Urosevic, Jose
+Maria Valera, David García Valero,
+Wout Vangoidsenhoven, Camron
+VanSpronsen, Joseph VanSpronsen-Fonger, Mykael Varela, Lily
+Lyn-Marie Varner, Rebekah J Varner,
+Joanna Peluffo Velarde, Elsa Velasco,
+Amber Verhofstadt, Niels Victor, María
+Marcos Villayandre, Virucos, AJ Viso,
+Maiki Vlahinos, Katarina Isabella
+Volkwyn, Seren W, Thomas Wack,
+Joshua Wade, Morgan Wald, Josiah
+Wallace, Kathleen Wallace, Francis
+Walter, Mel Walton, WanderlustLace,
+Lord Robert Zoltan Kaman Ward,
+Logan Watters, Jacob Waxon, Arthur
+Webber, Josh Webster, Declan
+Weeding, Nick Weese, Jenessa Welker,
+Sam Weston, Laura Westrick, Payton
+Whipple, Alexander White, Campbell
+White, Joshua White, Nicholas White,
+Whitney “Hanna” White, William
+White, Matt Whitney, Whoola, Dylan M
+Wiberg, Kyle Wiggins, S. Wiggins, Steve
+Wilcox, Chip Willesen, Anthony Willey,
+Jose Jesus Williams, Tyler Williams,
+Adrienne Wilson, Cierra Wilson, Daniel
+Wilson, Erin Wilson, Jandre Wilson,
+Brandon Wineman, Brian Wise, Andrew
+Wixon, Henry Wong, Ethan Woods, Ian
+Woodward, Bonni Wooten, Jared
+Wooten, Steve Wooten, Nicholas Ashe
+Workman, Nicholas Workman, Max
+Wu, wubble10k, Xathien, Erik Xavier,
+Kritter XD, Ximocm, Janina Yeager,
+Javan Yeager, Micah Yeager, Nekoda
+Yeager, Tabitha Yeager, Alexandria
+Young, Kendrick Young, Nathan Young,
+Joshua Zajaczkowski, Annie Zander,
+John Zander, Zankas, Alex Zimmermann, Frida Zink, and Peter Zsiga.
+
+=== S. 386 (PDF 390) ===
+anCestrY
+patHs
+
+physical
+
+defense
+cognitive
+
+defense
+spiritual
+
+defense
+strenGtH
+speed
+intelleCt
+willpower
+awareness
+presenCe
+
+plaYer name
+
+aGilitY (spd)
+
+atHletiCs (str)
+
+HeaVY weaponrY (str)
+
+liGHt weaponrY (spd)
+
+stealtH (spd)
+
+tHieVerY (spd)
+
+_____________ ( ___ )
+
+CraftinG (int)
+
+dedUCtion (int)
+
+disCipline (wil)
+
+intimidation (wil)
+
+lore (int)
+
+mediCine (int)
+
+_____________ ( ___ )
+
+deCeption (pre)
+
+insiGHt (awa)
+
+leadersHip (pre)
+
+perCeption (awa)
+
+persUasion (pre)
+
+sUrViVal (awa)
+
+_____________ ( ___ )
+
+eXpertises
+
+talents
+weapons
+
+Conditions & inJUries
+
+reCoVerY die
+liftinG CapaCitY
+moVement
+senses ranGe
+
+HealtH
+maXimUm
+CUrrent
+foCUs
+maXimUm
+CUrrent
+inVestitUre
+maXimUm
+CUrrent
+
+defleCt
+[Symbole ohne Zeile: {REAKT}]
+
+=== S. 387 (PDF 391) ===
+marKs
+
+anCestrY
+patHs
+
+physical
+
+defense
+cognitive
+
+defense
+spiritual
+
+defense
+strenGtH
+speed
+intelleCt
+willpower
+awareness
+presenCe
+
+plaYer name
+
+pUrpose
+
+oBstaCle
+
+Goals
+
+___________________________
+
+___________________________
+
+___________________________
+
+___________________________
+
+___________________________
+
+___________________________
+
+___________________________
+
+___________________________
+
+___________________________
+
+notes
+ConneCtions
+
+armor & eQUipment
+
+talents, ContinUed
+
+CHaraCter appearanCe
+[Symbole ohne Zeile: {REAKT} {REAKT}]
+
+=== S. 388 (PDF 392) ===
+The Knights Radiant Must Stand Again!
+
+roleplaying game
+
+cosmererpg.com
+
+In the war-torn world of Roshar, the Ideals you swear are as powerful
+
+as the weapons you wield. When the True Desolation approaches,
+
+heroes must rise, from soldiers and scholars to Shardbearers and
+Surgebinders. Will you speak the ancient oaths and become Radiant?
+
+This core rulebook for the Cosmere
+
+® Roleplaying Game
+contains everything you need to build characters and tell epic
+stories in the Stormlight
+
+™ campaign setting. Step into a universe
+of adventure and Investiture with the Stormlight
+
+™ Handbook!
+
+When you’re ready to become a game master, take the next step with
+
+the Stormlight
+
+™ World Guide and the Stonewalkers
+
+™ adventure.
+[Symbole ohne Zeile: {REAKT} {FREI}]

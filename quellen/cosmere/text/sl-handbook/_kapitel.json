@@ -1,0 +1,118 @@
+{
+ "slug": "sl-handbook",
+ "versatz_pdf_minus_buch": 4,
+ "kapitel": [
+  {
+   "datei": "00_vorspann.txt",
+   "titel": "Vorspann",
+   "pdf_von": 1,
+   "pdf_bis": 4,
+   "buch_von": -3
+  },
+  {
+   "datei": "01_introduction.txt",
+   "titel": "Introduction",
+   "pdf_von": 5,
+   "pdf_bis": 18,
+   "buch_von": 1
+  },
+  {
+   "datei": "02_chapter-1-character-creation.txt",
+   "titel": "Chapter 1: Character Creation",
+   "pdf_von": 19,
+   "pdf_bis": 32,
+   "buch_von": 15
+  },
+  {
+   "datei": "03_chapter-2-origins.txt",
+   "titel": "Chapter 2: Origins",
+   "pdf_von": 33,
+   "pdf_bis": 50,
+   "buch_von": 29
+  },
+  {
+   "datei": "04_chapter-3-character-statistics.txt",
+   "titel": "Chapter 3: Character Statistics",
+   "pdf_von": 51,
+   "pdf_bis": 72,
+   "buch_von": 47
+  },
+  {
+   "datei": "05_chapter-4-heroic-paths.txt",
+   "titel": "Chapter 4: Heroic Paths",
+   "pdf_von": 73,
+   "pdf_bis": 126,
+   "buch_von": 69
+  },
+  {
+   "datei": "06_chapter-5-radiant-paths.txt",
+   "titel": "Chapter 5: Radiant Paths",
+   "pdf_von": 127,
+   "pdf_bis": 212,
+   "buch_von": 123
+  },
+  {
+   "datei": "07_chapter-6-surges.txt",
+   "titel": "Chapter 6: Surges",
+   "pdf_von": 213,
+   "pdf_bis": 244,
+   "buch_von": 209
+  },
+  {
+   "datei": "08_chapter-7-items.txt",
+   "titel": "Chapter 7: Items",
+   "pdf_von": 245,
+   "pdf_bis": 278,
+   "buch_von": 241
+  },
+  {
+   "datei": "09_chapter-8-goals-and-rewards.txt",
+   "titel": "Chapter 8: Goals and Rewards",
+   "pdf_von": 279,
+   "pdf_bis": 290,
+   "buch_von": 275
+  },
+  {
+   "datei": "10_chapter-9-adventuring.txt",
+   "titel": "Chapter 9: Adventuring",
+   "pdf_von": 291,
+   "pdf_bis": 304,
+   "buch_von": 287
+  },
+  {
+   "datei": "11_chapter-10-combat.txt",
+   "titel": "Chapter 10: Combat",
+   "pdf_von": 305,
+   "pdf_bis": 318,
+   "buch_von": 301
+  },
+  {
+   "datei": "12_chapter-11-conversations.txt",
+   "titel": "Chapter 11: Conversations",
+   "pdf_von": 319,
+   "pdf_bis": 326,
+   "buch_von": 315
+  },
+  {
+   "datei": "13_chapter-12-endeavors.txt",
+   "titel": "Chapter 12: Endeavors",
+   "pdf_von": 327,
+   "pdf_bis": 340,
+   "buch_von": 323
+  },
+  {
+   "datei": "14_chapter-13-gamemastering.txt",
+   "titel": "Chapter 13: Gamemastering",
+   "pdf_von": 341,
+   "pdf_bis": 371,
+   "buch_von": 337
+  },
+  {
+   "datei": "15_appendix-animal-companions.txt",
+   "titel": "Appendix: Animal Companions",
+   "pdf_von": 372,
+   "pdf_bis": 392,
+   "buch_von": 368
+  }
+ ]
+}

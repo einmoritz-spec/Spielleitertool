@@ -1,0 +1,250 @@
+
+=== S. -3 (PDF 1) ===
+™
+
+Tabletop Roleplaying in the World of
+Brandon Sanderson’s The Stormlight Archive®
+
+=== S. -2 (PDF 2) ===
+© 2025 by Brotherwise Games, LLC. Based on The Stormlight Archive®
+
+novels by Brandon Sanderson, copyright © 2010, 2014, 2017, 2020,
+2024 by Dragonsteel Entertainment, LLC, and used with the express
+permission of Dragonsteel Entertainment, LLC.
+
+Plotweaver™ Game System © 2025 Brotherwise Games, LLC.
+
+ISBN: 978-1-966528-00-5
+First Printing (v1.01)
+Printed in China
+
+The Cosmere® RPG was created by Brotherwise Games and Dragonsteel Entertainment.
+
+Executive Producer: Brandon Sanderson
+Producers: Isaac Stewart and Dan Wells
+Creative Director: Johnny O’Neal
+
+Lead Designer: Andrew Fischer
+Lead Writer: Lydia Suen
+Lead Editor: Laura Hirsbrunner
+Project Leads: Lyla McBeath Fujiwara and Anthony Joyce-Rivera
+
+Consulting Designer: Max Brooke
+Rules Designers: Laura Hirsbrunner, Ross Leiser, Amber Litke,
+
+and Lydia Suen
+Additional Design: Welden Bringhurst, Sen-Foong Lim,
+
+Meric Moir, Mario Ortegón, and Ruvaid Virk
+Continuity Editor: Karen Ahlstrom
+Worldsingers: David Behrens, Joshua Harkey, Eric Lake,
+
+Ben Marrow, Ian McNatt, and Evgeni “Argent” Kirilov
+Sensitivity Coordinator: Basil Wright
+Sensitivity Consultants: Em Carlson, Daniel Delgado, Jayrod
+
+P. Garrett, Hinahina Gray, Kira Hawkins, Neha D. Patel,
+and Basil Wright
+Accessibility Consultant: Chris Hopper
+Proofreaders: Lore Evans and James Kauffman
+
+Brand and Marketing: Adam Horne, Matt Molandes, and
+
+Jillian Schumacher
+
+Art Director: Katie Payne
+Graphic Designer: Gordon McAlpin
+Concept Artist: Marie Seeberger
+Cover Illustrator: Ekaterina Burmak
+Interior Illustrators: Steve Argyle, Anthony Avon, Darren
+
+Calvert, Valeria Casale, Kent Davis, Artem Demura,
+Justyna Dura, Vincent Dutrait, Micah Epstein, Logan
+
+Feliciano, Antti Hakosaari, Austin Hartell, Amirul
+Hhf, Joel Chaim Holtzman, Ari Ibarra, Vladimir Ishelin,
+Svetlana Kostina, Nia Kovalevski, Romain Kurdi, Linda
+Lithén, Jessica Liu, Howard Lyon, Georgi Madarov, Adam
+J. Marin, Ben McSweeney, Miranda Meeks, Andrea Tentori
+
+Montalto, Artur Mosca, Derek Murphy, Irina Nordsol, Kevin
+O’Neill, Gal Or, Katie Payne, Anna Pazyniuk, Petar Penev,
+Hugh Pindur, Steve Prescott, Wayne Reynolds, Denman
+Rooke, Sami Rytkönen, Dan Dos Santos, Miguel Sastre,
+Deandra Scicluna, Marie Seeberger, Lee Setiawan, Kevin
+Sidharta, Florian Stitz, Darko Stojanovic, Sonderflex Studio,
+Randy Vargas, Magali Villeneuve, Kii W, Jacob Walker,
+Michael Whelan, and Kieran Yannert
+
+Dragonsteel Art Team: Shawn Boyles, Rachael Lynn Buchanan,
+
+Anna Earley, Hayley Lazo, Jennifer Neal, Ben McSweeney,
+and Priscilla Spencer
+
+roleplaying game
+cosmere
+[Symbole ohne Zeile: {REAKT} {FREI}]
+
+=== S. -1 (PDF 3) ===
+Contents
+
+Introduction
+The Cosmere RPG. . . . . . . . . . . . . . . . . . . . . 1
+Using This Book. . . . . . . . . . . . . . . . . . . . . . . 2
+Welcome to Roshar . . . . . . . . . . . . . . . . . . . 3
+What Is a Roleplaying Game?. . . . . . . . . . 5
+Using Cosmere RPG Dice. . . . . . . . . . . . . . 7
+Actions and Reactions. . . . . . . . . . . . . . . . 10
+Game Conventions. . . . . . . . . . . . . . . . . . . 11
+Adventuring and Advancement. . . . . . . 11
+Example of Play. . . . . . . . . . . . . . . . . . . . . . 12
+
+Chapter 1: Character Creation
+Before Character Creation. . . . . . . . . . . . 15
+Character Creation Steps. . . . . . . . . . . . . 15
+Character Advancement . . . . . . . . . . . . . 24
+
+Chapter 2: Origins
+Considering Your Origins. . . . . . . . . . . . . 29
+Ancestry. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30
+Culture. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 38
+
+Chapter 3: Character Statistics
+About Your Statistics. . . . . . . . . . . . . . . . . 47
+Attributes. . . . . . . . . . . . . . . . . . . . . . . . . . . 48
+Defenses. . . . . . . . . . . . . . . . . . . . . . . . . . . . 51
+Deflect. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51
+Expertises. . . . . . . . . . . . . . . . . . . . . . . . . . . 51
+Health, Focus, and Investiture. . . . . . . . 54
+Senses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 54
+Skills . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 55
+
+Chapter 4: Heroic Paths
+Using Paths and Talents. . . . . . . . . . . . . . 69
+Agent. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 74
+Envoy. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 82
+Hunter. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 90
+Leader. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 98
+Scholar. . . . . . . . . . . . . . . . . . . . . . . . . . . . 106
+Warrior. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 114
+
+Chapter 5: Radiant Paths
+Using Radiant Paths. . . . . . . . . . . . . . . . . 123
+Playing a Radiant. . . . . . . . . . . . . . . . . . . . 125
+Orders of Knights Radiant. . . . . . . . . . . 130
+Dustbringer. . . . . . . . . . . . . . . . . . . . . . . . . 132
+Edgedancer. . . . . . . . . . . . . . . . . . . . . . . . 140
+Elsecaller. . . . . . . . . . . . . . . . . . . . . . . . . . 148
+Lightweaver. . . . . . . . . . . . . . . . . . . . . . . . 156
+Skybreaker. . . . . . . . . . . . . . . . . . . . . . . . 164
+Stoneward. . . . . . . . . . . . . . . . . . . . . . . . . . 172
+Truthwatcher. . . . . . . . . . . . . . . . . . . . . . 180
+
+Willshaper. . . . . . . . . . . . . . . . . . . . . . . . . . 190
+Windrunner. . . . . . . . . . . . . . . . . . . . . . . . . 198
+Bondsmith. . . . . . . . . . . . . . . . . . . . . . . . . 206
+
+Chapter 6: Surges
+Using Surges. . . . . . . . . . . . . . . . . . . . . . . 209
+Abrasion. . . . . . . . . . . . . . . . . . . . . . . . . . . . 212
+Adhesion. . . . . . . . . . . . . . . . . . . . . . . . . . . 215
+Cohesion. . . . . . . . . . . . . . . . . . . . . . . . . . . 217
+Division. . . . . . . . . . . . . . . . . . . . . . . . . . . . 220
+Gravitation . . . . . . . . . . . . . . . . . . . . . . . . 223
+Illumination. . . . . . . . . . . . . . . . . . . . . . . . 226
+Progression. . . . . . . . . . . . . . . . . . . . . . . . 229
+Tension. . . . . . . . . . . . . . . . . . . . . . . . . . . . 231
+Transformation. . . . . . . . . . . . . . . . . . . . 234
+Transportation. . . . . . . . . . . . . . . . . . . . . 237
+
+Chapter 7: Items
+Using Items. . . . . . . . . . . . . . . . . . . . . . . . . 241
+Spheres . . . . . . . . . . . . . . . . . . . . . . . . . . . 242
+Starting Kits. . . . . . . . . . . . . . . . . . . . . . . 243
+Weapons. . . . . . . . . . . . . . . . . . . . . . . . . . 243
+Armor. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 252
+Equipment. . . . . . . . . . . . . . . . . . . . . . . . . 256
+Travel. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 261
+Fabrials. . . . . . . . . . . . . . . . . . . . . . . . . . . . 262
+Crafting . . . . . . . . . . . . . . . . . . . . . . . . . . . 265
+
+Chapter 8: Goals and Rewards
+Purpose and Obstacle. . . . . . . . . . . . . . 275
+Goals. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 276
+Rewards. . . . . . . . . . . . . . . . . . . . . . . . . . . 279
+Reward Categories. . . . . . . . . . . . . . . . . 280
+
+Chapter 9: Adventuring
+Roleplaying. . . . . . . . . . . . . . . . . . . . . . . . 287
+Time . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 288
+Scenes . . . . . . . . . . . . . . . . . . . . . . . . . . . . 289
+Events. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 290
+Downtime. . . . . . . . . . . . . . . . . . . . . . . . . 291
+Conditions. . . . . . . . . . . . . . . . . . . . . . . . . 293
+Durations. . . . . . . . . . . . . . . . . . . . . . . . . . 295
+Food and Water. . . . . . . . . . . . . . . . . . . . 295
+Damage, Injury, and Death . . . . . . . . . 295
+Resting. . . . . . . . . . . . . . . . . . . . . . . . . . . . 299
+
+Chapter 10: Combat
+Order of Combat. . . . . . . . . . . . . . . . . . . 301
+Actions and Reactions. . . . . . . . . . . . . . 302
+Attacking. . . . . . . . . . . . . . . . . . . . . . . . . . 305
+Targeting and Range. . . . . . . . . . . . . . . 307
+
+Movement and Positioning. . . . . . . . . 309
+Variant: Using a Grid . . . . . . . . . . . . . . . . 311
+Opportunities and
+Complications in Combat. . . . . . . . . . . . 313
+Mounted Combat. . . . . . . . . . . . . . . . . . . 313
+
+Chapter 11: Conversations
+Setting the Scene. . . . . . . . . . . . . . . . . . . 315
+Order of Conversations. . . . . . . . . . . . . . 315
+Focus in Conversations. . . . . . . . . . . . . . 317
+Conversation Types. . . . . . . . . . . . . . . . . 318
+Example Conversation. . . . . . . . . . . . . 321
+
+Chapter 12: Endeavors
+Setting the Scene. . . . . . . . . . . . . . . . . . 323
+Order of Endeavors . . . . . . . . . . . . . . . . 324
+Discovery Endeavors. . . . . . . . . . . . . . . 326
+Exploration Endeavors. . . . . . . . . . . . . 329
+Mission Endeavors. . . . . . . . . . . . . . . . . 330
+Pursuit Endeavors. . . . . . . . . . . . . . . . . . 332
+Example Endeavor. . . . . . . . . . . . . . . . . 334
+
+Chapter 13: Gamemastering
+Getting Started. . . . . . . . . . . . . . . . . . . . . 337
+Calling for Skill Tests. . . . . . . . . . . . . . . 338
+Using the Plot Die. . . . . . . . . . . . . . . . . . 338
+Using Opportunities
+and Complications. . . . . . . . . . . . . . . . . 340
+Narrative Advantages
+and Disadvantages. . . . . . . . . . . . . . . . . 342
+Structuring a Game Session. . . . . . . . 342
+Using Adversaries. . . . . . . . . . . . . . . . . . 342
+Building Combat Scenes. . . . . . . . . . . . 347
+Adventures. . . . . . . . . . . . . . . . . . . . . . . . 350
+Mass Warfare. . . . . . . . . . . . . . . . . . . . . . . 351
+Structuring a Campaign. . . . . . . . . . . . . 355
+Awarding Advancement. . . . . . . . . . . . . 355
+Starting at Higher Levels. . . . . . . . . . . . 357
+Canon and Continuity. . . . . . . . . . . . . . 358
+Safety Guide. . . . . . . . . . . . . . . . . . . . . . . 360
+
+The Next Step. . . . . . . . . . . . . . . . . 366
+
+Appendix: Animal Companions
+Using Animal Companions. . . . . . . . . . 368
+Animal Companion Stat Blocks. . . . . 368
+Customizing Stat Blocks. . . . . . . . . . . . . 371
+
+Glossary and Index. . . . . . . . . . . . 374
+
+Acknowledgments. . . . . . . . . . . . . 383
+
+Character Sheet . . . . . . . . . . . . . . 386
+
+=== S. 0 (PDF 4) ===
+

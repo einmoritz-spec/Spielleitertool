@@ -1,0 +1,3193 @@
+
+=== S. 209 (PDF 213) ===
+Chapter 6
+Surges
+
+◆When you make a test with a surge, use its surge
+
+skill (for example, making an Abrasion test like
+you would an Agility test).
+Gaining Surge Ranks
+Unlike normal skills, you can’t access a surge until your
+Radiant path (or another rule) gives you at least 1 rank
+in it. Once this happens, you can use the basic version of
+the surge. During character advancement, you can gain
+additional ranks in your surge skills in the same way you
+do for other skills.
+On Your Character Sheet. When you gain your
+first rank in a surge skill, add that surge skill to your
+character sheet on the blank lines beneath your skills,
+then record your skill modifier next to it.
+
+Surge Effects
+
+Surges generally follow the same rules as talents (see
+“Using Paths and Talents” in chapter 4 and “Using
+Radiant Paths” in chapter 5). When you’re using a
+surge, the following additional rules determine how
+large and powerful your surge is, as well as how long
+its effects last.
+Surge Scaling
+As you gain more ranks in a surge skill, this not only
+increases your skill modifier for tests, but it empowers
+your surge’s effects.
+Surge Dice
+When using surges (or their talents), you’ll sometimes
+roll dice to determine effects like damage dealt or health
+recovered. When indicated, the size of these surge dice
+
+O
+O
+
+Roshar, Stormlight powers incredible
+Invested abilities known as Surgebinding.
+There are ten surges in total, each
+controlling a fundamental force of nature. By wielding
+Investiture in the form of Stormlight, Surgebinders
+can perform wondrous feats such as defying gravity,
+melting the very stone of the earth, or creating illusions
+out of thin air.
+
+If you wish to wield these powers yourself,
+you’ll need to become a Radiant (see chapter 5) by
+forming a bond with a spren, choosing talents from
+a Radiant path, and swearing oaths to follow your
+order’s Ideals.
+Using Surges
+
+Your Radiant path grants access to the two surges
+wielded by your order (see the Radiant Orders table in
+chapter 5). For example, when an Edgedancer speaks
+the First Ideal, they gain the Abrasion and Progression
+surge skills. This chapter presents the basic version of
+each surge, as well as talent trees to upgrade each surge.
+
+Surge Skills
+
+When you speak your order’s First Ideal, you gain both
+of your order’s surges, and you add those surges to the
+blank skill lines on your character sheet. Each surge
+skill works much like other skills:
+
+◆Each surge has an associated attribute (stated
+
+in parentheses in that surge’s title). As usual,
+this attribute determines whether a surge skill is
+categorized as physical, cognitive, or spiritual.
+
+◆To determine your skill modifier for a surge
+
+skill, combine your ranks in that skill with the
+corresponding attribute score.
+
+“And now,” Jasnah said, voice
+
+hard and grim, “the lesson.”
+
+She whipped off her glove.
+
+=== S. 210 (PDF 214) ===
+surge to sustain its effects until all infused Investiture
+is expended.
+As you infuse Investiture and then drain that infusion
+with your surge, be sure to track how much Investiture
+remains infused so you know when the effect ends.
+Infusing Yourself
+If a surge allows you to infuse yourself, you don’t need
+to spend extra Investiture up front to sustain the surge
+for more than one round. Instead, simply spend the
+needed amount for the current round, and the surge
+automatically draws from your current Investiture
+in future rounds until you choose to end the surge
+(no action required).
+Expending Infused Investiture
+Regardless of whether a surge is drawing from your own
+Investiture or whether you’ve infused an object, a surge
+usually expends 1 Investiture at the start of each of your
+turns. Even if you become Unconscious, your surges can
+continue, expending Investiture as they do.
+Some surges can expend additional Investiture for
+heightened effects. When they do, your current Investiture (or the Investiture infused in an object) is reduced
+by that much. This can be powerful, but it also drains
+your Stormlight and ends the infusion sooner.
+By contrast, some talents allow your surges to use
+Stormlight more efficiently. For example, the Master
+of the Skies talent allows you to use Gravitation to fly
+indefinitely without spending additional Investiture
+each turn.
+Ending a Surge
+When a surge runs out of Investiture (whether it’s
+drawing from your own Investiture or an infused
+object), or when you choose to end a surge on yourself
+(no action required), that infusion and the surge’s effects
+end. For example, if you use the Gravitation surge to
+infuse an object with 1 Investiture, the Investiture runs
+out one round later, at the start of your next turn—and
+when it does, the surge ends. But if you instead infuse
+that object with 2 Investiture, the surge lasts two
+rounds instead.
+Adding to an Infusion
+At the start of your turn, but before your infusions
+expend Investiture (and potentially end), you can use
+
+{A1} to infuse any amount of additional Investiture in an
+infusion and maintain its effect. To do so, you must be
+within the range required to create that infusion.
+
+scale with your ranks in that surge, as shown on the
+Surge Scaling table.
+Surge Size
+Many surges can only affect characters and objects up
+to a certain size (see “Size and Space” in chapter 10),
+or only affect an area up to that same size (see “Area
+Effects” in chapter 10). This surge size increases
+with your ranks in that surge, as shown on the Surge
+Scaling table.
+Unless otherwise specified, you can’t infuse an
+object if either its width, length, or height exceeds
+your surge size.
+
+Surge Scaling
+
+Ranks
+Die Size
+Effect Size
+
+1
+d4
+Small (2.5 feet)
+
+2
+d6
+Medium (5 feet)
+
+3
+d8
+Large (10 feet)
+
+4
+d10
+Huge (15 feet)
+
+5
+d12
+Gargantuan (20 feet)
+
+Surge Attacks
+If your surge allows you to make an attack, these
+follow the standard rules in the “Attacking” section of
+chapter 10. Keep the following rules in mind:
+
+◆If you can’t sense the target, your test gains a
+
+disadvantage.
+
+◆On a hit, add your surge skill modifier to the damage.
+
+If you want, you can spend {OPP}
+to turn your hit into a
+critical hit.
+
+◆On a miss, you can spend 1 focus per target to
+
+graze instead.
+Surge Infusions and Durations
+Some surges have ongoing effects that are maintained
+until the Stormlight fueling them runs out. Surges
+on yourself draw from your current Investiture, while
+surges on other objects need you to infuse them with
+Stormlight (allowing the surge to continue without
+your immediate presence). You can have multiple
+active infusions.
+Infusing an Object
+When a surge requires you to infuse an object, spend
+the amount of Investiture indicated, subtracting it from
+your current Investiture value. That much Investiture
+is now infused into the surge effect, allowing the
+
+=== S. 211 (PDF 215) ===
+Anatomy of a Surge
+
+The remaining sections of this chapter describe each
+surge skill, including the following information:
+
+Title (Attribute). Each entry’s title states the name
+
+of that surge skill, then in parentheses, that surge’s
+associated attribute (which you’ll use to calculate your
+skill modifier).
+Surge. Each surge grants a basic ability that operates
+
+much like a talent. This ability lists the two Radiant
+orders that can use this surge and the number of
+actions needed to activate it, followed by the basic
+rules for that surge. Radiants can grant these basic
+surges to their squires (but squires can’t use the talents
+that upgrade that surge).
+Using the Surge. After each surge’s basic rules, this
+
+section provides more guidance on various ways you
+might use the surge.
+Talents. Finally, each entry presents a list of talents you
+
+can use to upgrade that surge. You can’t choose these
+until you speak the First Ideal for that Radiant path.
+These talents follow the rules in the “Using Paths and
+Talents” section of chapter 4.
+
+Duration Outside Combat
+Even though the surge rules use combat-focused
+language (like “round”) to describe how long a surge
+lasts, you can use surges outside of combat. To keep the
+narrative simple across different scene types, assume
+that “one round” represents the following:
+
+Combat. A surge expends Investiture once per round
+
+of combat, at the start of your turn—so once per
+10 seconds.
+Conversation. A surge expends Investiture once per
+
+round of contributions—so about once per minute.
+Endeavor. A surge expends Investiture once per round
+
+of contributions—this time varies dramatically by
+endeavor, anywhere from 1 to 10 minutes.
+Outside of Scenes. If not in a scene, assume each
+
+“round” of Investiture lasts about 10 minutes.
+
+If a surge continues across multiple scenes, it’s up to
+the GM how long it lasts in the narrative. This largely
+depends on how involved the surge is in the new scene.
+For example, if you use Adhesion to stick a book to the
+ceiling, and then a fight breaks out down the hall, the
+surge’s duration isn’t immediately relevant to the
+narrative; in this case, the GM might let it expend
+Investiture just once every 10 minutes (so everyone
+can focus on the fight instead of tracking an unrelated
+surge). But if a fight breaks out in the same room as the
+book, or if the conflict centers on people wanting the
+book, the surge’s duration suddenly matters to the
+narrative; in this case, the GM might decide the surge
+expends Investiture every round of combat.
+
+Using Surges Creatively
+
+The description for each surge skill lists its basic
+capabilities and provides mechanics for common uses.
+Meanwhile, surge talents expand your options for specific
+surge techniques. However, you aren’t limited to these
+rules! With your GM’s approval, you can use your surges to
+attempt nearly anything.
+For these more open-ended uses of surges, you’ll still
+need to make a skill test and spend Investiture (in an
+amount determined by your GM). When determining the
+outcome, the GM should refer to the Surge Scaling table at
+the beginning of this chapter; this table provides guidance
+on how large of an area you can affect with your current
+ranks, as well as the relative strength of your damage rolls
+or similar effects.
+As with any skill test, the GM sets the DC, raises the
+stakes when appropriate, and narrates the results of the
+test. Improvising creative Surgebinding techniques can
+be one of the most memorable moments in a Stormlight
+session!
+
+=== S. 212 (PDF 216) ===
+Abrasion
+
+speed
+
+The surge of Abrasion alters the frictional force on an
+object’s surface, usually by nearly eliminating it.
+Abrasion Surge
+Radiant Orders: Dustbringer, Edgedancer
+Activation: {A1}
+
+Spend 1 Investiture or more to infuse an object or
+portion of a surface within your reach, making it nearly
+frictionless; to do so, you must have a hand free and
+touch the target. This infusion uses 1 Investiture each
+round, and for the duration, the object or surface
+slides freely.
+This target can’t exceed the surge size for your ranks
+in Abrasion (see the Surge Scaling table at the beginning
+of this chapter).
+You can’t use this surge on other characters, Invested
+objects (like Shardplate), or objects that have been
+infused with Stormlight (like infused spheres or objects
+affected by surges).
+Alternatively, you can infuse your body with Abrasion, regardless of your size, spending 1 Investiture each
+round to maintain the surge. While infused, you can
+freely change which parts of your body are frictionless,
+and you can use Skate and Slide until the surge ends:
+
+▷ Skate. You can skate across the ground as if it were ice.
+Spend 2 focus to Move (as {FREI} ) in a straight line on the ground.
+You can accomplish this frictionless movement without
+
+practice—though you’ll need experience to do it gracefully!
+
+{PASSIV} Slide. You instinctively remove friction from parts of
+your body to more easily slide over obstacles or escape
+bonds. You count as one size smaller when squeezing
+through spaces, and you gain an advantage on tests to
+escape restraints that hold you via friction or pressure.
+Using Abrasion
+
+In addition to the basic surge rules above, this section
+provides more guidance on using or interacting with this
+surge in your game.
+
+Surges
+
+Abrasion
+
+speed
+
+Adhesion
+
+presence
+
+Cohesion
+willpower
+
+Division
+intellect
+
+Gravitation
+awareness
+
+Illumination
+presence
+
+Progression
+awareness
+
+Tension
+
+strength
+
+Transformation
+
+willpower
+
+Transportation
+
+intellect
+
+=== S. 213 (PDF 217) ===
+Abrasion on Others
+While you can’t directly target other characters with
+Abrasion, you can target objects they’re holding or
+wearing. If a character is willing, you can easily infuse
+objects in their possession.
+To infuse an object held by an unwilling character or
+to infuse a surface that’s supporting most of their weight
+(such as the ground they’re standing on or a wall they’re
+climbing), you must succeed on an Abrasion test against
+the target’s Physical defense. On a failure, you don’t
+infuse that object and you don’t spend Investiture on
+the attempt.
+Interacting With Slick Surfaces
+When another character steps on or otherwise interacts
+with a surface or object you made slick with Abrasion,
+it’s difficult to stay on their feet or hold on to the slippery
+object. The character must make an Agility test opposed
+by your Abrasion. If they succeed, they stay on their feet
+or hold on to the object; otherwise, they fall Prone or
+drop the object.
+Abrasion Talents
+
+The following talents, presented here in alphabetical
+order, appear in the Abrasion talent tree for the Dustbringer and Edgedancer paths.
+Distant Surgebinding
+Prerequisite: Reverse Abrasion talent
+Activation: {PASSIV}
+
+You can infuse targets from a greater distance.
+
+You can use your surges and their talents as though your
+reach is 20 feet, and you don’t need to touch the target.
+Frictionless Motion
+Prerequisite: Speak the First Ideal
+Activation: {PASSIV}
+
+You become increasingly adept at using Abrasion to glide
+
+through your environment.
+
+While infused with Abrasion, your movement rate
+increases by 10 feet, and you ignore the Slowed
+condition when imposed by difficult terrain, climbing,
+crawling, and swimming.
+Graceful Skating
+Prerequisite: Frictionless Motion talent
+Activation: {PASSIV}
+
+You dynamically skate around the battlefield, easily
+
+slipping away from your foes.
+
+When you Skate, you aren’t restricted to moving in
+a straight line.
+
+abrasion
+
+{PASSIV} 
+Frictionless Motion
+Prerequisite: Speak the
+First Ideal
+While infused with Abrasion,
+increase your movement by
+10 and ignore Slowed.
+
+{SPEZ} Reverse Abrasion
+Prerequisite: Speak the
+First Ideal
+You can increase the friction
+of an object or area, canceling
+difficult terrain and giving an
+advantage to interact with it.
+
+{PASSIV} Graceful Skating
+When you Skate and use its
+Move free action, you aren’t
+restricted to moving in a
+straight line.
+
+{FREI} 
+Stormlight
+Reclamation
+At the start of your turn,
+you can end any number
+of infusions to regain their
+remaining Investiture.
+
+{SPEZ} Slippery Target
+While infused with Abrasion,
+attacks can’t graze you and
+Reactive Strikes against you
+gain a disadvantage.
+
+{PASSIV} 
+Distant Surgebinding
+Use your surges and their
+talents as though your reach
+is 20 feet.
+
+{SPEZ} Slick Combatant
+While infused with Abrasion,
+you can interrupt a Move with
+other actions. Deal extra
+damage on a mid-movement
+attack.
+
+{PASSIV} Smooth Operator
+While you have Investiture,
+you are infused with Abrasion
+and it costs you 1 fewer focus
+to Skate.
+
+=== S. 214 (PDF 218) ===
+Reverse Abrasion
+Prerequisite: Speak the First Ideal
+Activation: {SPEZ}
+
+Instead of making objects frictionless with Abrasion, you
+
+can now increase friction.
+
+When you infuse an object or surface with Abrasion,
+you can choose to increase the infused target’s friction
+instead of reducing it, making it easier to grip and
+traverse. When a character interacts with such an object,
+they gain an advantage on Agility and Athletics tests
+made to do so. When a character moves across such a
+surface, they ignore any Slowed condition the surface
+would normally apply (such as due to climbing or
+difficult terrain).
+Slick Combatant
+Prerequisite: Slippery Target talent
+Activation: {SPEZ}
+
+You are poetry in motion, able to perform nearly any feat
+
+without slowing down.
+
+When you Skate or otherwise Move while infused with
+Abrasion, you can interrupt your movement at one or
+more points, use other actions as if you’d finished your
+Move, then use your remaining movement as if you were
+still in the middle of that Move action.
+Once per round, when you make a melee weapon
+attack after starting that Move but before finishing it,
+you can roll an extra 1d4 damage for that attack. The
+size of this die increases with your ranks in Abrasion:
+at 2 ranks, roll an extra 1d6 damage (instead of 1d4),
+and so on. However, if you add this damage die, the
+GM can spend C from the attack test to cause you to
+fall Prone and immediately end your Move action.
+
+Slippery Target
+Prerequisite: Graceful Skating talent
+Activation: {PASSIV}
+
+You make yourself so slick that glancing and hasty blows
+
+slide right off you.
+
+While you are infused with Abrasion, attacks can’t graze
+you and Reactive Strikes against you gain a disadvantage.
+Smooth Operator
+Prerequisite: Distant Surgebinding talent or
+
+Slippery Target talent
+Activation: {PASSIV}
+
+You’ve become so efficient at infusing yourself with
+Abrasion that it becomes subconscious, allowing you
+
+to slip around with effortless grace.
+
+While you have 1 Investiture or more, you gain the
+benefits of being infused with Abrasion without
+spending Investiture, and it costs you 1 fewer
+focus to Skate.
+Stormlight Reclamation
+Prerequisite: Reverse Abrasion talent
+Activation: {FREI}
+
+You can reclaim Stormlight from active infusions.
+
+After your infusions expend their infused Investiture at
+the start of your turn, you can end any number of those
+infusions within your reach, recovering all remaining
+Investiture they were infused with.
+
+Her powers manifested as the
+ability to slide across objects without
+truly touching them. She could
+become really, really slick—which
+was handy, because soldiers tried
+to snatch her as she rounded the
+Alethi army. They grabbed at her
+
+unbuttoned overshirt, her arm, her
+hair. They couldn’t hold her. She
+just slid away. It was like they were
+trying to grab hold of a song.
+
+=== S. 215 (PDF 219) ===
+Adhesion
+
+presence
+
+The surge of Adhesion binds things together. These can
+be physical objects, or for more advanced Surgebinders
+like Bondsmiths, spiritual Connections. Adhesion
+infusions are most commonly used to create a Full
+Lashing, in which the Surgebinder adheres two
+physical objects together by manipulating air pressure
+and resistance.
+Adhesion Surge
+Radiant Orders: Bondsmith, Windrunner
+Activation: {A1}
+
+To perform a Full Lashing, spend 1 Investiture or more,
+infusing it into two unsecured objects within your
+reach and within 5 feet of each other; you must have
+a hand free and touch the targets. The infusion uses
+1 Investiture each round, and the two objects become
+stuck together for the duration.
+Each object you target can’t exceed the surge size
+for your ranks in Adhesion (see the Surge Scaling table
+at the beginning of this chapter).
+If you wish, one of these two objects can instead
+be the ground, wall, ceiling, or similar surface; you
+can target this surface regardless of its size. You can’t
+use this surge on characters, Invested objects (like
+Shardplate), or objects that have been infused with
+Stormlight (like infused spheres or objects affected
+by surges).
+Using Adhesion
+
+In addition to the basic surge rules above, this section
+provides more guidance on using or interacting with this
+surge in your game.
+Adhesion on Others
+While you can’t target characters with Adhesion,
+you can target objects they’re holding or wearing. If a
+character is willing, you can easily infuse objects in
+their possession.
+To perform a Full Lashing on one or more objects
+an unwilling character is holding or wearing, you must
+succeed on an Adhesion test against the target’s Physical
+defense. On a failure, you don’t infuse those objects and
+you don’t spend Investiture on the attempt.
+
+You can use this surge in countless creative ways, and
+it’s up to you and your GM to decide how to resolve each
+situation. For example, if you Lash your opponent’s boot
+to the ground, they might become Immobilized until
+they manage to remove the boot. Or if you Lash their
+bracer to their pants, they might gain a disadvantage on
+tests using that arm until they disentangle themselves.
+Breaking a Full Lashing
+A Full Lashing is quite strong and the Lashed objects
+themselves usually break apart before the bond does.
+A skilled wielder of Adhesion knows which objects (and
+their parts) stand up best to attempts to separate them.
+A character can try to break apart two objects you’ve
+Lashed together. To do so, they Use a Skill to make
+an Athletics test opposed by your Adhesion. If they
+succeed, they break the Lashing (or the object, at the
+GM’s discretion) and the infusion ends.
+
+=== S. 216 (PDF 220) ===
+Adhesion Talents
+
+The following talents, presented here in alphabetical
+order, appear in the Adhesion talent tree for the
+Windrunner path.
+Adhesive Trap
+Prerequisite: Binding Shot talent
+Activation: {SPEZ}
+
+You can infuse Adhesion into surfaces, causing anyone
+
+who touches them to become stuck.
+
+When you use Adhesion, you can choose to infuse
+no objects, and instead only infuse a portion of one
+surface, up to the size you can affect with your ranks
+in Adhesion.
+When another character touches this infused
+area, they become subject to a Full Lashing with that
+surface for the duration of the infusion, and your test
+to Lash them in this way automatically succeeds. For
+example, a character becomes Lashed to the surface
+if they’re touching it when you infuse it, if they later
+touch it while moving through its space, or if they’re
+forcibly moved into its space (such as with a gravitational Lashing).
+Binding Shot
+Prerequisite: Binding Strike talent
+Activation: {SPEZ}
+
+You “paint” your ammunition with Adhesion before
+
+throwing or firing it at a target, transferring the infusion
+to one of your target’s possessions.
+
+You can use Binding Strike when you hit with a ranged
+attack at any distance, and you don’t need to touch the
+infused targets or have a hand free.
+Binding Strike
+Prerequisite: Speak the First Ideal
+Activation: {SPEZ}
+
+You can seamlessly use Adhesion while performing your
+
+melee attacks.
+
+After you hit with a melee attack, you can spend {OPP}
+or
+2 focus to use Adhesion, infusing Investiture as usual
+but without spending an action. At least one target must
+be an object the target is holding or wearing, and you
+automatically succeed on the test to infuse it. As usual,
+the other object or surface must be within 5 feet of the
+first object, but you don’t need to touch it or have a
+hand free.
+Distant Surgebinding
+Prerequisite: Stormlight Reclamation talent
+Activation: {PASSIV}
+
+You can infuse targets from a greater distance.
+
+“Well, gancho,” Lopen said.
+“Can you stick me to the wall?”
+
+“I... I don’t know,” Kaladin said.
+
+“Seems like it would be good
+
+to know, eh?”
+
+Adhesion
+
+{FREI} Stormlight
+
+Reclamation
+Prerequisite: Speak the
+First Ideal
+End Adhesion infusions
+within reach and recover their
+remaining Investiture.
+
+{SPEZ} Binding Strike
+Prerequisite: Speak the
+First Ideal
+You can use Binding Strike
+when you hit with a ranged
+attack.
+
+{PASSIV} Extended Adhesion
+Your Full Lashings only expend
+1 Investiture per number of
+rounds equal to your ranks in
+Adhesion.
+
+{SPEZ} Adhesive Trap
+You can infuse Adhesion into
+surfaces. Characters who
+touch the infused surface
+become Fully Lashed to it.
+
+{PASSIV} Living Adhesion
+You can use Adhesion on
+characters. When Lashed to
+something larger, they are
+Restrained, their physical
+tests gain a disadvantage, and
+attacks against them gain an
+advantage.
+
+{PASSIV} Superior Bond
+Automatically succeed on an
+opposed test to maintain Full
+Lashings against characters
+with Strength no higher than
+your ranks in Adhesion.
+
+{PASSIV} 
+Distant
+Surgebinding
+Use your surges and their
+talents as though your reach
+is 20 feet.
+
+{SPEZ} Binding Shot
+You can use Binding Strike
+when you hit with a ranged
+attack.
+
+=== S. 217 (PDF 221) ===
+You can use your surges and their talents as though your
+reach is 20 feet, and you don’t need to touch the target.
+(As usual, if you adhere two objects together, they must
+be within 5 feet of each other.)
+Extended Adhesion
+Prerequisite: Distant Surgebinding talent
+Activation: {PASSIV}
+
+Your Full Lashings use less Stormlight, allowing them to
+
+last much longer.
+
+When you perform a Full Lashing, instead of the
+infusion using 1 Investiture per round, it expends
+1 Investiture per number of rounds equal to your
+ranks in Adhesion. For example, if you have 3 ranks
+in Adhesion, those infusions expend Investiture once
+every 3 rounds.
+Living Adhesion
+Prerequisite: Extended Adhesion talent
+Activation: {PASSIV}
+
+You can apply Adhesion directly to other living beings,
+
+sticking their bodies to surfaces.
+
+You can use Adhesion on characters, making a test
+as if you were targeting an object in their possession.
+When you Lash a character to an object or surface
+that’s larger than them, that character becomes
+Restrained, they gain a disadvantage on all physical tests, and all attack tests against them gain an
+advantage.
+Stormlight Reclamation
+Prerequisite: Speak the First Ideal
+Activation: {FREI}
+
+You can reclaim Stormlight from active infusions.
+
+After your infusions expend their infused Investiture at
+the start of your turn, you can end any number of those
+infusions within your reach, recovering all remaining
+Investiture they were infused with.
+Superior Bond
+Prerequisite: Adhesive Trap talent or Extended
+
+Adhesion talent
+Activation: {PASSIV}
+
+Your Full Lashings can be broken only by the strongest
+
+of individuals.
+
+When a character attempts to break one of your Full
+Lashings, if their Strength attribute is lower than or
+equal to your ranks in Adhesion, you automatically
+succeed on the opposed test without either of
+you rolling.
+
+Cohesion
+
+Willpower
+
+The surge of Cohesion allows you to alter objects down
+to their very axi—the particles that make up all matter.
+Often known as Stoneshaping, Cohesion allows even
+its most inexperienced wielders to mold stone as if it
+were soft clay.
+Cohesion Surge
+Radiant Orders: Stoneward, Willshaper
+Activation: {A1}
+
+Infuse 1 Investiture or more into an unattended object
+or portion of a surface within your reach that is made
+of stone; to do so, you must have a hand free and touch
+the target. This infusion uses 1 Investiture each round,
+and for the duration, the stone becomes moldable and
+soft like clay. When you activate this surge, you can
+immediately form the stone into a rough shape as part
+of that action, but any elaborate molding requires more
+time (see “Shaping Stone”).
+This object or portion of the surface can’t exceed
+the surge size for your ranks in Cohesion (see the Surge
+Scaling table at the beginning of this chapter).
+You can’t use this surge on characters, Invested
+objects (like Shardplate), or objects that have been
+infused with Stormlight (like infused spheres or objects
+affected by surges).
+Using Cohesion
+
+In addition to the basic surge rules above, this section
+provides more guidance on using or interacting with this
+surge in your game.
+Shaping Stone
+You can touch Cohesion-infused stone and mold it into
+any shape you desire; when that infusion ends, the stone
+resolidifies in its new shape, strong as before. You can
+briefly shape the stone when you activate the surge,
+but more elaborate reshaping requires additional time.
+In combat, this usually requires an additional action
+to Interact (for moderate reshaping) or Use a Skill (if
+your creation is intricate enough to require a Cohesion
+skill test; the GM sets the DC based on how elaborate
+
+=== S. 218 (PDF 222) ===
+of an object you’re creating). At the GM’s discretion,
+some shaping tasks might take significantly more time,
+potentially requiring labor outside of combat.
+Cohesion on Others
+While it’s simple to melt and reshape unattended
+stone, trying to use it against opponents is more
+difficult. To infuse an object held by an unwilling
+character or to infuse a surface that’s supporting most
+of their weight (such as the ground they’re standing
+on), you must succeed on a Cohesion test against
+the target’s Physical defense. On a failure, you don’t
+infuse that object and you don’t spend Investiture
+on the attempt.
+You can use this surge in countless creative ways,
+and it’s up to you and your GM to decide how to
+resolve each situation. For example, you might infuse
+the ground under your opponent’s feet, causing them
+to sink them into the earth and become Slowed by
+the quagmire. Or you might soften a portion of a
+
+stone wall, collapsing it atop them. You might even
+smear soft stone over a weapon they’re holding, giving
+it the Heavy trait with a value equal to your ranks
+in Cohesion.
+Escaping Solid Stone
+When a Cohesion infusion runs out, the stone returns
+to its previously rigid state. When this happens, any
+character or object at least partially within it becomes
+Immobilized; if enough of their body is encased,
+they might also become Restrained. To free such a
+character or object, the trapped character or another
+character within reach must Use a Skill, making
+an Athletics test opposed by your Cohesion. If they
+succeed, they slip out. Otherwise, they must be dug
+out, which can take 10 minutes or much longer,
+depending on the situation.
+Cohesion Talents
+
+The following talents, presented here in alphabetical
+order, appear in the Cohesion talent tree for the Stoneward and Willshaper paths.
+Flowing Earth
+Prerequisite: True Stoneshaping talent
+Activation: {SPEZ}
+
+Shaping stone with Cohesion has become so natural that
+you can mold the ground beneath your feet as you actively
+sculpt other stone.
+
+After you use Cohesion or spend at least {A1} on one of
+its talents, you can shape the stone beneath your feet
+without spending additional Investiture to do so. The
+stone pushes you up to 5 feet × your ranks in Cohesion,
+and you can choose to be pushed in any direction, such
+as rising upward on a pillar. This movement doesn’t
+trigger Reactive Strikes.
+Memories of Stone
+Prerequisite: Speak the First Ideal
+Activation: {A2}
+
+Your deepening knowledge of the earth allows you to
+
+commune with stone itself, gaining visions of things
+the stone has seen.
+
+Spend 1 Investiture to communicate for 1 round with
+stone you’re touching. The earth’s knowledge reaches
+far, including the area’s history and memories of nearby
+events, but it communicates in sculpted images and
+faint whispers that might be cryptic or incomplete. To
+interpret these communications, the GM might require
+you to succeed on a Cohesion test (DC determined by
+the GM). To communicate with the stone for more than
+1 round, you must use this talent multiple times.
+
+Cohesion
+
+{A2} Stone Spear
+Prerequisite: Speak the
+First Ideal
+Spend 1 Investiture to make
+a ranged Cohesion attack vs.
+Physical of a target within
+60 feet, rolling 2d4 impact
+damage.
+
+{A2} Memories of Stone
+Prerequisite: Speak the
+First Ideal
+Spend 1 Investiture to
+communicate with stone
+you’re touching. If this requires
+interpretation, test Cohesion
+(DC determined by the GM).
+
+{A1} Sinkhole
+Spend 1 Investiture and
+test Cohesion vs. Cognitive
+of chosen targets on stone
+ground. On success, the target
+sinks into the ground and is
+Immobilized.
+
+{A1} Tunneling
+Spend 1 Investiture to move
+through stone as if through
+difficult terrain, leaving a
+5-foot tunnel behind you.
+
+{PASSIV} 
+Through the Stone
+Use your surges and their
+talents as though your reach
+is 20 feet.
+
+{PASSIV} True Stoneshaping
+Prerequisite: Cohesion 2+
+Intricately and extensively
+shape stone without using
+additional actions or time.
+
+{PASSIV} Unbound Cohesion
+Prerequisite: Cohesion 4+
+Use Cohesion on any solid
+material that isn’t alive,
+Invested, or infused with
+Stormlight.
+
+{SPEZ} Flowing Earth
+After using Cohesion, shape
+the stone beneath your
+feet, pushing yourself in any
+direction up to 5 feet × your
+ranks in Cohesion.
+
+=== S. 219 (PDF 223) ===
+Sinkhole
+Prerequisite: Stone Spear talent
+Activation: {A1}
+
+You cause the ground to soften so quickly that it can catch
+
+anyone standing in it by surprise.
+
+Spend 1 Investiture and choose an area of stone ground
+of a size you can affect with your ranks in Cohesion.
+Then choose one or more characters who are touching
+the ground in that area. Make one Cohesion test and
+compare the result to the Cognitive defense of each
+chosen character. If you succeed against a target,
+they sink into the ground and are Immobilized as you
+resolidify the rock. (See “Using Cohesion” for rules
+on escaping.)
+Stone Spear
+Prerequisite: Speak the First Ideal
+Activation: {A2}
+
+You cause the surface of the stone to launch forward in
+
+tight pillars, solidifying mid-flight before slamming into
+your target.
+
+Spend 1 Investiture to make a ranged Cohesion attack
+against the Physical defense of a target within 60 feet
+of you, rolling 2d4 impact damage. On a hit, you can
+also spend {OPP}
+to knock the target Prone.
+The size of this attack’s damage dice increases with
+your ranks in Cohesion; at 2 ranks, roll 2d6 (instead of
+2d4), and so on.
+Through the Stone
+Prerequisite: Sinkhole talent
+Activation: {PASSIV}
+
+When you touch stone, you can sense and use your
+
+Cohesion through it from a much greater distance.
+
+You can use your surges and their talents as
+though your reach is 20 feet, as long as there is a
+stone surface between you and your target that
+you can touch.
+True Stoneshaping
+Prerequisite: Cohesion 2+; Tunneling talent
+Activation: {PASSIV}
+
+You no longer simply soften stone—you assert your
+
+will on it, molding it into complex shapes with a
+mere command.
+
+When you use Cohesion to shape an object or
+surface, you can automatically reshape it to your
+will without using additional actions or time. For
+example, you can instantly raise or lower elevation,
+form walls or pillars, create or remove difficult terrain,
+or create intricate shapes or images.
+
+Tunneling
+Prerequisite: Sinkhole talent
+Activation: {A1}
+
+You infuse yourself with Cohesion to shift stone from your
+
+path as you move.
+
+Spend 1 Investiture to infuse yourself with Cohesion.
+For the duration, you can move through stone surfaces
+and objects as if moving through difficult terrain. You
+leave a 5-foot-radius tunnel in your wake through which
+others can follow. At the start of each of your turns, you
+can spend 1 Investiture as {FREI} to maintain this infusion.
+If you create tunnels near the surface, an observant
+character might detect ripples from the diverted
+material, potentially sensing your presence.
+Unbound Cohesion
+Prerequisite: Cohesion 4+; Through the Stone talent
+Activation: {PASSIV}
+
+Your Stoneshaping transcends a singular medium, allowing
+
+you to soften and shape nearly any material.
+
+You can use Cohesion and its talents not only on stone,
+but on any solid material that isn’t alive, Invested, or
+infused with Stormlight.
+
+=== S. 220 (PDF 224) ===
+Division
+
+Intellect
+
+The surge of Division allows you to destroy and decay,
+causing your target to atrophy, crumble into dust, or fall
+apart in other ways.
+Division Surge
+Radiant Orders: Dustbringer, Skybreaker
+Activation: {A2}
+
+You can use this surge to decay a character, object, or
+area within your reach. You must have a hand free and
+touch the target.
+Targeting a Character. You can target a character
+regardless of their size. Spend 1 Investiture to make a
+melee Division attack against the Spiritual defense of
+the target, rolling 3d4 spirit damage. If this reduces the
+target to 0 health, they crumble into dust and die. The
+size of this attack’s damage dice increases with your
+ranks in Division; at 2 ranks, roll 3d6 (instead of 3d4),
+and so on. As usual, on a hit, add your Division modifier
+to damage, and on a miss, you can spend 1 focus to
+graze with the attack.
+Targeting an Object or Area. To destroy an
+object or the contents of an area, spend Investiture
+equal to the number of surge ranks required to affect a
+target of that size: 1 for Small, 2 for Medium, and so on.
+As usual, this object or area can’t exceed the surge size
+for your ranks in Division (see the Surge Scaling table
+at the beginning of this chapter), even if you have more
+Investiture than that.
+If you’re in combat or another tense situation, you
+must succeed on a Division test (see “Division Under
+Pressure” to determine the DC). On a success (or
+if you’re not under pressure), your target decays in
+a manner of your choosing. For example, you could
+crumble the object into dust, etch writing or art into
+the object, destroy parts of a object to form a smaller
+object, or create a smokescreen that lasts for 1 round
+in the destroyed object’s area.
+
+Smoke curled from the occasional
+patches of growth or heaps of burning
+corpses. Even some sections of rock
+smoldered. The Dustbringers had
+done their work well.
+
+=== S. 221 (PDF 225) ===
+If you attempt elaborate etching or shaping in this
+way, it takes additional time and actions. Depending on
+complexity, the GM might also require a Division skill
+test (or increase the DC for that test).
+You can’t use this surge on Invested objects (like
+Shardplate) or objects that have been infused with
+Stormlight (like infused spheres or objects affected
+by surges).
+Using Division
+
+In addition to the basic surge rules above, this section
+provides more guidance on using or interacting with this
+surge in your game.
+Division Under Pressure
+It requires considerable concentration and accuracy
+to use Division while moving, working quickly, or
+avoiding threats. While in combat or another tense
+situation (like a Mission or Pursuit), you must succeed
+on a Division test before destroying an object or area.
+The DC for this test is determined by the material
+you’re targeting, as shown on the Division Under
+Pressure table.
+You can’t target materials in this way while they’re in
+the body of an unwilling living character; instead, target
+the character’s Spiritual defense as described in the
+Division surge.
+
+Division Under Pressure
+
+Material
+DC
+
+Clear air
+DC 0
+
+Vapors like smoke and gas
+DC 5
+
+Liquids like blood, water, and oil
+DC 10
+
+Organics like flesh, bone, and pulp
+DC 15
+
+Solids like metal, stone, and crystal
+DC 20
+
+Division Against Others
+If a character is willing, you can easily destroy an
+object in their possession. However, to destroy an
+object held by an unwilling character or to destroy
+a portion of a surface that’s supporting most of their
+weight (such as the ground they’re standing on or a
+wall they’re climbing), you must succeed on a Division
+test against either that character’s Physical defense
+or the relevant DC on the Division Under Pressure
+table, whichever is higher. On a failure, you don’t
+destroy that object and you don’t spend Investiture
+on the attempt.
+
+Division Talents
+
+The following talents, presented here in alphabetical
+order, appear in the Division talent tree for the Dustbringer and Skybreaker paths.
+Bodily Decay
+Prerequisite: Speak the First Ideal
+Activation: {SPEZ}
+
+You atrophy the bodies of your enemies, inflicting
+
+debilitating wounds.
+
+When you hit with a Division attack, you can spend {OPP}
+to inflict an injury on one target of that attack.
+Devastating Division
+Prerequisite: Gout of Flame talent
+Activation: {PASSIV}
+
+Your Division is especially potent and destructive.
+
+When you roll damage for Division or its talents,
+roll an additional damage die of the same size.
+
+division
+
+{SPEZ} Bodily Decay
+Prerequisite: Speak the
+First Ideal
+When you hit with a Division
+attack, you can spend {OPP}
+to
+cause one target of that attack
+to suffer an injury.
+
+{A1} 
+Eroding Escape
+Prerequisite: Speak the
+First Ideal
+Spend 1 or more Investiture
+to end that many effects
+inflicting the Restrained or
+Immobilzed condition.
+
+{SPEZ} Igniting Division
+When you use Division, spend
+1 or more Investiture to light
+the target’s space on fire,
+dealing ongoing damage equal
+to your Division modifier.
+
+{PASSIV} 
+Spark Sending
+When there’s a solid surface
+between you and target, use
+Division as though your reach
+is 20 feet.
+
+{A2} Gout of Flame
+Spend 3 Investiture to make
+a Division attack vs. Physical
+against each target in an area
+one size larger than normal.
+
+{PASSIV} 
+Inescapable Spark
+Your Spark Sending now
+extends to your spren bond
+range. You don’t need line of
+effect when you can sense
+your target, and they can’t
+Brace against your Division.
+
+{PASSIV} 
+Devastating Division
+When you roll damage for
+Division, roll an additional
+damage die.
+
+{SPEZ} Unleashed Entropy
+It costs you one fewer {A1} to use
+the Division skill. Your Division
+Under Pressure DC is reduced
+by 5.
+
+=== S. 222 (PDF 226) ===
+Eroding Escape
+Prerequisite: Speak the First Ideal
+Activation: {A1}
+
+Your ability to decay what you touch ensures you can’t be
+
+contained for long.
+
+Spend 1 Investiture or more to end that many effects on
+yourself or an ally within your reach. The chosen effects
+must either be applying the Immobilized or Restrained
+condition, or be adding a disadvantage to one or more
+physical tests.
+Depending on the effect’s source, this talent might
+not fully destroy the source at the GM’s discretion,
+but it creates space or opportunity for your target to
+move around it or free themselves from its constraint.
+If the effect’s source remains at the end of the target’s
+next turn (such as when swimming or when wearing
+armor with the Cumbersome trait), the effect then
+reasserts itself.
+Gout of Flame
+Prerequisite: Igniting Division talent
+Activation: {A2}
+
+You use Division to spray heat and flame across a
+
+wide area.
+
+Spend 3 Investiture and choose an area up to one size
+larger than you can normally affect with your ranks
+in Division; if you already have 5 ranks in Division,
+you can instead affect an area up to 25 feet in each
+dimension.
+Make a Division attack against the Physical defense
+of each target who is at least partially within the chosen
+area, rolling 3d4 energy damage. The size of these
+damage dice increases with your ranks in Division;
+at 2 ranks, roll 3d6 (instead of 3d4), and so on.
+Igniting Division
+Prerequisite: Bodily Decay talent
+Activation: {SPEZ}
+
+You can make anything burn, even materials that are
+
+usually nonflammable.
+
+When you affect a target with Division, you can spend
+1 or more additional Investiture to cause that target to
+catch fire for a number of rounds equal to the Investiture
+spent. If you didn’t already have to make a Division
+test when you affected that target (see “Division Under
+Pressure”), you must succeed on one now to do so.
+For the duration, the target becomes Afflicted,
+and the area within 5 feet of the target is lit on fire and
+becomes dangerous terrain. Both effects deal energy
+damage equal to your Division modifier. At the GM’s
+discretion, the dangerous terrain can spread on subsequent rounds.
+
+The target or a character within reach of it
+can Use a Skill to make an Agility or Athletics test
+opposed by your Division. If they succeed, the target’s
+Afflicted condition ends early, but the ignited area
+continues to burn.
+Inescapable Spark
+Prerequisite: Spark Sending talent
+Activation: {PASSIV}
+
+You can send your spark to far greater distances, seeking
+
+out targets around corners and through walls and corners.
+
+You can use Division and its talents as though your
+reach equals your spren bond range. You still need a
+solid surface from you to your target (such as a wall or
+floor) along which you can send an entropic spark, but
+you don’t need line of effect to your target while you can
+sense them.
+Additionally, your target can't benefit from the Brace
+action against any of your Division attacks.
+Spark Sending
+Prerequisite: Bodily Decay talent or Eroding
+
+Escape talent
+Activation: {PASSIV}
+
+You annihilate your targets from a distance by sending your
+
+entropic spark racing through a physical object, creating a
+chain reaction at its destination.
+
+You can use Division and its talents as though your
+reach is 20 feet, as long as there is a solid surface from
+you to your target (such as a wall or floor) along which
+you can send an entropic spark.
+Unleashed Entropy
+Prerequisite: Spark Sending talent or Gout of
+
+Flame talent
+Activation: {PASSIV}
+
+You’ve grown so powerful that the ability to destroy
+
+everything around you is almost alarmingly easy.
+
+It costs you one {A1} fewer to use Division (but not its
+talents). Additionally, your DCs on the Division
+Under Pressure table are reduced by 5.
+
+He exhaled Stormlight in a rush,
+infusing the stones around him
+with a mounting destruction.
+The column became char, the stone
+
+itself set alight. Szeth ripped from
+it, trailing ash.
+
+=== S. 223 (PDF 227) ===
+Using Gravitation
+
+In addition to the basic surge rules above, this section
+provides more guidance on using or interacting with
+this surge in your game.
+Gravitation on Others
+Performing a Basic Lashing on an unwilling character
+is challenging. To do so, make a Gravitation test against
+the target’s Physical defense. On a success, spend
+1 Investiture to move the target up to your gravitation
+rate in a direction of your choosing.
+When you move an unwilling target in this way,
+they become Restrained until the start of your next
+turn. During this movement, if the target passes within
+reach of an object or surface at least one size larger than
+them, they can attempt to grab it by using the Avoid
+
+Gravitation
+
+awareness
+
+The surge of Gravitation can change the direction
+and magnitude of an object’s gravitational attraction.
+Gravitation infusions temporarily draw an object to
+another point instead of the planet’s center of gravity.
+This is known as a Basic Lashing.
+Gravitation Surge
+Radiant Orders: Skybreaker, Windrunner
+Activation: {A1}
+
+To perform a Basic Lashing, spend 1 Investiture or more
+to infuse a character or object within your reach; you
+must have a hand free and touch the target. Your target
+can’t exceed the surge size for your ranks in Gravitation
+(see the Surge Scaling table at the beginning of
+this chapter).
+The infusion uses 1 Investiture each round, and
+for the duration, the target’s gravity changes directions
+(as described below in “Targeting a Character” and
+“Targeting an Object”). This change uses your
+gravitation rate, which begins at 25 feet.
+Your target doesn’t move fast enough to deal damage
+on impact. However, if a target is aloft when the surge
+ends, they fall and take the usual damage from the fall
+(see “Movement and Positioning” in chapter 10).
+Targeting a Character. You can target a willing
+character, granting them a flying rate equal to your
+gravitation rate for the duration. (For rules on flying,
+see “Movement and Positioning” in chapter 10.)
+Alternatively, you can infuse yourself with Gravitation
+regardless of your size, gaining the same flying rate and
+spending 1 Investiture each round to maintain the surge.
+To target an unwilling character, see “Gravitation
+on Others.”
+Targeting an Object. You can target an object,
+declaring a new direction for its gravity. At the start of
+each of your turns, after the infusion expends another
+1 Investiture, move that object in a straight line up to
+your gravitation rate.
+You can’t use this surge on Invested objects (like
+Shardplate) or objects that have been infused with
+Stormlight (like infused spheres or objects affected
+by surges).
+
+=== S. 224 (PDF 228) ===
+Danger reaction to make an Agility test opposed by your
+Gravitation (their Restrained condition doesn’t impose
+a disadvantage on this test). If your target succeeds, they
+stop moving; while they continue holding on, you can’t
+move them further with this infusion.
+Tricky Maneuvers
+When flying or moving something with a Basic Lashing,
+you don’t usually need to make a test. However, if you’re
+attempting something particularly dangerous or tricky—
+such as flying through a highstorm or threading an
+object through a small gap—you must succeed on a
+Gravitation test to perform the Lashing (DC set at
+the GM’s discretion).
+Gravitation Talents
+
+The following talents, presented here in alphabetical
+order, appear in the Gravitation talent tree for the
+Skybreaker and Windrunner paths.
+Aerial Squadron
+Prerequisite: Gravitation 3+; Group Flight talent
+Activation: {PASSIV}
+
+You’ve trained your allies in aerial combat scenarios,
+
+readying them to fly together at a moment’s notice.
+
+You can use your Group Flight in combat.
+Flying Ace
+Prerequisite: Speak the First Ideal
+Activation: {A1}
+
+You are a master of the skies, adeptly wielding your weapon
+
+while in flight.
+
+While maintaining a Basic Lashing on yourself, fly
+a distance up to your gravitation rate. Once during
+this movement, you can spend 1 focus to make a
+melee weapon attack as part of the same action. After
+resolving that attack, you can continue your movement.
+Additionally, when you acquire this talent, your
+gravitation rate increases to 40 feet.
+Gravitational Slam
+Prerequisite: Speak the First Ideal
+Activation: {PASSIV}
+
+Your Basic Lashings become more forceful and potentially
+
+dangerous on impact.
+
+When you use a Basic Lashing to move an unwilling
+creature or object into a solid surface, the collision
+stops that movement early, and you can choose for the
+Lashed target to take 1d4 impact damage for every
+10 feet they were moved with that Lashing on this
+
+Lashing wasn’t like the flight of a
+swallow—instead, it was like tying
+oneself to strings, a puppet to be yanked
+about. It was easy to lose control.
+
+Gravitation
+
+{A1} Flying Ace
+Prerequisite: Speak the
+First Ideal
+Fly up to your gravitation rate,
+which permanently increases
+to 40 feet. You can spend 1
+focus to make a melee weapon
+attack during this flight.
+
+{PASSIV} Gravitational Slam
+Prerequisite: Speak the
+First Ideal
+Use a Basic Lashing to collide
+a target with a solid surface,
+dealing 1d4 impact damage
+per 10 feet moved. The target
+can Avoid Danger to halve
+damage.
+
+{PASSIV} Stable Flight
+While maintaining a Basic
+Lashing on yourself, your
+ranged attacks don’t gain a
+disadvantage due to flying or
+unstable footing.
+
+{SPEZ} Multiple Lashings
+When you move an unwilling
+character with Gravitation,
+you can infuse Investiture up
+to your ranks in Gravitation to
+prolong the effect.
+
+{PASSIV} Group Flight
+When you use a Basic
+Lashing out of combat, infuse
+additional characters up to
+your ranks in Gravitation
+without spending additional
+Investiture.
+
+{A2} Lashing Shot
+Propel an object at a target,
+spending Investiture equal to
+distance divided by gravitation
+rate. Make a ranged Gravitation attack vs. Physical, rolling
+2d4 impact damage.
+
+{PASSIV} Aerial Squadron
+Prerequisite: Gravitation 3+
+You can use your Group Flight
+in combat.
+
+{PASSIV} Master of the Skies
+While you have Investiture,
+you’re always infused with
+Gravitation.
+
+=== S. 225 (PDF 229) ===
+turn. For example, if you moved them 25 feet then
+they collide with a wall, they take 2d4 impact damage.
+Your target can use the Avoid Danger reaction to
+make an Agility test opposed by your Gravitation,
+taking half as much damage on a success.
+The size of these damage dice increases with your
+ranks in Gravitation; at 2 ranks, roll 1d6 (instead of
+1d4), and so on.
+Group Flight
+Prerequisite: Stable Flight talent
+Activation: {PASSIV}
+
+You can infuse multiple allies with Gravitation at once.
+
+While not in combat, when you spend 1 Investiture
+or more to infuse yourself or a willing character
+with a Basic Lashing, you can also infuse a number
+of additional willing characters up to your ranks in
+Gravitation. Each target must be within your reach.
+These infusions last for the duration of the original
+infusion and require no additional Investiture to
+create or maintain.
+Lashing Shot
+Prerequisite: Gravitational Slam talent
+Activation: {A2}
+
+You apply multiple Basic Lashings to an object, launching
+
+it with several times the force of gravity.
+
+You touch an unattended object of a size you can
+affect with your ranks in Gravitation, then you propel
+that object at a target in your line of effect, spending
+Investiture equal to the distance to that target divided
+by your gravitation rate (rounded up).
+Make a ranged Gravitation attack against the
+Physical defense of that target, rolling 2d4 impact
+damage. The size of these damage dice increases with
+your ranks in Gravitation; at 2 ranks, roll 2d6 (instead
+of 2d4), and so on.
+Master of the Skies
+Prerequisite: Group Flight talent or Lashing
+
+Shot talent
+Activation: {PASSIV}
+
+You’ve become so efficient at infusing yourself with
+
+Gravitation that it becomes subconscious, allowing you
+
+to endlessly soar.
+
+While you have 1 Investiture or more, you gain the
+benefits of being infused with Gravitation without
+spending Investiture.
+
+Multiple Lashings
+Prerequisite: Gravitational Slam talent
+Activation: {SPEZ}
+
+You can apply multiple Basic Lashings to an enemy.
+
+After you succeed on a Gravitation test to move an
+unwilling character, you can infuse them with an
+amount of Investiture up to your ranks in Gravitation
+(instead of only 1 Investiture). When you do, the effect
+continues until the infusion ends (instead of until the
+start of your next turn).
+Stable Flight
+Prerequisite: Flying Ace talent
+Activation: {PASSIV}
+
+You’re an expert in launching attacks from afar in
+
+mid-flight.
+
+While maintaining a Basic Lashing on yourself, your
+ranged attacks don’t gain a disadvantage due to flying
+or other causes of unstable footing.
+
+=== S. 226 (PDF 230) ===
+Illumination
+
+Presence
+
+The surge of Illumination can create convincing
+illusions, both visual and auditory. This ability
+is commonly known as Lightweaving, though
+Lightweavers and Truthwatchers can both use
+this surge.
+Illumination Surge
+Radiant Orders: Lightweaver, Truthwatcher
+Activation: {A1}
+
+To Lightweave an illusion, spend 1 Investiture or more
+to infuse it into thin air in a space within your spren
+bond range. This illusion can’t exceed the surge size
+for your ranks in Illumination (see the Surge Scaling
+table at the beginning of this chapter).
+Lightweavings typically take the form of a three-
+dimensional hologram representing a character, object,
+or phenomenon you’re familiar with. This illusion
+is composed of light, complete with animation and
+accompanying sounds produced by the vibrations of
+your bonded spren.
+Simple and Complex Illusions. If the illusion
+depicts a simple object with no sound or animations,
+the infusion uses 1 Investiture every 10 minutes. If the
+illusion depicts a character or more complex object, it
+instead uses 1 Investiture each round. For the duration,
+the illusion remains active even if you move out of range.
+You can move and control a complex illusion, as detailed
+in “Controlling Illusions.”
+Disguising Yourself. Alternatively, if you have
+1 Investiture or more, you can use Illumination to
+create an illusory disguise on yourself without spending
+Investiture. This disguise lasts until you end it as {FREI} or
+run out of Investiture.
+Deceiving Characters. If your illusion is a
+simple object or a disguise on yourself, it automatically
+convinces characters unless they have a reason to
+be suspicious. If you create a more complex illusion
+(such as disguising another character), the GM might
+require you to make an Illumination test against the
+Cognitive defense of any character who passively
+observes the illusion; on a success, your illusion is
+convincing to them.
+
+A character might decide to Use a Skill to scrutinize
+your illusion, especially if you fail the above Illumination
+test or if you or your allies roll a Complication on a
+related test. In this case, make an Illumination test
+opposed by the character’s Perception test. If their test
+result exceeds your own, they notice the illusion (see
+“Detecting Illusions” for the effects).
+You can make these tests to deceive characters even if
+that illusion is currently out of your spren bond range.
+Using Illumination
+
+In addition to the basic surge rules above, this section
+provides more guidance on using or interacting with this
+surge in your game.
+Imagining Illusions
+Lightweaving is easiest when replicating something
+you’re familiar with. If you have a great memory or if
+you reference material you created (such as a sketch,
+a painting, or a written passage) you might be able to
+Lightweave something you’ve only encountered a few
+times—but your Illumination tests to deceive onlookers
+will probably gain a disadvantage.
+It’s very challenging to Lightweave something you’ve
+only seen in drawings or imagined yourself. It’s up
+to your GM how difficult this is, but you might face
+challenges such as a reduced surge size, an additional
+Investiture cost, a focus cost, an increased DC, or a
+disadvantage on your d20 roll.
+Controlling Illusions
+You can control all of your complex illusions that are
+within your spren bond range. Each illusion can pretend
+to interact with its environment; for example, you might
+make an illusionary tree bend with the wind, or make
+an illusionary child try to catch a ball (but intentionally
+miss it). However, your illusion has no senses of its
+own, so you can’t give it tasks that require senses or
+knowledge you don’t have.
+An illusion can move up to your movement rate
+on your turn in a manner reasonable for that illusion.
+You can use {FREI} to have one or more of your illusions
+perform simple, mindless tasks like walking across the
+street or shouting a phrase. You can use {A1} to task one
+of your illusions with something that requires your
+careful attention, such as convincingly conversing
+with someone.
+If you move out of range, your illusions can only
+perform whatever simple, mindless tasks you last gave
+them, such as gazing thoughtfully at a bookshelf.
+
+=== S. 227 (PDF 231) ===
+Maintaining Illusions
+When your illusions begin running out of Stormlight,
+you can seamlessly maintain them by feeding Investiture from your own supply. You can use {FREI} to infuse
+1 Investiture or more into any illusions of your choice
+within your spren bond range (spending separate
+Investiture for each illusion).
+Detecting Illusions
+A failed Illumination test or an unfortunate
+Complication can cause a target to recognize that an
+illusion is artificial. However, when this happens, the
+illusion itself persists, and it might even continue to
+conceal something else in the right circumstances.
+For example, if you Lightweave a boulder around
+yourself, a successful Perception test may alert an
+enemy that something is amiss, but they still won’t
+be able to see inside the boulder. (However, you can’t
+see through your illusionary boulder either!)
+Tests aren’t the only way to detect an illusion (or to
+become suspicious of one). If one character detects an
+illusion, they might alert their allies that it isn’t real.
+And if a physical object passes through an illusion, a
+white blur appears at the intersection, and a character
+familiar with Lightweaving might recognize these
+telltale signs. Such events can betray the presence of
+Lightweaving, and any character wishing to determine
+the boundaries or source of an illusion can make
+a Deduction or Perception test opposed by your
+Illumination.
+Illumination Talents
+
+The following talents, presented here in alphabetical
+order, appear in the Illumination talent tree for the
+Lightweaver and Truthwatcher paths.
+Disorienting Flash
+Prerequisite: Distracting Illusion talent
+Activation: {A2}
+
+You create a brief burst of light and sound that attacks
+
+the senses of targets near you.
+
+Spend 1 Investiture to project a burst of light in an area
+within your reach, up to the size you can create with
+your ranks in Illumination. Make one Illumination test
+and compare the result against the Cognitive defense
+of each character in that area. If you succeed against
+a target, they become Disoriented until the end of
+their next turn.
+
+Distracting Illusion
+Prerequisite: Speak the First Ideal
+Activation: {A1}
+
+You create a moving, illusory copy of someone to distract
+
+your enemies.
+
+Spend 1 Investiture to Lightweave an illusory duplicate,
+either of yourself or an ally you can sense within
+your spren bond range. The illusion appears in that
+character’s space and moves with them. Attacks against
+that character gain a disadvantage and can’t graze.
+The illusion ends after an attack misses that character
+or at the end of the scene.
+
+Illumination
+
+{A1} Distracting Illusion
+Prerequisite: Speak the
+First Ideal
+Spend 1 Investiture to Lightweave an illusion of yourself or
+an ally. Until an attack misses
+the target, attacks against
+them gain a disadvantage and
+can’t graze.
+
+{SPEZ} 
+Lingering
+Lightweavings
+Prerequisite: Speak the
+First Ideal
+You can infuse an illusion in
+a sphere. The illusion moves
+with the sphere, expending
+1 Investiture per rounds equal
+to your ranks in Illumination.
+
+{A2} Disorienting Flash
+Spend 1 Investiture to
+project light in an area, testing
+Illumination vs. Cognitive of
+each character to make them
+Disoriented.
+
+{FREI} 
+Stormlight
+Reclamation
+End Illumination infusions
+within spren bond range
+and recover their remaining
+Investiture.
+
+{A1} Spiritual Illumination
+Spend 2 Investiture to cause
+an ally to become Determined
+and Focused.
+
+{PASSIV} Multiplicative
+
+Lightweaving
+You can Lightweave additional
+illusions, up to your ranks
+in Illumination, with no
+additional Investiture.
+
+{A1} Painful Truth
+Spend 2 Investiture and test
+Illumination vs. Spiritual of a
+target. On success, they are
+Slowed and must Move away
+on their next turn or spend
+focus to avoid doing so.
+
+{PASSIV} Endless Illusions
+You can maintain illusions
+indefinitely. While you have
+Investiture, Illumination infusions in your spren bond range
+don’t expend Investiture.
+
+=== S. 228 (PDF 232) ===
+Spiritual Illumination
+Prerequisite: Disorienting Flash talent
+Activation: {A1}
+
+You use Lightweaving to show your allies inspiring
+
+possibilities of who they could become.
+
+Spend 2 Investiture to create a momentary Lightweaving near an ally you can sense within your spren
+bond range. That ally becomes Determined and
+Focused until the end of their next turn.
+Stormlight Reclamation
+Prerequisite: Distracting Illusion talent
+Activation: {FREI}
+
+You can reclaim Stormlight from active illusions.
+
+After your infusions expend their infused
+Investiture at the start of your turn, you can end
+any number of those infusions within your reach,
+recovering all remaining Investiture they were
+infused with.
+
+Endless Illusions
+Prerequisite: Multiplicative Lightweaving talent or
+
+Spiritual Illumination talent
+Activation: {PASSIV}
+
+You’ve become so efficient at powering your illusions
+
+that you can maintain them indefinitely.
+
+While you have 1 Investiture or more, each of your
+Illumination infusions within your spren bond range
+expends no infused Investiture at the start of your turn.
+Lingering Lightweaving
+Prerequisite: Speak the First Ideal
+Activation: {SPEZ}
+
+You infuse spheres with your Illumination, creating
+
+illusions that linger long after you’ve moved away.
+
+When you Lightweave an illusion, instead of creating
+it in thin air, you can instead infuse its Investiture in a
+sphere or unencased gem within 5 feet of that illusion.
+For the duration, the illusion moves with the gem; for
+example, an ally could carry this gem to extend the
+duration of an illusory disguise you created for them.
+Instead of the infusion expending 1 Investiture per
+round, it expends 1 Investiture per number of rounds
+equal to your ranks in Illumination; for example, if you
+have 3 ranks in Illumination, your infusions in spheres
+expend Investiture once every 3 rounds.
+Multiplicative Lightweaving
+Prerequisite: Stormlight Reclamation talent
+Activation: {PASSIV}
+
+You effortlessly Lightweave multiple illusions at once.
+
+When you Lightweave an illusion, you can create a
+number of additional illusions up to your ranks in
+Illumination. These infusions last for the duration
+of the original infusion and require no additional
+Investiture to create or maintain.
+Painful Truth
+Prerequisite: Spiritual Illumination talent
+Activation: {A1}
+
+You create a haunting image of who an enemy could
+
+have been if they’d taken a better path.
+
+Spend 2 Investiture and make an Illumination test
+against the Spiritual defense of a target you can
+sense within your spren bond range. On a success,
+they stumble in shock, becoming Slowed until the
+end of their next turn.
+At the start of the target’s next turn, they must either
+spend focus equal to your ranks in Illumination to end
+this effect as {FREI} , or immediately use the Move action to
+move as far as possible away from you.
+
+An illusory Shardblade
+
+is still imposing
+
+=== S. 229 (PDF 233) ===
+Progression
+
+awareness
+
+The surge of Progression controls the growth and
+healing of living things. Its two primary effects are
+Growth (which can rapidly sprout and mature plants)
+and Regrowth (which can heal a character’s body
+and soul).
+Progression Surge
+Radiant Orders: Edgedancer, Truthwatcher
+Activation: {A2}
+
+You infuse life into a living thing other than yourself
+within your reach; you must have a hand free and
+touch the target.
+Plant Growth. If you target a living plant (or its
+seed) with Growth, spend 1 Investiture to cause it to
+rapidly grow to a size of your choice. This can’t exceed
+the surge size for your ranks in Progression (see the
+Surge Scaling table at the beginning of this chapter),
+nor the normal limits of the largest plants of its species.
+Character Regrowth. If you target a living
+character with Regrowth, infuse 1 Investiture or more
+into them. The infusion uses 1 Investiture each round,
+and for the duration, that character recovers health
+equal to 1d4 + your Progression modifier at the start
+of each of their turns. The size of this die increases with
+your ranks in Progression: at 2 ranks, roll 1d6 when
+recovering health (instead of 1d4), and so on.
+Using Progression
+
+In addition to the basic surge rules above, this section
+provides more guidance on using or interacting with
+this surge in your game.
+Growth
+Growth can be used creatively in many ways. You might
+grow a pathway over an obstacle or create inconspicuous
+concealment. You could block line of effect, create cover
+or difficult terrain, or erect obstacles to climb. It’s up to
+you and your GM to resolve such creative uses.
+
+Regrowth
+Regrowth heals by transforming the target’s Physical
+form to better match their Cognitive and Spiritual self.
+As such, the narrative effect of each character’s healing
+depends on who they are at their core and how they view
+themself. When you use Progression to heal a character,
+they (not you) determine what’s healed and how, likely
+doing so subconsciously.
+
+Progression
+
+{A2} Injury Regrowth
+Prerequisite: Speak the
+First Ideal
+Spend 2 Investiture to cause
+a target to recover from a
+temporary injury, or spend
+3 Investiture to recover from
+a permanent one.
+
+{A2} Explosive Growth
+Prerequisite: Speak the
+First Ideal
+Spend 1 Investiture to explosively grow plants in an area.
+Make a Progression attack
+vs. Physical of each character
+of your choice, rolling 2d4
+impact or keen damage.
+
+{SPEZ} Swift Regeneration
+Prerequisite: Progression 2+
+When you Regenerate, recover
+health equal to 1d6 + your
+Progression modifier. While
+you have Investiture, you and
+your Regrowth targets can add
+your Progression modifier to
+injury rolls.
+
+{PASSIV} Overgrowth
+When you infuse Growth into a
+plant, test Progression (DC 15)
+to cause it to grow much larger
+and stronger than its species’
+normal limits.
+
+{PASSIV} Extended Regrowth
+Your Regrowth infusions
+only expend 1 Investiture per
+rounds equal to your ranks in
+Progression.
+
+{SPEZ} Reliable Progression
+Prerequisite: Progression 2+
+When you roll a Progression
+die, make the result equal your
+ranks in Progression.
+
+{A3} From the Brink
+Prerequisite: Progression 3+
+Spend 3 Investiture to restore
+life to a willing character who
+died within the last minute.
+
+{PASSIV} Font of Life
+It costs you one {A1} fewer to use
+Progression and its talents.
+
+=== S. 230 (PDF 234) ===
+Injury Regrowth
+Prerequisite: Speak the First Ideal
+Activation: {A2}
+
+You use Regrowth to rapidly recover injuries, including
+
+permanent ones and missing body parts.
+
+Spend 2 Investiture to cause yourself or a willing
+character you touch to instantly recover from a
+temporary injury of the target’s choice, or spend
+3 Investiture to recover from a permanent injury.
+Overgrowth
+Prerequisite: Explosive Growth talent
+Activation: {PASSIV}
+
+You persuade plants to grow beyond their normal size
+
+and shape.
+
+When you infuse Growth into a plant, you can make
+a DC 15 Progression test as part of that action. On a
+success, you cause the plant to grow beyond its species’
+normal limits, up to the surge size for your ranks in
+Progression, and the plant’s current and total health
+increase by 2d4. The size of these dice increases with
+your ranks in Progression; at 2 ranks, roll 2d6 (instead
+of 2d4), and so on.
+Reliable Progression
+Prerequisite: Progression 2+; Overgrowth talent
+Activation: {SPEZ}
+
+Through adept control of your Stormlight, your Growth
+
+and Regrowth become even more dependable.
+
+When you roll a die whose size increases with your
+ranks in Progression (such as when using the Explosive
+Growth, Overgrowth, and Swift Regeneration talents)
+or when a willing character rolls a die to recover health
+from your Regrowth, if the die rolls a number lower than
+your ranks in Progression, you can change that result
+to instead equal your ranks in Progression (no action
+required).
+Swift Regeneration
+Prerequisite: Progression 2+; Injury Regrowth talent
+Activation: {SPEZ}
+
+You can heal yourself with greater efficiency and make
+
+those infused with your Regrowth more resistant to injury.
+
+When you use Regenerate, instead of recovering the
+normal amount of health, you can recover health equal
+to 1d6 + your Progression modifier. The size of this die
+increases with your ranks in Progression: at 3 ranks,
+roll 1d8 (instead of 1d6), and so on.
+Additionally, while you have 1 Investiture or more,
+you and any character infused with your Regrowth can
+add your Progression modifier to injury rolls.
+
+Progression Talents
+
+The following talents, presented here in alphabetical
+order, appear in the Progression talent tree for the
+Edgedancer and Truthwatcher paths.
+Explosive Growth
+Prerequisite: Speak the First Ideal
+Activation: {A2}
+
+You grow plants explosively, striking and ensnaring
+
+your enemies.
+
+Spend 1 Investiture to use Growth in an area up to the
+size you can affect with your ranks in Progression. Make
+one Progression attack and compare the test result to
+the Physical defense of each character of your choice
+in that area. Roll 2d4 damage, dealing either impact or
+keen damage (whichever is logical for the grown plants).
+The size of this attack’s damage dice increases with your
+ranks in Progression; at 2 ranks, roll 2d6 (instead of
+2d4), and so on.
+You can spend {OPP}
+to cause any number of the targets
+you hit to become Immobilized until the end of your
+next turn.
+Extended Regrowth
+Prerequisite: Swift Regeneration talent
+Activation: {PASSIV}
+
+Your Regrowth infusions expend Stormlight far less quickly.
+
+When you infuse Regrowth into a character, instead
+of the infusion expending 1 Investiture per round,
+it expends 1 Investiture per number of rounds equal
+to your ranks in Progression. For example, if you
+have 3 ranks in Progression, those infusions expend
+Investiture once every 3 rounds.
+Font of Life
+Prerequisite: Extended Regrowth talent or Reliable
+
+Progression talent
+Activation: {PASSIV}
+
+You’ve grown so powerful that growth and healing flow
+
+from you with incredible speed.
+
+It costs you one {A1} fewer to use Progression and
+its talents.
+From the Brink
+Prerequisite: Progression 3+; Extended
+
+Regrowth talent
+Activation: {A3}
+
+You use Regrowth to pull someone back from the very
+
+edge of death.
+
+Spend 3 Investiture and touch the body of a character
+who died within the last minute. If the target is willing,
+they return to life Unconscious with 0 health.
+
+=== S. 231 (PDF 235) ===
+Tension
+
+strength
+
+The surge of Tension alters the rigidity of objects.
+This allows you to reinforce flexible materials such as
+cloth, making them firm and strong like steel.
+Tension Surge
+Radiant Orders: Bondsmith, Stoneward
+Activation: {A1}
+
+To use this surge, spend 1 or more Investiture to
+infuse a soft object within your reach; you must have
+a hand free and touch the target. The infusion uses
+1 Investiture each round, and for the duration, the
+object becomes completely rigid.
+This object can’t exceed the surge size for your ranks
+in Tension (see the Surge Scaling table at the beginning
+of this chapter).
+When you activate this surge, you can first form the
+soft material into a rough shape as part of that action,
+but any elaborate molding requires more time (see
+“Creating Objects and Weapons”).
+You can’t use this surge on characters, Invested
+objects (like Shardplate), or objects that have been
+infused with Stormlight (like infused spheres or objects
+affected by surges).
+Hardened Defense. When you infuse a soft material worn by you or a willing character, you can increase
+the wearer’s Physical defense by 2. Alternatively,
+before you infuse a material, you can wrap it around a
+character as part of that action, granting the same effect.
+A character’s Physical defense can’t benefit from more
+than one Tension surge at a time.
+Using Tension
+
+In addition to the basic surge rules above, this section
+provides more guidance on using or interacting with this
+surge in your game.
+Creating Objects and Weapons
+You can shape cloth, rope, or other soft materials into
+a specific form, then infuse Tension to temporarily
+stiffen them into a usable object. When you activate
+the surge, you can briefly shape the material, but more
+elaborate reshaping requires additional time. In combat,
+this usually requires an additional Interact action
+
+(for moderate reshaping) or Use a Skill action (if
+your creation is intricate enough to require a Tension
+skill test). The GM sets this test’s DC based on the
+complexity of the object you’re creating.
+At the GM’s discretion, you can creatively use
+Tension to create nearly any solid object of an
+appropriate size. For example, you might shape a
+tarp into a box, then infuse it to use as a stepping
+stool. You could shove a handkerchief into a keyhole,
+then infuse it to make a key that can open the lock.
+A piece of rope could even serve as a sturdy staff or
+similar weapon.
+When using Tension to temporarily create a weapon,
+treat it as an improvised non-special weapon, but
+remove its Fragile trait (see “Improvised Weapons”
+in chapter 7).
+
+=== S. 232 (PDF 236) ===
+Tension on Opponents
+While it’s simple to shape unattended cloth, it’s
+challenging to wrap your opponent in it or to infuse
+something they’re already wearing. To infuse an object
+worn by or wrapped around an unwilling target, make a
+Tension test against the target’s Physical defense. On a
+failure, you don’t infuse that object and you don’t spend
+Investiture on the attempt. On a success, the target has
+difficulty moving for the duration, becoming Slowed
+and gaining a disadvantage on all physical tests.
+A character can try to bend an object you’ve stiffened
+with your Tension. To do so, they Use a Skill to make an
+Athletics test opposed by your Tension. If they succeed,
+the infusion ends.
+Tension Talents
+
+The following talents, presented here in alphabetical order, appear in the Tension talent tree for the
+Stoneward path.
+Cloth Mastery
+Prerequisite: Tension 2+; Rigged Weaponry talent
+Activation: {PASSIV}
+
+As you infuse soft materials with Tension, they contort
+
+themselves into exactly what you envision.
+
+When you use Tension to create an object or weapon,
+you can automatically reshape it before it becomes rigid
+without using additional actions or time. When you
+do, you instantaneously mold the soft material into an
+object as elaborate, intricate, and complex as you wish.
+For example, you could turn a large tarp into a table or
+chair, shape a cloak around its wearer as a functioning
+suit of half plate, cause a grappling hook attached to a
+rope to secure itself to a ledge above, or create intricate
+shapes or images.
+Clothsmith
+Prerequisite: Cloth Mastery talent or Surface
+
+Tension talent
+Activation: {PASSIV}
+
+The impromptu weapons and armor you create with Tension
+
+are so powerful that they rival Shardblades and Plate.
+
+When you infuse Tension to grant a character the
+Hardened Defense effect, their Physical defense
+increases by 4 (instead of 2).
+Additionally, when you temporarily create a weapon
+with Tension (see “Creating Objects and Weapons”),
+it gains an extra d4 damage die (for example, an axe
+created this way deals 1d6 + 1d4 keen damage). The
+size of this die increases with your ranks in Tension;
+at 2 ranks, the extra die becomes a d6 (instead of a
+d4), and so on.
+
+Colorful ribbons—tied around
+his wrists and extending out
+through the Plate—began moving
+of their own accord; they spiraled
+outward around his fist and
+became like blades themselves.
+
+Tension
+
+{REAKT} Tension Parry
+Prerequisite: Speak the
+First Ideal
+Before you or an ally is hit or
+grazed by an attack, spend
+Investiture to infuse the
+target’s clothing, increasing
+their Physical defense by 2
+and potentially cause the
+attack to miss.
+
+{FREI} Stormlight
+
+Reclamation
+Prerequisite: Speak the
+First Ideal
+End Tension infusions within
+reach and recover their
+remaining Investiture.
+
+{SPEZ} Rigged Weaponry
+Spend 1 Investiture to increase
+the reach of your melee
+weapon by 10 feet. When you
+hit with a melee attack, spend
+
+{OPP} or 2 focus to infuse Tension
+into an object the target is
+holding.
+
+{PASSIV} Extended Tension
+Your Tension infusions only
+expend 1 Investiture per
+rounds equal to your ranks
+in Tension. While you have
+Investiture, you can freely
+maintain Tension infusions
+on objects you’re holding.
+
+{PASSIV} Cloth Mastery
+Prerequisite: Tension 2+
+Use Tension to instantly create
+intricate and complex objects.
+
+{PASSIV} Surface Tension
+Use Tension to increase a
+liquid’s surface tension and
+walk on it like solid ground.
+
+{A2} Fine Control
+Spend Investiture to infuse an
+object you can control with {A1}
+while touching it. It can move
+up to 25 feet along surfaces,
+perform tasks, and make
+attacks using your Tension.
+
+{PASSIV} Clothsmith
+Your Hardened Defense effect
+increases the target’s Physical
+defense by 4 instead of 2.
+When you temporarily create a
+weapon with Tension, it gains
+an extra d4 damage die.
+
+=== S. 233 (PDF 237) ===
+Extended Tension
+Prerequisite: Stormlight Reclamation talent
+Activation: {PASSIV}
+
+Your infusions of Tension expend the Stormlight far
+
+less quickly.
+
+When you infuse Tension into an object, instead of the
+infusion expending 1 Investiture per round, it expends
+1 Investiture per number of rounds equal to your ranks
+in Tension. For example, if you have 3 ranks in Tension,
+those infusions expend Investiture once every 3 rounds.
+Additionally, while you have 1 Investiture or more,
+you can maintain Tension infusions on objects you’re
+holding or wearing without either you or the infusion
+expending Investiture.
+Fine Control
+Prerequisite: Cloth Mastery talent
+Activation: {A2}
+
+Your careful practice allows you to selectively change the
+
+rigidity of an object’s parts, allowing fine control much like
+the movement of muscles and tendons.
+
+Infuse 1 Investiture or more into an unattended object
+within reach that is of a size you can affect with Tension.
+Though the infused object isn’t a character, for the
+duration, its current and maximum health both increase
+to 5 × your ranks in Tension, and each of its defenses
+equals 10 + your Tension modifier. If the infused object
+is reduced to 0 health, the infusion ends early and the
+object breaks.
+Many Tension users infuse long pieces of cloth,
+rope, or other flexible material that they can control,
+effectively extending their range. On each of your turns
+for the duration, while touching part of one object you
+infused using this talent, you can move it up to 25 feet
+along surfaces (including ceilings) and can use it to
+interact with characters and other objects. You can use
+
+{FREI} to have one infused object perform simple tasks like
+climbing a tree or opening a door. You can use {A1} to task
+one infused object with something that requires a test
+or your careful attention, such as attacking someone or
+writing a message. The object has no senses of its own
+and can’t act without your touch and direct control, so
+you can’t give it tasks that require senses or knowledge
+you don’t have.
+If the object’s task requires a test (such as an attack or
+Athletics test), you must be able to sense its target, and
+you use your Tension instead of that test’s usual skill.
+The object can make a melee attack using Tension
+against the Physical defense of a target within 5 feet of
+it, rolling 2d4 impact damage. The size of these dice
+increases with your ranks in Tension; at 2 ranks, roll
+2d6 (instead of 2d4), and so on.
+
+Rigged Weaponry
+Prerequisite: Tension Parry talent
+Activation: {SPEZ}
+
+Dynamic use of Tension on cloth or rope allows you to
+
+augment your martial prowess.
+
+While wielding a melee weapon and holding cloth or
+other flexible object that’s at least 10 feet long, you can
+spend 1 Investiture as {FREI} to increase the weapon’s reach
+by 10 feet until the end of your next turn.
+Additionally, after you hit a character with a melee
+attack, you can spend {OPP}
+or 2 focus to use Tension on
+an object the target is holding or wearing, infusing
+Investiture as usual but without spending an action.
+You automatically succeed on the test to infuse it.
+Stormlight Reclamation
+Prerequisite: Speak the First Ideal
+Activation: {FREI}
+
+You can reclaim Stormlight from active infusions.
+
+After your infusions expend their infused Investiture at
+the start of your turn, you can end any number of those
+infusions within your reach, recovering all remaining
+Investiture they were infused with.
+Surface Tension
+Prerequisite: Extended Tension talent
+Activation: {PASSIV}
+
+You use Tension to solidify the surface of liquids into
+
+traversable ground.
+
+You can use Tension on liquid, affecting an area up
+to twice the size you can normally affect with your
+ranks in Tension. For the duration, this liquid’s surface
+tension increases and characters can walk on it like
+solid ground.
+Tension Parry
+Prerequisite: Speak the First Ideal
+Activation: {REAKT}
+
+You stiffen clothing to block incoming attacks.
+
+Before you or an ally within your reach is hit or grazed
+by an attack against Physical defense, you can use this
+reaction to infuse Tension into the target’s clothing or
+a soft material you wrap around the target, spending
+Investiture as usual. They gain the Hardened Defense
+effect, increasing their Physical defense by 2 for the
+duration, including against the triggering attack. If the
+attack hit, this increase can change it to a miss. If the
+attack grazed, the target ignores its effects.
+
+=== S. 234 (PDF 238) ===
+Determine which category best corresponds to your
+original material, then choose what category you want
+to transform the material into. If you’re transforming
+it into a material no more than one category away,
+make a DC 10 Transformation test. This DC increases
+by 5 for each additional category away, as shown
+on the Transformation Difficulty Classes table; to
+use that table, find the cell that intersects with both
+your original material and your target material. For
+example, Soulcasting stone into metal is significantly
+easier (DC 10) than Soulcasting to create metal out
+of thin air (DC 25).
+Successful Transformation. On a successful
+Transformation test, you compel the material to
+transform. Spend Investiture equal to the ranks required
+to transform an object of that size: 1 Investiture
+for a Small object, 2 Investiture for a Medium one,
+3 Investiture for a Large one, 4 Investiture for a Huge
+one, and 5 Investiture for a Gargantuan one. Your target
+transforms into that substance.
+Failed Transformation. On a failure, you don’t
+transform your target and you don’t spend Investiture
+on the attempt. Since you’ve failed to compel that
+material to transform, you can’t attempt to Soulcast
+that same object again during this scene.
+
+Transformation Difficulty Classes
+
+Solids
+Organics
+Liquids
+Vapors
+
+Clear
+
+Air
+Flame*
+
+Solids
+10
+10
+15
+20
+25
+30
+
+Organics
+10
+10
+10
+15
+20
+25
+
+Liquids
+15
+10
+10
+10
+15
+20
+
+Vapors
+20
+15
+10
+10
+10
+15
+
+Clear Air
+25
+20
+15
+10
+10
+10
+
+Flame*
+30
+25
+20
+15
+10
+—
+
+*The Flame category is only available to characters with
+the Flamecasting talent.
+
+Transformation
+
+willpower
+
+The surge of Transformation transforms one material
+into another. Often called Soulcasting, this surge shifts
+your perception of the object you want to transform,
+allowing you to see and communicate with its Cognitive aspect.
+Transformation Surge
+Radiant Orders: Elsecaller, Lightweaver
+Activation: {A2}
+
+To Soulcast a material, choose a non-living object or
+portion of a surface within your reach and make a
+Transformation test (see “Transformation DC” below).
+To do so, you must have a hand free and touch the
+target. This target can’t exceed the surge size for your
+ranks in Transformation.
+You can’t use this surge on Invested objects (like
+Shardplate) or objects that have been infused with
+Stormlight (like infused spheres or objects affected by
+surges). Additionally, you can’t initially Soulcast living
+materials, including characters and plants (though
+talents can allow you to do so).
+Transformation DC. Soulcasting one material
+into a similar one is relatively simple, but the more you
+change its Essence, the more skill is required. Each
+material falls into one of six categories:
+
+1. Solids like metal, stone, and crystal
+2. Organic matter like flesh, bone, and pulp
+3. Liquids like blood, water, and oil
+4. Vapors like smoke and gas
+5. Clear air
+6. Flame (only available
+to characters with the
+Flamecasting talent)
+
+=== S. 235 (PDF 239) ===
+Using Transformation
+
+In addition to the basic surge rules above, this section
+provides more guidance on using or interacting with
+this surge in your game.
+Transformation on Others
+While you can’t Soulcast living characters with the
+basic Transformation surge, you can creatively use
+your abilities to be useful and dangerous in combat.
+You might create obscuring fog out of thin air, giving
+attackers a disadvantage. You could create cover
+to shield behind. You might even turn the ground
+beneath your opponent’s feet into liquid, causing
+them to fall Prone.
+It’s up to you and your GM to resolve such
+creative uses. In general, if your Soulcasting requires
+the opponent to make a test (such as to stay on their
+feet), their DC is equal to your Transformation
+test result.
+
+Transformation Talents
+
+The following talents, presented here in alphabetical
+order, appear in the Transformation talent tree for the
+Elsecaller and Lightweaver paths.
+Bloodcasting
+Prerequisite: Living Soulcasting talent
+Activation: {A2}
+
+You’ve practiced techniques for Soulcasting blood, allowing
+
+you to cleanse the body of poison and to speed recovery
+from injuries.
+
+While touching a character, spend 1 Investiture and
+make a DC 15 Transformation test to cleanse their
+blood. On a success, the effects of any poison end for
+the target, and you can reduce the recovery time of one
+of their injuries by 5 days.
+The GM can spend {KOMP}
+from this test to reduce the
+target’s maximum health by twice their level until after
+the target’s next long rest.
+
+Peering Into Shadesmar
+
+The surge of Transformation grants a limited ability to look
+into the Cognitive Realm. To do so, you can spend 2 Investiture and Use a Skill to make a Transformation test. On a
+success, you can use one effect from the Transportation
+surge (see “Transportation”) to perceive 10 feet around
+you in the corresponding location in Shadesmar.
+
+Transformation
+
+{REAKT} Soulcast Defense
+Prerequisite: Speak the
+First Ideal
+Before you or an ally is hit by a
+projectile, spend 1 Investiture
+to test Transformation (DC
+equals triggering attack). On
+failure, the projectile grazes.
+On success, the projectile
+misses and becomes an
+Essence.
+
+{A2} Living Soulcasting
+Prerequisite: Speak the
+First Ideal
+Spend 1 Investiture and make
+a melee Transformation
+attack vs. Spiritual of a living
+organism, rolling 3d4 spirit
+damage. The target dies if
+reduced to 0 health.
+
+{PASSIV} Soulcast Parry
+You can use Soulcast Defense
+on melee weapon attacks.
+
+{A2} Bloodcasting
+Spend 1 Investiture and test
+Transformation (DC 15) to
+cleanse all poison from the
+target and reduce one injury’s
+recovery time by 5 days.
+
+{PASSIV} 
+Distant
+Surgebinding
+Use your surges and their
+talents as though your reach
+is 20 feet.
+
+{PASSIV} Flamecasting
+You gain “Flame” as a sixth
+category following “Clear Air”
+(DC 30 to transform stone
+to flame). When Soulcasting
+flames, attack each character
+within 5 feet using Transformation vs. Physical, rolling 2d4
+energy damage.
+
+{PASSIV} Persistent
+
+Transformation
+Prerequisite: Transformation 2+
+When transforming non-living
+objects, your max DC is 15.
+Also, you can reattempt Soulcasting, but on success, must
+spend 1 additional Investiture
+per recent Soulcasting failure.
+
+{PASSIV} Expansive
+
+Transmuter
+Soulcasting non-living material
+costs 2 fewer Investiture.
+
+=== S. 236 (PDF 240) ===
+Distant Surgebinding
+Prerequisite: Soulcast Parry talent
+Activation: {PASSIV}
+
+You can Soulcast from a greater distance.
+
+You can use your surges and their talents as though your
+reach is 20 feet, and you don’t need to touch the target.
+Expansive Transmuter
+Prerequisite: Flamecasting talent
+Activation: {PASSIV}
+
+You’ve become so powerful that you can Soulcast larger
+
+objects with much greater efficiency.
+
+When you Soulcast non-living material, reduce the
+Investiture cost by 2 (to a minimum of 1 Investiture).
+For example, it now costs you only 1 Investiture to
+Soulcast either a Small, Medium, or Large object.
+Flamecasting
+Prerequisite: Soulcast Parry talent
+Activation: {PASSIV}
+
+You’ve learned the difficult art of Soulcasting Essences
+
+directly into instantaneous bursts of flame.
+
+On your surge’s list of Soulcasting materials, you gain
+a sixth category called “Flame,” which follows the entry
+for “Clear Air.” When Soulcasting a material that’s five
+spaces away on this expanded list, the DC is 30 (such
+as when Soulcasting stone into flame).
+When you Soulcast an object into flame, the flames
+last for only a moment before dissipating. However,
+before they do, they can catch flammable objects on fire.
+Additionally, when you Soulcast an object into flame,
+use the result of that Transformation test to make an
+attack as {FREI} against the Physical defense of each character
+within 5 feet of the Soulcast object. Roll 2d4 energy
+damage. The size of these damage dice increases with
+your ranks in Transformation; at 2 ranks, roll 2d6
+(instead of 2d4), and so on.
+Living Soulcasting
+Prerequisite: Speak the First Ideal
+Activation: {A2}
+
+You’ve mastered the subtleties of affecting living flesh with
+
+Soulcasting.
+
+Spend 1 Investiture and make a melee Transformation
+attack against the Spiritual defense of a character,
+plant, or other living organism within your reach.
+Roll 3d4 spirit damage. The size of these damage dice
+increases with your ranks in Transformation; at 2 ranks,
+roll 3d6 (instead of 3d4), and so on.
+If this reduces the target to 0 health, they die, and
+you transform their body into your choice of material
+without spending additional actions or Investiture.
+
+Persistent Transformation
+Prerequisite: Transformation 2+; Distant Surge­
+
+binding talent
+Activation: {PASSIV}
+
+Your force of will is so great that objects have a hard time
+
+denying you.
+
+When transforming a non-living material, your Transformation test has a maximum DC of 15.
+Additionally, after you fail to Soulcast an object, you
+can attempt to do so again during the same scene. When
+you succeed on this test, you must spend 1 additional
+Investiture per time you failed to Soulcast that object
+during this scene; if you can’t spend that much Investiture, the object isn’t transformed.
+Soulcast Defense
+Prerequisite: Speak the First Ideal
+Activation: {REAKT}
+
+You Soulcast near-instinctively, able to transform projectiles
+
+in flight.
+
+Before you or an ally within your reach is hit by a projectile from a ranged attack, you can use this reaction
+and spend 1 Investiture to make a Transformation test.
+The DC of this test equals the triggering attack’s test
+result; you can choose whether to use this reaction after
+you learn the DC.
+On a failure, the attack grazes instead of hitting.
+On a success, the attack instead misses and can’t graze,
+and you transform the projectile into a material of your
+choice. If you choose a non-solid material, this destroys
+the projectile.
+Soulcast Parry
+Prerequisite: Soulcast Defense talent
+Activation: {PASSIV}
+
+You can use Soulcasting to defend against even more
+
+immediate threats.
+
+You can now use Soulcast Defense on melee weapon
+attacks as well as ranged ones.
+
+Kings rule and war with Shards—
+but their armies subsist through
+Soulcasters.
+
+=== S. 237 (PDF 241) ===
+Transportation
+
+Intellect
+
+The surge of Transportation allows you to transition
+yourself and others between the different realms.
+However, mastering it takes great skill, and at first,
+you’ll only be able to peer into the Cognitive Realm
+(also known as Shadesmar).
+Transportation Surge
+Radiant Orders: Elsecaller, Willshaper
+Activation: {A1}
+
+Spend 1 Investiture or more to look into the Cognitive
+Realm where it corresponds to your current location.
+This allows you to see the true nature of many things
+around you. For each Investiture you spend, you can
+use one of these effects within your spren bond range:
+
+Learn Emotions and Motives. You can observe
+
+what types of spren gather around people, helping
+you discern their true emotions or motives. This
+might grant you one or more advantages on a test
+to influence them, or you might learn their motive
+without an Insight test.
+Locate Characters. By watching the flames of other
+
+people and learning how to identify them, you can
+make a guess at their location in the Physical Realm
+(if they’re close enough for you to spot their flame in
+Shadesmar).
+Sense Investiture. Objects and people Invested with
+
+Stormlight or other Investiture can be seen in the
+Cognitive Realm, revealing their true nature. This
+might be a Fused, another Radiant, or an object like
+a Shardblade or a fabrial.
+
+Spotting and identifying some of these things can be
+difficult, and at the GM’s discretion, you might need
+to succeed on a Transportation test to do so.
+
+Transportation
+
+{PASSIV} Cognitive Farsight
+Prerequisite: Speak the
+First Ideal
+You can spot things in the Cognitive Realm up to a distance
+equal to 3 × your spren
+bond range. While you have
+Investiture, you can identify
+north and the direction to the
+nearest settlement.
+
+{REAKT} Realmic Evasion
+Prerequisite: Speak the
+Second Ideal
+Before you’re hit by an attack,
+spend 1 Investiture and test
+Transportation (DC equals
+triggering attack). On failure,
+the attack grazes. On success,
+the attack misses.
+
+{PASSIV} Cognitive Vision
+When you use Transportation
+to look into the Cognitive
+Realm, you can learn an
+enemy’s intent by testing
+Transportation vs. Cognitive,
+and you can learn about your
+immediate environment.
+
+{A1} Realmic Step
+Test Transportation (DC 15)
+and spend 2 Investiture to
+transport yourself to a space
+within spren bond range.
+
+{SPEZ} 
+Shared
+Transportation
+Prerequisite: Transportation 4+
+When you transport yourself,
+spend 1 Investiture or more
+to bring that many additional
+characters with you.
+
+{A2} Elsecalling
+Prerequisite: Speak the
+Third Ideal
+
+Spend 1 Investiture to transport yourself from the Physical
+to the Cognitive Realm, or
+test Transportation (DC 20)
+and spend 2 Investiture to
+transport from the Cognitive
+to the Physical Realm.
+
+{SPEZ} Elsegate
+Prerequisite: Speak the
+Fourth Ideal
+Transport yourself and up
+to ten companions to an
+Oathgate or permanent
+perpendicularity you’ve visited
+before.
+
+{PASSIV} Realmwalker
+When you test Transportation
+for a talent, you automatically
+succeed.
+
+=== S. 238 (PDF 242) ===
+Transportation Talents
+
+The following talents, presented here in alphabetical
+order, appear in the Transportation talent tree for the
+Elsecaller and Willshaper paths.
+Cognitive Farsight
+Prerequisite: Speak the First Ideal
+Activation: {PASSIV}
+
+You can see greater distances into Shadesmar, and you
+
+can use it to orient yourself.
+
+When you peer into the Cognitive Realm with Transportation, you can spot things up to a distance equal to
+3 × your spren bond range.
+Additionally, while you have 1 Investiture or more,
+you always know both which direction is north and
+which direction you must travel to reach the nearest
+settlement or gathering of people.
+Cognitive Vision
+Prerequisite: Cognitive Farsight talent
+Activation: {PASSIV}
+
+You can glean even greater knowledge and spot even
+
+more hidden information when you peer into the
+Cognitive Realm.
+
+The following entries are added to the list of things you
+can spot when you use Transportation to look into the
+Cognitive Realm:
+
+Learn Intent. Make a Transportation test as {FREI} against
+
+the Cognitive defense of an enemy you can sense. On
+a success, you extrapolate their likely intentions based
+on the spren lurking around them, and you can share
+that information with your allies. That enemy gains a
+disadvantage on their next test against you or one of
+your allies.
+Locate Objects. By briefly reaching into Shadesmar, you
+
+can examine the various soul beads and their relative
+locations in the bead ocean. This might reveal nearby
+objects or other information about your immediate
+environment, depending on which beads you touch.
+
+As usual, spotting more difficult things might require
+a Transportation test at the GM’s discretion.
+
+Elsecalling
+Prerequisite: Speak the Third Ideal; Realmic
+
+Step talent
+Activation: {A2}
+
+You temporarily open a miniature perpendicularity
+
+that allows you to travel between the Cognitive and
+Physical Realms.
+
+You can transport yourself from the Physical Realm to
+the same location within the Cognitive Realm, or vice
+versa, along with each object you’re wearing or carrying.
+This movement doesn’t trigger Reactive Strikes.
+If you’re in the Physical Realm, spend 1 Investiture
+to transport yourself to the Cognitive Realm. Elsecalling
+in this way is simple, requiring no skill test.
+If you’re in the Cognitive Realm, make a DC 20
+Transportation test. On a success, spend 2 Investiture
+to transport yourself to the Physical Realm. On a failure,
+you don’t spend Investiture or transport yourself; on a
+later turn, you can attempt to Elsecall again.
+Elsegate
+Prerequisite: Speak the Fourth Ideal; Shared Trans­
+
+portation talent
+Activation: {SPEZ}
+
+You can create more stable perpendicularities that allow
+
+you to transport yourself and others to highly Invested
+locations, even across a significant distance.
+
+After a long rest, you can instantly transport yourself
+and up to ten more willing characters, along with each
+object the targets are wearing or carrying. Choose an
+Oathgate platform or permanent perpendicularity you’ve
+visited before. After spending Investiture as described
+below, you and the other targets are transported to that
+destination.
+This Transportation requires significant Investiture;
+you must have infused spheres worth twice as many
+marks as the number of characters you’re transporting,
+and when you arrive, those spheres all become dun.
+At the GM’s discretion, you might be able to choose
+other destinations that are highly Invested locations
+you’ve visited before.
+
+The entire building shattered into thousands
+upon thousands of small glass spheres, like beads.
+Jasnah screamed as she fell backward through a dark sky.
+She was no longer in the palace; she was somewhere else—
+
+another land, another time, another … something.
+
+=== S. 239 (PDF 243) ===
+Realmic Evasion
+Prerequisite: Speak the Second Ideal
+Activation: {REAKT}
+
+You dodge danger, momentarily transporting yourself
+
+between the Physical and Cognitive Realms, then return
+after the danger has passed.
+
+Before you’re hit by an attack, you can use this reaction
+and spend 1 Investiture to make a Transportation test.
+The DC of this test equals the triggering attack’s test
+result; you can choose whether to use this reaction after
+you learn the DC. On a failure, the attack grazes instead
+of hitting. On a success, the attack instead misses and
+can’t graze.
+Realmic Step
+Prerequisite: Realmic Evasion talent
+Activation: {A1}
+
+You briefly slip into the Cognitive Realm, run a short
+
+distance there, then reappear in the Physical Realm.
+
+Make a DC 15 Transportation test. On a success, spend
+2 Investiture to move through Shadesmar (along with
+each object you’re wearing or carrying), transporting
+yourself to an unoccupied space you can sense within
+your spren bond range. This movement doesn’t trigger
+Reactive Strikes.
+If you are on or above a large body of water, using
+this talent only costs 1 Investiture, as you don't have to
+shape the sea of beads beneath yourself to move around.
+Realmwalker
+Prerequisite: Elsecalling talent
+Activation: {PASSIV}
+
+You effortlessly step between the Cognitive and
+
+Physical Realms.
+
+When you make a Transportation test to use a Transportation talent, you automatically succeed.
+Shared Transportation
+Prerequisite: Transportation 4+; Elsecalling talent
+Activation: {SPEZ}
+
+You can keep your miniature perpendicularities open long
+
+enough to bring others along.
+
+When you move yourself through Shadesmar with
+your Elsecalling or Realmic Step talent, you can
+spend additional Investiture to also transport willing
+characters within your reach, along with everything
+they’re wearing or carrying. Spend 1 Investiture per
+additional character you choose to transport.
+
+=== S. 240 (PDF 244) ===
+

@@ -49,6 +49,11 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
           (b.actions && b.actions.length ? '<h5>Actions</h5>' + b.actions.map(function(a){ return "<p>" + (a[1] ? inl("{" + a[1] + "}") + " " : "") + "<b>" + inl(a[0]) + ".</b> " + inl(a[2]).replace(/\n/g, "<br>") + "</p>"; }).join("") : "") +
           (b.b ? bl(b.b) : "") + "</div>";
       case "statg": return '<div class="kstatg">' + bl(b.x) + "</div>";
+      case "leute": return '<div class="klg' + (b.q ? " q" : "") + (b.art ? " " + b.art : "") + '" style="--sp:' + (b.sp || 3) + '">' + b.x.map(function(o){
+          return '<div class="klt"><div class="klb"><img src="img/' + o.img + '.webp" alt="" loading="lazy"></div><div class="klk"><div class="kdh"><b>' + inl(o.n) + "</b>" + (o.hl ? '<span class="kdhl">' + inl(o.hl) + "</span>" : "") + "</div>" + (o.k ? '<div class="kdu">' + inl(o.k) + "</div>" : "") +
+            (o.w ? '<dl class="kdw">' + o.w.map(function(r){ return "<dt>" + inl(r[0]) + "</dt><dd>" + inl(r[1]) + "</dd>"; }).join("") + "</dl>" : "") +
+            (typeof o.b === "string" ? "<p>" + inl(o.b) + "</p>" : bl(o.b)) + "</div></div>"; }).join("") + "</div>";
+      case "band": return '<div class="kband">' + b.x.map(function(i){ return '<img src="img/' + i + '.webp" alt="" loading="lazy">'; }).join("") + "</div>";
       case "fluss":
         var fk=function(k){ if(!k) return "<div></div>"; return '<div class="kfk'+(k.ende?" ende":"")+(k.start?" start":"")+'">'+(k.start?'<em>Start</em>':"")+(k.ende?'<em>Ende</em>':"")+'<b>'+inl(k.n)+'</b><p>'+inl(k.b)+'</p>'+(k.x?'<ul>'+k.x.map(function(y){return "<li>"+inl(y)+"</li>";}).join("")+'</ul>':"")+'</div>'; };
         return '<div class="kfluss" style="background-image:linear-gradient(180deg,rgba(14,22,44,.55),rgba(14,22,44,.18) 30%,rgba(14,22,44,.30)),url(img/'+b.bg+'.webp)">'+(b.h?'<h4><span>'+inl(b.h)+'</span></h4>':"")+b.z.map(function(r){

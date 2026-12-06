@@ -101,6 +101,18 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
             (r.pf||[]).map(function(x){return '<span class="kfp '+x[1]+'" style="left:'+x[0]+'%"></span>';}).join("")+
             (r.lab||[]).map(function(x){return '<span class="kfl '+x[2]+'" style="left:'+x[0]+'%">'+x[1]+'</span>';}).join("")+'</div>';
         }).join("")+'</div>';
+      case "metallrad": return '<div class="kmr">' + b.x.map(function(w){ var r = w.art === "a";
+        var svg = '<svg viewBox="0 0 100 100" class="kmrl"><circle cx="50" cy="50" r="40" /><circle cx="50" cy="50" r="26" />' + (r ? '<line x1="14" y1="14" x2="86" y2="86"/><line x1="86" y1="14" x2="14" y2="86"/>' : '<line x1="50" y1="4" x2="50" y2="96"/><line x1="4" y1="50" x2="96" y2="50"/>') + "</svg>";
+        return '<div class="kmrw ' + w.art + '"><h4>' + inl(w.n) + "</h4><div class=\"kmrc\">" + svg + w.q.map(function(q, i){ return '<span class="kmq q' + i + '">' + esc(q) + "</span>"; }).join("") +
+          w.m.map(function(m){ var a = (m.a - 90) * Math.PI / 180, x = 50 + m.r * Math.cos(a), y = 50 + m.r * Math.sin(a);
+            return '<a class="kmm' + (m.r ? "" : " gott") + '" style="left:' + x.toFixed(2) + "%;top:" + y.toFixed(2) + '%" onclick="kapZu(\'' + m.id + '\')"><i style="background-image:url(img/start/metall-' + m.img + '.webp)"></i><b>' + esc(m.n) + "</b><em>" + inl(m.w) + "</em></a>"; }).join("") + "</div>" + (w.leg ? '<div class="kmleg">' + inl(w.leg) + "</div>" : "") + "</div>"; }).join("") + "</div>";
+      case "mtab": return '<div class="kmt"><div class="kmth"><span></span><span>Metall</span><span>Allomantie</span><span>Feruchemie</span></div>' + b.x.map(function(m){
+          return '<a class="kmtr" onclick="kapZu(\'' + m.id + '\')"><i style="background-image:url(img/start/metall-' + m.img + '.webp)"></i><span class="kmtn"><b>' + esc(m.n) + "</b><small>" + esc(m.en) + "</small></span>" +
+            [m.a, m.f].map(function(x){ return '<span class="kmtx"><span>' + inl(x[0]) + '</span><small><span class="nm">' + esc(x[1]) + "</span> · " + inl(x[2]) + "</small></span>"; }).join("") + "</a>"; }).join("") + "</div>";
+      case "mkopf": return '<div class="kmk"><i style="background-image:url(img/start/metall-' + b.img + '.webp)"></i><div class="kmkt">' + [["a","Allomantie",b.a],["f","Feruchemie",b.f]].map(function(x){ return '<div class="kmka ' + x[0] + '"><em>' + x[1] + "</em><b>" + inl(x[2][0]) + "</b><small>" + inl(x[2][1]) + "</small></div>"; }).join("") + "</div>" + (b.paar ? '<a class="kmkp" onclick="kapZu(\'' + b.paar[0] + '\')"><em>Paarmetall</em><i style="background-image:url(img/start/metall-' + b.paar[2] + '.webp)"></i><b>' + esc(b.paar[1]) + "</b></a>" : "") + "</div>";
+      case "mart": return '<div class="kmart ' + b.art + '"><div class="kmah"><span>' + (b.art === "a" ? "Allomantie" : "Feruchemie") + "</span>" + (b.p ? pgl(window.__kapBuch || "mb-handbook", b.p) : "") + "</div>" + bl(b.b) + "</div>";
+      case "mkraft": return '<div class="kmkr"><div class="kmkh"><b>' + inl(b.n) + "</b>" + ak(b.akt) + '<span class="dau">' + inl(b.d) + "</span></div>" + bl(b.b) + "</div>";
+      case "mtal": return '<div class="kmtl">' + (b.h ? "<h4>" + inl(b.h) + "</h4>" : "") + b.x.map(function(o){ return '<div class="kmti' + (o.von ? " sub" : "") + '"><div class="kmtih"><b>' + inl(o.n) + "</b>" + ak(o.akt) + (o.vor ? '<span class="vor">' + inl(o.vor) + "</span>" : "") + "</div>" + (typeof o.b === "string" ? "<p>" + inl(o.b) + "</p>" : bl(o.b)) + "</div>"; }).join("") + "</div>";
       case "spalten": return '<div class="ksp">' + b.x.map(function(c){ return "<div>" + bl(c) + "</div>"; }).join("") + "</div>";
       case "baum": return '<div class="kbaum"><h4>' + inl(b.n) + "</h4>" + b.x.map(function(r){ return '<div class="kbn">' + ak(r[0]) + "<b>" + inl(r[1]) + "</b>" + (r[2] ? '<span class="vor">' + inl(r[2]) + "</span>" : "") + (r[3] ? "<span>" + inl(r[3]) + "</span>" : "") + "</div>"; }).join("") + "</div>";
     }
@@ -109,6 +121,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   window.kapBl = bl; window.kapInl = inl;
   /* Darstellung eines Kapitels: Seitenleiste (Abschnitte) + alle Abschnitte flach untereinander */
   window.kapHtml = function(K, buch){
+    window.__kapBuch = buch;
     var A = K.abschnitte;
     var side = '<nav class="skap" id="skap"><button class="fold" title="Einklappen" onclick="kapFold()">‹</button>' +
       A.map(function(a){ return '<a data-id="' + a.id + '" onclick="kapZu(\'' + a.id + '\')">' + (a.ico ? '<img class="sico" src="img/' + a.ico + '.webp" alt="">' : "") + esc(a.t.replace(/ ?\{ERA\d\}/g, "")) + "</a>"; }).join("") + "</nav>";

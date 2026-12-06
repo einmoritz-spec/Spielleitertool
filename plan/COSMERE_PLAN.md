@@ -166,4 +166,5 @@ Design-Grundlagen: Buch-Schriften aus den PDFs (`build_fonts.py`; Plantin, Laski
 - Fertig: Handbook Kap. 1 „Erschaffung“ (11 Abschnitte, übersetzt). Rohtext aller Handbook-Kapitel mit `plan/cosmere/scripts/rohtext.py` erzeugbar (landet in `quellen/`).
 - Fertig: Kap. 2 „Herkunft“ (Abstammung, Singer-Talente mit allen Formen, 13 Kulturen als Karten, Singer in menschlichen Kulturen). Titelschrift PenumbraSans um J, Q (gezeichnet) und K, X, Y (aus Kleinbuchstaben) ergänzt; Ziffern 3–9 fehlen weiterhin (Fallback).
 - Fertig: Kap. 3 „Werte“ (Attribute mit Tabellen, Defenses, Expertises, Health/Focus/Investiture, Sinne, Skill-Regeln, 18 Skills als Karten, 18 Skill-Beispiele). Begriffe: Hebekraft = lifting capacity, Traglast = carrying capacity.
-- Offen: Kap. 4 Heroische Pfade, 5 Radiantenpfade, 6 Wogen, 7 Gegenstände, 8 Ziele.
+- Kap. 4 Heroische Pfade fertig (`sl-handbook-pfade-a.js` Einführung/Regeln + je Pfad `-agent/-envoy/-hunter/-leader/-scholar/-warrior.js`; je Pfad Einführung, Builds, Key-Talent, drei Talentbäume als `baum`, alle 25 Talente als `talent`). Romanzitate (lange Auszüge im Seitenrand) bewusst weggelassen.
+- Offen: Kap. 5 Radiantenpfade, 6 Wogen, 7 Gegenstände, 8 Ziele.

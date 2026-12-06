@@ -1,0 +1,85 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="cos.css">
+<style>
+body{background:#1d1c1f url(img/mb-graphit.jpg) center top/1440px auto;color:#e4ded6;position:relative}
+.held{position:relative;height:580px;overflow:hidden;display:flex}
+.held .h{flex:1;position:relative;background-size:cover}
+.held .h1{background-image:url(img/mb-luthadel.jpg);background-position:50% 30%}
+.held .h2{background-image:url(img/mb-elendel.jpg);background-position:50% 42%}
+.held .h::after{content:"";position:absolute;inset:0}
+.held .h1::after{background:linear-gradient(90deg,rgba(29,28,31,.55),rgba(29,28,31,0) 50%)}
+.held .h2::after{background:linear-gradient(270deg,rgba(29,28,31,.55),rgba(29,28,31,0) 50%)}
+.held .boden{position:absolute;inset:auto 0 0 0;height:260px;background:linear-gradient(180deg,rgba(29,28,31,0),#1d1c1f);z-index:2}
+.naht{position:absolute;left:50%;top:0;bottom:0;width:340px;transform:translateX(-50%);z-index:3;background:url(img/nebel-2.png) center/contain no-repeat;opacity:.55;mix-blend-mode:screen}
+.naht2{position:absolute;left:50%;top:-40px;width:1px;bottom:0;background:linear-gradient(transparent,var(--gold) 30%,var(--gold) 70%,transparent);z-index:3;opacity:.7}
+.marke{position:absolute;left:0;right:0;bottom:70px;z-index:4;text-align:center}
+.marke img{width:96px;margin:0 auto 14px;filter:drop-shadow(0 4px 16px rgba(0,0,0,.7))}
+.marke .wm{font-family:Penumbra,PenumbraSans,Plantin,serif;font-size:78px;letter-spacing:.06em;color:var(--gold);line-height:1;text-shadow:0 4px 22px rgba(0,0,0,.8)}
+.aera{position:absolute;z-index:4;bottom:84px;font-family:Laski;font-weight:600;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#e6dccb}
+.aera b{display:block;font-family:Penumbra,PenumbraSans,Plantin,serif;font-weight:normal;font-size:26px;letter-spacing:.06em;color:var(--gold-hell);margin-bottom:4px}
+section{padding:0 84px}
+.kz{display:flex;align-items:center;gap:16px;font-family:Laski;font-weight:600;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin:40px 0 22px}
+.kz::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(197,158,87,.6),transparent)}
+.bereiche{display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
+.ber{position:relative;border:1px solid rgba(197,158,87,.75);padding:9px;background:rgba(20,19,22,.55)}
+.ber::before,.ber::after{content:"";position:absolute;width:14px;height:14px;border:1px solid var(--gold);border-radius:50%;background:#1d1c1f;top:-8px}
+.ber::before{left:-8px}.ber::after{right:-8px}
+.ber .b{height:230px;background-size:cover;background-position:center;filter:saturate(.85)}
+.ber h3{font-family:Penumbra,PenumbraSans,Plantin,serif;font-weight:normal;color:var(--gold);font-size:24px;letter-spacing:.05em;margin:16px 0 8px;text-align:center}
+.ber ul{list-style:none;font-family:Laski;font-size:13px;line-height:1.72;color:#c3bcb3;text-align:center;padding-bottom:10px}
+.ber.hover{border-color:var(--gold-hell);box-shadow:0 0 24px rgba(197,158,87,.25)}
+.ber.hover .b{filter:none}
+.legacy{display:flex;gap:26px;align-items:stretch;margin-bottom:70px}
+.lmed{width:250px;flex:none;text-align:center}
+.lmed .k{width:220px;height:220px;margin:6px auto 0;border-radius:50%;background:url(img/mb-legacy-medaillon.jpg) center/cover;outline:1px solid var(--gold);outline-offset:6px}
+.lmed .t{font-family:Penumbra,PenumbraSans,Plantin,serif;font-size:30px;letter-spacing:.06em;color:var(--gold);margin-top:22px}
+.lmed .s{font-family:Laski;font-weight:600;font-size:11px;letter-spacing:.26em;color:#c9bfae;text-transform:uppercase;margin-top:6px}
+.zeit{flex:1;display:flex;flex-direction:column}
+.baender{display:flex;font-family:Laski;font-weight:600;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#d9cfbd;margin-bottom:10px;gap:8px}
+.baender div{border-top:2px solid;padding-top:7px}
+.kapitel{display:grid;grid-template-columns:repeat(9,1fr);gap:8px;flex:1}
+.kp{position:relative;background-size:cover;background-position:center;min-height:300px;cursor:pointer}
+.kp::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,19,22,0) 35%,rgba(20,19,22,.95))}
+.kp .n{position:absolute;z-index:2;top:10px;left:10px;font-family:Penumbra,PenumbraSans,Plantin,serif;font-size:22px;color:var(--gold-hell);text-shadow:0 2px 8px #000}
+.kp .t{position:absolute;z-index:2;left:8px;right:8px;bottom:12px;font-family:Penumbra,PenumbraSans,Plantin,serif;font-size:11.5px;line-height:1.2;color:#efe6d6;letter-spacing:.02em}
+.kp.hover{outline:1px solid var(--gold-hell);outline-offset:3px}
+</style></head><body>
+<div class="held">
+  <header class="kopf"><div class="knoepfe"></div></header>
+  <div class="h h1"></div><div class="h h2"></div>
+  <div class="boden"></div><div class="naht"></div><div class="naht2"></div>
+  <div class="aera" style="left:84px"><b>Ära 1</b>Luthadel · Das Letzte Reich</div>
+  <div class="aera" style="right:84px;text-align:right"><b>Ära 2</b>Elendel · Das Becken</div>
+  <div class="marke"><img src="img/mistborn-emblem.png"><div class="wm">MISTBORN</div></div>
+</div>
+<section>
+  <div class="kz">Bereiche</div>
+  <div class="bereiche">
+    <div class="ber"><div class="b" style="background-image:url(img/mb-welt.jpg);background-position:50% 25%"></div><h3>Welt</h3><ul><li>Scadrial</li><li>Regionen & Kulturen</li><li>Kosmologie & Religion</li><li>Geschichte</li><li>Schauplätze</li><li>Karte</li></ul></div>
+    <div class="ber"><div class="b" style="background-image:url(img/mb-figuren.jpg)"></div><h3>Figuren</h3><ul><li>Kelsier & seine Bande</li><li>Vin · Elend · Sazed</li><li>Stahlministerium · Kandra</li><li>Wax · Wayne · Marasi</li><li>Das Set · Ghostbloods</li></ul></div>
+    <div class="ber hover"><div class="b" style="background-image:url(img/mb-charaktere.jpg);background-position:50% 30%"></div><h3>Charaktere</h3><ul><li>Erschaffung · Herkunft</li><li>Werte</li><li>Heroische Pfade</li><li>Metallgeborene</li><li>Metallkünste</li><li>Gegenstände · Ziele</li><li>Charakterbogen</li></ul></div>
+    <div class="ber"><div class="b" style="background-image:url(img/mb-regeln.jpg);background-position:50% 30%"></div><h3>Regeln</h3><ul><li>Grundlagen</li><li>Abenteuern</li><li>Kampf</li><li>Gespräche</li><li>Unternehmungen</li><li>Zustände</li></ul></div>
+    <div class="ber"><div class="b" style="background-image:url(img/mb-spielleitung.jpg);background-position:50% 30%"></div><h3>Spielleitung</h3><ul><li>Spielleiten</li><li>Die Ären nutzen</li><li>Gegner & Module</li><li>Kampagnen</li><li>Sicherheit</li></ul></div>
+  </div>
+  <div class="kz" style="margin-top:56px">Abenteuer</div>
+  <div class="legacy">
+    <div class="lmed"><div class="k"></div><div class="t">LEGACY</div><div class="s">Kampagne · 9 Kapitel</div></div>
+    <div class="zeit">
+      <div class="baender"><div style="flex:4;border-color:var(--mb-rot)">Ära 1</div><div style="flex:5;border-color:#7d8fa6">Ära 2</div></div>
+      <div class="kapitel">
+        <div class="kp" style="background-image:url(img/mb-legacy-k1.jpg)"><div class="n">1</div><div class="t">Echos der Verlorenen</div></div>
+        <div class="kp" style="background-image:url(img/mb-legacy-k2.jpg)"><div class="n">2</div><div class="t">Hinter vergoldeten Masken</div></div>
+        <div class="kp hover" style="background-image:url(img/mb-legacy-k3.jpg)"><div class="n">3</div><div class="t">Die Vielen und die Wenigen</div></div>
+        <div class="kp" style="background-image:url(img/mb-legacy-k4.jpg)"><div class="n">4</div><div class="t">Das Gewölbe der Ewigkeit</div></div>
+        <div class="kp" style="background-image:url(img/mb-legacy-k5.jpg)"><div class="n">5</div><div class="t">Motoren und Spionage</div></div>
+        <div class="kp" style="background-image:url(img/mb-legacy-k6.jpg)"><div class="n">6</div><div class="t">Gier einer hungrigen Seele</div></div>
+        <div class="kp" style="background-image:url(img/mb-legacy-k7.jpg)"><div class="n">7</div><div class="t">Den Amboss schlagen</div></div>
+        <div class="kp" style="background-image:url(img/mb-legacy-k8.jpg)"><div class="n">8</div><div class="t">Tödliche Mode</div></div>
+        <div class="kp" style="background-image:url(img/mb-legacy-k9.jpg)"><div class="n">9</div><div class="t">Alles endet in Luthadel</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="note" data-n="1" style="top:120px;left:300px;max-width:280px">Titelbild geteilt in die zwei Ären: Luthadel im Aschehimmel | Elendel. Naht aus den Nebel-Ornamenten des Buchs</div>
+<div class="note" data-n="2" style="top:640px;left:620px;max-width:300px">Bereichskarten im Mistborn-Rahmenstil (Goldlinie mit Kreis-Ecken wie die Cover), Graphit statt Marineblau</div>
+<div class="note" data-n="3" style="top:1190px;left:660px;max-width:330px">Legacy als Zeitstrahl über beide Ären: Kapitel 1–4 Ära 1, 5–9 Ära 2 (Zuordnung im Bau gegen das Buch prüfen). Klick öffnet das Kapitel</div>
+<script src="icons.js"></script></body></html>

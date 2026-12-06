@@ -142,3 +142,13 @@ Umfang: ~1.900 Buchseiten Englisch → die Übersetzung ist der größte Posten;
 3. Eigennamen: wie in den deutschen Romanen (z. B. „Brücke Vier“, „Zerbrochene Ebenen“, „Oberster Herrscher“) – Vorschlag – oder englisch lassen.
 4. Ären-Schalter bei Mistborn in der Unterleiste (Vorschlag) oder als eigene Untersettings „Ära 1 / Ära 2“.
 5. Reihenfolge: zuerst Stormlight komplett (Vorschlag), dann Mistborn.
+
+## 11. Entwürfe Runde 1 (6. Dez. 2026)
+Unter `plan/cosmere/mockups/` (je Bild eine saubere Fassung und eine `-erklaert`-Fassung; Quellen in `src/`, fotografiert mit `shoot.py`):
+- `m1-cosmere-start` – „Zwei Tore“: Sternenhimmel, Cosmere-RPG-Logo, die Art-déco-Coverrahmen als Portale mit Cover-Medaillons.
+- `m2-stormlight-start` – Hochsturm-Titelbild, fünf Bereiche als Rundbogen-Fenster, Abenteuer als Hover-Bildstreifen (Kampagnenstrang + 7 One-Shots).
+- `m3-mistborn-start` – geteiltes Titelbild Ära 1 (Luthadel) | Ära 2 (Elendel) mit Nebel-Naht, Bereichskarten im Mistborn-Rahmenstil, Legacy als Zeitstrahl.
+- `m4-stormlight-orden` – Charaktere › Radiantenpfade: zehn Ordensbanner, Windläufer-Detail mit Idealen als Karten.
+- `m5-mistborn-metalle` – Charaktere › Metallkünste: Metalltafel 4×4, Stahl mit Allomantie/Ferochemie nebeneinander, Ären-Schalter in der Unterleiste.
+
+Design-Grundlagen: Buch-Schriften aus den PDFs (`build_fonts.py`; Plantin, Laski Sans, Penumbra, Cosmere Dingbats; Umlaute ergänzt, ß über EB Garamond/Figtree), Logos/Embleme/Rahmen als Vektor aus den Covern (`plan/cosmere/scripts/vecclip.py`). Begriffsliste: `plan/cosmere/BEGRIFFE.md`.

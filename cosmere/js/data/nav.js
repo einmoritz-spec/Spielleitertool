@@ -31,8 +31,8 @@ var COS_SET = {
           ["Iri und Rira","Iri and Rira",51],["Jah Keved","Jah Keved",54],["Kharbranth und die Frostlande","Kharbranth and the Frostlands",58],["Reinsee und Umgebung","Purelake and Environs",61],
           ["Reshi-Inseln","Reshi Isles",64],["Shinovar","Shinovar",67],["Thaylenah","Thaylenah",70],["Sänger und Lauscher","Singers and Listeners",72]]],
         ["kosmologie","Kosmologie und Religion","Cosmology and Religion","sl-world-guide",81,[
-          ["Adonalsium","Adonalsium",81],["Das rosharische System","Rosharan System",82],["Andere Welten","Other Worlds",84],["Roshars drei Splitter","Roshar’s Three Shards",86],
-          ["Herolde","Heralds",90],["Die Ungemachten","The Unmade",95],["Große Religionen","Major Religions",98]]],
+          ["Adonalsium","Adonalsium",81],["Das rosharische System","Rosharan System",82],["Andere Welten","Other Worlds",84],["Roshars drei Shards","Roshar’s Three Shards",86],
+          ["Herolde","Heralds",90],["Die Unmade","The Unmade",95],["Große Religionen","Major Religions",98]]],
         ["geschichte","Geschichte","History of Roshar","sl-world-guide",105,[
           ["Umfang der Geschichte","Scope of History",105],["Vorgeschichte","Prehistory",106],["Heroldsepochen","Heraldic Epochs",108],["Falsche Verwüstung","False Desolation",110],
           ["Zeitalter der Einsamkeit","Era of Solitude",112],["Wahre Verwüstung","True Desolation",116]]],

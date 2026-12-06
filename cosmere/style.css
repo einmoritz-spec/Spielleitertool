@@ -291,6 +291,8 @@ body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);bor
 .kzit cite{display:block;font:12px Laski,sans-serif;letter-spacing:.06em;margin-top:4px}
 .ktbl{margin:14px 0;overflow:auto}
 .ktbl table{border-collapse:collapse;font:15px/1.35 Laski,sans-serif}
+.ktbl.w table{width:100%}
+.ktbl.w td:first-child{white-space:nowrap;font-weight:600}
 .ktbl th{background:var(--navy);color:var(--gold-hell);text-align:left;padding:6px 12px;font-weight:600}
 .ktbl td{padding:6px 12px;border-bottom:1px solid var(--linie);vertical-align:top}
 .ktbl tbody tr:nth-child(even){background:rgba(22,35,63,.04)}
@@ -303,7 +305,7 @@ body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);bor
 .ak.FREI,.ak.REAKT,.ak.PASSIV,.ak.SPEZ{background:var(--gold-dunkel)}
 .kbaum{margin:14px 0;display:grid;gap:6px}
 .kbn{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:6px 12px;background:rgba(255,255,255,.55);border:1px solid var(--linie);border-radius:4px}
-@media(max-width:900px){.kap{grid-template-columns:1fr;margin-left:0}.skap{position:static;flex-direction:row;flex-wrap:wrap;max-height:none}.skap .fold{display:none}}
+@media(max-width:900px){.kap{grid-template-columns:minmax(0,1fr);margin-left:0}.skap{position:static;flex-direction:row;flex-wrap:wrap;max-height:none}.skap .fold{display:none}}
 
 /* Ordensübersicht (Kap. 5) */
 .kord{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:6px 0 30px}

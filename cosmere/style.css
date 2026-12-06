@@ -619,7 +619,7 @@ body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);bor
 .fpc span{min-width:3.5em;outline:none}.fpc span:empty:before{content:attr(data-ph);opacity:.55}
 .fsx{display:flex;gap:4px}.fsx button{width:30px;height:30px;border:1px solid rgba(128,128,128,.35);border-radius:6px;background:none;color:inherit;cursor:pointer}
 .fwer{font-size:.85em;opacity:.7;margin-bottom:8px}
-.fpa{margin:10px 0}.fvl{margin:12px 0}
+.fpa{margin:10px 0;font-size:18px;line-height:1.55}.fvl{margin:12px 0}
 .fq{margin:14px 0;border:1px solid rgba(128,128,128,.3);border-radius:10px;padding:12px 14px;background:rgba(128,128,128,.05)}
 .fqh{font-weight:600;margin-bottom:8px}
 .fo{margin:6px 0}.fo.dim{opacity:.45}.fo.on{opacity:1}
@@ -668,3 +668,4 @@ body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);bor
 .feg1 button{display:block;width:100%;text-align:left;margin:3px 0;padding:6px 10px;border:1px solid rgba(128,128,128,.35);border-radius:8px;background:none;color:inherit;cursor:pointer;font:inherit}
 .feg1 button small{display:block;opacity:.6;font-size:.78em}
 .fenr{margin:14px 0;padding:10px 14px;border-radius:10px;border:1px solid rgba(128,128,128,.3)}.fenr.ok{border-color:#3e7c4f;background:rgba(62,124,79,.1)}.fenr.fail{border-color:#9a3b3b;background:rgba(154,59,59,.1)}.fenrh{font-weight:600}.fsm{font-size:.86em;opacity:.8}
+.fausr{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}.fausr .fr1{min-width:140px}

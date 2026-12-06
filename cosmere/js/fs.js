@@ -87,7 +87,7 @@ window.FS = (function(){
     return out;
   }
   function parse(t){
-    if(typeof t === "object") return t.e != null ? {k:"E", v:t.e} : t.x != null ? {k:"X", v:t.x} : t.g != null ? {k:"G", v:t.g} : t.m != null ? {k:"M", v:t.m} : {k:"?", v:""};
+    if(typeof t === "object") return t.e != null ? {k:"E", v:t.e} : t.x != null ? {k:"X", v:t.x} : t.g != null ? {k:"G", v:t.g} : t.m != null ? {k:"M", v:t.m} : t.z != null ? {k:"Z", v:t.z} : {k:"?", v:""};
     var a = t.split(":"), k = a[0];
     if(k === "P" || k === "I") return {k:k, v:a[1]};
     if(k === "A"){ var neg = a[1][0] === "-"; return {k:"A", v:neg ? a[1].slice(1) : a[1], neg:neg}; }
@@ -114,7 +114,7 @@ window.FS = (function(){
   function tally(){
     var T = tokens(), res = {}, R = {n:0}, seen = {}, pl = [];
     for(var p = 0; p < S.n; p++){
-      var s = {paths:{}, ideals:{}, attr:{}, skills:{}, equip:[], exps:[], goals:[], marks:[], open:0};
+      var s = {paths:{}, ideals:{}, attr:{}, skills:{}, equip:[], exps:[], goals:[], marks:[], notes:[], open:0};
       ATTR.forEach(function(a){ s.attr[a] = 1; });
       T[p].forEach(function(e){
         var tk = parse(e.t);
@@ -127,6 +127,7 @@ window.FS = (function(){
         else if(tk.k === "X") s.exps.push(tk.v);
         else if(tk.k === "G") s.goals.push(tk.v);
         else if(tk.k === "M") s.marks.push(tk.v);
+        else if(tk.k === "Z") s.notes.push(tk.v);
       });
       pl.push(s);
     }
@@ -144,7 +145,7 @@ window.FS = (function(){
     if(tk.k === "P") c = '<span class="fc fp">Pfad <b>' + tk.v + "</b></span>";
     else if(tk.k === "I") c = '<span class="fc fi">Ideal <b>' + esc(ID[tk.v][1]) + "</b></span>";
     else if(tk.k === "A" || tk.k === "S"){
-      var o = String(tk.v).split("|"), sign = tk.k === "A" ? (tk.neg ? "−1" : "+1") : "+" + tk.n, lab = tk.k === "A" ? "Attribut" : "Fertigkeit", cl = tk.k === "A" ? "fa" : "fs", ch = S.pick[pk];
+      var o = String(tk.v).split("|"), sign = tk.k === "A" ? (tk.neg ? "−1" : "+1") : "+" + tk.n, lab = tk.k === "A" ? "Attribut" : "Fertigkeit", cl = tk.k === "A" ? "fca" : "fcs", ch = S.pick[pk];
       if(o.length > 1){
         c = '<span class="fc ' + cl + '">' + lab + " " + sign + " " + o.map(function(x){
           return interact ? '<button class="fpk' + (ch === x ? " on" : "") + '" onclick="event.stopPropagation();FS.pick(\'' + pk + "','" + x + "')\">" + esc(x) + "</button>" : "<b>" + esc(x) + "</b>";
@@ -155,6 +156,7 @@ window.FS = (function(){
     else if(tk.k === "E") c = '<span class="fc fe">Ausrüstung <b>' + esc(tk.v) + "</b></span>";
     else if(tk.k === "X") c = '<span class="fc fx">Expertise <b>' + esc(tk.v) + "</b></span>";
     else if(tk.k === "G") c = '<span class="fc fg">Ziel <b>' + esc(tk.v) + "</b></span>";
+    else if(tk.k === "Z") c = '<span class="fc fx">Wahl <b>' + esc(tk.v) + "</b></span>";
     else if(tk.k === "M") c = '<span class="fc fm">Marks <b>' + esc(tk.v) + "</b></span>";
     return c;
   }
@@ -175,6 +177,7 @@ window.FS = (function(){
       case "h": return '<h3 class="fh3">' + esc(c.x) + "</h3>";
       case "b": return '<div class="ktext fs-text">' + kapBl(c.b) + "</div>";
       case "en": return encard(p);
+      case "ausr": return ausr();
       case "enr": return enres();
       case "p": return '<p class="fpa">' + pt(c.x) + "</p>";
       case "vl": return '<blockquote class="kvl fvl">' + pt(c.x) + "</blockquote>";
@@ -223,6 +226,10 @@ window.FS = (function(){
   }
   function enSel(p, i, at){
     return '<span class="fchs"><select onchange="FS.enOth(' + p + "," + i + ',\'pa\',this.value)"><option value="">Pfad</option>' + PATHS.map(function(x){ return '<option' + (at.pa === x[0] ? " selected" : "") + ">" + x[0] + "</option>"; }).join("") + '</select><select onchange="FS.enOth(' + p + "," + i + ',\'id\',this.value)"><option value="">Ideal</option>' + IDEALS.map(function(x){ return '<option value="' + x[0] + '"' + (at.id === x[0] ? " selected" : "") + ">" + esc(x[1]) + "</option>"; }).join("") + "</select></span>";
+  }
+  function ausr(){
+    var Y = tally(), r = Y.res, row = r <= 0 ? [5,3,0] : r <= 3 ? [6,4,1] : r <= 6 ? [8,5,1] : r <= 9 ? [10,6,2] : [12,7,3];
+    return '<div class="fausr"><div class="fr1"><em>Ressourcen der Gruppe</em><b>' + r + '</b></div><div class="fr1"><em>Gewöhnlich · W20</em><b>' + row[0] + '×</b></div><div class="fr1"><em>Ungewöhnlich · W12</em><b>' + row[1] + '×</b></div><div class="fr1"><em>Selten · W8</em><b>' + row[2] + "×</b></div></div>";
   }
   function enres(){
     var E = enSeq();
@@ -325,10 +332,13 @@ window.FS = (function(){
     h += "</div>";
     var sk = SKILLS.filter(function(x){ return s.skills[x[0]]; }).map(function(x){ var r = Math.min(2, s.skills[x[0]]), m = Math.max(0, Math.min(3, s.attr[x[1]])) + r; return esc(x[0]) + " <b>+" + m + "</b> <small>(" + r + " Rang" + (r > 1 ? "e" : "") + ")</small>"; });
     h += '<dl class="fdl"><dt>Fertigkeiten</dt><dd>' + (sk.length ? sk.join(" · ") : "—") + "</dd>";
+    var a = function(n){ return Math.max(0, Math.min(3, s.attr[n])); }, d = [["Defense körperlich", 10 + a("Strength") + a("Speed")], ["Defense kognitiv", 10 + a("Intellect") + a("Willpower")], ["Defense spirituell", 10 + a("Awareness") + a("Presence")], ["Gesundheit", 10 + a("Strength")], ["Fokus", 2 + a("Willpower")], ["Bewegung", [20, 25, 25, 30][a("Speed")] + " Fuß"]];
+    h += '<dt>Werte</dt><dd>' + d.map(function(x){ return esc(x[0]) + " <b>" + x[1] + "</b>"; }).join(" · ") + "</dd>";
     h += "<dt>Ausrüstung</dt><dd>" + (s.equip.length ? s.equip.map(esc).join(" · ") : "—") + "</dd>";
     h += "<dt>Expertises</dt><dd>" + (s.exps.length ? s.exps.map(esc).join(" · ") : "—") + "</dd>";
     h += "<dt>Ziele</dt><dd>" + (s.goals.length ? s.goals.map(esc).join("<br>") : "—") + "</dd>";
     if(s.marks.length) h += "<dt>Marks</dt><dd>" + s.marks.map(esc).join(" · ") + "</dd>";
+    if(s.notes.length) h += "<dt>Wahl</dt><dd>" + s.notes.map(esc).join("<br>") + "</dd>";
     if(s.cond && s.cond.length) h += "<dt>Zustände</dt><dd>" + s.cond.map(esc).join(" · ") + "</dd>";
     if(s.open) h += '<dt class="op">Offen</dt><dd class="op">' + s.open + " Auswahl" + (s.open > 1 ? "en" : "") + " noch nicht getroffen</dd>";
     return h + "</dl></div>";

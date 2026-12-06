@@ -1,0 +1,28 @@
+COS.abs("mb", "spielleiten", [
+  { id: "stil", t: "Stil der Spielleitung", p: 377, ico: "gal/mb-handbook/ico-rolle", b: [
+    "Die SL kann ihre Gruppe wie ein Reiseführer durch Scadrial leiten und immersive Hintergründe teilen, wenn sie passen. Oder sie überspringt Details des Weltenbaus, damit das Setting für Neulinge zugänglich bleibt oder die Handlung zügig vorankommt. Jede SL ist anders, und beide Stile sind gültig. Am Ende zählt, eine großartige Geschichte zu erzählen und mit Freunden am Tisch ein großartiges Abenteuer zu bauen!"
+  ]},
+  { id: "geheimnis", t: "Ein weiteres Geheimnis", p: 382, ico: "gal/mb-handbook/ico-laterne", b: [
+    {t:"bild", src:"gal/mb-handbook/full/s386-theres-always-another-secret-01", r:"r k"},
+    "Mit der Lektüre dieses Buches hast du den ersten Schritt in dein Scadrial getan. Manche Lesende lassen die Geschichte gern in der Fantasie weitergehen, gestützt auf ein tieferes Verständnis der Welt. Andere bauen Charaktere und träumen komplexe Hintergründe, ob sie je mitspielen oder nicht. Wer den nächsten Schritt ins Cosmere RPG wagen will, dem steht eine Welt voller Abenteuer offen. Setze deine Reise fort, indem du Mitspielende findest!",
+    {t:"h4", x:"Die Gruppe finden"},
+    "Das Cosmere RPG ist für viele Spielende zugänglich, auch für solche ohne Kenntnis der Mistborn-Romane. Die meisten Gruppen enthalten Leute, die Scadrial zum ersten Mal erleben. Bei der Anwerbung kannst du es als „dunkle Fantasywelt mit einem einzigartigen Magiesystem“ beschreiben, oder darauf hinweisen, dass das Rollenspiel Teil des größeren Cosmere ist, eines Universums, in dem jede Welt eigene Geschichte, Kultur und Magie hat.",
+    {t:"dinge", sp:2, x:[
+      {n:"Erfahrene Rollenspielende", b:"Fans anderer Tabletop-RPG finden im Cosmere RPG eine Balance aus klassischen Regeln und erzählerischen Neuerungen. Die Kernmechanik der d20-Fertigkeitsproben ist vielen vertraut, doch flexible Pfade, der Plot Die und die Kampfreihenfolge wirken womöglich frisch. Ob jemand taktisches Dungeon-Erkunden oder charaktergetriebenes Improvisieren bevorzugt: Das Spiel unterstützt verschiedene Vorlieben und Spielstile."},
+      {n:"Neue Rollenspielende", b:"Das Spiel ist auch für Mistborn-Fans gedacht, die Rollenspiele nicht kennen. Ist es dein erstes Tabletop-RPG, beginne mit dem Abenteuer im Mistborn Starter Set, das in jeder Szene andere Spielkonzepte einführt. Danach hat deine Gruppe das System gut im Griff, und nach ein paar weiteren Sitzungen versteht ihr höhere Mechaniken wie Allomancy und Feruchemy."}
+    ]},
+    {t:"h4", x:"Die Crew versammeln"},
+    "Habt ihr eure Mitspielenden, plant das erste Spiel. Nehmt euch vorher Zeit für eine Session Zero, damit alle bei Inhalt, Ton und Sicherheitswerkzeugen auf demselben Stand sind (siehe Kapitel 13). Persönlich ist optimal, geht aber auch per E-Mail oder Chat. Sind Spielende neu im Hobby, hilft die Session Zero auch beim Charakterbau; plane mindestens eine Stunde ein. Mach dich vorher mit den Regeln vertraut und drucke auf CosmereRPG.com die Schnellreferenzen für die Spielenden aus. Nutzt ihr Kampfkarten, haltet Miniaturen oder Marker und gedruckte Karten oder abwischbare Matten bereit. Sorge für einen bequemen Spielort.",
+    "Dann beginnt die erste volle Spielsitzung, ob am Tisch, per Video oder in einer virtuellen Spielumgebung (VTT). Plane dafür ein paar Stunden (oder mehr) ein und behalte die Zeit im Blick. Die SL hält die Handlung in Fluss und achtet darauf, dass jede Person etwas beitragen kann. Erwarte keine perfekte erste Sitzung; solange alle dabei sind, wird sie unvergesslich.",
+    {t:"h4", x:"Weiterführende Quellen"},
+    {t:"dinge", art:"mas", x:[
+      {n:"Mistborn-Romane", b:"Keine Pflichtlektüre, aber sie vertiefen das Verständnis der Welt und die Begeisterung."},
+      {n:"Mistborn World Guide", b:"Für SL und Spielende ein großartiger Weg, in Scadrial einzutauchen. Die Gegnerprofile hinten enthalten Spielspoiler, die Spielende meist meiden sollten; alle anderen Setting-Infos nutzen jedem. Wer die Romane noch lesen will, bedenke, dass der World Guide viele Spoiler zu beiden Ären enthält."},
+      {n:"Welcome to Scadrial", b:"Das kürzere Heft beschreibt beide Ären ohne Handlungs-Spoiler."},
+      {n:"Coppermind.net", b:"Das Wiki der offiziellen Brandon-Sanderson-Fanseite 17thShard.com ist die beste Quelle, um Details zu Orten, Personen und Gegenständen nachzuschlagen. Mitglieder der 17th Shard gaben bei der Entstehung des Spiels entscheidenden Rat und Lore-Expertise."},
+      {n:"CosmereRPG.com", b:"Das Spiel ist lebendig und wächst mit neuen Ressourcen: Vorschauinhalte, digitale Ergänzungen und das Online-Werkzeug zur Charaktererschaffung."}
+    ]},
+    {t:"h4", x:"Jenseits von Mistborn"},
+    "Scadrial bietet Material für Jahre an Abenteuern, ist aber nur eine Welt in einem ganzen Universum aus Magie, Konflikt und charaktergetriebenem Erzählen. Das Mistborn Handbook ist Teil des größeren Cosmere RPG, das bereits das kriegsgeplagte Roshar umfasst und auf weitere Welten mit eigenen Magiesystemen erweitert wird. Alles darin ist auf Kompatibilität ausgelegt: Eine Gruppe von Worldhoppern könnte einen Radiant, einen Artifabrian, einen Twinborn und einen Sandmeister umfassen, und ihre Abenteuer könnten sie quer durchs Cosmere führen. Scadrial, eine Welt im großen Wandel, entwickelt sich dahin, über den Planeten hinaus zu schauen und in einen universumsweiten Konflikt zu stolpern. Wer sind die Helden, wenn die Champions verschiedener Welten aufeinandertreffen? Diese Geschichte kann deine werden, und es gibt immer ein weiteres Geheimnis."
+  ]}
+]);

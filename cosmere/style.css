@@ -824,3 +824,39 @@ body.mb .kras>.kkarte p{margin:0 0 8px}
 .kras>.kskl .kgv{margin-top:auto}
 .kras>.kskl .kgv{margin-top:auto;position:relative;top:0}
 .kras>.kskl>p:last-of-type{margin-bottom:10px}
+
+/* ===== Mistborn Heroische Pfade ===== */
+.kpfad{display:grid;grid-template-columns:270px minmax(0,1fr);margin:22px 0 28px;background:linear-gradient(180deg,#2c2b30,#18171a);border:1px solid rgba(197,158,87,.55);outline:1px solid rgba(197,158,87,.22);outline-offset:4px;color:#e9e4dc;clear:both}
+.kpfb{position:relative;min-height:340px;background-size:cover;background-position:50% 50%}
+.kpfb::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,23,26,0) 55%,rgba(24,23,26,.95))}
+.kpfb img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:96%;width:auto;max-width:100%;z-index:1;filter:drop-shadow(0 6px 10px rgba(0,0,0,.55))}
+.kpft{padding:20px 26px 16px}
+.kpfk{font:600 11px Laski,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.kpft h3{margin:2px 0 10px;font:400 40px/1.05 var(--titel);letter-spacing:.06em;text-transform:uppercase;color:var(--gold-hell)}
+.kpft p{margin:0 0 9px;font-size:15px;line-height:1.55;color:#ddd6ca}
+.kpft p em{color:#e9e4dc}
+.kpfs{display:inline-flex;align-items:baseline;gap:10px;margin-top:4px;padding:6px 14px;border:1px solid var(--gold);background:rgba(197,158,87,.12)}
+.kpfs em{font:600 10px Laski,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-style:normal}
+.kpfs b{font:400 20px var(--titel);letter-spacing:.06em;color:var(--gold-hell)}
+.kpfsp{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(197,158,87,.4)}
+.kpfsp a{display:block;padding:14px 18px 14px;cursor:pointer;border-right:1px solid rgba(197,158,87,.25)}
+.kpfsp a:last-child{border-right:0}
+.kpfsp a:hover{background:rgba(197,158,87,.1)}
+.kpfsp b{display:flex;align-items:center;gap:8px;font:400 20px var(--titel);letter-spacing:.06em;text-transform:uppercase;color:var(--gold-hell);margin-bottom:5px}
+.kpfsp .era{font:600 10px/1.5 Laski,sans-serif;letter-spacing:.06em;text-transform:none;color:#e8dcc4}
+.kpfsp span{font-size:13.5px;line-height:1.5;color:#cfc8bb}
+.kspez{display:flex;align-items:baseline;gap:14px;margin:30px 0 8px;padding:8px 16px;background:linear-gradient(90deg,#2c2b30,#18171a);border-left:5px solid var(--gold);clear:both}
+.kspez b{font:400 26px var(--titel);letter-spacing:.07em;text-transform:uppercase;color:var(--gold-hell)}
+.kspez span{font:600 11px Laski,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+@media(max-width:760px){.kpfad{grid-template-columns:1fr}.kpfb{min-height:300px}.kpfsp{grid-template-columns:1fr}.kpfsp a{border-right:0;border-bottom:1px solid rgba(197,158,87,.25)}}
+.kpfsp a span:not(.era){display:block;font-size:13.5px;line-height:1.5}
+.kpft{display:flex;flex-direction:column;justify-content:center}
+.kpfk{margin-bottom:10px}
+.kpft p:first-of-type{font-size:16.5px}
+.kpfs{align-self:flex-start}
+.ktree.c2 .ktn{max-width:390px}
+.kras .ktal{font-size:15px}
+.kras .ktal p,.kras .ktal .fl{font-size:inherit;line-height:1.5}
+.kras .ktal .fl{margin:3px 0 6px}
+.kras:has(>.ktal){align-items:stretch}
+.kspalten2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}

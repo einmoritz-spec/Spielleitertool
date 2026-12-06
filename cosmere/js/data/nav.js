@@ -182,7 +182,8 @@ var COS_SET = {
         ["ziele","Ziele und Belohnungen","Goals and Rewards","mb-handbook",281,[
           ["Purpose und Obstacle","Purpose and Obstacle",281],["Ziele","Goals",283],["Belohnungen","Rewards",285],["Gefährten","Companions",286],["Hämalurgische Stacheln","Hemalurgic Spikes",288],
           ["Seltene Schöpfungen","Rare Creations",292],["Seltene Metalle","Rare Metals",295],["Gönner","Patrons",296],["Organisationen","Organizations",297],["Verstecke","Hideouts",300]]],
-        ["tiere","Tiergefährten","Animal Companions","mb-handbook",384],
+        ["tiere","Tiergefährten","Animal Companions","mb-handbook",384,[
+          ["Tiergefährten nutzen","Using Animal Companions",384],["Gefährten der Tiers 1 und 2","Animal Companion Stat Blocks",384],["Stat Blocks anpassen","Customizing Stat Blocks",387]]],
         ["bogen","Charakterbögen","Character Sheets","mb-handbook",402]
       ]},
       {id:"regeln", t:"Regeln", bild:"start/mb-regeln", unter:[
@@ -204,14 +205,16 @@ var COS_SET = {
       ]},
       {id:"spielleitung", t:"Spielleitung", bild:"start/mb-spielleitung", unter:[
         ["spielleiten","Spielleiten","Gamemastering","mb-handbook",353,[
-          ["Proben verlangen","Calling for Skill Tests",354],["Der Plot Die","Using the Plot Die",355],["Opportunities und Complications","Using Opportunities and Complications",357],
-          ["Erzählerische Vor- und Nachteile","Narrative Advantages and Disadvantages",358],["Aufbau einer Spielsitzung","Structuring a Game Session",358],["Gegner einsetzen","Using Adversaries",359],
-          ["Kampfszenen bauen","Building Combat Scenes",363],["Abenteuer","Adventures",367],["Kanon und Kontinuität","Canon and Continuity",375],["Ein weiteres Geheimnis","Another Secret",382]]],
-        ["aeren","Die Ären nutzen","Using the Eras","mb-handbook",371],
+          ["Erste Schritte","Getting Started",353],["Proben verlangen","Calling for Skill Tests",354],["Der Plot Die","Using the Plot Die",355],["Opportunities und Complications","Using Opportunities and Complications",357],
+          ["Aufbau einer Spielsitzung","Structuring a Game Session",358],["Gegner einsetzen","Using Adversaries",359],["Kampfszenen bauen","Building Combat Scenes",363],["Abwechslung im Kampf","Adding Variety to Combat Scenes",366],
+          ["Abenteuer","Adventures",367],["Kanon und Kontinuität","Canon and Continuity",375],["Stil der Spielleitung","A Note on GM Style",377],["Ein weiteres Geheimnis","Another Secret",382]]],
+        ["aeren","Die Ären nutzen","Using the Eras","mb-handbook",371,[
+          ["Eine Ära wählen","Choosing an Era",371],["Era 1: Die Welt der Asche","Era 1: The World of Ash",372],["Era 2: Wandel und Revolution","Era 2: Change and Revolution",372],["Zwischen und jenseits der Ären","Between Eras",372],["Inhalte anderer Settings","Using Content From Other Settings",374]]],
         ["gegner","Gegner und Module","Adversaries","mb-world-guide",213],
         ["kampagnen","Kampagnen","Structuring a Campaign","mb-handbook",367,[
           ["Eine Kampagne aufbauen","Structuring a Campaign",367],["Aufstieg vergeben","Awarding Advancement",368],["Start auf höherer Stufe","Starting at Higher Levels",369]]],
-        ["sicherheit","Sicherheit","Safety Guide","mb-handbook",377]
+        ["sicherheit","Sicherheit","Safety Guide","mb-handbook",377,[
+          ["Session Zero","Session Zero",377],["Sicherheitswerkzeuge nutzen","Using Safety Tools",378],["Zu bedenkende Themen","Topics to Consider",379],["Ausgrenzung verantwortungsvoll einbinden","Including Marginalization Responsibly",381]]]
       ]}
     ],
     abenteuer:[

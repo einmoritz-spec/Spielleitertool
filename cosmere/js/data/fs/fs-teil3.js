@@ -7,12 +7,12 @@ function ex(n, t){ return [t.replace(/^[^|]*\|/, ""), n]; }
 /* Gemeinsame Ausrüstungstabellen (auch in den Anhängen) */
 FS.EQ = {
   res: {t:"tbl", head:["Ressourcen","Gewöhnlich","Ungewöhnlich","Selten"], rows:[["0","5","3","0"],["1–3","6","4","1"],["4–6","8","5","1"],["7–9","10","6","2"],["10+","12","7","3"]]},
-  gew: {t:"tbl", head:["W20","Gegenstand","W20","Gegenstand"], rows:[
+  gew: {t:"tbl", w:1, head:["W20","Gegenstand","W20","Gegenstand"], rows:[
     ["1","10 Blatt Papier und 1 Flasche Tinte","11","Dietrich"],["2","Decke","12","Langspeer"],["3","Flasche (Glas)","13","Handschellen"],["4","Feuerstein und Stahl","14","Öl"],["5","Verpflegung (Ration)","15","Seil"],
     ["6","Glyphward","16","Kurzspeer"],["7","Hammer","17","Schleuder"],["8","Wurfspeer","18","Uniform"],["9","Messer","19","Stab"],["10","Lederrüstung","20","Wachs und 5 Kerzen"]]},
-  unge: {t:"tbl", head:["W12","Gegenstand","W12","Gegenstand"], rows:[
+  unge: {t:"tbl", w:1, head:["W12","Gegenstand","W12","Gegenstand"], rows:[
     ["1","Axt","7","Gift (wirksam, 1 Dosis)"],["2","Buch (Nachschlagewerk)","8","Stangenaxt"],["3","Kleidung (fein)","9","Kurzbogen"],["4","Langschwert","10","Seitenschwert"],["5","Streitkolben","11","Chirurgenbesteck"],["6","Musikinstrument","12","Stimmgabel"]]},
-  sel: {t:"tbl", head:["W8","Gegenstand","W8","Gegenstand"], rows:[["1","Brustpanzer","5","Langbogen"],["2","Armbrust","6","Flaschenzug"],["3","Großschwert","7","Rapier"],["4","Heatrial","8","Violetter Wein"]]}
+  sel: {t:"tbl", w:1, head:["W8","Gegenstand","W8","Gegenstand"], rows:[["1","Brustpanzer","5","Langbogen"],["2","Armbrust","6","Flaschenzug"],["3","Großschwert","7","Rapier"],["4","Heatrial","8","Violetter Wein"]]}
 };
 
 FS.reg("teil3", {

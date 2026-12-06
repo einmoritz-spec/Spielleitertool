@@ -1,7 +1,7 @@
 COS.abs("sl", "wogen", [
-  { id: "progression", t: "Progression", p: 229, b: [
+  { id: "progression", ico: "wogen/progression", t: "Progression", p: 229, b: [
     "Die Surge Progression lenkt Wachstum und Heilung lebender Dinge. Ihre zwei Haupteffekte sind Growth (das Pflanzen rasch sprießen und reifen lässt) und Regrowth (das Körper und Seele eines Charakters heilen kann).",
-    {t:"talent", n:"Progression-Surge", akt:"A2", vor:"Attribut: Awareness · Radiante Orden: Edgedancer, Truthwatcher", b:[
+    {t:"talent", ico:"wogen/progression", n:"Progression-Surge", akt:"A2", vor:"Attribut: Awareness · Radiante Orden: {O:edgedancers} Edgedancer, {O:truthwatchers} Truthwatcher", b:[
       "Du flößt einem Lebewesen außer dir selbst in deiner Reichweite Leben ein; du brauchst eine freie Hand und musst das Ziel berühren.",
       "**Pflanzenwachstum.** Nimmst du eine lebende Pflanze (oder ihren Samen) mit Growth zum Ziel, gib 1 Investiture aus, damit sie rasch auf eine Größe deiner Wahl wächst. Diese darf weder die Surge-Größe für deine Ränge in Progression übersteigen (siehe die Tabelle „Surge-Skalierung“ zu Beginn dieses Kapitels) noch die normalen Grenzen der größten Pflanzen ihrer Art.",
       "**Regrowth bei Charakteren.** Nimmst du einen lebenden Charakter mit Regrowth zum Ziel, infundiere 1 oder mehr Investiture in ihn. Die Infusion verbraucht jede Runde 1 Investiture, und für die Dauer erhält der Charakter zu Beginn jedes seiner Züge Health in Höhe von 1W4 + deinem Progression-Modifikator zurück. Die Größe dieses Würfels steigt mit deinen Rängen in Progression: Bei 2 Rängen würfelst du 1W6 (statt 1W4) und so weiter."
@@ -39,7 +39,7 @@ COS.abs("sl", "wogen", [
       "Wenn du Regenerate nutzt, kannst du statt der normalen Menge Health in Höhe von 1W6 + deinem Progression-Modifikator zurückerhalten. Die Größe dieses Würfels steigt mit deinen Rängen in Progression: Bei 3 Rängen würfelst du 1W8 (statt 1W6) und so weiter.",
       "Außerdem können du und jeder mit deinem Regrowth infundierte Charakter, solange du 1 oder mehr Investiture hast, deinen Progression-Modifikator zu Injury-Würfen addieren."
     ]},
-    {t:"baum", n:"Talentbaum Progression", x:[
+    {t:"baum", n:"{W:progression} Talentbaum Progression", x:[
       ["A2","Injury Regrowth","Voraussetzung: Speak the First Ideal","Gib 2 Investiture aus, damit ein Ziel sich von einer vorübergehenden Injury erholt, oder 3 für eine dauerhafte."],
       ["A2","Explosive Growth","Voraussetzung: Speak the First Ideal","Gib 1 Investiture aus, um Pflanzen in einem Bereich explodieren zu lassen; Progression-Angriff gegen Physical gewählter Charaktere, 2W4 Impact- oder Keen-Schaden."],
       ["SPEZ","Swift Regeneration","Voraussetzung: Progression 2+; Injury Regrowth","Bei Regenerate erhältst du 1W6 + Progression-Modifikator Health zurück. Mit Investiture addieren du und deine Regrowth-Ziele deinen Progression-Modifikator zu Injury-Würfen."],
@@ -50,9 +50,9 @@ COS.abs("sl", "wogen", [
       ["PASSIV","Font of Life","Voraussetzung: Extended Regrowth oder Reliable Progression","Progression und ihre Talente kosten ein {A1} weniger."]
     ]}
   ]},
-  { id: "tension", t: "Tension", p: 231, b: [
+  { id: "tension", ico: "wogen/tension", t: "Tension", p: 231, b: [
     "Die Surge Tension verändert die Starrheit von Objekten. So kannst du biegsame Materialien wie Stoff verstärken, bis sie fest und stark wie Stahl sind.",
-    {t:"talent", n:"Tension-Surge", akt:"A1", vor:"Attribut: Strength · Radiante Orden: Bondsmith, Stoneward", b:[
+    {t:"talent", ico:"wogen/tension", n:"Tension-Surge", akt:"A1", vor:"Attribut: Strength · Radiante Orden: {O:bondsmiths} Bondsmith, {O:stonewards} Stoneward", b:[
       "Gib 1 oder mehr Investiture aus, um ein weiches Objekt in deiner Reichweite zu infundieren; du brauchst eine freie Hand und musst das Ziel berühren. Die Infusion verbraucht jede Runde 1 Investiture, und für die Dauer wird das Objekt völlig starr.",
       "Das Objekt darf die Surge-Größe für deine Ränge in Tension nicht übersteigen (siehe die Tabelle „Surge-Skalierung“ zu Beginn dieses Kapitels).",
       "Wenn du diese Surge aktivierst, kannst du das weiche Material als Teil dieser Aktion zuerst grob formen, aufwendigeres Formen braucht aber mehr Zeit (siehe „Objekte und Waffen erschaffen“).",
@@ -99,7 +99,7 @@ COS.abs("sl", "wogen", [
     {t:"talent", n:"Tension Parry", akt:"REAKT", vor:"Voraussetzung: Speak the First Ideal", fl:"Du versteifst Kleidung, um eingehende Angriffe abzublocken.", b:[
       "Bevor du oder ein Verbündeter in deiner Reichweite von einem Angriff gegen die Physical-Verteidigung getroffen oder gestreift wird, kannst du mit dieser Reaktion Tension in die Kleidung des Ziels oder ein weiches Material infundieren, das du um das Ziel wickelst, und dabei wie üblich Investiture ausgeben. Das Ziel erhält den Effekt Hardened Defense, der seine Physical-Verteidigung für die Dauer um 2 erhöht, auch gegen den auslösenden Angriff. War der Angriff ein Treffer, kann diese Erhöhung ihn in einen Fehlschlag verwandeln. Hat der Angriff gestreift, ignoriert das Ziel seine Effekte."
     ]},
-    {t:"baum", n:"Talentbaum Tension", x:[
+    {t:"baum", n:"{W:tension} Talentbaum Tension", x:[
       ["REAKT","Tension Parry","Voraussetzung: Speak the First Ideal","Bevor du oder ein Verbündeter getroffen oder gestreift wirst, infundiere die Kleidung des Ziels: Physical-Verteidigung +2, womöglich verfehlt der Angriff."],
       ["FREI","Stormlight Reclamation","Voraussetzung: Speak the First Ideal","Beende Tension-Infusionen in Reichweite und gewinne ihre restliche Investiture zurück."],
       ["SPEZ","Rigged Weaponry","Voraussetzung: Tension Parry","Gib 1 Investiture aus für +10 Fuß Nahkampfreichweite. Nach einem Nahkampftreffer: {OPP} oder 2 Focus, um Tension in ein Objekt des Ziels zu infundieren."],

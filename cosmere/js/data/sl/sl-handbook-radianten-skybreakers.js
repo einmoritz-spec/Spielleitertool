@@ -1,5 +1,5 @@
 COS.abs("sl", "radianten", [
-  { id: "skybreakers", t: "Skybreakers", p: 164, b: [
+  { id: "skybreakers", ico: "orden/skybreakers-glyphe", t: "Skybreakers", p: 164, b: [
     "*Ein Skybreaker kündigt sich an einer Wohnstätte an und schickt sein Highspren-Partner unsichtbar los, das Innere auszukundschaften. Nachdem er die vorgeschriebene Zeit ohne Antwort abgewartet hat, lässt er die Tür zu Staub zerfallen. Die Verstöße im Innern sind zahlreich, von mangelhafter Instandhaltung der Anlage bis zu gesetzwidriger Fesselung und Misshandlung von Gefangenen. Der Skybreaker notiert jeden Verstoß, befreit die Gefangenen und beginnt dann seine Jagd auf die Täter.*",
     "*Deserteure pirschen in der Nacht auf ein schlafendes Händlerlager zu. Gerade haben sie ihre Waffen gezogen, als ein Flammenkegel die Landschaft um sie erhellt. Skybreakers gleiten in seinem Kielwasser heran und umzingeln die Banditen. Die Radianten hatten diese Gruppe tagelang verfolgt und endlich die Verbrecher auf frischer Tat ertappt.*",
     "*Monatelang hat die Skybreaker ihren Fall für eine Audienz beim Prime Aqasix und seinen Wesiren vorbereitet, Gesetze und Verfahren studiert, um ein makelloses Gesuch zu verfassen. Nun steht sie im Thronsaal des Bronze Palace und trägt Argumente vor, dass den früher versklavten „Parshmen“-Singers Nachzahlung gewährt werden sollte.*",
@@ -150,7 +150,7 @@ COS.abs("sl", "radianten", [
       ["SPEZ","Take Squire (Skybreaker)","Voraussetzung: Speak the Third Ideal","Wähle nicht-radiante Charaktere als Squires und gewähre ihnen eine oder beide Surges. Sie können auch Breathe Stormlight, Enhance und Regenerate nutzen. Die Höchstzahl der Squires entspricht deinem Ideal."],
       ["SPEZ","Fourth Ideal (Skybreaker)","Voraussetzung: Level 13+; Speak the Third Ideal","Wenn du das Ziel „Complete Your Fourth Ideal Quest“ erreichst, wirst du Empowered und kannst Radiantes Shardplate manifestieren."]
     ]},
-    {t:"baum", n:"Skybreaker – Gravitation (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Skybreaker – {W:gravitation} Gravitation (Surge, siehe Kapitel 6)", x:[
       ["A1","Flying Ace","Voraussetzung: Speak the First Ideal","Fliege bis zu deiner Gravitationsrate, die dauerhaft auf 40 Fuß steigt. Du kannst 1 Focus ausgeben, um während dieses Flugs einen Nahkampfwaffen-Angriff auszuführen."],
       ["PASSIV","Gravitational Slam","Voraussetzung: Speak the First Ideal","Nutze ein Basic Lashing, um ein Ziel gegen eine feste Oberfläche prallen zu lassen, und verursache 1W4 Impact-Schaden pro 10 Fuß Bewegung. Das Ziel kann Avoid Danger nutzen, um den Schaden zu halbieren."],
       ["PASSIV","Stable Flight","","Solange du ein Basic Lashing auf dich selbst aufrechterhältst, erhalten deine Fernangriffe keinen Nachteil durch Fliegen oder instabilen Stand."],
@@ -160,7 +160,7 @@ COS.abs("sl", "radianten", [
       ["PASSIV","Aerial Squadron","Voraussetzung: Gravitation 3+","Du kannst deinen Group Flight im Kampf nutzen."],
       ["PASSIV","Master of the Skies","","Solange du Investiture hast, bist du immer mit Gravitation infundiert."]
     ]},
-    {t:"baum", n:"Skybreaker – Division (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Skybreaker – {W:division} Division (Surge, siehe Kapitel 6)", x:[
       ["SPEZ","Bodily Decay","Voraussetzung: Speak the First Ideal","Wenn du mit einem Division-Angriff triffst, kannst du {OPP} ausgeben, um ein Ziel dieses Angriffs eine Injury erleiden zu lassen."],
       ["A1","Eroding Escape","Voraussetzung: Speak the First Ideal","Gib 1 oder mehr Investiture aus, um entsprechend viele Effekte zu beenden, die die Condition Restrained oder Immobilized verursachen."],
       ["SPEZ","Igniting Division","","Wenn du Division nutzt, gib 1 oder mehr Investiture aus, um den Raum des Ziels in Brand zu setzen und laufenden Schaden in Höhe deines Division-Modifikators zu verursachen."],

@@ -1,7 +1,7 @@
 COS.abs("sl", "wogen", [
-  { id: "gravitation", t: "Gravitation", p: 223, b: [
+  { id: "gravitation", ico: "wogen/gravitation", t: "Gravitation", p: 223, b: [
     "Die Surge Gravitation kann Richtung und Stärke der Schwerkraftanziehung eines Objekts verändern. Gravitation-Infusionen ziehen ein Objekt vorübergehend zu einem anderen Punkt statt zum Schwerpunkt des Planeten. Das nennt man ein Basic Lashing.",
-    {t:"talent", n:"Gravitation-Surge", akt:"A1", vor:"Attribut: Awareness · Radiante Orden: Skybreaker, Windrunner", b:[
+    {t:"talent", ico:"wogen/gravitation", n:"Gravitation-Surge", akt:"A1", vor:"Attribut: Awareness · Radiante Orden: {O:skybreakers} Skybreaker, {O:windrunners} Windrunner", b:[
       "Für ein Basic Lashing gibst du 1 oder mehr Investiture aus, um einen Charakter oder ein Objekt in deiner Reichweite zu infundieren; du brauchst eine freie Hand und musst das Ziel berühren. Dein Ziel darf die Surge-Größe für deine Ränge in Gravitation nicht übersteigen (siehe die Tabelle „Surge-Skalierung“ zu Beginn dieses Kapitels).",
       "Die Infusion verbraucht jede Runde 1 Investiture, und für die Dauer ändert die Schwerkraft des Ziels ihre Richtung (wie unten unter „Einen Charakter zum Ziel nehmen“ und „Ein Objekt zum Ziel nehmen“ beschrieben). Diese Änderung nutzt deine Gravitationsrate, die bei 25 Fuß beginnt.",
       "Dein Ziel bewegt sich nicht schnell genug, um beim Aufprall Schaden zu verursachen. Ist ein Ziel jedoch in der Luft, wenn die Surge endet, fällt es und erleidet den üblichen Sturzschaden (siehe „Bewegung und Position“ in Kapitel 10).",
@@ -45,7 +45,7 @@ COS.abs("sl", "wogen", [
     {t:"talent", n:"Stable Flight", akt:"PASSIV", vor:"Voraussetzung: Talent Flying Ace", fl:"Du bist geübt darin, mitten im Flug Angriffe aus der Ferne zu starten.", b:[
       "Solange du ein Basic Lashing auf dir aufrechterhältst, erhalten deine Fernangriffe keinen Nachteil durch Fliegen oder andere Ursachen für instabilen Stand."
     ]},
-    {t:"baum", n:"Talentbaum Gravitation", x:[
+    {t:"baum", n:"{W:gravitation} Talentbaum Gravitation", x:[
       ["A1","Flying Ace","Voraussetzung: Speak the First Ideal","Fliege bis zu deiner Gravitationsrate, die dauerhaft auf 40 Fuß steigt; für 1 Focus ein Nahkampfwaffen-Angriff während des Flugs."],
       ["PASSIV","Gravitational Slam","Voraussetzung: Speak the First Ideal","Lass ein Ziel mit einem Basic Lashing gegen eine feste Oberfläche prallen: 1W4 Impact-Schaden pro 10 Fuß; Avoid Danger halbiert."],
       ["PASSIV","Stable Flight","Voraussetzung: Flying Ace","Mit Basic Lashing auf dir erhalten deine Fernangriffe keinen Nachteil durch Fliegen oder instabilen Stand."],
@@ -56,9 +56,9 @@ COS.abs("sl", "wogen", [
       ["PASSIV","Master of the Skies","Voraussetzung: Group Flight oder Lashing Shot","Solange du Investiture hast, bist du immer mit Gravitation infundiert."]
     ]}
   ]},
-  { id: "illumination", t: "Illumination", p: 226, b: [
+  { id: "illumination", ico: "wogen/illumination", t: "Illumination", p: 226, b: [
     "Die Surge Illumination kann überzeugende Illusionen erschaffen, sichtbare wie hörbare. Diese Fähigkeit ist gemeinhin als Lightweaving bekannt, obwohl sowohl Lightweavers als auch Truthwatchers diese Surge nutzen können.",
-    {t:"talent", n:"Illumination-Surge", akt:"A1", vor:"Attribut: Presence · Radiante Orden: Lightweaver, Truthwatcher", b:[
+    {t:"talent", ico:"wogen/illumination", n:"Illumination-Surge", akt:"A1", vor:"Attribut: Presence · Radiante Orden: {O:lightweavers} Lightweaver, {O:truthwatchers} Truthwatcher", b:[
       "Um eine Illusion zu weben (Lightweave), gibst du 1 oder mehr Investiture aus und infundierst sie in die leere Luft an einem Ort innerhalb deiner Spren-Bindungs-Reichweite. Die Illusion darf die Surge-Größe für deine Ränge in Illumination nicht übersteigen (siehe die Tabelle „Surge-Skalierung“ zu Beginn dieses Kapitels).",
       "Lightweavings sind typischerweise dreidimensionale Hologramme, die einen Charakter, ein Objekt oder ein Phänomen darstellen, das du kennst. Die Illusion besteht aus Licht, samt Bewegung und begleitenden Geräuschen, die durch die Schwingungen deines gebundenen Spren entstehen.",
       "**Einfache und komplexe Illusionen.** Zeigt die Illusion ein einfaches Objekt ohne Geräusche oder Bewegung, verbraucht die Infusion alle 10 Minuten 1 Investiture. Zeigt sie einen Charakter oder ein komplexeres Objekt, verbraucht sie stattdessen jede Runde 1 Investiture. Für die Dauer bleibt die Illusion bestehen, auch wenn du dich außer Reichweite bewegst. Eine komplexe Illusion kannst du bewegen und steuern, wie unter „Illusionen steuern“ beschrieben.",
@@ -108,7 +108,7 @@ COS.abs("sl", "wogen", [
     {t:"talent", n:"Stormlight Reclamation", akt:"FREI", vor:"Voraussetzung: Talent Distracting Illusion", fl:"Du kannst Stormlight aus aktiven Illusionen zurückgewinnen.", b:[
       "Nachdem deine Infusionen zu Beginn deines Zugs ihre infundierte Investiture verbraucht haben, kannst du beliebig viele dieser Infusionen in deiner Reichweite beenden und alle verbleibende Investiture zurückgewinnen, mit der sie infundiert waren."
     ]},
-    {t:"baum", n:"Talentbaum Illumination", x:[
+    {t:"baum", n:"{W:illumination} Talentbaum Illumination", x:[
       ["A1","Distracting Illusion","Voraussetzung: Speak the First Ideal","Gib 1 Investiture aus für eine Illusion von dir oder einem Verbündeten; bis ein Angriff verfehlt, erhalten Angriffe gegen das Ziel einen Nachteil und können nicht streifen."],
       ["SPEZ","Lingering Lightweaving","Voraussetzung: Speak the First Ideal","Infundiere eine Illusion in eine Sphäre; sie bewegt sich mit ihr und verbraucht 1 Investiture pro so vielen Runden, wie du Ränge in Illumination hast."],
       ["A2","Disorienting Flash","Voraussetzung: Distracting Illusion","Gib 1 Investiture aus für einen Lichtausbruch; teste Illumination gegen Cognitive jedes Charakters im Bereich, um ihn Disoriented zu machen."],

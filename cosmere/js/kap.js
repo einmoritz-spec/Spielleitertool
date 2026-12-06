@@ -9,7 +9,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   function ak(k){ var a = AK[k]; return a ? '<span class="ak ' + k + '" title="' + a[1] + '">' + a[0] + "</span>" : ""; }
   function inl(s){
     return esc(s).replace(/\{(A1|A2|A3|FREI|REAKT|PASSIV|SPEZ|OPP|KOMP)\}/g, function(m, k){ return ak(k); })
-      .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*(.+?)\*/g, "<i>$1</i>");
+      .replace(/\{W:(\w+)\} ?([^\s,·<]*)/g, '<span class="nw"><img class="wg" src="img/wogen/$1.webp" alt="">$2</span>').replace(/\{O:(\w+)\} ?([^\s,·<]*)/g, '<span class="nw"><img class="wg og" src="img/orden/$1-glyphe.webp" alt="">$2</span>').replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*(.+?)\*/g, "<i>$1</i>");
   }
   function bl(arr){ return (arr || []).map(blk).join(""); }
   function blk(b){
@@ -25,9 +25,10 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       case "zitat": return '<blockquote class="kzit">' + inl(b.x) + (b.wer ? "<cite>" + inl(b.wer) + "</cite>" : "") + "</blockquote>";
       case "tbl": return '<div class="ktbl">' + (b.h ? "<h4>" + inl(b.h) + "</h4>" : "") + "<table><thead><tr>" + b.head.map(function(x){ return "<th>" + inl(x) + "</th>"; }).join("") + "</tr></thead><tbody>" +
         b.rows.map(function(r){ return "<tr>" + r.map(function(c){ return "<td>" + inl(c) + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>";
-      case "talent": return '<div class="ktal"><div class="kth"><b>' + inl(b.n) + "</b>" + (b.akt ? ak(b.akt) : "") + (b.vor ? '<span class="vor">' + inl(b.vor) + "</span>" : "") + "</div>" + (b.fl ? '<p class="fl">' + inl(b.fl) + "</p>" : "") + bl(b.b) + "</div>";
+      case "talent": return '<div class="ktal"><div class="kth">' + (b.ico ? '<img class="tico" src="img/' + b.ico + '.webp" alt="">' : "") + '<b>' + inl(b.n) + "</b>" + (b.akt ? ak(b.akt) : "") + (b.vor ? '<span class="vor">' + inl(b.vor) + "</span>" : "") + "</div>" + (b.fl ? '<p class="fl">' + inl(b.fl) + "</p>" : "") + bl(b.b) + "</div>";
       case "karte": return '<div class="ktal kkarte"><div class="kth"><b>' + inl(b.n) + "</b>" + (b.k ? '<span class="vor">' + inl(b.k) + "</span>" : "") + "</div>" + bl(b.b) + "</div>";
-      case "orden": return '<div class="kord">' + b.x.map(function(o){ return '<a class="ko' + (o.np ? " np" : "") + '" style="--c:' + o.c + '" onclick="kapZu(\'' + o.id + '\')"><span class="kob" style="background-image:url(img/orden/' + o.id + '-bild.webp)"></span><span class="koz" style="background-image:url(img/orden/' + o.id + '-zeichen.webp)"></span>' + (o.np ? "" : '<span class="kos" style="background-image:url(img/orden/' + o.id + '-spren.webp)"></span>') + (o.np ? '<span class="konp">' + esc(o.np) + "</span>" : "") + '<span class="kot"><b>' + esc(o.n) + "</b><span>" + esc(o.sp) + "</span><small>" + esc(o.su) + "</small><i>" + inl(o.mo) + "</i></span></a>"; }).join("") + "</div>";
+      case "orden": return '<div class="kord">' + b.x.map(function(o){ return '<a class="ko' + (o.np ? " np" : "") + '" style="--c:' + o.c + '" onclick="kapZu(\'' + o.id + '\')"><span class="kob" style="background-image:url(img/orden/' + o.id + '-bild.webp)"></span><span class="koz" style="background-image:url(img/orden/' + o.id + '-zeichen.webp)"></span>' + (o.np ? "" : '<span class="kos" style="background-image:url(img/orden/' + o.id + '-spren.webp)"></span>') + (o.np ? '<span class="konp">' + esc(o.np) + "</span>" : "") + '<span class="kot"><b>' + esc(o.n) + "</b><span>" + esc(o.sp) + "</span><small>" + o.su.split(" · ").map(function(x){ return '<span class="nw">' + inl(x) + "</span>"; }).join(" · ") + "</small><i>" + inl(o.mo) + "</i></span></a>"; }).join("") + "</div>";
+      case "wogen": return '<div class="kwog">' + b.x.map(function(o){ return '<a class="kw" onclick="kapZu(\'' + o.id + '\')"><span class="kwb" style="background-image:url(img/wogen/' + o.id + '-bild.webp)"></span><img class="kwg" src="img/wogen/' + o.id + '.webp" alt=""><span class="kwt"><b>' + esc(o.n) + "</b><small>" + esc(o.att) + "</small><i>" + inl(o.kurz) + "</i><span>" + inl(o.or) + "</span></span></a>"; }).join("") + "</div>";
       case "baum": return '<div class="kbaum"><h4>' + inl(b.n) + "</h4>" + b.x.map(function(r){ return '<div class="kbn">' + ak(r[0]) + "<b>" + inl(r[1]) + "</b>" + (r[2] ? '<span class="vor">' + inl(r[2]) + "</span>" : "") + (r[3] ? "<span>" + inl(r[3]) + "</span>" : "") + "</div>"; }).join("") + "</div>";
     }
     return "";
@@ -36,9 +37,9 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   window.kapHtml = function(K, buch){
     var A = K.abschnitte;
     var side = '<nav class="skap" id="skap"><button class="fold" title="Einklappen" onclick="kapFold()">‹</button>' +
-      A.map(function(a){ return '<a data-id="' + a.id + '" onclick="kapZu(\'' + a.id + '\')">' + esc(a.t) + "</a>"; }).join("") + "</nav>";
+      A.map(function(a){ return '<a data-id="' + a.id + '" onclick="kapZu(\'' + a.id + '\')">' + (a.ico ? '<img class="sico" src="img/' + a.ico + '.webp" alt="">' : "") + esc(a.t) + "</a>"; }).join("") + "</nav>";
     var txt = A.map(function(a){
-      return '<section class="kab" id="kab-' + a.id + '"><h2>' + inl(a.t) + (a.p ? pgl(buch, a.p) : "") + "</h2>" + bl(a.b) + "</section>";
+      return '<section class="kab" id="kab-' + a.id + '"><h2>' + (a.ico ? '<img class="hico" src="img/' + a.ico + '.webp" alt="">' : "") + inl(a.t) + (a.p ? pgl(buch, a.p) : "") + "</h2>" + bl(a.b) + "</section>";
     }).join("");
     return '<div class="kap' + (window.__kapZu ? " zu" : "") + '">' + side + '<div class="ktext">' + txt + "</div></div>";
   };

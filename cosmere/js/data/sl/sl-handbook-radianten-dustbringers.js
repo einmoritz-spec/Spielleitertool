@@ -1,5 +1,5 @@
 COS.abs("sl", "radianten", [
-  { id: "dustbringers", t: "Dustbringers", p: 132, b: [
+  { id: "dustbringers", ico: "orden/dustbringers-glyphe", t: "Dustbringers", p: 132, b: [
     "*Eine barfüßige Dustbringer gleitet über den Boden, als wäre er Eis, auf der Flucht vor den verfolgenden Soldaten. Endlich außerhalb der Zone ziviler Opfer wirbelt sie herum und entfesselt einen Flammenstoß, der ihren Feind verwüstet.*",
     "*Beim Gleiten durch das Atrium schleift ein Dustbringer die oberste Schicht des Bodens in seinem Kielwasser ab und wirbelt den entstehenden Staub auf. Er gleitet hinter die Wolke, sammelt die Unschuldigen ein, die sich hinter einem umgestürzten Tisch kauern, und führt sie in Sicherheit.*",
     "*Mit geduldigen Strichen seiner Finger schabt ein Dustbringer unter dem aufmerksamen Blick seines Ashspren-Partners den Metallbarren herunter. Da! Endlich hat er genau die Form, die er braucht, um das kaputte Heatrial zu reparieren; seine Besitzer werden es in diesem brutalen Winter warm haben.*",
@@ -139,7 +139,7 @@ COS.abs("sl", "radianten", [
       ["SPEZ","Take Squire (Dustbringer)","Voraussetzung: Speak the Third Ideal","Du kannst einen Squire wählen und ihm eine oder beide deiner Surges gewähren. Du kannst bis zu so viele Squires haben, wie dein aktuelles Ideal beträgt."],
       ["SPEZ","Fourth Ideal (Dustbringer)","Voraussetzung: Level 13+; Speak the Third Ideal","Wenn du das Ziel „Speak the Fourth Ideal“ erreichst, wirst du Empowered und kannst Radiantes Shardplate manifestieren."]
     ]},
-    {t:"baum", n:"Dustbringer – Division (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Dustbringer – {W:division} Division (Surge, siehe Kapitel 6)", x:[
       ["SPEZ","Bodily Decay","Voraussetzung: Speak the First Ideal","Wenn du mit einem Division-Angriff triffst, kannst du {OPP} ausgeben, um ein Ziel dieses Angriffs eine Injury erleiden zu lassen."],
       ["A1","Eroding Escape","Voraussetzung: Speak the First Ideal","Gib 1 oder mehr Investiture aus, um entsprechend viele Effekte zu beenden, die die Condition Restrained oder Immobilized verursachen."],
       ["SPEZ","Igniting Division","","Wenn du Division nutzt, gib 1 oder mehr Investiture aus, um den Raum des Ziels in Brand zu setzen und laufenden Schaden in Höhe deines Division-Modifikators zu verursachen."],
@@ -149,7 +149,7 @@ COS.abs("sl", "radianten", [
       ["PASSIV","Devastating Division","","Wenn du für Division Schaden würfelst, würfle einen zusätzlichen Schadenswürfel."],
       ["SPEZ","Unleashed Entropy","","Die Nutzung des Skills Division kostet dich ein {A1} weniger. Dein Division-Under-Pressure-SG sinkt um 5."]
     ]},
-    {t:"baum", n:"Dustbringer – Abrasion (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Dustbringer – {W:abrasion} Abrasion (Surge, siehe Kapitel 6)", x:[
       ["PASSIV","Frictionless Motion","Voraussetzung: Speak the First Ideal","Solange du mit Abrasion infundiert bist, steigt deine Bewegung um 10 und du ignorierst Slowed."],
       ["SPEZ","Reverse Abrasion","Voraussetzung: Speak the First Ideal","Du kannst die Reibung eines Objekts oder Bereichs erhöhen, schwieriges Gelände aufheben und einen Vorteil bei der Interaktion damit gewähren."],
       ["PASSIV","Graceful Skating","","Wenn du Skate nutzt und seine Free Action Move einsetzt, bist du nicht auf Bewegung in gerader Linie beschränkt."],

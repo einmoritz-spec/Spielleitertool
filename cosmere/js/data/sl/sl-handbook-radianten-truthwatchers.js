@@ -1,5 +1,5 @@
 COS.abs("sl", "radianten", [
-  { id: "truthwatchers", t: "Truthwatchers", p: 180, b: [
+  { id: "truthwatchers", ico: "orden/truthwatchers-glyphe", t: "Truthwatchers", p: 180, b: [
     "*Ein Stormform schleicht durch eine Seitengasse und jagt einen Fliehenden – dann brechen Ranken aus einer illusorischen Wand und nageln den Regal an das gegenüberliegende Gebäude. Ein Truthwatcher folgt den Zweigen von seinem getarnten Ast-Pfad aus und grinst. Klappt jedes Mal.*",
     "*Während der angespannten Verhandlung hat der Truthwatcher zurückgestanden und andere reden lassen. Doch nachdem der Highlord ein weiteres Stück unwissenden Unsinn von sich gibt, ist es genug. Der Truthwatcher tritt vor und beschwört eine Illusion des großartigen Anführers, der der Highlord hätte sein können, wäre er ein besserer Mann. Die Stimme des Highlords zittert, bevor sie verstummt, und der Truthwatcher tritt zurück, damit die Gespräche weitergehen können.*",
     "*Während die rote Kristallgestalt ihres Mistspren-Partners über ihrem Kopf schwebt, meditiert eine Enlightened Truthwatcher und versucht, sich in eine Vision der alten Radianten zu versetzen. Könnte sie nur die Geheimnisse der uralten Fabrial-Technik ergründen, würde das alles revolutionieren.*",
@@ -172,7 +172,7 @@ COS.abs("sl", "radianten", [
       ["REAKT","Alter Fortune","","Würfle vorab W20 in Höhe von 1 + deinem Tier. Du kannst W20-Würfe von Feinden und Verbündeten durch diese Zahlen ersetzen."],
       ["PASSIV","Vision Void","","Du und Verbündete in deiner Spren-Bindungs-Reichweite seid immun gegen Feindeffekte, die eure Würfel neu würfeln, und Feinde können keine Visionen von Ereignissen sehen, die du beeinflusst."]
     ]},
-    {t:"baum", n:"Truthwatcher – Progression (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Truthwatcher – {W:progression} Progression (Surge, siehe Kapitel 6)", x:[
       ["A2","Injury Regrowth","Voraussetzung: Speak the First Ideal","Gib 2 Investiture aus, damit sich ein Ziel von einer vorübergehenden Injury erholt, oder 3 Investiture für eine dauerhafte."],
       ["A2","Explosive Growth","Voraussetzung: Speak the First Ideal","Gib 1 Investiture aus, um Pflanzen in einem Bereich explosiv wachsen zu lassen. Führe einen Progression-Angriff gegen Physical gegen jeden Charakter deiner Wahl aus und würfle 2W4 Impact- oder Keen-Schaden."],
       ["SPEZ","Swift Regeneration","Voraussetzung: Progression 2+","Wenn du Regenerate nutzt, erhältst du Health in Höhe von 1W6 + deinem Progression-Modifikator zurück. Solange du Investiture hast, können du und deine Regrowth-Ziele euren Progression-Modifikator auf Injury-Würfe addieren."],
@@ -182,7 +182,7 @@ COS.abs("sl", "radianten", [
       ["A3","From the Brink","Voraussetzung: Progression 3+","Gib 3 Investiture aus, um einem willigen Charakter, der in der letzten Minute gestorben ist, das Leben zurückzugeben."],
       ["PASSIV","Font of Life","","Progression und seine Talente kosten dich ein {A1} weniger."]
     ]},
-    {t:"baum", n:"Truthwatcher – Illumination (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Truthwatcher – {W:illumination} Illumination (Surge, siehe Kapitel 6)", x:[
       ["A1","Distracting Illusion","Voraussetzung: Speak the First Ideal","Gib 1 Investiture aus, um eine Illusion deiner selbst oder eines Verbündeten zu weben. Bis ein Angriff das Ziel verfehlt, erhalten Angriffe gegen es einen Nachteil und können nicht streifen."],
       ["SPEZ","Lingering Lightweavings","Voraussetzung: Speak the First Ideal","Du kannst eine Illusion in eine Sphere infundieren. Die Illusion bewegt sich mit der Sphere und verbraucht 1 Investiture pro so vielen Rounds, wie du Ränge in Illumination hast."],
       ["A2","Disorienting Flash","","Gib 1 Investiture aus, um Licht in einem Bereich zu projizieren und Illumination gegen Cognitive jedes Charakters zu testen, um ihn Disoriented zu machen."],

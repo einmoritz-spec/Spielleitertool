@@ -1,7 +1,7 @@
 COS.abs("sl", "wogen", [
-  { id: "cohesion", t: "Cohesion", p: 217, b: [
+  { id: "cohesion", ico: "wogen/cohesion", t: "Cohesion", p: 217, b: [
     "Die Surge Cohesion erlaubt dir, Objekte bis hinab zu ihren Axi zu verändern – den Teilchen, aus denen alle Materie besteht. Cohesion, oft als Stoneshaping bekannt, erlaubt selbst ihren unerfahrensten Nutzern, Stein zu formen, als wäre er weicher Ton.",
-    {t:"talent", n:"Cohesion-Surge", akt:"A1", vor:"Attribut: Willpower · Radiante Orden: Stoneward, Willshaper", b:[
+    {t:"talent", ico:"wogen/cohesion", n:"Cohesion-Surge", akt:"A1", vor:"Attribut: Willpower · Radiante Orden: {O:stonewards} Stoneward, {O:willshapers} Willshaper", b:[
       "Infundiere 1 oder mehr Investiture in ein unbeaufsichtigtes Objekt oder einen Teil einer Oberfläche aus Stein in deiner Reichweite; dazu brauchst du eine freie Hand und musst das Ziel berühren. Die Infusion verbraucht jede Runde 1 Investiture, und für die Dauer wird der Stein formbar und weich wie Ton. Wenn du diese Surge aktivierst, kannst du den Stein als Teil dieser Aktion sofort grob formen, aufwendigeres Formen braucht aber mehr Zeit (siehe „Stein formen“).",
       "Das Objekt oder der Teil der Oberfläche darf die Surge-Größe für deine Ränge in Cohesion nicht übersteigen (siehe die Tabelle „Surge-Skalierung“ zu Beginn dieses Kapitels).",
       "Du kannst diese Surge nicht auf Charaktere anwenden, nicht auf Invested Objekte (wie Shardplate) und nicht auf Objekte, die mit Stormlight infundiert sind (wie infundierte Sphären oder Objekte unter dem Effekt von Surges)."
@@ -42,7 +42,7 @@ COS.abs("sl", "wogen", [
     {t:"talent", n:"Unbound Cohesion", akt:"PASSIV", vor:"Voraussetzung: Cohesion 4+; Talent Through the Stone", fl:"Dein Stoneshaping geht über ein einzelnes Material hinaus und erlaubt dir, nahezu jedes Material aufzuweichen und zu formen.", b:[
       "Du kannst Cohesion und ihre Talente nicht nur auf Stein anwenden, sondern auf jedes feste Material, das nicht lebendig, Invested oder mit Stormlight infundiert ist."
     ]},
-    {t:"baum", n:"Talentbaum Cohesion", x:[
+    {t:"baum", n:"{W:cohesion} Talentbaum Cohesion", x:[
       ["A2","Stone Spear","Voraussetzung: Speak the First Ideal","Gib 1 Investiture aus für einen Fern-Cohesion-Angriff gegen Physical eines Ziels innerhalb von 60 Fuß; 2W4 Impact-Schaden."],
       ["A2","Memories of Stone","Voraussetzung: Speak the First Ideal","Gib 1 Investiture aus, um mit berührtem Stein zu kommunizieren; zum Deuten ggf. Cohesion-Test (SG nach SL)."],
       ["A1","Sinkhole","Voraussetzung: Stone Spear","Gib 1 Investiture aus und teste Cohesion gegen Cognitive gewählter Ziele auf Steinboden; bei Erfolg sinken sie ein und sind Immobilized."],
@@ -53,9 +53,9 @@ COS.abs("sl", "wogen", [
       ["SPEZ","Flowing Earth","Voraussetzung: True Stoneshaping","Forme nach dem Einsatz von Cohesion den Stein unter dir und lass dich bis zu 5 Fuß × deine Ränge in Cohesion in beliebige Richtung schieben."]
     ]}
   ]},
-  { id: "division", t: "Division", p: 220, b: [
+  { id: "division", ico: "wogen/division", t: "Division", p: 220, b: [
     "Die Surge Division erlaubt dir, zu zerstören und zerfallen zu lassen: Dein Ziel verkümmert, zerbröselt zu Staub oder fällt auf andere Weise auseinander.",
-    {t:"talent", n:"Division-Surge", akt:"A2", vor:"Attribut: Intellect · Radiante Orden: Dustbringer, Skybreaker", b:[
+    {t:"talent", ico:"wogen/division", n:"Division-Surge", akt:"A2", vor:"Attribut: Intellect · Radiante Orden: {O:dustbringers} Dustbringer, {O:skybreakers} Skybreaker", b:[
       "Mit dieser Surge kannst du einen Charakter, ein Objekt oder einen Bereich in deiner Reichweite zerfallen lassen. Du brauchst eine freie Hand und musst das Ziel berühren.",
       "**Einen Charakter zum Ziel nehmen.** Du kannst einen Charakter unabhängig von seiner Größe zum Ziel nehmen. Gib 1 Investiture aus, um einen Nahkampf-Division-Angriff gegen die Spiritual-Verteidigung des Ziels zu machen, und würfle 3W4 Spirit-Schaden. Sinkt das Ziel dadurch auf 0 Health, zerfällt es zu Staub und stirbt. Die Größe der Schadenswürfel steigt mit deinen Rängen in Division; bei 2 Rängen würfelst du 3W6 (statt 3W4) und so weiter. Wie üblich addierst du bei einem Treffer deinen Division-Modifikator zum Schaden und kannst bei einem Fehlschlag 1 Focus ausgeben, um zu streifen.",
       "**Ein Objekt oder einen Bereich zum Ziel nehmen.** Um ein Objekt oder den Inhalt eines Bereichs zu zerstören, gibst du so viel Investiture aus, wie Surge-Ränge nötig sind, um ein Ziel dieser Größe zu beeinflussen: 1 für Small, 2 für Medium und so weiter. Wie üblich darf das Objekt oder der Bereich die Surge-Größe für deine Ränge in Division nicht übersteigen (siehe die Tabelle „Surge-Skalierung“ zu Beginn dieses Kapitels), selbst wenn du mehr Investiture hast.",
@@ -107,7 +107,7 @@ COS.abs("sl", "wogen", [
     {t:"talent", n:"Unleashed Entropy", akt:"PASSIV", vor:"Voraussetzung: Talent Spark Sending oder Gout of Flame", fl:"Du bist so mächtig geworden, dass es dir fast beunruhigend leicht fällt, alles um dich herum zu zerstören.", b:[
       "Division (aber nicht ihre Talente) kostet dich ein {A1} weniger. Außerdem sinken deine SG in der Tabelle „Division unter Druck“ um 5."
     ]},
-    {t:"baum", n:"Talentbaum Division", x:[
+    {t:"baum", n:"{W:division} Talentbaum Division", x:[
       ["SPEZ","Bodily Decay","Voraussetzung: Speak the First Ideal","Triffst du mit einem Division-Angriff, kannst du {OPP} ausgeben, damit ein Ziel eine Injury erleidet."],
       ["A1","Eroding Escape","Voraussetzung: Speak the First Ideal","Gib 1 oder mehr Investiture aus, um ebenso viele Effekte zu beenden, die Restrained oder Immobilized verursachen."],
       ["SPEZ","Igniting Division","Voraussetzung: Bodily Decay","Gib beim Einsatz von Division 1 oder mehr Investiture aus, um den Raum des Ziels in Brand zu setzen; laufender Schaden in Höhe deines Division-Modifikators."],

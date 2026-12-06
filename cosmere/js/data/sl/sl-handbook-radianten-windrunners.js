@@ -1,5 +1,5 @@
 COS.abs("sl", "radianten", [
-  { id: "windrunners", t: "Windrunners", p: 198, b: [
+  { id: "windrunners", ico: "orden/windrunners-glyphe", t: "Windrunners", p: 198, b: [
     "*Eine ritterliche, leuchtende Gestalt stürzt durch die Wolken, begleitet von ihrem flatternden Honorspren-Partner, und kommt kurz über dem Boden abrupt zum Stehen. Die Ritterin stellt sich schützend vor eine kauernde Familie und richtet ihre Waffe auf den Feind. Heute kommt keinem Unschuldigen etwas zu Leide, nicht solange die Windrunner noch atmet.*",
     "*Ein Windrunner prescht durch einen Flur, umgeben von Feinden. Der Radiante lässt zuerst die Waffen zweier Gegner aneinanderkleben, schmettert dann einen weiteren Gegner gegen die Wand und klebt ihn dort fest. Schließlich streicht der Windrunner Stormlight auf den Boden, um jeden zu fangen, der versucht, ihm zu folgen. Doch eine Verfolgung ist unwahrscheinlich – seine Feinde waren zu verwirrt davon, dass der Windrunner von der Decke aus kämpfte.*",
     "*Einer nach dem anderen berührt ein Windrunner Felsbrocken, so groß wie er selbst. Jedes der riesigen Trümmerstücke fliegt kurz zur Seite, bevor es wieder der Herrschaft der Schwerkraft erliegt, und bringt den Radianten einen Schritt näher an die darunter begrabenen Überlebenden. In wenigen Augenblicken sind sie frei.*",
@@ -141,7 +141,7 @@ COS.abs("sl", "radianten", [
       ["SPEZ","Take Squire (Windrunner)","Voraussetzung: Speak the Third Ideal","Wähle nicht-radiante Charaktere als Squires und gewähre ihnen eine oder beide Surges. Sie können auch Breathe Stormlight, Enhance und Regenerate nutzen. Die Höchstzahl der Squires entspricht dem Doppelten deines Levels."],
       ["SPEZ","Fourth Ideal (Windrunner)","Voraussetzung: Level 13+; Speak the Third Ideal","Wenn du das Ziel „Speak the Fourth Ideal“ erreichst, wirst du Empowered und kannst Radiantes Shardplate manifestieren."]
     ]},
-    {t:"baum", n:"Windrunner – Gravitation (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Windrunner – {W:gravitation} Gravitation (Surge, siehe Kapitel 6)", x:[
       ["A1","Flying Ace","Voraussetzung: Speak the First Ideal","Fliege bis zu deiner Gravitationsrate, die dauerhaft auf 40 Fuß steigt. Du kannst 1 Focus ausgeben, um während dieses Flugs einen Nahkampfwaffen-Angriff auszuführen."],
       ["PASSIV","Gravitational Slam","Voraussetzung: Speak the First Ideal","Nutze ein Basic Lashing, um ein Ziel gegen eine feste Oberfläche prallen zu lassen, und verursache 1W4 Impact-Schaden pro 10 Fuß Bewegung. Das Ziel kann Avoid Danger nutzen, um den Schaden zu halbieren."],
       ["PASSIV","Stable Flight","","Solange du ein Basic Lashing auf dich selbst aufrechterhältst, erhalten deine Fernangriffe keinen Nachteil durch Fliegen oder instabilen Stand."],
@@ -151,7 +151,7 @@ COS.abs("sl", "radianten", [
       ["PASSIV","Aerial Squadron","Voraussetzung: Gravitation 3+","Du kannst deinen Group Flight im Kampf nutzen."],
       ["PASSIV","Master of the Skies","","Solange du Investiture hast, bist du immer mit Gravitation infundiert."]
     ]},
-    {t:"baum", n:"Windrunner – Adhesion (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Windrunner – {W:adhesion} Adhesion (Surge, siehe Kapitel 6)", x:[
       ["FREI","Stormlight Reclamation","Voraussetzung: Speak the First Ideal","Beende Adhesion-Infusionen in Reichweite und gewinne ihre verbleibende Investiture zurück."],
       ["SPEZ","Binding Strike","Voraussetzung: Speak the First Ideal","Du kannst Adhesion nahtlos bei deinen Nahkampfangriffen einsetzen; nach einem Treffer mit einem Nahkampfangriff kannst du {OPP} ausgeben."],
       ["PASSIV","Extended Adhesion","","Deine Full Lashings verbrauchen nur 1 Investiture pro so vielen Rounds, wie du Ränge in Adhesion hast."],

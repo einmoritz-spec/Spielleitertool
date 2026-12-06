@@ -1,5 +1,5 @@
 COS.abs("sl", "radianten", [
-  { id: "elsecallers", t: "Elsecallers", p: 148, b: [
+  { id: "elsecallers", ico: "orden/elsecallers-glyphe", t: "Elsecallers", p: 148, b: [
     "*Mit einem donnernden Krachen durchbricht ein Felsbrocken die Außenmauer. Dahinter glühen rote Augen durch den Staub. Dann erscheint eine Elsecaller wie aus dem Nichts neben dem Schutt. Mit einem Aufflackern von Stormlight verfestigt sie den Staub zu Stein und verschließt die Bresche wieder. Schön ist das nicht, aber es verschafft ihnen Zeit.*",
     "*Eine Elsecaller richtet ihren Blick auf das Cognitive Realm, während ihre Inkspren-Partnerin auf ihrer Schulter Wache hält. Dort, hinter dieser Mauer: ein Deadeye! Mit einem warnenden Ruf an ihre Gefährten berührt sie die Holztür und verwandelt sie in eine kurze Kaskade aus Wasser, dann tritt sie hindurch, um den verräterischen Shardbearer zu ergreifen.*",
     "*Ein Elsecaller kauert mit dem Rücken zur Morgendämmerung, balanciert anmutig und liest im Licht der aufgehenden Sonne ein Buch über azische Militärstrategie. Äußerst effizient, Körper und Geist gleichzeitig zu trainieren.*",
@@ -129,7 +129,7 @@ COS.abs("sl", "radianten", [
       ["SPEZ","Take Squire (Elsecaller)","Voraussetzung: Speak the Third Ideal","Wähle nicht-radiante Charaktere als Squires und gewähre ihnen eine oder beide Surges. Sie können auch Breathe Stormlight, Enhance und Regenerate nutzen. Die Höchstzahl der Squires entspricht deinem Ideal."],
       ["SPEZ","Fourth Ideal (Elsecaller)","Voraussetzung: Level 13+; Speak the Third Ideal","Wenn du das Ziel „Speak the Fourth Ideal“ erreichst, wirst du Empowered und kannst Radiantes Shardplate manifestieren."]
     ]},
-    {t:"baum", n:"Elsecaller – Transformation (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Elsecaller – {W:transformation} Transformation (Surge, siehe Kapitel 6)", x:[
       ["REAKT","Soulcast Defense","Voraussetzung: Speak the First Ideal","Bevor du oder ein Verbündeter von einem Projektil getroffen wird, gib 1 Investiture aus, um Transformation zu testen (SG entspricht dem auslösenden Angriff). Bei Misserfolg streift das Projektil. Bei Erfolg verfehlt es und wird zu einer Essence."],
       ["A2","Living Soulcasting","Voraussetzung: Speak the First Ideal","Gib 1 Investiture aus und führe einen Nahkampf-Transformation-Angriff gegen Spiritual eines lebenden Organismus aus, würfle 3W4 Spirit-Schaden. Das Ziel stirbt, wenn es auf 0 Health sinkt."],
       ["PASSIV","Soulcast Parry","","Du kannst Soulcast Defense gegen Nahkampfwaffen-Angriffe nutzen."],
@@ -139,7 +139,7 @@ COS.abs("sl", "radianten", [
       ["PASSIV","Persistent Transformation","Voraussetzung: Transformation 2+","Wenn du nicht lebende Objekte verwandelst, ist dein maximaler SG 15. Außerdem kannst du Soulcasting erneut versuchen, musst bei Erfolg aber 1 zusätzliche Investiture pro jüngstem Soulcasting-Misserfolg ausgeben."],
       ["PASSIV","Expansive Transmuter","","Das Soulcasting nicht lebenden Materials kostet 2 Investiture weniger."]
     ]},
-    {t:"baum", n:"Elsecaller – Transportation (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Elsecaller – {W:transportation} Transportation (Surge, siehe Kapitel 6)", x:[
       ["PASSIV","Cognitive Farsight","Voraussetzung: Speak the First Ideal","Du kannst Dinge im Cognitive Realm bis zu einer Entfernung von 3 × deiner Spren-Bindungs-Reichweite erkennen. Solange du Investiture hast, kannst du Norden und die Richtung zur nächsten Siedlung bestimmen."],
       ["REAKT","Realmic Evasion","Voraussetzung: Speak the Second Ideal","Bevor du von einem Angriff getroffen wirst, gib 1 Investiture aus und teste Transportation (SG entspricht dem auslösenden Angriff). Bei Misserfolg streift der Angriff. Bei Erfolg verfehlt er."],
       ["PASSIV","Cognitive Vision","","Wenn du Transportation nutzt, um ins Cognitive Realm zu blicken, kannst du die Absicht eines Feindes erfahren, indem du Transportation gegen Cognitive testest, und etwas über deine unmittelbare Umgebung lernen."],

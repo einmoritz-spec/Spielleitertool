@@ -1,7 +1,7 @@
 COS.abs("sl", "wogen", [
-  { id: "abrasion", t: "Abrasion", p: 212, b: [
+  { id: "abrasion", ico: "wogen/abrasion", t: "Abrasion", p: 212, b: [
     "Die Surge Abrasion verändert die Reibungskraft an der Oberfläche eines Objekts, meist indem sie sie nahezu aufhebt.",
-    {t:"talent", n:"Abrasion-Surge", akt:"A1", vor:"Attribut: Speed · Radiante Orden: Dustbringer, Edgedancer", b:[
+    {t:"talent", ico:"wogen/abrasion", n:"Abrasion-Surge", akt:"A1", vor:"Attribut: Speed · Radiante Orden: {O:dustbringers} Dustbringer, {O:edgedancers} Edgedancer", b:[
       "Gib 1 oder mehr Investiture aus, um ein Objekt oder einen Teil einer Oberfläche in deiner Reichweite zu infundieren und nahezu reibungsfrei zu machen; dazu brauchst du eine freie Hand und musst das Ziel berühren. Diese Infusion verbraucht jede Runde 1 Investiture, und für die Dauer gleitet das Objekt oder die Oberfläche frei.",
       "Das Ziel darf die Surge-Größe für deine Ränge in Abrasion nicht übersteigen (siehe die Tabelle „Surge-Skalierung“ zu Beginn dieses Kapitels).",
       "Du kannst diese Surge nicht auf andere Charaktere anwenden, nicht auf Invested Objekte (wie Shardplate) und nicht auf Objekte, die mit Stormlight infundiert sind (wie infundierte Sphären oder Objekte unter dem Effekt von Surges).",
@@ -44,7 +44,7 @@ COS.abs("sl", "wogen", [
     {t:"talent", n:"Stormlight Reclamation", akt:"FREI", vor:"Voraussetzung: Talent Reverse Abrasion", fl:"Du kannst Stormlight aus aktiven Infusionen zurückgewinnen.", b:[
       "Nachdem deine Infusionen zu Beginn deines Zugs ihre infundierte Investiture verbraucht haben, kannst du beliebig viele dieser Infusionen in deiner Reichweite beenden und alle verbleibende Investiture zurückgewinnen, mit der sie infundiert waren."
     ]},
-    {t:"baum", n:"Talentbaum Abrasion", x:[
+    {t:"baum", n:"{W:abrasion} Talentbaum Abrasion", x:[
       ["PASSIV","Frictionless Motion","Voraussetzung: Speak the First Ideal","Infundiert mit Abrasion: Bewegung +10, ignoriere Slowed."],
       ["SPEZ","Reverse Abrasion","Voraussetzung: Speak the First Ideal","Erhöhe die Reibung eines Objekts oder Bereichs, hebe schwieriges Gelände auf und gib einen Vorteil beim Umgang damit."],
       ["PASSIV","Graceful Skating","Voraussetzung: Frictionless Motion","Beim Skate bist du nicht auf eine gerade Linie beschränkt."],
@@ -55,9 +55,9 @@ COS.abs("sl", "wogen", [
       ["PASSIV","Smooth Operator","Voraussetzung: Distant Surgebinding oder Slippery Target","Solange du Investiture hast, bist du mit Abrasion infundiert, und Skate kostet 1 Focus weniger."]
     ]}
   ]},
-  { id: "adhesion", t: "Adhesion", p: 215, b: [
+  { id: "adhesion", ico: "wogen/adhesion", t: "Adhesion", p: 215, b: [
     "Die Surge Adhesion bindet Dinge aneinander. Das können physische Objekte sein oder, bei fortgeschritteneren Surgebinders wie Bondsmiths, spirituelle Connections. Adhesion-Infusionen dienen meist einem Full Lashing, bei dem der Surgebinder zwei physische Objekte aneinanderheftet, indem er Luftdruck und Widerstand manipuliert.",
-    {t:"talent", n:"Adhesion-Surge", akt:"A1", vor:"Attribut: Presence · Radiante Orden: Bondsmith, Windrunner", b:[
+    {t:"talent", ico:"wogen/adhesion", n:"Adhesion-Surge", akt:"A1", vor:"Attribut: Presence · Radiante Orden: {O:bondsmiths} Bondsmith, {O:windrunners} Windrunner", b:[
       "Für ein Full Lashing gibst du 1 oder mehr Investiture aus und infundierst sie in zwei nicht gesicherte Objekte in deiner Reichweite, die höchstens 5 Fuß voneinander entfernt sind; du brauchst eine freie Hand und musst die Ziele berühren. Die Infusion verbraucht jede Runde 1 Investiture, und die beiden Objekte kleben für die Dauer aneinander.",
       "Jedes Zielobjekt darf die Surge-Größe für deine Ränge in Adhesion nicht übersteigen (siehe die Tabelle „Surge-Skalierung“ zu Beginn dieses Kapitels).",
       "Wenn du willst, kann eines der beiden Objekte stattdessen der Boden, eine Wand, eine Decke oder eine ähnliche Oberfläche sein; diese Oberfläche kannst du unabhängig von ihrer Größe zum Ziel nehmen. Du kannst diese Surge nicht auf Charaktere anwenden, nicht auf Invested Objekte (wie Shardplate) und nicht auf Objekte, die mit Stormlight infundiert sind (wie infundierte Sphären oder Objekte unter dem Effekt von Surges)."
@@ -97,7 +97,7 @@ COS.abs("sl", "wogen", [
     {t:"talent", n:"Superior Bond", akt:"PASSIV", vor:"Voraussetzung: Talent Adhesive Trap oder Extended Adhesion", fl:"Deine Full Lashings können nur von den Stärksten gebrochen werden.", b:[
       "Versucht ein Charakter, eines deiner Full Lashings zu brechen, und ist sein Strength-Attribut kleiner oder gleich deinen Rängen in Adhesion, gewinnst du den Vergleichstest automatisch, ohne dass einer von euch würfelt."
     ]},
-    {t:"baum", n:"Talentbaum Adhesion", x:[
+    {t:"baum", n:"{W:adhesion} Talentbaum Adhesion", x:[
       ["FREI","Stormlight Reclamation","Voraussetzung: Speak the First Ideal","Beende Adhesion-Infusionen in Reichweite und gewinne ihre restliche Investiture zurück."],
       ["SPEZ","Binding Strike","Voraussetzung: Speak the First Ideal","Nach einem Nahkampftreffer: Nutze Adhesion für {OPP} oder 2 Focus ohne Aktion an einem Besitz des Ziels."],
       ["PASSIV","Distant Surgebinding","Voraussetzung: Stormlight Reclamation","Nutze deine Surges und ihre Talente, als betrüge deine Reichweite 20 Fuß."],

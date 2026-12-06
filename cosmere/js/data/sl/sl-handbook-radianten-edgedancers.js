@@ -1,5 +1,5 @@
 COS.abs("sl", "radianten", [
-  { id: "edgedancers", t: "Edgedancers", p: 140, b: [
+  { id: "edgedancers", ico: "orden/edgedancers-glyphe", t: "Edgedancers", p: 140, b: [
     "*Ein Schemen gleitet durch den Kampf – und hinter ihr folgt ihr Cultivationspren-Partner in einer Linie aus kristallbesetzten Ranken. Die Edgedancer rutscht über Hindernisse und durch enge Spalten, während Feinde vergeblich in die Luft hinter ihr schlagen. Wo immer sie vorbeigleitet, schließen sich die Wunden der Verbündeten, leuchtend vor Stormlight, während Feinde Schnitte und Prellungen an sich entdecken, die sie kaum bemerken.*",
     "*Über der eingestürzten Treppe schreien Verletzte im zweiten Stock. Ein Edgedancer zieht ein Ranken-Knospen-Samenkorn aus der Tasche und infundiert es mit Stormlight, sodass ein Schwall Ranken zur oberen Ebene emporschießt. Behände klettert er hinauf, heilt die Verwundeten, bringt sie in Sicherheit und zieht zum nächsten Haus weiter.*",
     "*Eine Edgedancer bereitet das Gemeindehaus für die nächste Gruppe Bewohner vor, die Halt und Trost suchen. Die jüngste Schlacht war brutal, und die Menschen dieser Stadt haben so viele Liebste verloren. Das Mindeste, was die Ritterin tun kann, ist, ihnen einen sicheren Raum zum Reden und Trauern zu geben.*",
@@ -137,7 +137,7 @@ COS.abs("sl", "radianten", [
       ["SPEZ","Take Squire (Edgedancer)","Voraussetzung: Speak the Third Ideal","Wähle nicht-radiante Charaktere als Squires und gewähre ihnen eine oder beide Surges. Sie können auch Breathe Stormlight, Enhance und Regenerate nutzen. Die Höchstzahl der Squires entspricht deinem Ideal."],
       ["SPEZ","Fourth Ideal (Edgedancer)","Voraussetzung: Level 13+; Speak the Third Ideal","Wenn du das Ziel „Speak the Fourth Ideal“ erreichst, wirst du Empowered und kannst Radiantes Shardplate manifestieren."]
     ]},
-    {t:"baum", n:"Edgedancer – Progression (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Edgedancer – {W:progression} Progression (Surge, siehe Kapitel 6)", x:[
       ["A2","Injury Regrowth","Voraussetzung: Speak the First Ideal","Gib 2 Investiture aus, damit sich ein Ziel von einer vorübergehenden Injury erholt, oder 3 Investiture für eine dauerhafte."],
       ["A2","Explosive Growth","Voraussetzung: Speak the First Ideal","Gib 1 Investiture aus, um Pflanzen in einem Bereich explosiv wachsen zu lassen. Führe einen Progression-Angriff gegen Physical gegen jeden Charakter deiner Wahl aus und würfle 2W4 Impact- oder Keen-Schaden."],
       ["SPEZ","Swift Regeneration","Voraussetzung: Progression 2+","Wenn du Regenerate nutzt, erhältst du Health in Höhe von 1W6 + deinem Progression-Modifikator zurück. Solange du Investiture hast, können du und deine Regrowth-Ziele euren Progression-Modifikator auf Injury-Würfe addieren."],
@@ -147,7 +147,7 @@ COS.abs("sl", "radianten", [
       ["A3","From the Brink","Voraussetzung: Progression 3+","Gib 3 Investiture aus, um einem willigen Charakter, der in der letzten Minute gestorben ist, das Leben zurückzugeben."],
       ["PASSIV","Font of Life","","Progression und seine Talente kosten dich ein {A1} weniger."]
     ]},
-    {t:"baum", n:"Edgedancer – Abrasion (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Edgedancer – {W:abrasion} Abrasion (Surge, siehe Kapitel 6)", x:[
       ["PASSIV","Frictionless Motion","Voraussetzung: Speak the First Ideal","Solange du mit Abrasion infundiert bist, steigt deine Bewegung um 10 und du ignorierst Slowed."],
       ["SPEZ","Reverse Abrasion","Voraussetzung: Speak the First Ideal","Du kannst die Reibung eines Objekts oder Bereichs erhöhen, schwieriges Gelände aufheben und einen Vorteil bei der Interaktion damit gewähren."],
       ["PASSIV","Graceful Skating","","Wenn du Skate nutzt und seine Free Action Move einsetzt, bist du nicht auf Bewegung in gerader Linie beschränkt."],

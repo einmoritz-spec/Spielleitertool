@@ -1,5 +1,5 @@
 COS.abs("sl", "radianten", [
-  { id: "willshapers", t: "Willshapers", p: 190, b: [
+  { id: "willshapers", ico: "orden/willshapers-glyphe", t: "Willshapers", p: 190, b: [
     "*In einem Lichtblitz erscheint ein Willshaper vor einer Gruppe Soldaten, die Handflächen auf dem Boden zu Füßen der Feinde. Der Stein unter dem Trupp wird zu einem Sumpf, jeder versinkt bis zur Hüfte, bevor der Boden wieder erstarrt und sie festhält. Der Willshaper gleitet zurück ins Cognitive Realm, um sich auf die nächste Abteilung vorzubereiten.*",
     "*Gefangene kauern in Fesseln in einer Zelle bei den Geräuschen der Schlacht, die durch den Stein hallen. Plötzlich werden ihre Ketten schlaff; mit offenen Mündern sehen die Gefangenen zu, wie die Wand hinter ihnen wie frischer Crem schmilzt. Dahinter sehen sie einen Willshaper, der summt, während sein Lightspren-Partner pulsiert, beide in einem beruhigenden Rhythmus. Die Gefangenen sind frei.*",
     "*Mit Tränen in den Augen sieht eine Familie zu, wie sich ihr zerstörtes Haus aus den Trümmern erhebt. Sein Stein setzt sich scheinbar von selbst wieder zusammen und taucht ganz und unversehrt auf. Die Willshaper tritt mit einem Lächeln auf den Lippen von den wiederhergestellten Mauern zurück; es ist eine leichte Aufgabe, wenn sich der Stein gut an das Heim erinnert, das er sein soll.*",
@@ -142,7 +142,7 @@ COS.abs("sl", "radianten", [
       ["SPEZ","Take Squire (Willshaper)","Voraussetzung: Speak the Third Ideal","Wähle nicht-radiante Charaktere als Squires und gewähre ihnen eine oder beide Surges. Sie können auch Breathe Stormlight, Enhance und Regenerate nutzen. Die Höchstzahl der Squires entspricht deinem Ideal."],
       ["SPEZ","Fourth Ideal (Willshaper)","Voraussetzung: Level 13+; Speak the Third Ideal","Wenn du das Ziel „Speak the Fourth Ideal“ erreichst, wirst du Empowered und kannst Radiantes Shardplate manifestieren."]
     ]},
-    {t:"baum", n:"Willshaper – Transportation (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Willshaper – {W:transportation} Transportation (Surge, siehe Kapitel 6)", x:[
       ["PASSIV","Cognitive Farsight","Voraussetzung: Speak the First Ideal","Du kannst Dinge im Cognitive Realm bis zu einer Entfernung von 3 × deiner Spren-Bindungs-Reichweite erkennen. Solange du Investiture hast, kannst du Norden und die Richtung zur nächsten Siedlung bestimmen."],
       ["REAKT","Realmic Evasion","Voraussetzung: Speak the Second Ideal","Bevor du von einem Angriff getroffen wirst, gib 1 Investiture aus und teste Transportation (SG entspricht dem auslösenden Angriff). Bei Misserfolg streift der Angriff. Bei Erfolg verfehlt er."],
       ["PASSIV","Cognitive Vision","","Wenn du Transportation nutzt, um ins Cognitive Realm zu blicken, kannst du die Absicht eines Feindes erfahren, indem du Transportation gegen Cognitive testest, und etwas über deine unmittelbare Umgebung lernen."],
@@ -152,7 +152,7 @@ COS.abs("sl", "radianten", [
       ["SPEZ","Elsegate","Voraussetzung: Speak the Fourth Ideal","Transportiere dich und bis zu zehn Gefährten zu einem Oathgate oder einer dauerhaften Perpendicularity, die du schon besucht hast."],
       ["PASSIV","Realmwalker","","Wenn du für ein Talent Transportation testest, gelingt dir der Test automatisch."]
     ]},
-    {t:"baum", n:"Willshaper – Cohesion (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Willshaper – {W:cohesion} Cohesion (Surge, siehe Kapitel 6)", x:[
       ["A2","Stone Spear","Voraussetzung: Speak the First Ideal","Gib 1 Investiture aus, um einen Fern-Cohesion-Angriff gegen Physical eines Ziels innerhalb von 60 Fuß auszuführen, würfle 2W4 Impact-Schaden."],
       ["A2","Memories of Stone","Voraussetzung: Speak the First Ideal","Gib 1 Investiture aus, um mit Stein zu kommunizieren, den du berührst. Erfordert das Deutung, teste Cohesion (SG von der SL bestimmt)."],
       ["A1","Sinkhole","","Gib 1 Investiture aus und teste Cohesion gegen Cognitive gewählter Ziele auf steinernem Boden. Bei Erfolg versinkt das Ziel im Boden und ist Immobilized."],

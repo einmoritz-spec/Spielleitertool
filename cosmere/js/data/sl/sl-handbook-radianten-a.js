@@ -3,16 +3,16 @@ COS.kap("sl", {
   abschnitte: [
     { id: "orden-uebersicht", t: "Die zehn Orden", b: [
       {t:"orden", x:[
-      {id:"dustbringers", n:"Dustbringers", sp:"Ashspren", su:"Abrasion · Division", mo:"Große Macht erfordert starke Disziplin.", c:"#5c2326"},
-      {id:"edgedancers", n:"Edgedancers", sp:"Cultivationspren", su:"Abrasion · Progression", mo:"Erinnere dich an jene, die andere vergessen.", c:"#5f6678"},
-      {id:"elsecallers", n:"Elsecallers", sp:"Inkspren", su:"Transformation · Transportation", mo:"Strebe nach deinem wahren Potenzial.", c:"#227879"},
-      {id:"lightweavers", n:"Lightweavers", sp:"Cryptic", su:"Illumination · Transformation", mo:"Trenne Wahrheit von Lügen.", c:"#6d2f42"},
-      {id:"skybreakers", n:"Skybreakers", sp:"Highspren", su:"Division · Gravitation", mo:"Setze das Gesetz durch und strebe nach Gerechtigkeit.", c:"#34383b"},
-      {id:"stonewards", n:"Stonewards", sp:"Peakspren", su:"Cohesion · Tension", mo:"Sei die Stütze, auf die sich andere verlassen können.", c:"#792b21"},
-      {id:"truthwatchers", n:"Truthwatchers", sp:"Mistspren", su:"Illumination · Progression", mo:"Suche die grundlegende Wahrheit und teile sie.", c:"#1b553f"},
-      {id:"willshapers", n:"Willshapers", sp:"Lightspren", su:"Cohesion · Transportation", mo:"Suche Freiheit und Wahl für alle Völker.", c:"#491d4c"},
-      {id:"windrunners", n:"Windrunners", sp:"Honorspren", su:"Adhesion · Gravitation", mo:"Beschütze die Unschuldigen und Schutzlosen.", c:"#0b2e47"},
-      {id:"bondsmiths", n:"Bondsmiths", sp:"Stormfather · Sibling · Nightwatcher", su:"Adhesion · Tension", mo:"Vereine, bevor du teilst.", c:"#8c8670", np:"nicht spielbar"}
+      {id:"dustbringers", n:"Dustbringers", sp:"Ashspren", su:"{W:abrasion} Abrasion · {W:division} Division", mo:"Große Macht erfordert starke Disziplin.", c:"#5c2326"},
+      {id:"edgedancers", n:"Edgedancers", sp:"Cultivationspren", su:"{W:abrasion} Abrasion · {W:progression} Progression", mo:"Erinnere dich an jene, die andere vergessen.", c:"#5f6678"},
+      {id:"elsecallers", n:"Elsecallers", sp:"Inkspren", su:"{W:transformation} Transformation · {W:transportation} Transportation", mo:"Strebe nach deinem wahren Potenzial.", c:"#227879"},
+      {id:"lightweavers", n:"Lightweavers", sp:"Cryptic", su:"{W:illumination} Illumination · {W:transformation} Transformation", mo:"Trenne Wahrheit von Lügen.", c:"#6d2f42"},
+      {id:"skybreakers", n:"Skybreakers", sp:"Highspren", su:"{W:division} Division · {W:gravitation} Gravitation", mo:"Setze das Gesetz durch und strebe nach Gerechtigkeit.", c:"#34383b"},
+      {id:"stonewards", n:"Stonewards", sp:"Peakspren", su:"{W:cohesion} Cohesion · {W:tension} Tension", mo:"Sei die Stütze, auf die sich andere verlassen können.", c:"#792b21"},
+      {id:"truthwatchers", n:"Truthwatchers", sp:"Mistspren", su:"{W:illumination} Illumination · {W:progression} Progression", mo:"Suche die grundlegende Wahrheit und teile sie.", c:"#1b553f"},
+      {id:"willshapers", n:"Willshapers", sp:"Lightspren", su:"{W:cohesion} Cohesion · {W:transportation} Transportation", mo:"Suche Freiheit und Wahl für alle Völker.", c:"#491d4c"},
+      {id:"windrunners", n:"Windrunners", sp:"Honorspren", su:"{W:adhesion} Adhesion · {W:gravitation} Gravitation", mo:"Beschütze die Unschuldigen und Schutzlosen.", c:"#0b2e47"},
+      {id:"bondsmiths", n:"Bondsmiths", sp:"Stormfather · Sibling · Nightwatcher", su:"{W:adhesion} Adhesion · {W:tension} Tension", mo:"Vereine, bevor du teilst.", c:"#8c8670", np:"nicht spielbar"}
       ]}
     ]},
   { id: "ueber", t: "Radiante Pfade nutzen", p: 123, b: [
@@ -174,16 +174,16 @@ COS.kap("sl", {
     "Als Spielercharakter kannst du zwischen neun Radianten Orden wählen; der zehnte, der Order of Bondsmiths, kann zu jedem Zeitpunkt nur drei Radianten haben. Allerdings haben sich nicht alle Radianten in diesen formalen Orden zusammengeschlossen; einige ziehen es vor, allein zu arbeiten. Diese unabhängigen Radianten halten sich weiterhin an ihre Ideale, beachten aber weder die Traditionen noch die Hierarchie eines Ordens.",
     "Die Tabelle „Radiante Orden“ fasst die zehn Orden zusammen, dann gehen die folgenden Abschnitte (in alphabetischer Reihenfolge) genauer auf ihre Philosophien, ihre Geschichte und ihre Spren ein.",
     {t:"tbl", h:"Radiante Orden", head:["Orden","Spren","Surges","Philosophie"], rows:[
-      ["Dustbringers","Ashspren","Abrasion und Division","Große Macht erfordert starke Disziplin."],
-      ["Edgedancers","Cultivationspren","Abrasion und Progression","Erinnere dich an jene, die andere vergessen, und diene ihnen."],
-      ["Elsecallers","Inkspren","Transformation und Transportation","Strebe danach, dein wahres Potenzial zu erreichen."],
-      ["Lightweavers","Cryptic","Illumination und Transformation","Trenne Wahrheit von Lügen."],
-      ["Skybreakers","Highspren","Division und Gravitation","Setze das Gesetz durch und strebe nach Gerechtigkeit."],
-      ["Stonewards","Peakspren","Cohesion und Tension","Sei die Stütze, auf die sich andere verlassen können."],
-      ["Truthwatchers","Mistspren","Illumination und Progression","Suche die grundlegende Wahrheit und teile sie."],
-      ["Willshapers","Lightspren","Cohesion und Transportation","Suche Freiheit und Wahlmöglichkeit für alle Völker."],
-      ["Windrunners","Honorspren","Adhesion und Gravitation","Beschütze die Unschuldigen und Schutzlosen."],
-      ["Bondsmiths*","Einzigartige Spren*","Adhesion und Tension","Vereine, bevor du teilst, und strebe nach Frieden, bevor du in den Krieg ziehst."]
+      ["{O:dustbringers} Dustbringers","Ashspren","{W:abrasion} Abrasion, {W:division} Division","Große Macht erfordert starke Disziplin."],
+      ["{O:edgedancers} Edgedancers","Cultivationspren","{W:abrasion} Abrasion, {W:progression} Progression","Erinnere dich an jene, die andere vergessen, und diene ihnen."],
+      ["{O:elsecallers} Elsecallers","Inkspren","{W:transformation} Transformation, {W:transportation} Transportation","Strebe danach, dein wahres Potenzial zu erreichen."],
+      ["{O:lightweavers} Lightweavers","Cryptic","{W:illumination} Illumination, {W:transformation} Transformation","Trenne Wahrheit von Lügen."],
+      ["{O:skybreakers} Skybreakers","Highspren","{W:division} Division, {W:gravitation} Gravitation","Setze das Gesetz durch und strebe nach Gerechtigkeit."],
+      ["{O:stonewards} Stonewards","Peakspren","{W:cohesion} Cohesion, {W:tension} Tension","Sei die Stütze, auf die sich andere verlassen können."],
+      ["{O:truthwatchers} Truthwatchers","Mistspren","{W:illumination} Illumination, {W:progression} Progression","Suche die grundlegende Wahrheit und teile sie."],
+      ["{O:willshapers} Willshapers","Lightspren","{W:cohesion} Cohesion, {W:transportation} Transportation","Suche Freiheit und Wahlmöglichkeit für alle Völker."],
+      ["{O:windrunners} Windrunners","Honorspren","{W:adhesion} Adhesion, {W:gravitation} Gravitation","Beschütze die Unschuldigen und Schutzlosen."],
+      ["{O:bondsmiths} Bondsmiths*","Einzigartige Spren*","{W:adhesion} Adhesion, {W:tension} Tension","Vereine, bevor du teilst, und strebe nach Frieden, bevor du in den Krieg ziehst."]
     ]},
     "*Nicht für Spielercharaktere verfügbar.",
     {t:"h", x:"Mehrere Radiante Spren binden"},

@@ -1,5 +1,5 @@
 COS.abs("sl", "radianten", [
-  { id: "stonewards", t: "Stonewards", p: 172, b: [
+  { id: "stonewards", ico: "orden/stonewards-glyphe", t: "Stonewards", p: 172, b: [
     "*Ein Stoneward streckt eine Hand aus, um das Hemd seines Verbündeten zu berühren, und verwandelt es in eine Substanz, härter als Diamant. Gleichzeitig greift seine andere Hand in aufgeweichten Stein und schleudert eine Handvoll auf einen Feind. Der gehärtete Stoff des Verbündeten lenkt die Klinge des Feindes ab, genau als der wieder verfestigte Fels dem Feind in die Brust kracht.*",
     "*Mit dem Rücken zu einer Schlucht löst eine Stoneward ihre Schärpe, zieht sie straff und macht sie stärker als gehärteter Stahl. Als ihre Feinde die Schlucht betreten, lässt die Stoneward die Erde hinter sich verschmelzen und stürmt dann vor, um ihre Gegner zu zermalmen.*",
     "*Ein Stoneward eilt zur Messe, um ein spätes Abendessen zu erwischen. Eines nach dem anderen hat ihn aufgehalten; er hat ein Banner für einen Händler aufgehängt, ein Sofa für ein älteres Ehepaar verrückt und ein großes Fabrial festgehalten, während ein Artifabrian es schweißte. Essen kann warten, wenn Menschen Hilfe brauchen! Endlich kommt die Messe in Sicht – doch mit der Zustimmung und Belustigung seines Peakspren-Partners schwenkt der Stoneward noch einmal ab, um einer Arbeitsgruppe beim Abladen von Vorräten zu helfen.*",
@@ -138,7 +138,7 @@ COS.abs("sl", "radianten", [
       ["SPEZ","Take Squire (Stoneward)","Voraussetzung: Speak the Third Ideal","Wähle nicht-radiante Charaktere als Squires und gewähre ihnen eine oder beide Surges. Sie können auch Breathe Stormlight, Enhance und Regenerate nutzen. Die Höchstzahl der Squires entspricht deinem aktuellen Level."],
       ["SPEZ","Fourth Ideal (Stoneward)","Voraussetzung: Level 13+; Speak the Third Ideal","Wenn du das Ziel „Speak the Fourth Ideal“ erreichst, wirst du Empowered und kannst Radiantes Shardplate manifestieren."]
     ]},
-    {t:"baum", n:"Stoneward – Cohesion (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Stoneward – {W:cohesion} Cohesion (Surge, siehe Kapitel 6)", x:[
       ["A2","Stone Spear","Voraussetzung: Speak the First Ideal","Gib 1 Investiture aus, um einen Fern-Cohesion-Angriff gegen Physical eines Ziels innerhalb von 60 Fuß auszuführen, würfle 2W4 Impact-Schaden."],
       ["A2","Memories of Stone","Voraussetzung: Speak the First Ideal","Gib 1 Investiture aus, um mit Stein zu kommunizieren, den du berührst. Erfordert das Deutung, teste Cohesion (SG von der SL bestimmt)."],
       ["A1","Sinkhole","","Gib 1 Investiture aus und teste Cohesion gegen Cognitive gewählter Ziele auf steinernem Boden. Bei Erfolg versinkt das Ziel im Boden und ist Immobilized."],
@@ -148,7 +148,7 @@ COS.abs("sl", "radianten", [
       ["PASSIV","Unbound Cohesion","Voraussetzung: Cohesion 4+","Nutze Cohesion auf jedes feste Material, das nicht lebt, nicht Invested ist und nicht mit Stormlight infundiert ist."],
       ["SPEZ","Flowing Earth","","Nach der Nutzung von Cohesion kannst du den Stein unter deinen Füßen formen und dich in beliebige Richtung bis zu 5 Fuß × deinen Rängen in Cohesion schieben."]
     ]},
-    {t:"baum", n:"Stoneward – Tension (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Stoneward – {W:tension} Tension (Surge, siehe Kapitel 6)", x:[
       ["REAKT","Tension Parry","Voraussetzung: Speak the First Ideal","Bevor du oder ein Verbündeter von einem Angriff getroffen oder gestreift wird, gib Investiture aus, um die Kleidung des Ziels zu infundieren; das erhöht seine Physical Defense um 2 und kann den Angriff verfehlen lassen."],
       ["FREI","Stormlight Reclamation","Voraussetzung: Speak the First Ideal","Beende Tension-Infusionen in Reichweite und gewinne ihre verbleibende Investiture zurück."],
       ["SPEZ","Rigged Weaponry","","Gib 1 Investiture aus, um die Reichweite deiner Nahkampfwaffe um 10 Fuß zu erhöhen. Wenn du mit einem Nahkampfangriff triffst, gib {OPP} oder 2 Focus aus, um Tension in ein Objekt zu infundieren, das das Ziel hält."],

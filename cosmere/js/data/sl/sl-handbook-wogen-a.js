@@ -1,20 +1,20 @@
 COS.kap("sl", {
   id: "wogen", buch: "sl-handbook", en: "Surges", de: "Wogen", p: 209,
   abschnitte: [
-    { id: "ueber", t: "Surgebinding", p: 209, b: [
+    { id: "ueber", t: "Die zehn Surges", p: 209, b: [
       "Auf Roshar treibt Stormlight unglaubliche Invested Fähigkeiten an, die als Surgebinding bekannt sind. Es gibt insgesamt zehn Surges, von denen jede eine grundlegende Naturkraft beherrscht. Indem sie Investiture in Form von Stormlight führen, können Surgebinders wundersame Taten vollbringen – etwa der Schwerkraft trotzen, den Stein der Erde selbst schmelzen oder Illusionen aus dem Nichts erschaffen.",
       "Willst du diese Kräfte selbst führen, musst du ein Radiant werden (siehe Kapitel 5): eine Bindung mit einem Spren eingehen, Talente aus einem Radianten Pfad wählen und Eide schwören, die Ideale deines Ordens zu befolgen.",
-      {t:"tbl", h:"Die zehn Surges", head:["Surge","Attribut","Orden"], rows:[
-        ["Abrasion","Speed","Dustbringers, Edgedancers"],
-        ["Adhesion","Presence","Bondsmiths, Windrunners"],
-        ["Cohesion","Willpower","Stonewards, Willshapers"],
-        ["Division","Intellect","Dustbringers, Skybreakers"],
-        ["Gravitation","Awareness","Skybreakers, Windrunners"],
-        ["Illumination","Presence","Lightweavers, Truthwatchers"],
-        ["Progression","Awareness","Edgedancers, Truthwatchers"],
-        ["Tension","Strength","Bondsmiths, Stonewards"],
-        ["Transformation","Willpower","Elsecallers, Lightweavers"],
-        ["Transportation","Intellect","Elsecallers, Willshapers"]
+      {t:"wogen", x:[
+        {id:"abrasion", n:"Abrasion", att:"Speed", kurz:"Reibung aufheben oder verstärken.", or:"{O:dustbringers} Dustbringers · {O:edgedancers} Edgedancers"},
+        {id:"adhesion", n:"Adhesion", att:"Presence", kurz:"Dinge unlösbar aneinander binden.", or:"{O:bondsmiths} Bondsmiths · {O:windrunners} Windrunners"},
+        {id:"cohesion", n:"Cohesion", att:"Willpower", kurz:"Stein formen wie weichen Ton.", or:"{O:stonewards} Stonewards · {O:willshapers} Willshapers"},
+        {id:"division", n:"Division", att:"Intellect", kurz:"Zerfall, Staub und Flammen.", or:"{O:dustbringers} Dustbringers · {O:skybreakers} Skybreakers"},
+        {id:"gravitation", n:"Gravitation", att:"Awareness", kurz:"Die Schwerkraft umlenken und fliegen.", or:"{O:skybreakers} Skybreakers · {O:windrunners} Windrunners"},
+        {id:"illumination", n:"Illumination", att:"Presence", kurz:"Illusionen aus Licht und Klang.", or:"{O:lightweavers} Lightweavers · {O:truthwatchers} Truthwatchers"},
+        {id:"progression", n:"Progression", att:"Awareness", kurz:"Wachstum und Heilung.", or:"{O:edgedancers} Edgedancers · {O:truthwatchers} Truthwatchers"},
+        {id:"tension", n:"Tension", att:"Strength", kurz:"Weiches starr wie Stahl machen.", or:"{O:bondsmiths} Bondsmiths · {O:stonewards} Stonewards"},
+        {id:"transformation", n:"Transformation", att:"Willpower", kurz:"Materie verwandeln – Soulcasting.", or:"{O:elsecallers} Elsecallers · {O:lightweavers} Lightweavers"},
+        {id:"transportation", n:"Transportation", att:"Intellect", kurz:"Zwischen den Realms wechseln.", or:"{O:elsecallers} Elsecallers · {O:willshapers} Willshapers"}
       ]}
     ]},
     { id: "nutzen", t: "Surges nutzen", p: 209, b: [

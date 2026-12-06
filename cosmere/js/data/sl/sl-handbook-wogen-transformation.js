@@ -1,7 +1,7 @@
 COS.abs("sl", "wogen", [
-  { id: "transformation", t: "Transformation", p: 234, b: [
+  { id: "transformation", ico: "wogen/transformation", t: "Transformation", p: 234, b: [
     "Die Surge Transformation verwandelt ein Material in ein anderes. Diese Surge, oft Soulcasting genannt, verschiebt deine Wahrnehmung des Objekts, das du verwandeln willst, sodass du seinen kognitiven Aspekt sehen und mit ihm sprechen kannst.",
-    {t:"talent", n:"Transformation-Surge", akt:"A2", vor:"Attribut: Willpower · Radiante Orden: Elsecaller, Lightweaver", b:[
+    {t:"talent", ico:"wogen/transformation", n:"Transformation-Surge", akt:"A2", vor:"Attribut: Willpower · Radiante Orden: {O:elsecallers} Elsecaller, {O:lightweavers} Lightweaver", b:[
       "Um ein Material zu soulcasten, wähle ein nicht lebendes Objekt oder einen Teil einer Oberfläche in deiner Reichweite und mache einen Transformation-Test (siehe „Transformation-SG“). Dazu brauchst du eine freie Hand und musst das Ziel berühren. Das Ziel darf die Surge-Größe für deine Ränge in Transformation nicht übersteigen.",
       "Du kannst diese Surge nicht auf Invested Objekte (wie Shardplate) anwenden und nicht auf Objekte, die mit Stormlight infundiert sind (wie infundierte Sphären oder Objekte unter dem Effekt von Surges). Außerdem kannst du anfangs keine lebenden Materialien soulcasten, also auch keine Charaktere und Pflanzen (Talente können dir das aber ermöglichen).",
       "**Transformation-SG.** Ein Material in ein ähnliches zu soulcasten ist relativ einfach, doch je stärker du seine Essence veränderst, desto mehr Können ist nötig. Jedes Material gehört zu einer von sechs Kategorien:",
@@ -65,7 +65,7 @@ COS.abs("sl", "wogen", [
     {t:"talent", n:"Soulcast Parry", akt:"PASSIV", vor:"Voraussetzung: Talent Soulcast Defense", fl:"Du kannst Soulcasting nutzen, um dich selbst gegen noch unmittelbarere Bedrohungen zu verteidigen.", b:[
       "Du kannst Soulcast Defense nun sowohl gegen Nahkampfwaffen-Angriffe als auch gegen Fernangriffe nutzen."
     ]},
-    {t:"baum", n:"Talentbaum Transformation", x:[
+    {t:"baum", n:"{W:transformation} Talentbaum Transformation", x:[
       ["REAKT","Soulcast Defense","Voraussetzung: Speak the First Ideal","Bevor du oder ein Verbündeter von einem Geschoss getroffen wirst, gib 1 Investiture aus und teste Transformation (SG = auslösender Angriff). Fehlschlag: Streifen; Erfolg: Verfehlt, Geschoss wird verwandelt."],
       ["A2","Living Soulcasting","Voraussetzung: Speak the First Ideal","Gib 1 Investiture aus für einen Nahkampf-Transformation-Angriff gegen Spiritual eines Lebewesens; 3W4 Spirit-Schaden, bei 0 Health stirbt es."],
       ["PASSIV","Soulcast Parry","Voraussetzung: Soulcast Defense","Nutze Soulcast Defense auch gegen Nahkampfwaffen-Angriffe."],
@@ -76,9 +76,9 @@ COS.abs("sl", "wogen", [
       ["PASSIV","Expansive Transmuter","Voraussetzung: Flamecasting","Soulcasting nicht lebenden Materials kostet 2 Investiture weniger."]
     ]}
   ]},
-  { id: "transportation", t: "Transportation", p: 237, b: [
+  { id: "transportation", ico: "wogen/transportation", t: "Transportation", p: 237, b: [
     "Die Surge Transportation erlaubt dir, dich und andere zwischen den verschiedenen Realms wechseln zu lassen. Sie zu meistern erfordert jedoch großes Können, und anfangs kannst du nur ins Cognitive Realm (auch Shadesmar genannt) blicken.",
-    {t:"talent", n:"Transportation-Surge", akt:"A1", vor:"Attribut: Intellect · Radiante Orden: Elsecaller, Willshaper", b:[
+    {t:"talent", ico:"wogen/transportation", n:"Transportation-Surge", akt:"A1", vor:"Attribut: Intellect · Radiante Orden: {O:elsecallers} Elsecaller, {O:willshapers} Willshaper", b:[
       "Gib 1 oder mehr Investiture aus, um ins Cognitive Realm an der Stelle zu blicken, die deinem aktuellen Ort entspricht. So siehst du das wahre Wesen vieler Dinge um dich herum. Für jede ausgegebene Investiture kannst du einen dieser Effekte innerhalb deiner Spren-Bindungs-Reichweite nutzen:",
       {t:"dl", x:[
         ["Gefühle und Beweggründe erkennen.","Du siehst, welche Arten von Spren sich um Personen sammeln, und erkennst so ihre wahren Gefühle oder Beweggründe. Das kann dir einen oder mehrere Vorteile bei einem Test geben, sie zu beeinflussen, oder du erfährst ihren Beweggrund ohne Insight-Test."],
@@ -124,7 +124,7 @@ COS.abs("sl", "wogen", [
     {t:"talent", n:"Shared Transportation", akt:"SPEZ", vor:"Voraussetzung: Transportation 4+; Talent Elsecalling", fl:"Du kannst deine winzigen Perpendicularities lange genug offen halten, um andere mitzunehmen.", b:[
       "Bewegst du dich mit Elsecalling oder Realmic Step durch Shadesmar, kannst du zusätzliche Investiture ausgeben, um auch willige Charaktere in deiner Reichweite zu versetzen, samt allem, was sie tragen oder bei sich haben. Gib für jeden zusätzlichen Charakter 1 Investiture aus."
     ]},
-    {t:"baum", n:"Talentbaum Transportation", x:[
+    {t:"baum", n:"{W:transportation} Talentbaum Transportation", x:[
       ["PASSIV","Cognitive Farsight","Voraussetzung: Speak the First Ideal","Erkenne Dinge im Cognitive Realm bis 3 × deine Spren-Bindungs-Reichweite. Mit Investiture kennst du Norden und die Richtung zur nächsten Siedlung."],
       ["REAKT","Realmic Evasion","Voraussetzung: Speak the Second Ideal","Bevor du getroffen wirst, gib 1 Investiture aus und teste Transportation (SG = auslösender Angriff). Fehlschlag: Streifen; Erfolg: Verfehlt."],
       ["PASSIV","Cognitive Vision","Voraussetzung: Cognitive Farsight","Beim Blick ins Cognitive Realm erkennst du die Absicht eines Feindes (Transportation gegen Cognitive) und erfährst etwas über deine Umgebung."],

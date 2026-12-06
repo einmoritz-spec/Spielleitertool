@@ -1,5 +1,5 @@
 COS.abs("sl", "radianten", [
-  { id: "lightweavers", t: "Lightweavers", p: 156, b: [
+  { id: "lightweavers", ico: "orden/lightweavers-glyphe", t: "Lightweavers", p: 156, b: [
     "*Von drei Gegnern umringt, atmet ein Lightweaver Stormlight aus und erschafft das Abbild eines Whitespine. Seine Feinde spotten – bis die Stacheln der Illusion einen von ihnen aufspießen. Der Lightweaver verwandelt die Luft hinter seinen Gegnern in eine Steinmauer. Wer sitzt jetzt in der Falle?*",
     "*Im illusionären Gewand einer Bettlerin hebt eine Lightweaver eine Handvoll Kiesel auf und verwandelt sie in kieselförmige Getreideklumpen. Sie nähert sich einer Gruppe Bettler und bietet ihnen die Nahrung zum Kochen von Brei an, beginnt ein freundliches Gespräch und erfährt den neuesten Klatsch.*",
     "*Ein Lightweaver steht auf einer Bühne, seine treue Fiedel in der Hand. Während er spielt und seine Geschichte erzählt, zeigen seine Illusionen die Szenen in erlesenem Detail. Gepaart mit den Klangeffekten seines Cryptic-Partners ist das Publikum gebannt.*",
@@ -131,7 +131,7 @@ COS.abs("sl", "radianten", [
       ["SPEZ","Fourth Ideal (Lightweaver)","Voraussetzung: Level 13+; Speak the Third Ideal","Wenn du das Ziel „Speak the Fourth Ideal“ erreichst, wirst du Empowered und kannst Radiantes Shardplate manifestieren."],
       ["A2","Physical Illusion","Voraussetzung: Speak the Fourth Ideal","Gib Investiture aus, um eine physische Illusion mit Health und Defenses zu erschaffen. Du steuerst sie mit {A1}, und sie kann mit deiner Illumination testen und angreifen."]
     ]},
-    {t:"baum", n:"Lightweaver – Illumination (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Lightweaver – {W:illumination} Illumination (Surge, siehe Kapitel 6)", x:[
       ["A1","Distracting Illusion","Voraussetzung: Speak the First Ideal","Gib 1 Investiture aus, um eine Illusion deiner selbst oder eines Verbündeten zu weben. Bis ein Angriff das Ziel verfehlt, erhalten Angriffe gegen es einen Nachteil und können nicht streifen."],
       ["SPEZ","Lingering Lightweavings","Voraussetzung: Speak the First Ideal","Du kannst eine Illusion in eine Sphere infundieren. Die Illusion bewegt sich mit der Sphere und verbraucht 1 Investiture pro so vielen Rounds, wie du Ränge in Illumination hast."],
       ["A2","Disorienting Flash","","Gib 1 Investiture aus, um Licht in einem Bereich zu projizieren und Illumination gegen Cognitive jedes Charakters zu testen, um ihn Disoriented zu machen."],
@@ -141,7 +141,7 @@ COS.abs("sl", "radianten", [
       ["A1","Painful Truth","","Gib 2 Investiture aus und teste Illumination gegen Spiritual eines Ziels. Bei Erfolg ist es Slowed und muss sich in seinem nächsten Zug wegbewegen oder Focus ausgeben, um das zu vermeiden."],
       ["PASSIV","Endless Illusions","","Du kannst Illusionen unbegrenzt aufrechterhalten. Solange du Investiture hast, verbrauchen Illumination-Infusionen in deiner Spren-Bindungs-Reichweite keine Investiture."]
     ]},
-    {t:"baum", n:"Lightweaver – Transformation (Surge, siehe Kapitel 6)", x:[
+    {t:"baum", n:"Lightweaver – {W:transformation} Transformation (Surge, siehe Kapitel 6)", x:[
       ["REAKT","Soulcast Defense","Voraussetzung: Speak the First Ideal","Bevor du oder ein Verbündeter von einem Projektil getroffen wird, gib 1 Investiture aus, um Transformation zu testen (SG entspricht dem auslösenden Angriff). Bei Misserfolg streift das Projektil. Bei Erfolg verfehlt es und wird zu einer Essence."],
       ["A2","Living Soulcasting","Voraussetzung: Speak the First Ideal","Gib 1 Investiture aus und führe einen Nahkampf-Transformation-Angriff gegen Spiritual eines lebenden Organismus aus, würfle 3W4 Spirit-Schaden. Das Ziel stirbt, wenn es auf 0 Health sinkt."],
       ["PASSIV","Soulcast Parry","","Du kannst Soulcast Defense gegen Nahkampfwaffen-Angriffe nutzen."],

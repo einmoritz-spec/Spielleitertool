@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1557sq";
+const VERSION = "v1558sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -18,6 +18,35 @@ const FILES = [
   "cosmere/fonts/cos-plantin-bold.woff2",
   "cosmere/fonts/cos-plantin-italic.woff2",
   "cosmere/fonts/cos-plantin.woff2",
+  "cosmere/img/orden/bondsmiths-bild.webp",
+  "cosmere/img/orden/bondsmiths-zeichen.webp",
+  "cosmere/img/orden/dustbringers-bild.webp",
+  "cosmere/img/orden/dustbringers-spren.webp",
+  "cosmere/img/orden/dustbringers-zeichen.webp",
+  "cosmere/img/orden/edgedancers-bild.webp",
+  "cosmere/img/orden/edgedancers-spren.webp",
+  "cosmere/img/orden/edgedancers-zeichen.webp",
+  "cosmere/img/orden/elsecallers-bild.webp",
+  "cosmere/img/orden/elsecallers-spren.webp",
+  "cosmere/img/orden/elsecallers-zeichen.webp",
+  "cosmere/img/orden/lightweavers-bild.webp",
+  "cosmere/img/orden/lightweavers-spren.webp",
+  "cosmere/img/orden/lightweavers-zeichen.webp",
+  "cosmere/img/orden/skybreakers-bild.webp",
+  "cosmere/img/orden/skybreakers-spren.webp",
+  "cosmere/img/orden/skybreakers-zeichen.webp",
+  "cosmere/img/orden/stonewards-bild.webp",
+  "cosmere/img/orden/stonewards-spren.webp",
+  "cosmere/img/orden/stonewards-zeichen.webp",
+  "cosmere/img/orden/truthwatchers-bild.webp",
+  "cosmere/img/orden/truthwatchers-spren.webp",
+  "cosmere/img/orden/truthwatchers-zeichen.webp",
+  "cosmere/img/orden/willshapers-bild.webp",
+  "cosmere/img/orden/willshapers-spren.webp",
+  "cosmere/img/orden/willshapers-zeichen.webp",
+  "cosmere/img/orden/windrunners-bild.webp",
+  "cosmere/img/orden/windrunners-spren.webp",
+  "cosmere/img/orden/windrunners-zeichen.webp",
   "cosmere/img/logo/cosmere.webp",
   "cosmere/img/logo/mistborn-emblem.webp",
   "cosmere/img/logo/mistborn-rahmen.webp",

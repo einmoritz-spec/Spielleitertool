@@ -1,6 +1,20 @@
 COS.kap("sl", {
   id: "radianten", buch: "sl-handbook", en: "Radiant Paths", de: "Radiante Pfade", p: 123,
   abschnitte: [
+    { id: "orden-uebersicht", t: "Die zehn Orden", b: [
+      {t:"orden", x:[
+      {id:"dustbringers", n:"Dustbringers", sp:"Ashspren", su:"Abrasion · Division", mo:"Große Macht erfordert starke Disziplin.", c:"#5c2326"},
+      {id:"edgedancers", n:"Edgedancers", sp:"Cultivationspren", su:"Abrasion · Progression", mo:"Erinnere dich an jene, die andere vergessen.", c:"#5f6678"},
+      {id:"elsecallers", n:"Elsecallers", sp:"Inkspren", su:"Transformation · Transportation", mo:"Strebe nach deinem wahren Potenzial.", c:"#227879"},
+      {id:"lightweavers", n:"Lightweavers", sp:"Cryptic", su:"Illumination · Transformation", mo:"Trenne Wahrheit von Lügen.", c:"#6d2f42"},
+      {id:"skybreakers", n:"Skybreakers", sp:"Highspren", su:"Division · Gravitation", mo:"Setze das Gesetz durch und strebe nach Gerechtigkeit.", c:"#34383b"},
+      {id:"stonewards", n:"Stonewards", sp:"Peakspren", su:"Cohesion · Tension", mo:"Sei die Stütze, auf die sich andere verlassen können.", c:"#792b21"},
+      {id:"truthwatchers", n:"Truthwatchers", sp:"Mistspren", su:"Illumination · Progression", mo:"Suche die grundlegende Wahrheit und teile sie.", c:"#1b553f"},
+      {id:"willshapers", n:"Willshapers", sp:"Lightspren", su:"Cohesion · Transportation", mo:"Suche Freiheit und Wahl für alle Völker.", c:"#491d4c"},
+      {id:"windrunners", n:"Windrunners", sp:"Honorspren", su:"Adhesion · Gravitation", mo:"Beschütze die Unschuldigen und Schutzlosen.", c:"#0b2e47"},
+      {id:"bondsmiths", n:"Bondsmiths", sp:"Stormfather · Sibling · Nightwatcher", su:"Adhesion · Tension", mo:"Vereine, bevor du teilst.", c:"#8c8670", np:"nicht spielbar"}
+      ]}
+    ]},
   { id: "ueber", t: "Radiante Pfade nutzen", p: 123, b: [
     "Die zehn Orden der uralten Knights Radiant setzten wundersame Kräfte ein, um die Menschheit zu beschützen. Ihre Mitglieder gingen Bindungen mit Fragmenten bewusster Investiture ein, den sogenannten Spren, und durch diese mächtige Symbiose erhielt jeder Radiante Orden Zugang zu zwei der zehn Surges – außergewöhnlichen Fähigkeiten, die von Stormlight angetrieben werden. Jahrtausendelang nutzten die Knights Radiant diese Surges, um die Menschheit vor den katastrophalen Ereignissen zu beschützen, die als Desolations bekannt sind … doch eines Tages verließen die Radianten die Menschheit auf rätselhafte Weise, entsagten ihren Kräften und ließen ihr Volk schutzlos auf Roshar zurück.",
     "*Shallan streckt, in Radiance erstrahlend, ihre Sicherheitshand entblößt nach Re-Shephir aus.*",

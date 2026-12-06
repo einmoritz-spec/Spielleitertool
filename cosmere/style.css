@@ -283,6 +283,7 @@ body.mb .aheld::after{background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(2
 .kdl{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 12px}
 .kdl dt{font-weight:700;color:var(--gold-dunkel)}
 .kdl dd{margin:0}
+@media(max-width:560px){.kdl{grid-template-columns:minmax(0,1fr);gap:0}.kdl dt{margin-top:8px}}
 .kbox{background:rgba(63,109,181,.09);border:1px solid rgba(63,109,181,.3);border-left:4px solid var(--sl-blau);padding:10px 16px 6px;margin:14px 0;border-radius:3px}
 body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);border-left-color:var(--mb-rot)}
 .kbox h4{margin-top:0}

@@ -416,3 +416,16 @@ body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);bor
 @media(max-width:760px){.kev{flex-direction:column;align-items:stretch}.kevk{width:auto}.kskr{grid-template-columns:90px 1fr}.kskr span:last-child{grid-column:1/-1}}
 .kap.ohne{grid-template-columns:minmax(0,1fr);margin-left:0}.kap.ohne .ktext{max-width:none}
 .ksp .kev{justify-content:center;margin:8px 0}
+
+/* Ermittlungsnetz (Investigative Web) */
+.knetz{margin:16px 0 24px;padding:18px 18px 22px;border-radius:8px;background-size:cover;background-position:center;clear:both;border:1px solid var(--linie)}
+.knetz h4{margin:0 0 14px;text-align:center;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6);font-size:18px;letter-spacing:.08em}
+.knz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+.knc{display:flex;flex-direction:column}
+.kn0,.kn1{background:rgba(255,255,255,.95);border-radius:5px;padding:9px 12px 11px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.kn0{border:2px solid #c59e57;background:#fffaf0}
+.kn1{position:relative;margin-top:22px}
+.kn1:before{content:"";position:absolute;left:50%;top:-22px;height:22px;border-left:3px solid rgba(255,255,255,.9)}
+.knetz b{display:block;font:400 16px var(--titel);letter-spacing:.04em;text-transform:uppercase;color:#2a4a7c}
+.knetz p{margin:4px 0 0;font-size:14.5px;line-height:1.4}
+@media(max-width:760px){.knz{grid-template-columns:1fr}}

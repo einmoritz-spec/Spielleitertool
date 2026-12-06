@@ -418,16 +418,22 @@ body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);bor
 .ksp .kev{justify-content:center;margin:8px 0}
 
 /* Ermittlungsnetz (Investigative Web) */
-.knetz{margin:16px 0 24px;padding:18px 18px 22px;border-radius:8px;background-size:cover;background-position:center;clear:both;border:1px solid var(--linie)}
-.knetz h4{margin:0 0 14px;text-align:center;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6);font-size:18px;letter-spacing:.08em}
-.knz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+.knetz{margin:20px 0 28px;padding:26px 26px 34px;border-radius:10px;background-size:cover;background-position:center;clear:both;box-shadow:0 6px 24px rgba(15,25,50,.25)}
+.knetz h4{margin:0 0 22px;text-align:center;color:#f4e3b5;font:400 22px var(--titel);letter-spacing:.14em;text-transform:uppercase;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.knetz h4 span{display:inline-flex;align-items:center;gap:14px}
+.knetz h4 span:before,.knetz h4 span:after{content:"";width:70px;height:1px;background:linear-gradient(90deg,transparent,#e7c46a)}
+.knetz h4 span:after{transform:scaleX(-1)}
+.knz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;align-items:start}
 .knc{display:flex;flex-direction:column}
-.kn0,.kn1{background:rgba(255,255,255,.95);border-radius:5px;padding:9px 12px 11px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
-.kn0{border:2px solid #c59e57;background:#fffaf0}
-.kn1{position:relative;margin-top:22px}
-.kn1:before{content:"";position:absolute;left:50%;top:-22px;height:22px;border-left:3px solid rgba(255,255,255,.9)}
-.knetz b{display:block;font:400 16px var(--titel);letter-spacing:.04em;text-transform:uppercase;color:#2a4a7c}
-.knetz p{margin:4px 0 0;font-size:14.5px;line-height:1.4}
+.kn0,.kn1{position:relative;background:rgba(253,251,245,.94);border-radius:7px;padding:12px 16px 12px;box-shadow:0 4px 16px rgba(10,18,40,.35);border-top:3px solid #6f8fc4}
+.kn0{border-top-color:#e7c46a}
+.kn0 em{position:absolute;top:-10px;right:12px;font:600 10px var(--ui,sans-serif);font-style:normal;letter-spacing:.14em;text-transform:uppercase;padding:2px 8px;border-radius:9px;background:#e7c46a;color:#1b2540}
+.kn1{margin-top:30px}
+.kn1:before{content:"";position:absolute;left:50%;top:-31px;height:21px;border-left:3px solid #e7c46a;margin-left:-1.5px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.45))}
+.kn1:after{content:"";position:absolute;left:50%;top:-12px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top:10px solid #e7c46a}
+.knetz b{display:block;font:400 17px var(--titel);letter-spacing:.05em;text-transform:uppercase;color:#1d3560;margin-bottom:4px}
+.knetz p{margin:0;font-size:14.5px;line-height:1.42;color:#2b2f3a}
+.knx{display:inline-block;margin-top:6px;font:600 10.5px var(--ui,sans-serif);letter-spacing:.06em;padding:2px 9px;border-radius:10px;background:#dfe6f3;color:#1d3560;white-space:nowrap}
 @media(max-width:760px){.knz{grid-template-columns:1fr}}
 
 /* Werteblock (Stat Block) */

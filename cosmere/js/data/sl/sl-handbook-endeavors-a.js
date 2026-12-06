@@ -98,22 +98,22 @@ COS.kap("sl", {
     "Das Diagramm des Investigative Web zeigt, wie die SL Clues strukturieren kann, die die Spielercharaktere entdecken sollen. In diesem Discovery bittet eine Artifabrian-Freundin in Thaylen City die PCs, nach fehlenden Fabrial-Bauplänen zu forschen. Die Artifabrian Kyrsn, eine Auszubildende, fürchtet, ihre Lehrstelle zu verlieren, wenn sie die Papiere nicht findet, bevor ihre Babsk, Tysri, den Verlust bemerkt.",
     "Die SL beginnt das Endeavor, indem sie folgende Informationen von Kyrsn enthüllt: Eine zwielichtige Gestalt wurde nachts am Atelier gesehen. Tysri hat kürzlich eine Lieferung Heizfabriale verschickt, und die Baupläne könnten versehentlich daruntergeraten sein. Tysris Hauptkonkurrent, ein Artifabrian namens Gvalkn, ist notorisch eifersüchtig auf Tysri. Kyrsn glaubt, die Baupläne seien irgendwann in den letzten zwei Tagen verschwunden.",
     "Die Charaktere können diese Leads nutzen, um ihre Ermittlung zu beginnen. Seitliche Verbindungen im Diagramm zeigen Clues, die auch mit denen einer anderen Lead Line verknüpft sind.",
-    {t:"netz", h:"Investigative Web", bg:"regeln/endeavors-netz", x:[
-      [["Hooded Figure","Eine zwielichtige Gestalt wurde nachts am Atelier gesehen."],[
-        ["Investigator","Die Gestalt mit der Kapuze ist Shara, eine Schreiberin der Thaylen Gemstone Reserve, die keinen Termin bei Tysri bekommen hat."],
-        ["Suspicious Transactions","Shara hat Beweise, die Kyrsn in eine Reihe illegaler Geschäfte mit einem Metallurgen namens Vrain verwickeln. (↔ Metallurgist)"],
-        ["Kyrsn Framed","Das Studium der Dokumente zeigt, dass es Fälschungen sind. Tysri hat Kyrsn verraten und die Auszubildende so hereingelegt, dass sie für Tysris eigene Verbrechen büßen soll!"]
+    {t:"netz", h:"Ermittlungsnetz", bg:"regeln/endeavors-netz", x:[
+      [["Vermummte Gestalt","Eine zwielichtige Gestalt wurde nachts am Atelier gesehen."],[
+        ["Die Ermittlerin","Die Gestalt mit der Kapuze ist Shara, eine Schreiberin der Thaylen Gemstone Reserve, die keinen Termin bei Tysri bekommen hat."],
+        ["Verdächtige Geschäfte","Shara hat Beweise, die Kyrsn in eine Reihe illegaler Geschäfte mit einem Metallurgen namens Vrain verwickeln. (↔ Der Metallurg)"],
+        ["Kyrsn hereingelegt","Das Studium der Dokumente zeigt, dass es Fälschungen sind. Tysri hat Kyrsn verraten und die Auszubildende so hereingelegt, dass sie für Tysris eigene Verbrechen büßen soll!"]
       ]],
-      [["Heatrials","Tysri hat kürzlich eine Lieferung Heizfabriale verschickt, und die Baupläne könnten versehentlich daruntergeraten sein."],[
-        ["Metallurgist","Die Heizfabriale gingen an einen Metallurgen namens Vrain. Er führt trotz seines bescheidenen Geschäfts ein verschwenderisches Leben."],
-        ["Smuggler’s Trove","Die Durchsuchung von Vrains Werkstatt enthüllt eine falsche Rückwand. Das Geschäft ist die Fassade eines Schmuggelrings, mit dem Vrain thaylenische Handelssteuern und Vorschriften umgeht. (↔ Suspicious Transactions)"],
-        ["Secret Backers","Vrain zu verhören oder seine versteckten Kontobücher zu durchsuchen offenbart seine Verbindung zu einer Gruppe korrupter kharbranthischer Händler. Vrain und die Händler dienen einer finsteren Geheimgesellschaft namens Diagram. Die Schmuggler können die PCs nach dieser Entdeckung nicht am Leben lassen!"]
+      [["Heizfabriale","Tysri hat kürzlich eine Lieferung Heizfabriale verschickt, und die Baupläne könnten versehentlich daruntergeraten sein."],[
+        ["Der Metallurg","Die Heizfabriale gingen an einen Metallurgen namens Vrain. Er führt trotz seines bescheidenen Geschäfts ein verschwenderisches Leben."],
+        ["Das Schmugglerversteck","Die Durchsuchung von Vrains Werkstatt enthüllt eine falsche Rückwand. Das Geschäft ist die Fassade eines Schmuggelrings, mit dem Vrain thaylenische Handelssteuern und Vorschriften umgeht. (↔ Verdächtige Geschäfte)"],
+        ["Geheime Hintermänner","Vrain zu verhören oder seine versteckten Kontobücher zu durchsuchen offenbart seine Verbindung zu einer Gruppe korrupter kharbranthischer Händler. Vrain und die Händler dienen einer finsteren Geheimgesellschaft namens Diagram. Die Schmuggler können die PCs nach dieser Entdeckung nicht am Leben lassen!"]
       ]],
       [["Gvalkn","Tysris Hauptkonkurrent, ein Artifabrian namens Gvalkn, ist notorisch eifersüchtig auf Tysri."],[
-        ["Sudden Fame","Bis vor Kurzem galten Gvalkns Entwürfe als mittelmäßig. Heute wird er als aufgehender Stern der Fabrialkunde gefeiert, doch es gibt Gerüchte über seine Skrupellosigkeit."],
-        ["Stolen Designs","Öffentliche Akten zeigen zwei getrennte Anschuldigungen gegen Gvalkn wegen gestohlener Fabrial-Entwürfe. Beide Klagen wurden zurückgezogen und außerhalb des Rechtswegs beigelegt."],
-        ["Blackmail","Befragungen der Artifabrians enthüllen, dass Gvalkn sie erpresst hat, damit sie schweigen."],
-        ["Gvalkn’s Spies","Gvalkn zu folgen oder zu untersuchen zeigt, dass er Spione bezahlt, die Entwürfe anderer Artifabrians stehlen. Die Spione haben noch nichts von Tysri gestohlen, doch Gvalkn oder die Spione können verraten, dass Tysri bei einem Schmuggler namens Vrain stark verschuldet ist. (↔ Metallurgist)"]
+        ["Plötzlicher Ruhm","Bis vor Kurzem galten Gvalkns Entwürfe als mittelmäßig. Heute wird er als aufgehender Stern der Fabrialkunde gefeiert, doch es gibt Gerüchte über seine Skrupellosigkeit."],
+        ["Gestohlene Entwürfe","Öffentliche Akten zeigen zwei getrennte Anschuldigungen gegen Gvalkn wegen gestohlener Fabrial-Entwürfe. Beide Klagen wurden zurückgezogen und außerhalb des Rechtswegs beigelegt."],
+        ["Erpressung","Befragungen der Artifabrians enthüllen, dass Gvalkn sie erpresst hat, damit sie schweigen."],
+        ["Gvalkns Spione","Gvalkn zu folgen oder zu untersuchen zeigt, dass er Spione bezahlt, die Entwürfe anderer Artifabrians stehlen. Die Spione haben noch nichts von Tysri gestohlen, doch Gvalkn oder die Spione können verraten, dass Tysri bei einem Schmuggler namens Vrain stark verschuldet ist. (↔ Der Metallurg)"]
       ]]
     ]}
   ]}

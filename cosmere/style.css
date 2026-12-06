@@ -293,6 +293,7 @@ body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);bor
 .ktbl{margin:14px 0;overflow:auto}
 .ktbl table{border-collapse:collapse;font:15px/1.35 Laski,sans-serif}
 .ktbl.w table{width:100%}
+.ktbl.eq td:first-child{white-space:normal!important;font-weight:400!important;width:50%}
 .ktbl.w td:first-child{white-space:nowrap;font-weight:600}
 .ktbl th{background:var(--navy);color:var(--gold-hell);text-align:left;padding:6px 12px;font-weight:600}
 .ktbl td{padding:6px 12px;border-bottom:1px solid var(--linie);vertical-align:top}

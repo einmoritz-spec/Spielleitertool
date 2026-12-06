@@ -23,7 +23,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       case "box": return '<aside class="kbox">' + (b.h ? "<h4>" + inl(b.h) + "</h4>" : "") + bl(b.b) + "</aside>";
       case "vl": return '<blockquote class="kvl">' + inl(b.x) + "</blockquote>";
       case "zitat": return '<blockquote class="kzit' + (b.art ? " " + b.art : "") + '">' + inl(b.x).replace(/\n\n/g, "<br><br>") + (b.wer ? "<cite>" + inl(b.wer) + "</cite>" : "") + "</blockquote>";
-      case "tbl": return '<div class="ktbl' + (b.w ? " w" : "") + '">' + (b.h ? "<h4>" + inl(b.h) + "</h4>" : "") + "<table><thead><tr>" + b.head.map(function(x){ return "<th>" + inl(x) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+      case "tbl": return '<div class="ktbl' + (b.w ? " w" + (b.w == 2 ? " eq" : "") : "") + '">' + (b.h ? "<h4>" + inl(b.h) + "</h4>" : "") + "<table><thead><tr>" + b.head.map(function(x){ return "<th>" + inl(x) + "</th>"; }).join("") + "</tr></thead><tbody>" +
         b.rows.map(function(r){ return "<tr>" + r.map(function(c){ return "<td>" + inl(c) + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>";
       case "talent": return '<div class="ktal"><div class="kth">' + (b.ico ? '<img class="tico" src="img/' + b.ico + '.webp" alt="">' : "") + '<b>' + inl(b.n) + "</b>" + (b.akt ? ak(b.akt) : "") + (b.vor ? '<span class="vor">' + inl(b.vor) + "</span>" : "") + "</div>" + (b.fl ? '<p class="fl">' + inl(b.fl) + "</p>" : "") + bl(b.b) + "</div>";
       case "karte": return '<div class="ktal kkarte"><div class="kth"><b>' + inl(b.n) + "</b>" + (b.k ? '<span class="vor">' + inl(b.k) + "</span>" : "") + "</div>" + bl(b.b) + "</div>";

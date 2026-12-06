@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1572sq";
+const VERSION = "v1573sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -296,6 +296,28 @@ const FILES = [
   "cosmere/js/data/sl/sl-welcome-a.js",
   "cosmere/js/data/sl/sl-welcome-b.js",
   "cosmere/js/data/sl/sl-welcome-c.js",
+  "cosmere/js/data/sl/sl-wg-welt-a.js",
+  "cosmere/js/data/sl/sl-wg-welt-b.js",
+  "cosmere/js/data/sl/sl-wg-welt-c.js",
+  "cosmere/img/welt/armschiene.webp",
+  "cosmere/img/welt/auftakt.webp",
+  "cosmere/img/welt/cremlinge.webp",
+  "cosmere/img/welt/ewigsturm.webp",
+  "cosmere/img/welt/fauna.webp",
+  "cosmere/img/welt/felsknospen.webp",
+  "cosmere/img/welt/flug.webp",
+  "cosmere/img/welt/intro.webp",
+  "cosmere/img/welt/karte.webp",
+  "cosmere/img/welt/lait.webp",
+  "cosmere/img/welt/raysium.webp",
+  "cosmere/img/welt/reiche.webp",
+  "cosmere/img/welt/singer-feuer.webp",
+  "cosmere/img/welt/sprenblatt.webp",
+  "cosmere/img/welt/sturmwand.webp",
+  "cosmere/img/welt/windlaeuferin.webp",
+  "cosmere/img/regeln/sphaere-diamant-mark.webp",
+  "cosmere/img/regeln/sphaere-saphir-chip.webp",
+  "cosmere/img/regeln/sphaere-smaragd-broam.webp",
   "cosmere/img/welcome/ardent.webp",
   "cosmere/img/welcome/artifabrian.webp",
   "cosmere/img/welcome/axehound.webp",

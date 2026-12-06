@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1601sq";
+const VERSION = "v1602sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -302,6 +302,23 @@ const FILES = [
   "cosmere/js/data/mb/mb-handbook-gegenstaende-ruestungen.js",
   "cosmere/js/data/mb/mb-handbook-gegenstaende-ausruestung.js",
   "cosmere/js/data/mb/mb-handbook-gegenstaende-reisen.js",
+  "cosmere/js/data/mb/mb-handbook-ziele-a.js",
+  "cosmere/js/data/mb/mb-handbook-ziele-staecheln.js",
+  "cosmere/js/data/mb/mb-handbook-ziele-schoepfungen.js",
+  "cosmere/js/data/mb/mb-handbook-ziele-goenner.js",
+  "cosmere/img/gal/mb-handbook/full/s285-broke-kelsier-but-he-survived-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s288-goals-rewards-elends-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s289-goals-rewards-roughs-tracker-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s291-goals-rewards-copper-iron-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s292-kar-steel-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s295-goals-rewards-allomantic-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s296-goals-rewards-aluminum-lined-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s298-goals-rewards-precious-01.webp",
+  "cosmere/img/gal/mb-handbook/full/s301-goals-rewards-organization-benefits-01.webp",
+  "cosmere/img/gal/mb-handbook/ico-kelsier.webp",
+  "cosmere/img/gal/mb-handbook/ico-wolf.webp",
+  "cosmere/img/gal/mb-handbook/ico-strasse.webp",
+  "cosmere/img/gal/mb-handbook/ico-versteck.webp",
   "cosmere/img/gal/mb-handbook/full/s266-items-carbine-01.webp",
   "cosmere/img/gal/mb-handbook/full/s266-items-shotgun-01.webp",
   "cosmere/img/gal/mb-handbook/full/s262-items-longsword-01.webp",

@@ -39,6 +39,15 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       case "skala": return '<div class="kska">' + (b.h ? "<h4>" + inl(b.h) + "</h4>" : "") + b.x.map(function(r, i){ return '<div class="kskr" style="--st:' + (r[3] != null ? r[3] : i) + '"><span class="ksk1">' + inl(r[0]) + '</span><b>' + inl(r[1]) + "</b><span>" + inl(r[2]) + "</span></div>"; }).join("") + "</div>";
       case "netz": return '<div class="knetz" style="background-image:url(img/' + b.bg + '.webp)">' + (b.h ? "<h4>" + inl(b.h) + "</h4>" : "") + '<div class="knz">' + b.x.map(function(sp){
           return '<div class="knc"><div class="kn0"><b>' + inl(sp[0][0]) + "</b><p>" + inl(sp[0][1]) + "</p></div>" + sp[1].map(function(c){ return '<div class="kn1"><b>' + inl(c[0]) + "</b><p>" + inl(c[1]) + "</p></div>"; }).join("") + "</div>"; }).join("") + "</div></div>";
+      case "stat": return '<div class="kstat"><div class="ksh"><b>' + inl(b.n) + "</b><span>" + inl(b.tier ? "Tier " + b.tier + " " : "") + inl(b.rolle || "") + (b.typ ? " – " + inl(b.typ) : "") + "</span></div>" +
+          '<div class="ksat">' + [["Physical", "str", "phy", "spd"], ["Cognitive", "int", "cog", "wil"], ["Spiritual", "awa", "spi", "pre"]].map(function(g){
+            var A = ["str","spd","int","wil","awa","pre"], nm = {str:"STR",spd:"SPD",int:"INT",wil:"WIL",awa:"AWA",pre:"PRE"};
+            return '<div class="ksg"><i>' + g[0] + "</i><span><em>" + nm[g[1]] + "</em><b>" + b.att[g[1]] + "</b></span><span class=\"ksd\"><em>DEF</em><b>" + b.def[g[2]] + "</b></span><span><em>" + nm[g[3]] + "</em><b>" + b.att[g[3]] + "</b></span></div>"; }).join("") + "</div>" +
+          '<div class="ksl">' + [["Health", b.hp], ["Focus", b.focus], ["Investiture", b.inv], ["Deflect", b.deflect], ["Movement", b.move], ["Senses", b.senses]].filter(function(r){ return r[1] != null && r[1] !== ""; }).map(function(r){ return "<p><b>" + r[0] + ":</b> " + inl(String(r[1])) + "</p>"; }).join("") +
+          (b.skills || []).map(function(x){ return "<p>" + inl(x) + "</p>"; }).join("") + (b.lang ? "<p><b>Languages:</b> " + inl(b.lang) + "</p>" : "") + "</div>" +
+          (b.features && b.features.length ? '<h5>Features</h5>' + b.features.map(function(f){ return "<p><b>" + inl(f[0]) + ".</b> " + inl(f[1]) + "</p>"; }).join("") : "") +
+          (b.actions && b.actions.length ? '<h5>Actions</h5>' + b.actions.map(function(a){ return "<p>" + (a[1] ? inl("{" + a[1] + "}") + " " : "") + "<b>" + inl(a[0]) + ".</b> " + inl(a[2]) + "</p>"; }).join("") : "") +
+          (b.b ? bl(b.b) : "") + "</div>";
       case "spalten": return '<div class="ksp">' + b.x.map(function(c){ return "<div>" + bl(c) + "</div>"; }).join("") + "</div>";
       case "baum": return '<div class="kbaum"><h4>' + inl(b.n) + "</h4>" + b.x.map(function(r){ return '<div class="kbn">' + ak(r[0]) + "<b>" + inl(r[1]) + "</b>" + (r[2] ? '<span class="vor">' + inl(r[2]) + "</span>" : "") + (r[3] ? "<span>" + inl(r[3]) + "</span>" : "") + "</div>"; }).join("") + "</div>";
     }

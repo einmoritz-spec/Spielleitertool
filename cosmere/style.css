@@ -429,3 +429,17 @@ body.mb .kbox{background:rgba(163,58,44,.07);border-color:rgba(163,58,44,.3);bor
 .knetz b{display:block;font:400 16px var(--titel);letter-spacing:.04em;text-transform:uppercase;color:#2a4a7c}
 .knetz p{margin:4px 0 0;font-size:14.5px;line-height:1.4}
 @media(max-width:760px){.knz{grid-template-columns:1fr}}
+
+/* Werteblock (Stat Block) */
+.kstat{margin:14px 0 24px;background:rgba(255,255,255,.7);border:1px solid var(--linie);border-top:4px solid #8a2a2a;border-radius:6px;padding:12px 18px 14px;clear:both;max-width:760px}
+.ksh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 14px;border-bottom:1px solid var(--linie);padding-bottom:6px;margin-bottom:10px}
+.ksh b{font:400 22px var(--titel);letter-spacing:.05em;text-transform:uppercase;color:#8a2a2a}
+.ksh span{font-style:italic;font-size:15px;color:var(--tinte)}
+.ksat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:10px}
+.ksg{background:rgba(15,26,48,.06);border-radius:5px;padding:6px 8px 8px;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;text-align:center}
+.ksg i{grid-column:1/-1;font:600 11px Laski,Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#2a4a7c}
+.ksg span{display:flex;flex-direction:column;align-items:center}.ksg em{font:600 10px Laski,Inter,sans-serif;font-style:normal;letter-spacing:.1em;color:#667}.ksg b{font:400 20px var(--titel)}
+.ksd b{background:#0f1a30;color:#e9dfc6;border-radius:50%;width:34px;height:34px;display:flex;align-items:center;justify-content:center;font-size:17px}
+.kstat p{margin:4px 0;font-size:15.5px;line-height:1.4}.ksl p{margin:2px 0}
+.kstat h5{margin:12px 0 4px;font:600 12px Laski,Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8a2a2a;border-bottom:1px solid var(--linie)}
+@media(max-width:700px){.ksat{grid-template-columns:1fr}}

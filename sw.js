@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1566sq";
+const VERSION = "v1567sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -286,6 +286,22 @@ const FILES = [
   "cosmere/js/data/sl/sl-handbook-endeavors-a.js",
   "cosmere/js/data/sl/sl-handbook-endeavors-b.js",
   "cosmere/js/data/sl/sl-handbook-endeavors-c.js",
+  "cosmere/js/data/sl/sl-handbook-spielleiten-a.js",
+  "cosmere/js/data/sl/sl-handbook-spielleiten-b.js",
+  "cosmere/js/data/sl/sl-handbook-spielleiten-c.js",
+  "cosmere/js/data/sl/sl-handbook-massenkampf.js",
+  "cosmere/js/data/sl/sl-handbook-kampagnen.js",
+  "cosmere/js/data/sl/sl-handbook-sicherheit.js",
+  "cosmere/img/regeln/sl-oppkomp.webp",
+  "cosmere/img/regeln/sl-gegner.webp",
+  "cosmere/img/regeln/sl-kampfszenen.webp",
+  "cosmere/img/regeln/sl-abenteuer.webp",
+  "cosmere/img/regeln/sl-fray.webp",
+  "cosmere/img/regeln/sl-hoeher.webp",
+  "cosmere/img/regeln/sl-kanon.webp",
+  "cosmere/img/regeln/sl-sklaverei.webp",
+  "cosmere/img/regeln/sl-freechair.webp",
+  "cosmere/img/regeln/sl-weiter.webp",
   "cosmere/js/data/bilder-mb-handbook.js",
   "cosmere/js/data/bilder-mb-legacy.js",
   "cosmere/js/data/bilder-mb-world-guide.js",

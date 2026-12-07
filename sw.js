@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1631sq";
+const VERSION = "v1632sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -358,6 +358,26 @@ const FILES = [
   "cosmere/js/data/mb/mb-legacy-k1.js",
   "cosmere/js/data/mb/mb-legacy-k2.js",
   "cosmere/js/data/mb/mb-legacy-k3.js",
+  "cosmere/js/data/mb/mb-legacy-k4.js",
+  "cosmere/img/gal/mb-legacy/ico-l-k4-bau.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k4-gestaendnis.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k4-hasting.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k4-hintergrund.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k4-konfrontation.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k4-lager.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k4-nacht.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k4-planung.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k4-schlacht.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k4-tresting.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k4-vorbereitung.webp",
+  "cosmere/img/mb/legacy-karte-4-1.webp",
+  "cosmere/img/mb/legacy-karte-4-2.webp",
+  "cosmere/img/mb/legacy-karte-4-3.webp",
+  "cosmere/img/gal/mb-legacy/full/s084-eternitys-vault-workers-set-up-boulder-trap-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s082-eternitys-vault-roleplaying-ashweather-cett-02.webp",
+  "cosmere/img/gal/mb-legacy/full/s088-eternitys-vault-delina-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s091-eternitys-vault-luthadel-night-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s093-eternitys-vault-as-siege-breaks-koloss-pour-01.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k3-aufwiegler.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k3-brand.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k3-duvall.webp",

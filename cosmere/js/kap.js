@@ -24,7 +24,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       case "ol": return "<ol>" + b.x.map(function(x){ return "<li>" + inl(x) + "</li>"; }).join("") + "</ol>";
       case "dl": return '<dl class="kdl">' + b.x.map(function(x){ return "<dt>" + inl(x[0]) + "</dt><dd>" + inl(x[1]) + "</dd>"; }).join("") + "</dl>";
       case "box": return '<aside class="kbox">' + (b.h ? "<h4>" + inl(b.h) + "</h4>" : "") + bl(b.b) + "</aside>";
-      case "vl": return '<blockquote class="kvl">' + inl(b.x) + "</blockquote>";
+      case "vl": return '<blockquote class="kvl">' + inl(b.x).replace(/\n\n/g, '<span class="vlp"></span>').replace(/\n/g, "<br>") + "</blockquote>";
       case "zitat": return '<blockquote class="kzit' + (b.art ? " " + b.art : "") + '">' + inl(b.x).replace(/\n\n/g, "<br><br>") + (b.wer ? "<cite>" + inl(b.wer) + "</cite>" : "") + "</blockquote>";
       case "tbl": return '<div class="ktbl' + (b.w ? " w" + (b.w == 2 ? " eq" : "") : "") + '">' + (b.h ? "<h4>" + inl(b.h) + "</h4>" : "") + "<table><thead><tr>" + b.head.map(function(x){ return "<th>" + inl(x) + "</th>"; }).join("") + "</tr></thead><tbody>" +
         b.rows.map(function(r){ return "<tr>" + r.map(function(c){ return "<td>" + inl(c) + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>";

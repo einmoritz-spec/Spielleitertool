@@ -105,6 +105,7 @@
 .bwerte{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .bw .bi{font:600 18px/1.2 Plantin,Georgia,serif}
 .bz{flex:1}
+.bz .bt{min-height:120px}
 .bgrid2{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:18px;margin-top:18px}
 .bziele{display:flex;flex-direction:column;gap:10px}
 .bziele .zl{border-bottom:1px solid #444;margin:3px 0 4px;font-size:14px}
@@ -171,3 +172,11 @@ html.lk .unterleiste,html.lk #unter{display:none!important}
   .mbp:last-child{break-after:auto;page-break-after:auto}
   .mbp .mi:focus,.mbp .mt:focus{background:none}
 }
+
+/* Stormlight: Rang- und Zielkreise sind auf den Bogen gedruckt – Markierung sitzt darin */
+.mbp .mpip.sl{gap:.387cqw}
+.mbp .mpip.sl i{width:.98cqw;height:.98cqw;border:0;border-radius:50%;background:transparent}
+.mbp .mpip.sl i.an{background:#1d2a4a}
+.mbp .mpip.sl.zpp{gap:.385cqw}
+.bzr{display:flex;align-items:center;gap:8px}
+.bzr .zl{flex:1}

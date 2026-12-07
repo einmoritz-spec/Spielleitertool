@@ -1,9 +1,9 @@
-/* Mistborn – interaktiver Charakterbogen im Original-Look (Mistborn Handbook S. 402–405)
-   Route: #mb/charaktere/bogen[/<id>] · geteilt: #mb/charaktere/bogen/s/<daten>
+/* Cosmere – interaktive Charakterbögen im Original-Look: Mistborn (Handbook S. 402–405) und Stormlight (Handbook S. 386–387)
+   Route: #<set>/charaktere/bogen[/<id>] · geteilt: #<set>/charaktere/bogen/s/<daten>
    Zwei Ansichten derselben Daten: Original (4 Buchseiten, so wird auch gedruckt) und breit (Querformat zum Ausfüllen).
    Maße der Originalseiten in PDF-Punkten (612 × 792), umgerechnet in cqw der Seite. */
-var MBB = (function(){
-  var KEY = "cos-mb-boegen", ST = lade();
+function cosBogen(S){
+  var KEY = "cos-" + S + "-boegen", ST = lade(), R = S + "/charaktere/bogen", N = S === "mb" ? "MBB" : "SLB", TITEL = S === "mb" ? "Mistborn" : "Stormlight";
   function lade(){ try{ var o = JSON.parse(localStorage.getItem(KEY)); if(o && o.l) return o; }catch(e){} return {l:[], cur:null, ans:"auto"}; }
   function sichern(){ try{ localStorage.setItem(KEY, JSON.stringify(ST)); }catch(e){} }
   function e(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;"}[c]; }); }
@@ -26,6 +26,7 @@ var MBB = (function(){
   var HEBE = ["100 Pfund","200 Pfund","500 Pfund","1.000 Pfund","5.000 Pfund","10.000 Pfund"], TRAG = ["50","100","250","500","2.500","5.000"];
   var BEW = ["20 Fuß","25 Fuß","30 Fuß","40 Fuß","60 Fuß","80 Fuß"], REC = ["1W4","1W6","1W8","1W10","1W12","1W20"];
   var SIN = ["5 Fuß","10 Fuß","20 Fuß","50 Fuß","100 Fuß","unbeeinträchtigt"];
+  var SURGES = [["Abrasion","SPD"],["Adhesion","PRE"],["Cohesion","WIL"],["Division","INT"],["Gravitation","AWA"],["Illumination","PRE"],["Progression","AWA"],["Tension","STR"],["Transformation","WIL"],["Transportation","INT"]];
   var MK = [["1 (kein Wurf)","10 Fuß"],["1W4","20 Fuß"],["1W6","40 Fuß"],["1W8","80 Fuß"],["1W10","160 Fuß"],["1W12","320 Fuß"],["1W20","640 Fuß"]];
   function n(v){ v = parseInt(v, 10); return isNaN(v) ? 0 : v; }
   function hpMax(c){
@@ -43,7 +44,8 @@ var MBB = (function(){
     if(/^x\d$/.test(k)){ var x = c.extra[+k[1]]; if(!x || !x.n) return ""; var a = AB[String(x.a || "").toUpperCase()]; return "+" + (n(x.r) + (a ? n(c.att[a]) : 0)); }
     var s = SK.filter(function(z){ return z[0] === k; })[0]; return "+" + (n(c.rang[k]) + n(c.att[AB[s[1]]]));
   }
-  function hatInv(c){ return /misting|mistborn|nebelgeboren|twinborn/i.test(c.pfade || "") || !!kunst(c, /allomanc|allomant/i) || c.met.some(function(m){ return m.m && m.a === "a"; }); }
+  function hatInv(c){ if(S === "sl") return /bondsmith|dustbringer|edgedancer|elsecaller|lightweaver|skybreaker|stoneward|truthwatcher|willshaper|windrunner|radiant/i.test(c.pfade || "") || c.extra.some(function(x){ return SURGES.some(function(g){ return x.n === g[0]; }); });
+    return /misting|mistborn|nebelgeboren|twinborn/i.test(c.pfade || "") || !!kunst(c, /allomanc|allomant/i) || c.met.some(function(m){ return m.m && m.a === "a"; }); }
   function auto(c, k){
     var A = c.att;
     switch(k){
@@ -73,12 +75,13 @@ var MBB = (function(){
     var c = {id:"b" + Date.now().toString(36) + Math.floor(Math.random() * 1296).toString(36), name:"", spieler:"", stufe:"1", pfade:"", abst:"",
       att:{str:"", spd:"", int:"", wil:"", awa:"", pre:""}, rang:{}, extra:[{n:"", a:"", r:0}, {n:"", a:"", r:0}, {n:"", a:"", r:0}], ov:{},
       hp:"", fo:"", inv:"", deflect:"", zust:"", exp:"", waffen:"", tal:"", aus:"", tal2:"", ausr:"", box:"", zweck:"", hind:"",
-      ziele:["", "", "", "", "", "", "", "", ""], notiz:"", verb:"", met:[0, 1, 2, 3].map(function(){ return {m:"", a:"", z:0, eff:"", lad:"", tal:""}; })};
+      ziele:["", "", "", "", "", "", "", "", ""], zp:[0, 0, 0, 0, 0, 0, 0, 0, 0], notiz:"", verb:"", met:[0, 1, 2, 3].map(function(){ return {m:"", a:"", z:0, eff:"", lad:"", tal:""}; })};
     if(o){
       Object.keys(c).forEach(function(k){ if(k !== "id" && o[k] != null) c[k] = o[k]; });
       c.att = Object.assign({str:"", spd:"", int:"", wil:"", awa:"", pre:""}, o.att || {}); c.rang = o.rang || {}; c.ov = o.ov || {};
       c.extra = [0, 1, 2].map(function(i){ return Object.assign({n:"", a:"", r:0}, (o.extra || [])[i] || {}); });
       c.ziele = [0, 1, 2, 3, 4, 5, 6, 7, 8].map(function(i){ return (o.ziele || [])[i] || ""; });
+      c.zp = [0, 1, 2, 3, 4, 5, 6, 7, 8].map(function(i){ return n((o.zp || [])[i]); });
       c.met = [0, 1, 2, 3].map(function(i){ return Object.assign({m:"", a:"", z:0, eff:"", lad:"", tal:""}, (o.met || [])[i] || {}); });
     }
     return c;
@@ -86,7 +89,7 @@ var MBB = (function(){
   function istLeer(c){ var l = neu(); l.id = c.id; return JSON.stringify(l) === JSON.stringify(c); }
   function platz(c){ var a = cur(); if(a && istLeer(a)){ c.id = a.id; ST.l[ST.l.indexOf(a)] = c; } else ST.l.push(c); ST.cur = c.id; sichern(); }
   function cur(){ var c = ST.l.filter(function(x){ return x.id === ST.cur; })[0]; return c || null; }
-  function anlegen(o, nach){ var c = neu(o); platz(c); if(nach !== false) go("mb/charaktere/bogen/" + c.id); return c; }
+  function anlegen(o, nach){ var c = neu(o); platz(c); if(nach !== false) go(R + "/" + c.id); return c; }
   function hol(c, k){ var p = k.split("."), o = c; for(var i = 0; i < p.length; i++){ if(o == null) return ""; o = o[p[i]]; } return o == null ? "" : o; }
   function setz(c, k, v){ var p = k.split("."), o = c; for(var i = 0; i < p.length - 1; i++) o = o[p[i]]; o[p[p.length - 1]] = v; }
 
@@ -96,10 +99,11 @@ var MBB = (function(){
     if(Array.isArray(b)) b.forEach(function(x){ blocks(x, fn, ctx); });
     else if(b && typeof b === "object"){ fn(b, ctx); ["b", "x"].forEach(function(z){ if(Array.isArray(b[z])) blocks(b[z], fn, ctx); }); }
   }
-  function kap(id){ return (window.COS && COS.K.mb && COS.K.mb[id]) || {abschnitte:[]}; }
+  function kap(id){ return (window.COS && COS.K[S] && COS.K[S][id]) || {abschnitte:[]}; }
   function D(){
     if(DD) return DD;
-    var d = DD = {pfade:[], spez:[], mpfade:[], tal:[], abst:[], kult:[], metalle:[], waffen:[], ruest:[], ausr:[], kits:[], zust:[], zweck:[], hind:[], ziele:[], erbe:[]};
+    if(S === "sl") return DD = Dsl();
+    var d = DD = {util:util(), builds:builds(), pfade:[], spez:[], mpfade:[], tal:[], abst:[], kult:[], metalle:[], waffen:[], ruest:[], ausr:[], kits:[], zust:[], zweck:[], hind:[], ziele:[], erbe:[]};
     var tl = function(a, gruppe){ blocks(a.b, function(b){ if(b.t === "talent") d.tal.push({g:gruppe, t:b.n, akt:b.akt, i:rein(b.vor) + "\n\n" + rein(b.fl) + "\n\n" + txt(b.b), kurz:(function(){ var k = satz1((b.b || [])[0] || b.fl); return /:$/.test(k) ? satz1(b.fl) : k; })()}); }); };
     kap("pfade").abschnitte.forEach(function(a){
       if(!/^(agent|envoy|hunter|leader|scholar|warrior)$/.test(a.id)) return;
@@ -158,6 +162,46 @@ var MBB = (function(){
     return d;
   }
 
+  function util(){ var o = [], put = function(t){ t.split(/,\s*|\s+oder\s+/).forEach(function(x){ x = x.replace(/\.$/, "").trim(); if(x && o.indexOf(x) < 0) o.push(x); }); };
+    kap("werte").abschnitte.forEach(function(a){ blocks(a.b, function(b){ if(b.t === "karte" && b.k === "Utility"){ var m = /\*\*Beispiele\.\*\*\s*([^"]+?)\.?$/.exec((b.b || []).join(" ")); if(m) put(m[1]); } });
+      a.b.forEach(function(x){ var m = typeof x === "string" && /Nutz-Expertise in Themen wie (.+?) wählen/.exec(x); if(m) put(m[1]); }); }); return o; }
+  function builds(){ var o = []; kap("pfade").abschnitte.forEach(function(a){ blocks(a.b, function(b){ if(b.t === "karte" && /-Build/.test(b.k || "")) o.push({g:ohneEra(a.t) + " · Builds", t:b.n + (eraVon(b.k) ? " (Ära " + eraVon(b.k) + ")" : ""), pfad:ohneEra(a.t), b:b.b, i:txt(b.b)}); }); }); return o; }
+  function Dsl(){
+    var d = {pfade:[], spez:[], orden:[], tal:[], abst:[{t:"Mensch", i:""}, {t:"Singer", i:""}], kult:[], waffen:[], ruest:[], ausr:[], kits:[], zust:[], zweck:[], hind:[], ziele:[], util:util(), builds:builds(), mpfade:[], metalle:[], erbe:[]};
+    var tl = function(a, gruppe){ blocks(a.b, function(b){ if(b.t === "talent") d.tal.push({g:gruppe, t:b.n, akt:b.akt, i:rein(b.vor) + "\n\n" + (b.fl ? rein(b.fl) + "\n\n" : "") + txt(b.b), kurz:(function(){ var k = satz1((b.b || [])[0] || b.fl); return /:$/.test(k) && b.fl ? satz1(b.fl) : k; })()}); }); };
+    kap("pfade").abschnitte.forEach(function(a){
+      if(!/^(agent|envoy|hunter|leader|scholar|warrior)$/.test(a.id)) return;
+      var sk = "", ein = txt(a.b.filter(function(x){ return typeof x === "string"; })[0]);
+      blocks(a.b, function(b){ if(b.t === "karte" && !sk){ var m = /Zusätzlich zum ([A-Za-z ]+?)-Skill-Rang/.exec((b.b || []).join(" ")); if(m) sk = m[1]; } });
+      d.pfade.push({t:a.t, sk:sk, i:ein});
+      var spz = false; a.b.forEach(function(b){ if(b && b.t === "h" && /Spezialisierungen/.test(b.x)) spz = true; else if(spz && b && b.t === "dl"){ b.x.forEach(function(x){ d.spez.push({g:a.t, t:x[0].replace(/\.$/, ""), i:rein(x[1])}); }); spz = false; } });
+      tl(a, a.t);
+    });
+    kap("radianten").abschnitte.forEach(function(a){
+      if(!/^(bondsmiths|dustbringers|edgedancers|elsecallers|lightweavers|skybreakers|stonewards|truthwatchers|willshapers|windrunners)$/.test(a.id)) return;
+      var t = a.t.replace(/s$/, ""); d.orden.push({t:t, i:txt(a.b.filter(function(x){ return typeof x === "string"; }).slice(0, 2))}); tl(a, "Radiant: " + t);
+    });
+    kap("wogen").abschnitte.forEach(function(a){ if(SURGES.some(function(g){ return g[0].toLowerCase() === a.id; })) tl(a, "Surge: " + a.t); });
+    kap("herkunft").abschnitte.forEach(function(a){
+      if(a.id === "singer-talente") tl(a, "Singer");
+      if(a.id === "abstammung"){ var cur2 = null; a.b.forEach(function(b){ if(b && b.t === "h") cur2 = /Singer/.test(b.x) ? d.abst[1] : d.abst[0]; else if(cur2 && !cur2.i && typeof b === "string") cur2.i = rein(b); else if(cur2 && b && b.t === "dl" && !cur2.i) cur2.i = b.x.map(function(x){ return rein(x[0]) + " " + rein(x[1]); }).join("\n\n"); }); }
+      if(a.id === "kulturen") blocks(a.b, function(b){ if(b.t === "karte") d.kult.push({t:b.n, i:(b.k ? b.k + "\n\n" : "") + txt((b.b || [])[0])}); });
+    });
+    kap("gegenstaende").abschnitte.forEach(function(a){
+      blocks(a.b, function(b){
+        if(b.t !== "dinge") return;
+        var wv = function(o, k){ var r = (o.w || []).filter(function(x){ return x[0] === k; })[0]; return r ? r[1] : ""; };
+        if(b.art === "waffen") b.x.forEach(function(w){ var tr = wv(w, "Traits"); d.waffen.push({g:w.k || "Waffen", t:w.n, cat:/Half-Shard|Shardblade|Improvised|Unarmed/.test(w.n) ? "x" : "", i:[w.k, w.hl, wv(w, "Reichweite"), tr, "Experten: " + wv(w, "Expert Traits"), wv(w, "Gewicht · Preis")].filter(Boolean).join(" · "), v:w.n + " · " + [w.k, w.hl, wv(w, "Reichweite"), tr !== "—" ? tr : ""].filter(Boolean).join(" · ")}); });
+        else if(b.art === "ruestung") b.x.forEach(function(r){ var tr = wv(r, "Traits"); d.ruest.push({g:"Rüstungen", t:r.n, i:[r.hl, tr, "Experten: " + wv(r, "Expert Traits"), wv(r, "Gewicht · Preis")].join(" · "), v:r.n + " (" + r.hl + ")" + (tr && tr !== "—" ? " · " + tr : "")}); });
+        else if(a.id === "startausruestung") b.x.forEach(function(k){ d.kits.push({g:"Startausrüstung", t:k.n, k:{n:k.n, w:wv(k, "Waffen"), r:wv(k, "Rüstung"), a:wv(k, "Ausrüstung"), c:[k.hl], h:k.b ? [rein(k.b).split(":")[0]] : null}, i:(k.w || []).map(function(x){ return x[0] + ": " + x[1]; }).join("\n") + (k.hl ? "\nStartgeld: " + k.hl : "") + (k.b ? "\n\n" + rein(k.b) : "")}); });
+        else if(a.id === "ausruestung") b.x.forEach(function(x){ d.ausr.push({g:"Ausrüstung", t:x.n, i:rein(x.b) + (x.hl ? "\n\n" + x.hl + (x.k ? " · " + x.k : "") : ""), v:x.n}); });
+      });
+    });
+    kap("zustaende").abschnitte.forEach(function(a){ blocks(a.b, function(b){ if(b.t === "dinge") (b.x || []).forEach(function(z){ d.zust.push({t:z.n, i:txt(z.b)}); }); }); });
+    kap("ziele").abschnitte.forEach(function(a){ blocks(a.b, function(b){ if(b.t === "dinge") (b.x || []).forEach(function(x){ var L = x.hl === "Purpose" ? d.zweck : x.hl === "Obstacle" ? d.hind : x.hl === "Ziel" ? d.ziele : null; if(L) L.push({t:x.n, i:rein(x.b)}); }); }); });
+    return d;
+  }
+
   /* ---------- Geometrie der Originalseiten ---------- */
   function q(v){ return (v / 6.12).toFixed(3) + "cqw"; }
   function pos(x, y, w, h){ return "left:" + q(x) + ";top:" + q(y) + ";width:" + q(w) + (h != null ? ";height:" + q(h) : ""); }
@@ -167,6 +211,9 @@ var MBB = (function(){
   function der(c, k, x, y, w, h, cls){ return '<input class="mi md ' + (cls || "") + '" data-d="' + k + '" value="' + e(dv(c, k)) + '" style="' + pos(x, y, w, h) + '" oninput="MBB.i(this)" title="Wird berechnet – überschreiben möglich, leeren stellt die Berechnung wieder her">'; }
   function dd(kind, x, y, arg){ return '<button class="mdd noprint" style="left:' + q(x) + ";top:" + q(y) + '" onclick="MBB.p(this,event,\'' + kind + "'" + (arg != null ? "," + arg : "") + ')" aria-label="Auswahl" data-hint="Aus dem Buch wählen">▾</button>'; }
   function pips(k, r, x, y){ var h = '<span class="mpip noprint" style="left:' + q(x) + ";top:" + q(y) + '">'; for(var i = 1; i <= 5; i++) h += '<i class="' + (i <= r ? "an" : "") + '" data-rk="' + k + '" data-n="' + i + '" onclick="MBB.rk(\'' + k + "'," + i + ')" title="Rang ' + i + '"></i>'; return h + "</span>"; }
+  function slp(k, r, x, y){ var h = '<span class="mpip sl" style="left:' + q(x) + ";top:" + q(y) + '">'; for(var i = 1; i <= 5; i++) h += '<i class="' + (i <= r ? "an" : "") + '" data-rk="' + k + '" data-n="' + i + '" onclick="MBB.rk(\'' + k + "'," + i + ')" title="Rang ' + i + '"></i>'; return h + "</span>"; }
+  function zpips(i, v, x, y, cls){ var h = '<span class="' + cls + '"' + (x != null ? ' style="left:' + q(x) + ";top:" + q(y) + '"' : "") + '>'; for(var j = 1; j <= 3; j++) h += '<i class="' + (j <= v ? "an" : "") + '" data-zp="' + i + '" data-n="' + j + '" onclick="MBB.zp(' + i + "," + j + ')" title="Fortschritt ' + j + '"></i>'; return h + "</span>"; }
+  function skp(k, r, x, y){ return S === "sl" ? slp(k, r, x + 155.1, y + 5.4) : pips(k, r, x + 157, y + 5); }
   function kopf(c){
     var h = "";
     h += lab(12.1, 77, 219.5, "Spielername", "c") + inp(c, "spieler", 32, 92, 190, 19, "gross c");
@@ -198,13 +245,13 @@ var MBB = (function(){
     SK.forEach(function(s, i){
       var col = Math.floor(i / 6), row = i % 6, x = col * 200, y = 238.4 + row * 23;
       h += '<span class="mmod" data-mod="' + s[0] + '" data-pdftx style="' + pos(x + 17.6, y, 26.5, 19.9) + '">' + mod(c, s[0]) + "</span>";
-      h += lab(x + 48, y + 3.3, 140, s[0] + " (" + s[1] + ")", "sk") + pips(s[0], rang(c, s[0]), x + 157, y + 5);
+      h += lab(x + 48, y + 3.3, 140, s[0] + " (" + s[1] + ")", "sk") + skp(s[0], rang(c, s[0]), x, y);
     });
     [0, 1, 2].forEach(function(i){
       var x = i * 200, y = 376.4;
       h += '<span class="mmod" data-mod="x' + i + '" data-pdftx style="' + pos(x + 17.6, y, 26.5, 19.9) + '">' + mod(c, "x" + i) + "</span>";
       h += inp(c, "extra." + i + ".n", x + 48, y + 2.5, 72, 15, "lin sk") + '<span class="ml sk" style="' + pos(x + 121, y + 3.3, 8) + '">(</span>' + inp(c, "extra." + i + ".a", x + 126, y + 2.5, 22, 15, "lin sk c") + '<span class="ml sk" style="' + pos(x + 149, y + 3.3, 8) + '">)</span>';
-      h += dd("extra", x + 3, y + 4.5, i) + pips("x" + i, rang(c, "x" + i), x + 157, y + 5);
+      h += dd("extra", x + 3, y + 4.5, i) + skp("x" + i, rang(c, "x" + i), x, y);
     });
     h += lab(12, 405.5, 87.3, "Hebekraft", "c") + der(c, "lift", 16, 424, 80, 30, "res c");
     h += lab(106.5, 405.5, 93.5, "Bewegung", "c") + der(c, "move", 110, 424, 86, 30, "res c");
@@ -217,17 +264,17 @@ var MBB = (function(){
     h += fuss(768.6);
     return h;
   }
-  function fuss(y){ return '<span class="ml c fuss" style="' + pos(0, y, 612) + '">Mistborn® Campaign Setting – Charakterbogen v1.02 | © 2026 Brotherwise Games</span>'; }
+  function fuss(y){ return '<span class="ml c fuss" style="' + pos(0, y, 612) + '">' + (S === "sl" ? "Cosmere RPG – Charakterbogen | © 2025 Brotherwise Games" : "Mistborn® Campaign Setting – Charakterbogen v1.02 | © 2026 Brotherwise Games") + "</span>"; }
   function seite2(c){
     var h = kopf(c);
     h += lab(12.2, 198, 188, "Aussehen", "c") + ta(c, "aus", 19, 212, 174, 202);
     h += lab(12.2, 428, 188, "Talente, Fortsetzung", "c") + ta(c, "tal2", 19, 442, 174, 321) + dd("tal2", 186, 428);
     h += lab(212.2, 198, 188, "Rüstung & Ausrüstung", "c") + ta(c, "ausr", 219, 212, 174, 278) + dd("ausr", 386, 198);
-    h += lab(222, 501, 40, "Boxings") + inp(c, "box", 262, 497, 128, 19, "res");
+    h += lab(222, 501, 40, S === "sl" ? "Marks" : "Boxings") + inp(c, "box", 262, 497, 128, 19, "res");
     h += lab(412, 198, 188, "Purpose", "c") + ta(c, "zweck", 419, 212, 174, 35) + dd("zweck", 586, 198);
     h += lab(412, 250, 188, "Obstacle", "c") + ta(c, "hind", 419, 263, 174, 33) + dd("hind", 586, 250);
     h += lab(412, 299, 188, "Ziele", "c") + dd("ziel", 586, 299, -1);
-    for(var i = 0; i < 9; i++) h += inp(c, "ziele." + i, 421, 319.5 + i * 23, 140, 14.5, "lin zl");
+    for(var i = 0; i < 9; i++){ h += inp(c, "ziele." + i, 421, 319.5 + i * 23, 140, 14.5, "lin zl"); if(S === "sl") h += zpips(i, n(c.zp[i]), 567.8, 324.8 + i * 23, "mpip sl zpp"); }
     h += lab(212, 534, 188, "Notizen", "c") + ta(c, "notiz", 219, 548, 174, 215);
     h += lab(412, 534, 188, "Connections", "c") + ta(c, "verb", 419, 548, 174, 215);
     h += fuss(768.6);
@@ -263,7 +310,8 @@ var MBB = (function(){
     return h;
   }
   function seiten(c){
-    return '<div class="mbseiten">' + [seite1(c), seite2(c), seite3(c), seite4()].map(function(h, i){ return '<div class="mbp s' + (i + 1) + '" style="background-image:url(img/bogen/mb-seite-' + (i + 1) + '.webp)">' + h + "</div>"; }).join("") + "</div>";
+    var L = S === "sl" ? [seite1(c), seite2(c)] : [seite1(c), seite2(c), seite3(c), seite4()];
+    return '<div class="mbseiten">' + L.map(function(h, i){ return '<div class="mbp s' + (i + 1) + '" style="background-image:url(img/bogen/' + S + '-seite-' + (i + 1) + '.webp)">' + h + "</div>"; }).join("") + "</div>";
   }
 
   /* ---------- Breite Ansicht ---------- */
@@ -273,7 +321,7 @@ var MBB = (function(){
   function bd(c, k, cls){ return '<input class="bi bdv ' + (cls || "") + '" data-d="' + k + '" value="' + e(dv(c, k)) + '" oninput="MBB.i(this)" title="Wird berechnet – überschreiben möglich, leeren stellt die Berechnung wieder her">'; }
   function bpips(k, r){ var h = '<span class="bpip">'; for(var i = 1; i <= 5; i++) h += '<i class="' + (i <= r ? "an" : "") + '" data-rk="' + k + '" data-n="' + i + '" onclick="MBB.rk(\'' + k + "'," + i + ')" title="Rang ' + i + '"></i>'; return h + "</span>"; }
   function breit(c){
-    var h = '<div class="bkopf"><img class="blogo" src="img/bogen/mb-logo.webp" alt="Mistborn">' +
+    var h = '<div class="bkopf"><img class="blogo" src="img/bogen/' + S + '-logo.webp" alt="' + TITEL + '">' +
       bx("Charaktername", bi(c, "name", "gross"), "bk-name") + bx("Stufe", bi(c, "stufe", "gross c"), "bk-st") +
       bx("Pfade", bi(c, "pfade"), "bk-pf", "pfade") + bx("Abstammung", bi(c, "abst"), "bk-ab", "abst") + bx("Spielername", bi(c, "spieler"), "bk-sp") + "</div>";
     h += '<div class="bgrid">';
@@ -290,10 +338,10 @@ var MBB = (function(){
       bx("Conditions & Injuries", bt(c, "zust"), "bz", "zust") + bx("Expertises", bt(c, "exp"), "bz", "exp") + "</div>";
     h += "</div>";
     h += '<div class="bgrid2">' + bx("Talente", bt(c, "tal", "hoch"), "b-tal", "tal") + bx("Waffen", bt(c, "waffen", "hoch"), "", "waffen") +
-      bx("Rüstung & Ausrüstung", bt(c, "ausr", "mittel") + '<div class="bboxing"><small>Boxings</small>' + bi(c, "box") + "</div>", "", "ausr") +
+      bx("Rüstung & Ausrüstung", bt(c, "ausr", "mittel") + '<div class="bboxing"><small>' + (S === "sl" ? "Marks" : "Boxings") + '</small>' + bi(c, "box") + "</div>", "", "ausr") +
       '<div class="bziele">' + bx("Purpose", bt(c, "zweck", "klein"), "", "zweck") + bx("Obstacle", bt(c, "hind", "klein"), "", "hind") +
-      bx("Ziele", c.ziele.map(function(z, i){ return bi(c, "ziele." + i, "zl"); }).join(""), "", "ziel", -1) + "</div></div>";
-    h += '<div class="bmet"><div class="bmkopf"><h3>Metallkünste</h3>' + [["Allomancy", "allo"], ["Feruchemy", "fer"]].map(function(a){
+      bx("Ziele", c.ziele.map(function(z, i){ return S === "sl" ? '<div class="bzr">' + bi(c, "ziele." + i, "zl") + zpips(i, n(c.zp[i]), null, null, "bpip") + "</div>" : bi(c, "ziele." + i, "zl"); }).join(""), "", "ziel", -1) + "</div></div>";
+    if(S === "mb") h += '<div class="bmet"><div class="bmkopf"><h3>Metallkünste</h3>' + [["Allomancy", "allo"], ["Feruchemy", "fer"]].map(function(a){
       return '<div class="bmk"><b>' + a[0] + "</b>" + [["Mod", "mod"], ["Reichweite", "rng"], ["Würfel", "die"]].map(function(b){ return "<div><small>" + b[0] + "</small>" + bd(c, a[1] + "." + b[1], "c") + "</div>"; }).join("") + "</div>";
     }).join("") + '</div><div class="bkarten">' + c.met.map(function(M, i){
       return '<section class="bb bkarte"><h4>Metall<button class="bdd" onclick="MBB.p(this,event,\'met\',' + i + ')" aria-label="Auswahl">▾</button><label class="bzk"><button class="mzk' + (M.z ? " an" : "") + '" onclick="MBB.zk(' + i + ')"></button>Metalborn-Ziel erfüllt</label></h4>' +
@@ -319,9 +367,9 @@ var MBB = (function(){
   };
   function knopf(ic, hint, on){ return '<button class="ib" data-hint="' + hint + '" aria-label="' + hint + '" onclick="' + on + '">' + IC[ic] + "</button>"; }
   function leiste(c){
-    var chips = ST.l.map(function(x){ return '<a class="' + (x.id === c.id ? "on" : "") + '" onclick="go(\'mb/charaktere/bogen/' + x.id + '\')">' + e(x.name || "Ohne Namen") + "</a>"; }).join("");
+    var chips = ST.l.map(function(x){ return '<a class="' + (x.id === c.id ? "on" : "") + '" onclick="go(\'' + R + '/' + x.id + '\')">' + e(x.name || "Ohne Namen") + "</a>"; }).join("");
     return '<div class="mbleiste noprint"><div class="mbch">' + chips + '<a class="neu" onclick="MBB.neu()" data-hint="Neuen Bogen anlegen" aria-label="Neuen Bogen anlegen">+</a></div><div class="mba">' +
-      knopf("zufall", "Zufälliger Charakter", "MBB.zufall()") + '<button class="ib" data-hint="Vorlage: Vermächtnis aus Mistborn Legacy" aria-label="Vorlage" onclick="MBB.p(this,event,\'vorlage\')">' + IC.vorlage + "</button>" +
+      knopf("zufall", "Zufälliger Charakter", "MBB.zufall()") + '<button class="ib" data-hint="' + (S === "mb" ? "Vorlage: Build oder Vermächtnis" : "Vorlage: Build aus dem Handbook") + '" aria-label="Vorlage" onclick="MBB.p(this,event,\'vorlage\')">' + IC.vorlage + "</button>" +
       knopf("leeren", "Bogen leeren", "MBB.leeren()") + knopf("teilen", "Link teilen", "MBB.teilen()") + knopf("sichern", "Als Datei sichern", "MBB.json()") +
       '<label class="ib" data-hint="Datei laden" aria-label="Datei laden">' + IC.laden + '<input type="file" accept=".json,application/json" hidden onchange="MBB.ladeJson(this)"></label>' +
       knopf("pdf", "Als PDF speichern", "MBB.pdf(this)") + '<button class="ib mbans" data-hint="Ansicht wechseln (breit / Original)" aria-label="Ansicht wechseln" onclick="MBB.ansicht()"><span class="ib-b">' + IC.orig + '</span><span class="ib-o">' + IC.breit + "</span></button>" +
@@ -332,7 +380,7 @@ var MBB = (function(){
   function view(){
     var h = (location.hash || "").slice(1).split("/"), id = h[3], c;
     if(id === "s" && h[4]){
-      var roh = h[4]; history.replaceState(null, "", "#mb/charaktere/bogen");
+      var roh = h[4]; history.replaceState(null, "", "#" + R);
       dekodieren(roh).then(function(o){ if(!o){ alert("Der Link ist beschädigt."); return; } if(window.LK) LK.an(); anlegen(o); });
       return '<div class="mbw"></div>';
     }
@@ -340,7 +388,7 @@ var MBB = (function(){
     c = cur() || ST.l[0];
     if(!c){ c = neu(); ST.l.push(c); }
     ST.cur = c.id; sichern();
-    return '<div class="mbw v-' + (ST.ans || "auto") + '">' + leiste(c) + seiten(c) + breit(c) + "</div>";
+    return ('<div class="mbw v-' + (ST.ans || "auto") + ' set-' + S + '">' + leiste(c) + seiten(c) + breit(c) + "</div>").replace(/MBB\./g, N + ".");
   }
   function nach(){ document.querySelectorAll(".mbp .mt,.mbp .mi").forEach(passen); }
   /* Schriftstaffelung: lange Einträge werden kleiner, nie abgeschnitten (in cqw, damit Druck und PDF gleich bleiben) */
@@ -357,6 +405,7 @@ var MBB = (function(){
     document.querySelectorAll(".mbw [data-d]").forEach(function(el){ if(el !== a){ var v = String(dv(c, el.dataset.d)); if(el.value !== v){ el.value = v; passen(el); } } });
     document.querySelectorAll(".mbw [data-mod]").forEach(function(el){ el.textContent = mod(c, el.dataset.mod); });
     document.querySelectorAll(".mbw [data-rk]").forEach(function(el){ el.classList.toggle("an", +el.dataset.n <= rang(c, el.dataset.rk)); });
+    document.querySelectorAll(".mbw [data-zp]").forEach(function(el){ el.classList.toggle("an", +el.dataset.n <= n(c.zp[+el.dataset.zp])); });
     document.querySelectorAll(".mbw .mzk[onclick]").forEach(function(el){ var m = /zk\((\d)\)/.exec(el.getAttribute("onclick")); if(m) el.classList.toggle("an", !!c.met[+m[1]].z); });
     var ch = document.querySelector(".mbch a.on"); if(ch) ch.textContent = c.name || "Ohne Namen";
   }
@@ -371,6 +420,7 @@ var MBB = (function(){
     if(/^x\d$/.test(k)) c.extra[+k[1]].r = v; else c.rang[k] = v;
     sichern(); sync(c);
   }
+  function zp(i, nr){ var c = cur(); if(!c) return; var v = n(c.zp[i]); c.zp[i] = v === nr ? nr - 1 : nr; sichern(); sync(c); }
   function zk(nr){ var c = cur(); if(!c) return; c.met[nr].z = c.met[nr].z ? 0 : 1; sichern(); sync(c); }
 
   /* ---------- Auswahllisten: Kategorien (zugeklappt) + Suche + angedocktes „i“ ---------- */
@@ -381,10 +431,12 @@ var MBB = (function(){
     var d = D();
     switch(kind){
       case "abst": return {G:gruppen(d.abst.map(function(a){ return {t:a.t + (a.era ? " (Ära " + a.era + ")" : ""), i:a.i, v:a.t}; })), set:function(it){ c.abst = it.v; }};
-      case "pfade": return {G:[{g:"Heroische Pfade", x:d.pfade.map(function(p){ return {t:p.t, i:p.i, v:p.t}; })}, {g:"Metallgeborenen-Pfade", x:d.mpfade.map(function(p){ return {t:p.t + (p.era ? " (Ära " + p.era + ")" : ""), i:p.i, v:p.t}; })}].concat(gruppen(d.spez.map(function(s){ return {g:"Spezialisierungen: " + s.g, t:s.t, i:s.i, v:s.t}; }))),
+      case "pfade": if(S === "sl") return {G:[{g:"Heroische Pfade", x:d.pfade.map(function(p){ return {t:p.t, i:p.i, v:p.t}; })}, {g:"Radiante Orden", x:d.orden.map(function(o){ return {t:o.t, i:o.i, v:o.t}; })}].concat(gruppen(d.spez.map(function(s){ return {g:"Spezialisierungen: " + s.g, t:s.t, i:s.i, v:s.t}; }))),
+        set:function(it){ var a = String(c.pfade || "").trim(); c.pfade = a ? a + ", " + it.v : it.v; }};
+        return {G:[{g:"Heroische Pfade", x:d.pfade.map(function(p){ return {t:p.t, i:p.i, v:p.t}; })}, {g:"Metallgeborenen-Pfade", x:d.mpfade.map(function(p){ return {t:p.t + (p.era ? " (Ära " + p.era + ")" : ""), i:p.i, v:p.t}; })}].concat(gruppen(d.spez.map(function(s){ return {g:"Spezialisierungen: " + s.g, t:s.t, i:s.i, v:s.t}; }))),
         set:function(it){ var a = String(c.pfade || "").trim(); c.pfade = a ? a + ", " + it.v : it.v; }};
       case "tal": case "tal2": return {G:gruppen(d.tal.map(function(t){ return {g:t.g, t:t.t, i:t.i, v:t.t + " (" + (AKT[t.akt] || t.akt) + "): " + t.kurz}; })), set:function(it){ anh(c, kind, it.v); }};
-      case "exp": var util = ["Animal Care","Armor Crafting","Engineering","Equipment Crafting","Mental Health Care","Military Strategy","Munitions Crafting","Religion","Riding Horses"];
+      case "exp": var util = d.util;
         return {G:[{g:"Kultur (Cultural)", x:d.kult.map(function(k){ return {t:k.t + (k.era ? " (Ära " + k.era + ")" : ""), i:k.i, v:k.t}; })}, {g:"Nutzen (Utility)", x:util.map(function(u){ return {t:u, v:u}; })},
           {g:"Waffen (Weapon)", x:d.waffen.filter(function(w){ return w.cat !== "x"; }).map(function(w){ return {t:w.t, i:w.i, v:w.t}; }).concat([{t:"Improvised Weapon", v:"Improvised Weapon"}, {t:"Unarmed Attacks", v:"Unarmed Attacks"}])},
           {g:"Rüstung (Armor)", x:d.ruest.filter(function(r){ return !r.nur; }).map(function(r){ return {t:r.t, i:r.i, v:r.t}; })}],
@@ -396,7 +448,8 @@ var MBB = (function(){
       case "zweck": return {G:[{g:"Beispiele", x:d.zweck.map(function(z){ return {t:z.t, i:z.i, v:z.t}; })}], set:function(it){ c.zweck = it.v; }};
       case "hind": return {G:[{g:"Beispiele", x:d.hind.map(function(z){ return {t:z.t, i:z.i, v:z.t}; })}], set:function(it){ c.hind = it.v; }};
       case "ziel": return {G:[{g:"Beispiele", x:d.ziele.map(function(z){ return {t:z.t, i:z.i, v:z.t}; })}], set:function(it){ var j = c.ziele.indexOf(""); c.ziele[j < 0 ? 8 : j] = it.v; }};
-      case "extra": return {G:[{g:"Metallkünste", x:[{t:"Allomancy (WIL)", v:["Allomancy", "WIL"]}, {t:"Feruchemy (INT)", v:["Feruchemy", "INT"]}]}, {g:"Leeren", x:[{t:"– Zeile leeren –", v:["", ""]}]}],
+      case "extra": if(S === "sl") return {G:[{g:"Surges", x:SURGES.map(function(g){ return {t:g[0] + " (" + g[1] + ")", v:g}; })}, {g:"Leeren", x:[{t:"– Zeile leeren –", v:["", ""]}]}], set:function(it){ c.extra[arg].n = it.v[0]; c.extra[arg].a = it.v[1]; if(!it.v[0]) c.extra[arg].r = 0; }};
+        return {G:[{g:"Metallkünste", x:[{t:"Allomancy (WIL)", v:["Allomancy", "WIL"]}, {t:"Feruchemy (INT)", v:["Feruchemy", "INT"]}]}, {g:"Leeren", x:[{t:"– Zeile leeren –", v:["", ""]}]}],
         set:function(it){ c.extra[arg].n = it.v[0]; c.extra[arg].a = it.v[1]; if(!it.v[0]) c.extra[arg].r = 0; }};
       case "met": return {G:[["a", "Allomantie"], ["f", "Feruchemie"]].map(function(a){ return {g:a[1], x:d.metalle.filter(function(M){ return M[a[0]]; }).map(function(M){
           var kk = a[0] === "a" ? M.ka : M.kf; return {t:M.t + (kk ? " – " + kk[1].split(" · ")[0] : "") + (M.era ? " (Ära " + M.era + ")" : ""), i:(kk ? kk[0] + " · " + kk[1] + "\n\n" : "") + M[a[0]].i, M:M, a:a[0]}; })}; }),
@@ -404,7 +457,7 @@ var MBB = (function(){
       case "mtal": var X = c.met[arg], M = d.metalle.filter(function(m){ return m.id === X.id; })[0];
         if(!M || !M[X.a]) return {G:[], leer:"Wähle zuerst ein Metall."};
         return {G:[{g:"Talente: " + M.t, x:M[X.a].tal.map(function(t){ return {t:t.t, i:t.i, v:t.t + " (" + (AKT[t.akt] || t.akt) + "): " + t.kurz}; })}], set:function(it){ var a = String(X.tal || "").replace(/\s+$/, ""); X.tal = a ? a + "\n" + it.v : it.v; }};
-      case "vorlage": return {G:gruppen(d.erbe), neu:1, set:function(it){ vorlage(it.x); }};
+      case "vorlage": return {G:gruppen(d.builds).concat(gruppen(d.erbe)), neu:1, set:function(it){ if(it.b) build(it); else vorlage(it.x); }};
     }
     return null;
   }
@@ -452,6 +505,7 @@ var MBB = (function(){
   var NAMEN = ["Arel Tovane","Brissa Lenhart","Corran Vell","Dalia Ashfield","Edrin Coltane","Fenna Marrow","Garret Hollis","Ilsa Brevenne","Jorek Tamsin","Kessa Drew","Lorin Achard","Mirela Stane","Nolan Brask","Orrin Calloway","Perrin Vesk","Rhea Danforth","Soren Lyle","Tamsin Orvel","Varra Kettle","Wendel Shay"];
   function wurf(s){ var m = /(\d+)d(\d+)/.exec(s || ""); if(!m) return 0; var t = 0; for(var i = 0; i < +m[1]; i++) t += 1 + Math.floor(Math.random() * +m[2]); return t; }
   function zufall(){
+    if(S === "sl") return zufallSl();
     var d = D(), era = Math.random() < .5 ? 1 : 2, c = neu();
     var ab = Math.random() < .8 ? "mensch" : Math.random() < .5 ? "kandra" : (era === 2 ? "koloss" : "mensch");
     var A = d.abst.filter(function(a){ return a.id === ab; })[0]; c.abst = A ? A.t : "Menschen";
@@ -494,15 +548,68 @@ var MBB = (function(){
     c.name = pk(NAMEN); c.stufe = "1";
     c.notiz = "Ära " + era;
     c.hp = String(auto(c, "hp.max")); c.fo = String(auto(c, "fo.max")); c.inv = String(auto(c, "inv.max"));
-    platz(c); go("mb/charaktere/bogen/" + c.id); render(); toast("Zufälliger Charakter angelegt");
+    platz(c); go(R + "/" + c.id); render(); toast("Zufälliger Charakter angelegt");
   }
+  function build(B){
+    var d = D(), c = neu(), P = (B.b || []).map(rein), alle = P.join(" "), ohneZiel = P.filter(function(x){ return !/^Strebe/.test(x); }).join(" ");
+    c.pfade = B.pfad;
+    var abst = S === "sl" ? (/Wähle (die )?Singer-Abstammung/.test(alle) ? "Singer" : "Mensch") : (/Kandra-Abstammung/.test(alle) ? "Kandra" : /[Kk]oloss-blütige Abstammung/.test(alle) ? "Koloss-Blütige" : "Menschen");
+    c.abst = abst;
+    var ex = /Expertises? ([^.]+?)\./.exec(alle); if(ex && !/beliebig/.test(ex[1])) c.exp = ex[1].replace(/^(die|deiner Wahl)\s+/, "").split(/,\s*|\s+und\s+/).filter(function(x){ return /^[A-Z]/.test(x); }).join("\n");
+    var satz = (/Beginne mit ([^.]+)\./.exec(alle) || [, ""])[1], hoch = [];
+    var treffer = ATT.map(function(a){ return [satz.indexOf(a[1]), a[1]]; }).filter(function(x){ return x[0] >= 0; }).sort(function(a, b){ return a[0] - b[0]; });
+    treffer.forEach(function(t){ var vor = satz.slice(0, t[0]); if(/entweder [^,]*oder\s+$/.test(vor) || /entweder\s+hohe[mrn]?\s+\S+\s+oder\s+$/.test(vor)) return; if(hoch.length < 2) hoch.push(t[1]); });
+    var pool = abst === "Kandra" ? [2, 2, 1, 1, 0, 0] : [3, 3, 2, 2, 1, 1], pi = hoch.length;
+    ATT.forEach(function(a){ var j = hoch.indexOf(a[1]); c.att[a[0]] = String(j >= 0 ? pool[j] : (pool[pi++] || 0)); });
+    var plus = function(nm, v){ nm = nm.trim(); if(SK.some(function(z){ return z[0] === nm; })){ c.rang[nm] = n(c.rang[nm]) + v; return; }
+      var ab = (SURGES.filter(function(g){ return g[0] === nm; })[0] || [])[1] || (/Allomancy/.test(nm) ? "WIL" : /Feruchemy/.test(nm) ? "INT" : "");
+      var x = c.extra.filter(function(z){ return z.n === nm; })[0] || c.extra.filter(function(z){ return !z.n; })[0]; if(x){ x.n = nm; x.a = ab; x.r = n(x.r) + v; } };
+    var st = /Zusätzlich zum ([A-Za-z ]+?)-Skill-Rang/.exec(alle); if(st) plus(st[1], 1);
+    var rg = /steckst du (.+?)\./.exec(alle);
+    if(rg){ var seg = rg[1].replace(/Skill-(Rang|Ränge)/g, "$1"), re = /(\d) (?:Rang|Ränge) (entweder )?in /g, M = [], mm;
+      while((mm = re.exec(seg))) M.push({n:+mm[1], ent:!!mm[2], a:mm.index, e:re.lastIndex});
+      M.forEach(function(m, k){ var t = seg.slice(m.e, k + 1 < M.length ? M[k + 1].a : seg.length).replace(/[,\s]*(und\s*)?(je\s*)?$/, "");
+        (m.ent ? [t.split(/\s+oder\s+/)[0]] : t.split(/,\s*|\s+und\s+/)).forEach(function(sn){ if(sn.trim()) plus(sn, m.n); }); }); }
+    var tal = d.tal.filter(function(t){ var base = t.t.replace(/\s*\([^)]*Key\)$/, ""); return base.length > 3 && ohneZiel.indexOf(base) >= 0; });
+    var seen = {}; tal = tal.filter(function(t){ if(seen[t.t]) return false; seen[t.t] = 1; return true; });
+    c.tal = tal.map(function(t){ return t.t + " (" + (AKT[t.akt] || t.akt) + "): " + t.kurz; }).join("\n");
+    var kit = d.kits.filter(function(k){ return ohneZiel.indexOf(k.t.replace(/ Kit$/, "")) >= 0; })[0];
+    if(kit){ c.waffen = /^keine$/i.test(kit.k.w || "") ? "" : kit.k.w; c.ausr = kit.k.n + "\nRüstung: " + kit.k.r + "\n" + kit.k.a; }
+    c.notiz = B.t + " (" + B.pfad + "-Build)\n\n" + P.join("\n\n");
+    c.hp = String(auto(c, "hp.max")); c.fo = String(auto(c, "fo.max")); c.inv = String(auto(c, "inv.max"));
+    platz(c); go(R + "/" + c.id); render(); toast("Vorlage „" + B.t + "“ angelegt");
+  }
+  function zufallSl(){
+    var d = D(), c = neu(), sing = Math.random() < .25;
+    c.abst = sing ? "Singer" : "Mensch";
+    var att = {str:0, spd:0, int:0, wil:0, awa:0, pre:0}, ks = Object.keys(att), punkte = 12;
+    while(punkte > 0){ var k = pk(ks); if(att[k] < 3){ att[k]++; punkte--; } }
+    ks.forEach(function(k){ c.att[k] = String(att[k]); });
+    var H = pk(d.pfade), key = function(g){ return d.tal.filter(function(t){ return t.g === g && /Key\)/.test(t.t); })[0]; }, tal = [key(H.t)];
+    if(sing) tal.push(key("Singer")); else { var H2 = pk(d.pfade.filter(function(p){ return p.t !== H.t; })); tal.push(key(H2.t)); }
+    c.pfade = H.t;
+    c.tal = tal.filter(Boolean).map(function(t){ return t.t + " (" + (AKT[t.akt] || t.akt) + "): " + t.kurz; }).join("\n");
+    if(H.sk && SK.some(function(z){ return z[0] === H.sk; })) c.rang[H.sk] = 1;
+    var r = 4; while(r > 0){ var s2 = pk(SK)[0]; if(rang(c, s2) < 2){ c.rang[s2] = rang(c, s2) + 1; r--; } }
+    var ex = []; while(ex.length < 2){ var kk = pk(d.kult).t; if(ex.indexOf(kk) < 0) ex.push(kk); }
+    var weitere = d.util.concat(d.waffen.filter(function(w){ return w.cat !== "x"; }).map(function(w){ return w.t; }));
+    for(var j = 0; j < att.int; j++){ var wx = pk(weitere); if(ex.indexOf(wx) < 0) ex.push(wx); }
+    c.exp = ex.join("\n");
+    var kit = pk(d.kits).k; c.waffen = /^keine$/i.test(kit.w || "") ? "" : kit.w; c.ausr = kit.n + "\nRüstung: " + (kit.r || "keine") + "\n" + kit.a;
+    var gw = /(\d+)W(\d+)/.exec((kit.c || [])[0] || ""); c.box = gw ? String(wurf(gw[1] + "d" + gw[2])) : "0";
+    c.zweck = pk(d.zweck).t; c.hind = pk(d.hind).t; c.ziele[0] = pk(d.ziele).t;
+    c.name = pk(NAMEN_SL); c.stufe = "1";
+    c.hp = String(auto(c, "hp.max")); c.fo = String(auto(c, "fo.max")); c.inv = String(auto(c, "inv.max"));
+    platz(c); go(R + "/" + c.id); render(); toast("Zufälliger Charakter angelegt");
+  }
+  var NAMEN_SL = ["Avalan","Benrel","Caelith","Dorvan","Eshara","Farel","Gavrin","Halshi","Ilnar","Jesk","Kerrin","Lessa","Morvan","Narel","Oruth","Pelna","Rasha","Sevrin","Teleth","Varo"];
   function vorlage(x){
     var c = neu(); c.exp = rein(x.x);
     c.notiz = "Vermächtnis: " + x.n + " (" + rein(x.v) + ")\n\n" + (x.f || []).map(function(f){ return "• " + rein(f); }).join("\n");
-    platz(c); go("mb/charaktere/bogen/" + c.id); render(); toast("Vorlage „" + x.n + "“ angelegt");
+    platz(c); go(R + "/" + c.id); render(); toast("Vorlage „" + x.n + "“ angelegt");
   }
   function leeren(){ var c = cur(); if(!c || !confirm("Alle Einträge dieses Bogens löschen?")) return; var id = c.id, l = neu(); l.id = id; ST.l[ST.l.indexOf(c)] = l; sichern(); render(); }
-  function weg(){ var c = cur(); if(!c || !confirm("Bogen „" + (c.name || "Ohne Namen") + "“ löschen?")) return; ST.l = ST.l.filter(function(x){ return x !== c; }); ST.cur = ST.l[0] ? ST.l[0].id : null; sichern(); go("mb/charaktere/bogen"); render(); }
+  function weg(){ var c = cur(); if(!c || !confirm("Bogen „" + (c.name || "Ohne Namen") + "“ löschen?")) return; ST.l = ST.l.filter(function(x){ return x !== c; }); ST.cur = ST.l[0] ? ST.l[0].id : null; sichern(); go(R); render(); }
   function toast(t){ var d = document.createElement("div"); d.className = "mbtoast"; d.textContent = t; document.body.appendChild(d); setTimeout(function(){ d.remove(); }, 2400); }
   function b64(u8){ var s = ""; for(var i = 0; i < u8.length; i++) s += String.fromCharCode(u8[i]); return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); }
   function unb64(s){ s = s.replace(/-/g, "+").replace(/_/g, "/"); while(s.length % 4) s += "="; var b = atob(s), u = new Uint8Array(b.length); for(var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
@@ -522,26 +629,26 @@ var MBB = (function(){
   function teilen(){
     var c = cur(); if(!c) return;
     kodieren(c).then(function(s){
-      var url = location.href.split("#")[0] + "#mb/charaktere/bogen/s/" + s;
-      if(navigator.share && matchMedia("(pointer:coarse)").matches){ navigator.share({title:"Mistborn – " + (c.name || "Charakterbogen"), url:url}).catch(function(){}); return; }
+      var url = location.href.split("#")[0] + "#" + R + "/s/" + s;
+      if(navigator.share && matchMedia("(pointer:coarse)").matches){ navigator.share({title:TITEL + " – " + (c.name || "Charakterbogen"), url:url}).catch(function(){}); return; }
       if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function(){ toast("Link kopiert"); }, function(){ prompt("Link zum Teilen:", url); });
       else prompt("Link zum Teilen:", url);
     });
   }
   function json(){
     var c = cur(); if(!c) return;
-    var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify({mistbornBogen:1, bogen:c}, null, 1)], {type:"application/json"}));
-    a.download = "Mistborn – " + String(c.name || "Charakter").replace(/[\\/:*?"<>|]/g, "") + ".json"; document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 3000);
+    var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify({cosmereBogen:S, bogen:c}, null, 1)], {type:"application/json"}));
+    a.download = TITEL + " – " + String(c.name || "Charakter").replace(/[\\/:*?"<>|]/g, "") + ".json"; document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 3000);
   }
   function ladeJson(el){
     var f = el.files[0]; if(!f) return;
-    f.text().then(function(t){ var o = JSON.parse(t); if(!o || !o.bogen) throw 0; anlegen(o.bogen); toast("Bogen geladen"); }).catch(function(){ alert("Das ist keine Mistborn-Charakterdatei."); });
+    f.text().then(function(t){ var o = JSON.parse(t); if(!o || !o.bogen) throw 0; anlegen(o.bogen); toast("Bogen geladen"); }).catch(function(){ alert("Das ist keine " + TITEL + "-Charakterdatei."); });
     el.value = "";
   }
   function pdf(btn){
     var c = cur(); if(!c || !window.FillPDF) return; var w = document.querySelector(".mbw");
     btn.style.opacity = ".4";
-    FillPDF.makeSeiten(document.querySelectorAll(".mbp"), {name:"Mistborn – " + (c.name || "Charakterbogen"), bg:"#ffffff", marks:[[".mzk", "an", "punkt"]], json:JSON.stringify(c),
+    FillPDF.makeSeiten(document.querySelectorAll(".mbw .mbp"), {name:TITEL + " – " + (c.name || "Charakterbogen"), bg:"#ffffff", marks:[[".mzk", "an", "punkt"]], json:JSON.stringify(c),
       before:function(){ w.classList.add("pdfm"); document.querySelectorAll(".mbp .mt,.mbp .mi").forEach(passen); },
       after:function(){ w.classList.remove("pdfm"); btn.style.opacity = ""; nach(); }});
   }
@@ -554,6 +661,7 @@ var MBB = (function(){
   function neuB(){ anlegen(null); }
   window.addEventListener("beforeprint", function(){ var w = document.querySelector(".mbw"); if(!w) return; w.classList.add("pdfm"); document.querySelectorAll(".mbp .mt,.mbp .mi").forEach(passen); });
   window.addEventListener("afterprint", function(){ var w = document.querySelector(".mbw"); if(w){ w.classList.remove("pdfm"); nach(); } });
-  if(window.LK) LK.init(function(h){ return /^#mb\/charaktere\/bogen/.test(h); });
-  return {view:view, nach:nach, i:i, rk:rk, zk:zk, p:p, zufall:zufall, leeren:leeren, weg:weg, teilen:teilen, json:json, ladeJson:ladeJson, pdf:pdf, ansicht:ansicht, neu:neuB, D:D, _st:function(){ return ST; }};
-})();
+  return {view:view, nach:nach, i:i, rk:rk, zp:zp, zk:zk, p:p, zufall:zufall, leeren:leeren, weg:weg, teilen:teilen, json:json, ladeJson:ladeJson, pdf:pdf, ansicht:ansicht, neu:neuB, D:D, _build:build, _st:function(){ return ST; }};
+}
+var MBB = cosBogen("mb"), SLB = cosBogen("sl"), COS_BOGEN = {mb:MBB, sl:SLB};
+if(window.LK) LK.init(function(h){ return /^#(mb|sl)\/charaktere\/bogen/.test(h); });

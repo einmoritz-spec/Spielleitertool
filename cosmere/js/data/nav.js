@@ -147,7 +147,7 @@ var COS_SET = {
         ["schauplaetze1","Schauplätze Ära 1","Points of Interest in Era 1","mb-world-guide",155,[
           ["Halbmond-Ödland","Crescent Wastelands",158,"",1],["Luthadel","Luthadel",162,"",1],["Gruben von Hathsin","Pits of Hathsin",170,"",1],["Terris-Dominanz","Terris Dominance",174,"",1]]],
         ["schauplaetze2","Schauplätze Ära 2","Points of Interest in Era 2","mb-world-guide",181,[
-          ["Bilming","Bilming",184,"",2],["Conrad-Delta","Conrad Delta",189,"",2],["Elendel","Elendel",192,"",2],["Neu-Seran","New Seran",201,"",2],["Die nördlichen Roughs","The Northern Roughs",207,"",2]]],
+          ["Bilming","Bilming",184,"",2],["Conrad-Delta","Conrad Delta",189,"",2],["Elendel","Elendel",192,"",2],["New Seran","New Seran",201,"",2],["Die nördlichen Roughs","The Northern Roughs",207,"",2]]],
         ["karte","Karte","Maps","mb-world-guide",36]
       ]},
       {id:"figuren", t:"Figuren", bild:"start/mb-figuren", unter:[

@@ -132,7 +132,7 @@ COS.kap("mb", { id: "aera1", buch: "mb-world-guide", en: "Allies and Organizatio
       f:[["Spitze","Der Lord-Prälant"],["Sonderstellung","Stahlinquisitoren"],["Ausbildung","Konventikel von Erudean, dann Luthadel"]],
       v:[[A+"yomen","Aradan Yomen"],[A+"marsh","Marsh"],[A+"vin","Vin"]]},
     {t:"leute", h:"Die Kantone", x:[
-      {n:"Rechtgläubigkeit", r:"Bürokratie und Lehre", img:I+"s134-canton-orthodoxy-luthadel-01", b:"Der wichtigste Arm: Gelehrte entwerfen Gesetze, Theologen setzen die Lehre, Obligatoren vollziehen Rituale. Die meisten bei Adelshäusern angestellten Obligatoren kommen von hier. Sein Sitz in Luthadel ist das Zentrum der Regierung."},
+      {n:"Orthodoxie", r:"Bürokratie und Lehre", img:I+"s134-canton-orthodoxy-luthadel-01", b:"Der wichtigste Arm: Gelehrte entwerfen Gesetze, Theologen setzen die Lehre, Obligatoren vollziehen Rituale. Die meisten bei Adelshäusern angestellten Obligatoren kommen von hier. Sein Sitz in Luthadel ist das Zentrum der Regierung."},
       {n:"Inquisition", r:"Polizei und Anklage", b:"Der kleinste, gefürchtetste Kanton. Er überwacht das Volk und die Terris, unterhält Stationen mit Allomanten, um Skaa-Allomanten zu entdecken. Seine Tätowierungen tragen einen leuchtend roten Buchstaben für die natürliche Kraft des Trägers."},
       {n:"Finanzen", r:"Bank des Reichs", b:"Überwacht die Verträge des Ministeriums, regelt die Geschäfte der Häuser, vergibt Zuschüsse und Darlehen. Kluger Umgang mit Mitteln gilt als Anbetung."},
       {n:"Ressourcen", r:"Versorgung und Atium", b:"Ernährt das Volk, pflegt Kanäle, versorgt die anderen Kantone und verschiebt heimlich Atium in den Vorrat des Obersten Herrschers. Zieht Analytiker und Philosophen an; Infrastruktur gilt als Anbetung."}
@@ -140,11 +140,11 @@ COS.kap("mb", { id: "aera1", buch: "mb-world-guide", en: "Allies and Organizatio
     {t:"laufbahn", x:[
       {n:"Obligatoren", b:"Gegen emotionale Allomantie geschult, arbeiten sie als Gesetzgeber, Richter, Ermittler, Architekten, Berater, Ingenieure und Wissenschaftler. Sie treiben Steuern ein, beurkunden Ehen als politische Bündnisse und bezeugen Vereinbarungen des Adels. Akolythen rasieren sich den Kopf und erhalten nach der Ausbildung Tätowierungen um die Augen, die mit dem Rang kunstvoller werden; meist tragen sie dunkelgraue Roben."},
       {n:"Prälanten und Hochprälanten", b:"Prälanten leiten Ämter oder Ressorts, etwa die Zinssätze der Häuser oder die Zulassung eines Berufs. Hochprälanten beaufsichtigen Prälanten und größere Regionen."},
-      {n:"Lord-Prälant und Inquisitoren", b:"Der Lord-Prälant führt die Rechtgläubigkeit und hat das höchste Amt; technisch unterstehen ihm selbst die Stahlinquisitoren. Diese stehen außerhalb der Hierarchie und jagen Missbrauch von Allomantie und Skaa mit adligen Eltern (siehe Kapitel 3)."}
+      {n:"Lord-Prälant und Inquisitoren", b:"Der Lord-Prälant führt die Orthodoxie und hat das höchste Amt; technisch unterstehen ihm selbst die Stahlinquisitoren. Diese stehen außerhalb der Hierarchie und jagen Missbrauch von Allomantie und Skaa mit adligen Eltern (siehe Kapitel 3)."}
     ]},
     {t:"leute", h:"Bedeutende Obligatoren", x:[
       {n:"Arriev", r:"Hochprälant · Finanzen", b:"Gerissen, selbstsicher, mit dem Auftreten eines Raubtiers; erkennt emotionale Allomantie besonders gut."},
-      {n:"Noorden", r:"Gelehrter · Rechtgläubigkeit", b:"Zurückgezogen, scharfsinnig in Recht, Philosophie und Statistik, für einen Obligator ungewöhnlich fröhlich und blind für die Ränke seiner Kollegen."},
+      {n:"Noorden", r:"Gelehrter · Orthodoxie", b:"Zurückgezogen, scharfsinnig in Recht, Philosophie und Statistik, für einen Obligator ungewöhnlich fröhlich und blind für die Ränke seiner Kollegen."},
       {n:"Tevidian Tekiel", r:"Letzter Lord-Prälant", b:"Aus starker allomantischer Blutlinie, streng und herablassend. Die Inquisitoren betrieben seine Absetzung, Gerüchten über eine Skaa-Mätresse folgend, die der Hinrichtung entkam und Kinder gebar."}
     ]},
     {t:"patron", risiko:"Meist ein Gegner der Spielerfiguren.", ziele:[["Verderbnis aufdecken","Beweise einer Adelsfamilie Gotteslästerung gegen den Obersten Herrscher oder verschleiertes Skaa-Blut."]],

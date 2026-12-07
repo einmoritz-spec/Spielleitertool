@@ -1322,3 +1322,20 @@ body.atvoll .atzoom button[data-z=v] svg{transform:rotate(180deg)}
 .kmb.voll .kmbk{font-size:clamp(11px,1.4vh,14px)}
 .kmb.voll .kmbt span{font-size:14px;padding:7px 20px}
 body.mrvoll{overflow:hidden}
+/* Schauplätze (Mistborn Kap. 6/7) */
+.fgag{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;margin:10px 0 28px;clear:both}
+.fgak{position:relative;padding:16px 18px 16px 58px;background:rgba(255,255,255,.55);border:1px solid var(--linie);border-radius:6px}
+.fgak span{position:absolute;left:16px;top:14px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--mb-rot);color:#fff;font:600 13px/1 Laski,Inter,sans-serif}
+.fgak b{display:block;font:700 17px/1.25 Plantin,Georgia,serif;margin:3px 0 6px}
+.fgak p{margin:0;font-size:15px;line-height:1.5}
+.fgw6{clear:both;margin:8px 0 30px;padding:18px 22px 20px;background:#1d1c1f url(img/start/mb-graphit.webp) center/1440px auto;border-radius:6px;color:#e3ddd3}
+.fgw6h{font:600 11px/1 Laski,Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-hell);margin-bottom:14px}
+.fgw6g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 22px}
+.fgw6c{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start}
+.fgw6c svg{width:34px;height:34px}
+.fgw6c rect{fill:none;stroke:rgba(226,197,138,.7);stroke-width:5}
+.fgw6c circle{fill:var(--gold-hell)}
+.fgw6c p{margin:0;font-size:14.5px;line-height:1.48}
+.fgbr{display:flex;gap:12px;margin:4px 0 28px;clear:both;align-items:flex-start}
+.fgbr img{flex:1 1 0;width:0;min-width:0;height:auto;cursor:zoom-in;border-radius:4px;box-shadow:0 10px 24px -14px rgba(0,0,0,.5)}
+@media(max-width:820px){.fgw6g{grid-template-columns:1fr}.fgbr{flex-direction:column}.fgbr img{width:100%}}

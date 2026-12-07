@@ -63,9 +63,9 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
           (o.l ? "<h5>Startbelohnung</h5>" + (o.lh ? "<p>" + inl(o.lh) + "</p>" : "") + o.l.map(function(r){ return '<p class="lgel"><b>' + inl(r[0]) + ".</b> " + inl(r[1]) + "</p>"; }).join("") : "") + "</div>"; }).join("") + "</div>";
       case "unt": return '<div class="lgu' + (b.gespr ? " g" : "") + '"><div class="lguh"><span>' + (b.gespr ? "Gespräch" : "Unternehmung") + "</span><b>" + inl(b.n) + "</b>" + (b.ziel ? "<em>" + inl(b.ziel) + "</em>" : "") + "</div>" + (b.b ? '<div class="lgub">' + bl(b.b) + "</div>" : "") +
           (b.x ? '<div class="lgux">' + b.x.map(function(o){ return '<div><b>' + inl(o[0]) + "</b><p>" + inl(o[1]) + "</p></div>"; }).join("") + "</div>" : "") +
-          (b.oc ? '<div class="lguo"><p>' + ak("OPP") + " " + inl(b.oc[0]) + "</p><p>" + ak("KOMP") + " " + inl(b.oc[1]) + "</p></div>" : "") +
+          (b.oc ? '<div class="lguo"><p>' + ak("OPP") + "<span>" + inl(b.oc[0]) + "</span></p><p>" + ak("KOMP") + "<span>" + inl(b.oc[1]) + "</span></p></div>" : "") +
           (b.e || b.m ? '<div class="lgue">' + (b.e ? '<div class="e"><h5>Erfolg</h5><p>' + inl(b.e) + "</p></div>" : "") + (b.m ? '<div class="m"><h5>Misserfolg</h5><p>' + inl(b.m) + "</p></div>" : "") + "</div>" : "") + "</div>";
-      case "ock": return '<div class="lgk">' + (b.n ? "<h5>" + inl(b.n) + "</h5>" : "") + "<p>" + ak("OPP") + " " + inl(b.x[0]) + "</p><p>" + ak("KOMP") + " " + inl(b.x[1]) + "</p></div>";
+      case "ock": return '<div class="lgk">' + (b.n ? "<h5>" + inl(b.n) + "</h5>" : "") + "<p>" + ak("OPP") + "<span>" + inl(b.x[0]) + "</span></p><p>" + ak("KOMP") + "<span>" + inl(b.x[1]) + "</span></p></div>";
       case "plan": return '<figure class="lgkarte"><img src="img/' + b.src + '.webp" alt="" onclick="zoom(this.src)" loading="lazy"></figure>';
       case "modgrid": return '<div class="fgmg">' + b.x.map(function(o){ o.t = "modul"; o.klein = 1; return blk(o); }).join("") + "</div>";
       case "modul": var mx = function(a){ var c = /\(([^)]*)\)$/.exec(a[0]), n = c ? a[0].slice(0, c.index).trim() : a[0]; return '<div class="gwx">' + ak(a[1]) + "<p><b>" + inl(n) + ".</b>" + (c ? ' <span class="gwc">' + inl(c[1]) + "</span>" : "") + " " + inl(a[2]).replace(/\n/g, "<br>") + "</p></div>"; };

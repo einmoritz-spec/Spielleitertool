@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1629sq";
+const VERSION = "v1630sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -356,6 +356,26 @@ const FILES = [
   "cosmere/js/data/mb/mb-legacy-einf.js",
   "cosmere/js/data/mb/mb-legacy-chars.js",
   "cosmere/js/data/mb/mb-legacy-k1.js",
+  "cosmere/js/data/mb/mb-legacy-k2.js",
+  "cosmere/img/gal/mb-legacy/ico-l-k2-ankunft.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k2-cadme.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k2-gaeste.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k2-gaestetreiben.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k2-guiverre.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k2-hintergrund.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k2-kanal.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k2-labyrinth.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k2-liebende.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k2-verfolgung.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k2-verlobung.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k2-vorbereitung.webp",
+  "cosmere/img/mb/legacy-karte-2-1.webp",
+  "cosmere/img/gal/mb-legacy/full/s049-so-nobility-have-moved-fellise-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s047-behind-gilded-cadme-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s052-mist-crossed-lovers-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s056-behind-gilded-lord-guiverre-seeris-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s057-behind-gilded-guiverres-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s060-window-frame-shattering-it-01.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k1-abend.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k1-auftrag.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k1-bestie.webp",

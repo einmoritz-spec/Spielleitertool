@@ -1,0 +1,93 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Daggerheart – Startseite</title>
+<link rel="stylesheet" href="dh.css">
+<style>
+body{background:var(--papier)}
+.held{position:relative;height:720px;background:#1b1830 url(img/cover-wrap.jpg) center 34%/cover no-repeat}
+.held:after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(180deg,rgba(251,249,245,0),var(--papier))}
+.wrap{max-width:1320px;margin:0 auto;padding:0 40px}
+h2.zt{font-family:var(--tt);font-size:30px;letter-spacing:.06em;text-transform:uppercase;color:var(--nacht);margin:0 0 6px}
+.zt+.strich{width:220px;margin-bottom:26px}
+/* Bereiche */
+.bereiche{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:-70px;position:relative;z-index:2}
+.ber{background:#fff;box-shadow:0 10px 30px rgba(23,21,43,.14);cursor:pointer}
+.ber .bild{height:300px;background-size:cover;background-position:center 18%;position:relative}
+.ber .bild:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,21,43,0) 55%,rgba(23,21,43,.85))}
+.ber h3{position:absolute;left:22px;bottom:16px;z-index:1;color:#fff;font-family:var(--t);font-size:27px;letter-spacing:.07em;text-transform:uppercase;font-weight:400}
+.ber ul{list-style:none;padding:14px 22px 20px;columns:2;column-gap:14px}
+.ber li{font-size:14px;padding:3px 0;color:#4a443e;break-inside:avoid}
+.ber li:before{content:"";display:inline-block;width:6px;height:6px;background:var(--gold);margin:0 8px 2px 0}
+/* Klassen – lückenlose Reihe dunkler Paneele wie die Klassenseiten im Buch */
+.sek{margin-top:64px}
+.klassen{display:grid;grid-template-columns:repeat(9,1fr);gap:0;background:var(--nacht)}
+.kl{position:relative;height:300px;overflow:hidden;cursor:pointer;background:radial-gradient(ellipse at 50% 70%,#2d2a4a,var(--nacht) 70%)}
+.kl+.kl{box-shadow:inset 1px 0 0 rgba(255,255,255,.06)}
+.kl img.f{position:absolute;left:50%;bottom:58px;height:230px;width:auto;max-width:none;transform:translateX(-50%);transition:transform .3s}
+.kl:hover img.f{transform:translateX(-50%) scale(1.07)}
+.kl .fuss{position:absolute;left:0;right:0;bottom:0;padding:26px 0 12px;text-align:center;background:linear-gradient(0deg,var(--nacht) 62%,rgba(23,21,43,0))}
+.kl .n{font-family:var(--t);font-size:16px;letter-spacing:.08em;text-transform:uppercase;color:#fff}
+.kl .dom{display:flex;gap:5px;justify-content:center;margin-top:6px}
+.wimpel{width:16px;height:23px;background-size:100% 100%;display:flex;align-items:flex-start;justify-content:center;padding-top:4px}
+.wimpel img{width:10px;filter:brightness(0) invert(1)}
+.wimpel.dunkel img{filter:brightness(0)}
+/* Domänen */
+.domaenen{display:grid;grid-template-columns:repeat(9,1fr);gap:16px}
+.do{text-align:center;cursor:pointer}
+.do .b{height:118px;width:84px;margin:0 auto;background-size:100% 100%;display:flex;justify-content:center;padding-top:22px}
+.do .b img{width:44px;height:44px;object-fit:contain;filter:brightness(0) invert(1)}
+.do .b.dunkel img{filter:brightness(0)}
+.do .n{font-family:var(--t);font-size:15px;letter-spacing:.08em;text-transform:uppercase;margin-top:8px}
+/* Kampagnenrahmen – lückenloser Hover-Bildstreifen */
+.rahmen{display:flex;height:400px;gap:0;margin-bottom:70px}
+.ra{flex:1;position:relative;background-size:cover;background-position:center 30%;transition:flex .35s;cursor:pointer;overflow:hidden}
+.ra:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,26,34,0) 45%,rgba(14,26,34,.9))}
+.ra.auf{flex:2.2}
+.ra .n{position:absolute;left:16px;right:12px;bottom:18px;z-index:1;color:#fff;font-family:var(--t);font-size:15.5px;letter-spacing:.05em;text-transform:uppercase;line-height:1.15;hyphens:auto}
+.ra.auf .n{font-size:24px;left:24px}
+.ra .k{display:flex;gap:5px;margin-top:9px}.ra .k i{width:7px;height:7px;border-radius:50%;background:var(--gold2)}
+.ra .p{display:none;font-family:var(--s);font-style:italic;font-size:14px;text-transform:none;letter-spacing:0;color:rgba(255,255,255,.85);margin-top:8px;max-width:420px;line-height:1.4}
+.ra.auf .p{display:block}
+</style></head><body>
+<div class="kopf durch"><div class="logo"><img class="em" src="img/emblem.png"><img class="wm" src="img/wordmark-hell.png"><span class="pf"></span></div><div class="knoepfe"></div></div>
+<div class="held"></div>
+
+<div class="wrap">
+  <div class="bereiche rel">
+    <div class="ber"><div class="bild" style="background-image:url(img/kapitel-charaktere.jpg)"><h3>Charaktere</h3></div>
+      <ul><li>Erschaffung</li><li>Klassen</li><li>Abstammungen</li><li>Gemeinschaften</li><li>Domänen</li><li>Ausrüstung</li><li>Beute</li><li>Aufstieg</li><li>Charakterbogen</li></ul></div>
+    <div class="ber"><div class="bild" style="background-image:url(img/kapitel-regeln.jpg)"><h3>Regeln</h3></div>
+      <ul><li>Einführung</li><li>Spielablauf</li><li>Dualitätswürfel</li><li>Aktionswürfe</li><li>Kampf &amp; Schaden</li><li>Zustände</li><li>Reichweite</li><li>Ruhe &amp; Tod</li><li>Spielbeispiel</li></ul></div>
+    <div class="ber"><div class="bild" style="background-image:url(img/kapitel-spielleitung.jpg);background-position:center 30%"><h3>Spielleitung</h3></div>
+      <ul><li>Grundsätze</li><li>Züge &amp; Furcht</li><li>Schwierigkeit</li><li>Countdowns</li><li>NSC</li><li>Session Zero</li><li>Sitzung leiten</li><li>Kampagne</li></ul></div>
+    <div class="ber"><div class="bild" style="background-image:url(img/kapitel-gegner.jpg);background-position:center 25%"><h3>Gegner</h3></div>
+      <ul><li>Gegner</li><li>Umgebungen</li><li>Kampfleitfaden</li><li>Gegnertypen</li><li>Improvisieren</li></ul></div>
+    <div class="anm" style="left:-10px;top:-110px">Bereiche = spätere Reiter in der Kopfzeile. Bilder: die vier Kapitel-Eröffnungsbilder des Buchs</div>
+  </div>
+
+  <div class="sek rel"><h2 class="zt">Klassen</h2><div class="strich"></div>
+    <div class="klassen" id="kl"></div>
+    <div class="anm" style="right:0;top:-6px">Figuren freigestellt aus den Klassenseiten, darunter die zwei Domänen als Wimpel. Klick → Klassenseite</div>
+  </div>
+
+  <div class="sek rel"><h2 class="zt">Domänen</h2><div class="strich"></div>
+    <div class="domaenen" id="do"></div>
+    <div class="anm" style="right:0;top:-6px">Wimpel + Symbol original von den Domänenkarten. Klick → Kartenansicht der Domäne</div>
+  </div>
+
+  <div class="sek rel"><h2 class="zt">Kampagnenrahmen</h2><div class="strich"></div>
+    <div class="rahmen" id="ra"></div>
+    <div class="anm" style="right:0;top:-6px">Lückenloser Hover-Bildstreifen wie bei Otherscape; Punkte = Komplexität aus dem Buch</div>
+  </div>
+</div>
+<script src="icons.js"></script>
+<script>
+const DOM={arcana:"Arkana",blade:"Klinge",bone:"Knochen",codex:"Kodex",grace:"Anmut",midnight:"Mitternacht",sage:"Weisheit",splendor:"Glanz",valor:"Mut"};
+const HELL={bone:1,splendor:1};
+const KL=[["barde","Barde","grace","codex","height:250px;left:62%"],["druide","Druide","sage","arcana"],["hueter","Wächter","valor","blade","height:250px;left:58%"],["waldlaeufer","Waldläufer","bone","sage"],["schurke","Schurke","midnight","grace"],["seraph","Seraph","splendor","valor"],["zauberer","Zauberer","arcana","midnight"],["krieger","Krieger","blade","bone","height:260px;left:42%"],["magier","Magier","codex","splendor","height:240px"]];
+const w=d=>`<span class="wimpel${HELL[d]?" dunkel":""}" style="background-image:url(img/banner-${d}.png)"><img src="img/ico-${d}.png"></span>`;
+kl.innerHTML=KL.map(k=>`<div class="kl"><img class="f" src="img/klasse-${k[0]}.png" style="${k[4]||""}"><div class="fuss"><div class="n">${k[1]}</div><div class="dom">${w(k[2])}${w(k[3])}</div></div></div>`).join("");
+document.getElementById("do").innerHTML=Object.keys(DOM).map(d=>`<div class="do"><div class="b${HELL[d]?" dunkel":""}" style="background-image:url(img/banner-${d}.png)"><img src="img/ico-${d}.png"></div><div class="n">${DOM[d]}</div></div>`).join("");
+const RA=[["witherwild","Der Welkwald","•","Als eine einfallende Nation eine uralte Waldgottheit angreift, breitet sich ein giftiger Wildwuchs im ganzen Land aus."],["fuenf-banner","Fünf brennende Banner","••",""],["bestienfest","Bestienfest","••",""],["umbra","Das Zeitalter des Umbra","•••",""],["motherboard","Motherboard","•••",""],["koloss","Koloss der Dürrlande","••••",""]];
+ra.innerHTML=RA.map((r,i)=>`<div class="ra${i==0?" auf":""}" style="background-image:url(img/rahmen-${r[0]}.jpg)"><div class="n">${r[1]}<span class="k">${"<i></i>".repeat(r[2].length)}</span><span class="p">${r[3]}</span></div></div>`).join("");
+document.querySelectorAll(".ra").forEach(e=>e.onmouseenter=()=>{document.querySelectorAll(".ra").forEach(x=>x.classList.remove("auf"));e.classList.add("auf")});
+</script>
+</body></html>

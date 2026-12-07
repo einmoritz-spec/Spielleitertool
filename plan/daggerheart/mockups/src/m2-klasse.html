@@ -1,0 +1,106 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Daggerheart – Klasse Barde</title>
+<link rel="stylesheet" href="dh.css">
+<style>
+.wahl{display:flex;justify-content:center;gap:4px;padding:18px 40px 14px;border-bottom:1px solid #e8e1d4;background:#fff}
+.wahl a{display:flex;flex-direction:column;align-items:center;gap:6px;width:112px;padding-bottom:8px;position:relative;font-family:var(--t);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#6d665e}
+.wahl .rund{width:58px;height:58px;border-radius:50%;background:var(--nacht) center 20%/170% no-repeat;box-shadow:0 0 0 2px #fff,0 0 0 3px #e3dccd}
+.wahl a.an{color:var(--nacht)}
+.wahl a.an .rund{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--gold)}
+.wahl a.an:after{content:"";position:absolute;bottom:-15px;left:28px;right:28px;height:2px;background:var(--gold)}
+.seite{display:grid;grid-template-columns:500px minmax(0,1fr)}
+.dunkel{background:var(--tinte);color:#fff;position:relative;overflow:hidden;padding:34px 40px 0 44px}
+.dunkel h1{font-family:var(--tt);font-weight:400;font-size:64px;letter-spacing:.04em;line-height:1;text-transform:uppercase}
+.dunkel h1 .sa{vertical-align:top;margin-left:10px;color:#8d867c}
+.dunkel p.ein{font-size:15px;line-height:1.55;color:rgba(255,255,255,.88);margin:14px 0 18px}
+.werte{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid rgba(255,255,255,.14)}
+.werte div{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.werte div:nth-child(odd){padding-right:14px}
+.lab{font-family:var(--t);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold2);display:block;margin-bottom:3px}
+.werte .z{font-family:var(--tt);font-size:30px;line-height:1}
+.doms{display:flex;gap:10px}
+.doms span{display:flex;align-items:center;gap:7px;font-size:14.5px}
+.wimpel{width:18px;height:26px;background-size:100% 100%;display:flex;justify-content:center;padding-top:4px}
+.wimpel img{width:11px;filter:brightness(0) invert(1)}
+.mk{margin-top:16px}
+.mk p{font-size:14.5px;line-height:1.5;color:rgba(255,255,255,.9)}
+.mk b{font-weight:700;font-style:italic}
+.kunst{position:relative;margin:10px -40px 0 -74px;height:400px;background:url(img/klasse-barde.png) 30% 100%/auto 100% no-repeat}
+.kunst:before{content:"";position:absolute;inset:0 0 auto 0;height:120px;background:linear-gradient(180deg,var(--tinte),rgba(35,31,32,0));z-index:1}
+.hell{padding:34px 44px 50px 46px}
+.hell h2{font-family:var(--t);font-size:21px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-dunkel);font-weight:400}
+.hell .wahlsatz{font-style:italic;font-size:17px;margin:2px 0 18px;color:#4a443e}
+.uk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+.ukk{background:#fff;border:1px solid #ebe4d6;box-shadow:0 3px 14px rgba(35,31,32,.06)}
+.ukk .kopfb{display:grid;grid-template-columns:150px minmax(0,1fr);border-bottom:1px solid #ebe4d6}
+.ukk .kopfb .bild{background:url(img/unterklasse-troubadour.jpg) center/cover}
+.ukk .kopfb .bild.b2{background-image:url(img/unterklasse-wortschmied.jpg)}
+.ukk .kopfb > div:last-child{padding:14px 18px}
+.ukk h3{font-family:var(--tt);font-weight:400;font-size:23px;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;background:#f4ecdc;display:inline-block;padding:0 10px;margin-left:-10px;color:var(--gold-dunkel)}
+.ukk h3 .sa{margin-left:8px;font-size:11px}
+.ukk .wozu{font-style:italic;font-size:14px;color:#5c554d;margin-top:6px}
+.ukk .zt{font-size:13.5px;margin-top:8px}.ukk .zt b{font-family:var(--t);font-weight:400;letter-spacing:.08em;text-transform:uppercase;font-size:12px;color:var(--gold-dunkel);margin-right:6px}
+.stufe{padding:13px 18px 4px;border-bottom:1px solid #f0eadf}
+.stufe:last-child{border:0;padding-bottom:16px}
+.stufe h4{font-family:var(--t);font-weight:400;font-size:14px;letter-spacing:.07em;text-transform:uppercase;color:var(--gold-dunkel);display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.stufe h4:before{content:"";width:11px;height:11px;background:var(--gold)}
+.stufe h4 em{margin-left:auto;font-family:var(--s);font-style:normal;font-size:11.5px;letter-spacing:0;text-transform:none;color:#a59c8f}
+.stufe p{font-size:14.5px;line-height:1.5;margin-bottom:8px}
+.stufe p b{font-style:italic}
+.stufe ul{margin:0 0 8px 18px;font-size:14.5px}
+.fragen{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:30px}
+.fr{background:#f4ecdc;padding:16px 20px}
+.fr h3{font-family:var(--t);font-weight:400;font-size:16px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-dunkel)}
+.fr ul{margin:8px 0 0 18px;font-size:14.5px;line-height:1.5}
+.fr li{margin-bottom:5px}
+.stift{position:absolute;right:30px;top:20px;width:19px;height:19px;opacity:.4}
+</style></head><body>
+<div class="kopf"><div class="logo"><img class="em" src="img/emblem.png"><img class="wm" src="img/wordmark-hell.png"><span class="pf"></span></div>
+<nav class="reiter"><a class="an">Charaktere</a><a>Regeln</a><a>Spielleitung</a><a>Gegner</a></nav><div class="knoepfe"></div></div>
+<div class="unter"><a>Erschaffung</a><a class="an">Klassen</a><a>Abstammungen</a><a>Gemeinschaften</a><a>Domänen</a><a>Ausrüstung</a><a>Beute</a><a>Aufstieg</a><a>Charakterbogen</a></div>
+<div class="wahl rel" id="wahl"></div>
+<div class="seite rel">
+  <div class="dunkel">
+    <h1>Barde<span class="sa">S. 28</span></h1>
+    <p class="ein">Barden sind die charismatischsten Leute aller Reiche. Wer dieser Klasse angehört, beherrscht das Mitreißen und hat sich auf eine Darbietung spezialisiert – Gesang, Musik, Geschichten oder Witze. Ob vor Publikum oder im Gespräch unter vier Augen: In sozialen Situationen blühen Barden auf. […]</p>
+    <div class="werte">
+      <div><span class="lab">Domänen</span><div class="doms"><span><i class="wimpel" style="background-image:url(img/banner-grace.png)"><img src="img/ico-grace.png"></i>Anmut</span><span><i class="wimpel" style="background-image:url(img/banner-codex.png)"><img src="img/ico-codex.png"></i>Kodex</span></div></div>
+      <div><span class="lab">Klassengegenstände</span><span style="font-size:14px">Ein Liebesroman oder ein nie geöffneter Brief</span></div>
+      <div><span class="lab">Start-Ausweichwert</span><span class="z">10</span></div>
+      <div><span class="lab">Start-Trefferpunkte</span><span class="z">5</span></div>
+    </div>
+    <div class="mk"><span class="lab">Hoffnungsmerkmal</span><p><b>Eine Szene machen:</b> Gib <b>3 Hoffnung</b> aus, um ein Ziel in naher Reichweite vorübergehend <i>abzulenken</i> – es erhält −2 auf seinen Schwierigkeitsgrad.</p></div>
+    <div class="mk"><span class="lab">Klassenmerkmal · Sammeln</span><p>Einmal pro Sitzung beschreibst du, wie du die Gruppe sammelst, und gibst dir und jedem Verbündeten einen Sammelwürfel. Auf Stufe 1 ist es ein <b>W6</b>. Ein SC kann ihn ausgeben, das Ergebnis zu Aktions-, Reaktions- oder Schadenswurf addieren oder so viel Stress abbauen. Am Ende der Sitzung verfallen ungenutzte Sammelwürfel. Ab Stufe 5 steigt er auf einen <b>W8</b>.</p></div>
+    <div class="kunst"></div>
+  </div>
+  <div class="hell rel">
+    <svg class="stift" viewBox="0 0 24 24" fill="none" stroke="#231f20" stroke-width="1.6"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></svg>
+    <h2>Unterklassen des Barden</h2>
+    <p class="wahlsatz">Wähle die Unterklasse Troubadour oder Wortschmied.</p>
+    <div class="uk">
+      <div class="ukk"><div class="kopfb"><div class="bild"></div><div><h3>Troubadour<span class="sa">S. 28</span></h3><div class="wozu">Spiel den Troubadour, wenn du deine Verbündeten mit Musik stärken willst.</div><div class="zt"><b>Zauberattribut</b>Präsenz</div></div></div>
+        <div class="stufe"><h4>Grundlage</h4><p><b>Begnadeter Künstler:</b> Beschreibe, wie du für andere auftrittst. Jedes Lied einmal pro langer Rast:</p>
+          <ul><li><b><i>Entspannendes Lied:</i></b> Du und alle Verbündeten in naher Reichweite heilen einen TP.</li><li><b><i>Episches Lied:</i></b> Ein Ziel in naher Reichweite wird vorübergehend <i>verwundbar</i>.</li><li><b><i>Herzzerreißendes Lied:</i></b> Du und alle Verbündeten in naher Reichweite erhalten eine Hoffnung.</li></ul></div>
+        <div class="stufe"><h4>Spezialisierung</h4><p><b>Maestro:</b> Deine Lieder stärken den Mut der Zuhörer. Gibst du einem Verbündeten einen Sammelwürfel, erhält er eine Hoffnung oder baut einen Stress ab.</p></div>
+        <div class="stufe"><h4>Meisterschaft</h4><p><b>Virtuose:</b> Du gehörst zu den Größten deines Fachs. Jedes Lied von „Begnadeter Künstler“ kannst du zweimal statt einmal pro langer Rast spielen.</p></div>
+      </div>
+      <div class="ukk"><div class="kopfb"><div class="bild b2"></div><div><h3>Wortschmied<span class="sa">S. 29</span></h3><div class="wozu">Spiel den Wortschmied, wenn du mit klugen Worten die Menge fesseln willst.</div><div class="zt"><b>Zauberattribut</b>Präsenz</div></div></div>
+        <div class="stufe"><h4>Grundlage</h4><p><b>Mitreißende Rede:</b> Einmal pro langer Rast hältst du eine leidenschaftliche Rede. Alle Verbündeten in weiter Reichweite bauen 2 Stress ab.</p><p><b>Herz eines Dichters:</b> Nach einem Aktionswurf, um jemanden zu beeindrucken, zu überzeugen oder zu kränken, kannst du eine Hoffnung ausgeben und einen W4 addieren.</p></div>
+        <div class="stufe"><h4>Spezialisierung</h4><p><b>Wortgewandt:</b> Einmal pro Sitzung, wenn du einen Verbündeten ermutigst, wähle eins:</p><ul><li>Er findet einen alltäglichen Gegenstand, den er braucht.</li><li><i>Einem Verbündeten helfen</i>, ohne Hoffnung auszugeben.</li><li>Er erhält bei der nächsten Rast einen zusätzlichen Rastzug.</li></ul></div>
+        <div class="stufe"><h4>Meisterschaft</h4><p><b>Epische Dichtung:</b> Dein Sammelwürfel steigt auf einen W10. […]</p></div>
+      </div>
+    </div>
+    <div class="fragen">
+      <div class="fr"><h3>Hintergrundfragen</h3><ul><li>Wer aus deiner Gemeinschaft hat dich gelehrt, so viel Selbstvertrauen zu haben?</li><li>Du warst einmal verliebt. Wen hast du verehrt, und wie hat diese Person dich verletzt?</li><li>Du hast immer zu einem anderen Barden aufgeschaut. Wer ist es, und warum bewunderst du ihn?</li></ul></div>
+      <div class="fr"><h3>Verbindungen</h3><ul><li>Wodurch hast du gemerkt, dass wir so gute Freunde werden?</li><li>Was mache ich, das dich nervt?</li><li>Warum greifst du nachts nach meiner Hand?</li></ul></div>
+    </div>
+    <div class="anm" style="left:-230px;top:840px">Dunkles Klassen-Paneel wie im Buch, Klassenbild unten freigestellt</div>
+    <div class="anm" style="right:44px;top:0px">Unterklassen als Karten nebeneinander: Grundlage · Spezialisierung · Meisterschaft – alles offen, kein Klicken</div>
+  </div>
+  <div class="anm" style="left:640px;top:-82px">Klassenwahl: alle 9 als runde Porträts, aktive mit Goldring</div>
+</div>
+<script src="icons.js"></script>
+<script>
+const KL=[["barde","Barde","30% 18%"],["druide","Druide","50% 30%"],["hueter","Wächter","60% 15%"],["waldlaeufer","Waldläufer","40% 25%"],["schurke","Schurke","50% 20%"],["seraph","Seraph","45% 8%"],["zauberer","Zauberer","45% 10%"],["krieger","Krieger","42% 10%"],["magier","Magier","48% 15%"]];
+wahl.innerHTML=KL.map((k,i)=>`<a class="${i==0?"an":""}"><span class="rund" style="background-image:url(img/klasse-${k[0]}.png);background-position:${k[2]}"></span>${k[1]}</a>`).join("");
+</script>
+</body></html>

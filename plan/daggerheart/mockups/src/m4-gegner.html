@@ -1,0 +1,115 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Daggerheart – Gegner</title>
+<link rel="stylesheet" href="dh.css">
+<style>
+.mit-leiste{grid-template-columns:200px minmax(0,1fr) 300px;gap:34px;padding:26px 36px 60px 0}
+.leiste{top:132px}
+.leiste .suche{margin:0 0 10px 12px;border:1px solid #e3dbcb;border-radius:4px;padding:6px 10px;font-size:13px;color:#a39b90}
+.typen{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.typen span{font:500 13px var(--s);padding:3px 11px;border-radius:14px;color:#6d665e;background:#f2ede3}
+.typen span.an{background:var(--rot);color:#fff}
+h2.st{font-family:var(--t);font-weight:400;font-size:22px;letter-spacing:.04em;text-transform:uppercase;color:var(--rot);margin:0 0 12px}
+/* zugeklappte Zeilen */
+.zeile{display:grid;grid-template-columns:46px minmax(0,1.6fr) 92px 70px 92px 66px minmax(0,1.5fr);align-items:center;gap:10px;background:var(--papier2);border:1px solid #e5dccb;border-radius:4px;padding:6px 14px 6px 8px;margin-bottom:6px;font-size:13.5px;cursor:pointer}
+.zeile .mini{width:40px;height:40px;border-radius:4px;background:#e9e0cf center/cover no-repeat}
+.zeile .nm{font-family:var(--t);font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--rot);line-height:1.1}
+.zeile .nm small{display:block;font-family:var(--s);font-size:11.5px;letter-spacing:0;text-transform:none;color:#8d857a;font-style:italic}
+.zeile .w b{font-weight:700}
+.zeile .w{color:#4a443e;white-space:nowrap}
+/* offener Werteblock wie im Buch */
+.block{background:var(--papier2);border:1px solid #e5dccb;border-radius:5px;margin:2px 0 14px;display:grid;grid-template-columns:minmax(0,1fr) 270px;overflow:hidden}
+.block .li{padding:16px 20px 16px}
+.block h3{font-family:var(--t);font-weight:400;font-size:25px;letter-spacing:.03em;text-transform:uppercase;color:var(--rot);line-height:1}
+.block h3 .sa{margin-left:8px}
+.block .typ{font-weight:700;font-style:italic;font-size:14px;margin-top:3px}
+.block .bes{font-style:italic;font-size:14px}
+.block .mot{font-size:14px;margin-top:2px}.block .mot b{font-weight:700}
+.werte{background:#fff;border:1px solid #e5dccb;margin:10px 0 0;padding:6px 12px;font-size:14px}
+.werte .r1{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:3px 0}
+.werte .r1 b{font-weight:700}
+.werte .tr{color:#c9bfae;margin:0 2px}
+.werte .r2{padding:3px 0;border-top:1px solid #efe8db}
+.box{display:inline-flex;gap:3px;margin-left:4px;vertical-align:-2px}
+.box i{width:13px;height:13px;border:1.5px solid #8a7f70;border-radius:2px;display:block}
+.box i.x{background:var(--rot);border-color:var(--rot)}
+.box.s i{border-radius:50%}
+.box.s i.x{background:#5c3a86;border-color:#5c3a86}
+.mk{margin-top:12px}
+.mk h4{font-family:var(--t);font-weight:400;font-size:16px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.mk p{font-size:14px;line-height:1.48;margin-bottom:6px;padding-left:12px;text-indent:-12px}
+.mk p b{font-weight:700;font-style:italic}
+.mk p strong{font-weight:700}
+.block .re{background:#fff center 60%/contain no-repeat;border-left:1px solid #e5dccb;position:relative}
+.block .re .hand{position:absolute;left:18px;top:16px;font-family:"DH Hand";font-size:15px;color:#6d665e;letter-spacing:.04em}
+/* Begegnung (Vorschlag) */
+.beg{position:sticky;top:132px;align-self:start;background:var(--nacht);color:#fff;border-radius:6px;padding:16px 16px 18px}
+.beg h3{font-family:var(--t);font-weight:400;font-size:17px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold2)}
+.furcht{margin:10px 0 16px}
+.furcht .lab{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.6);display:flex;justify-content:space-between}
+.furcht .pips{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin-top:6px}
+.furcht .pips i{aspect-ratio:1;border-radius:50%;border:1.5px solid #8b5bd0}
+.furcht .pips i.x{background:radial-gradient(circle at 35% 35%,#c39af7,#6d3ab4)}
+.bg{border-top:1px solid rgba(255,255,255,.12);padding:10px 0 4px}
+.bg .n{font-family:var(--t);font-size:14px;letter-spacing:.05em;text-transform:uppercase;display:flex;justify-content:space-between}
+.bg .n span{font-family:var(--s);font-size:12px;text-transform:none;letter-spacing:0;color:rgba(255,255,255,.55)}
+.bg .zz{display:flex;gap:14px;margin-top:6px;font-size:12px;color:rgba(255,255,255,.65);align-items:center}
+.bg .box i{border-color:rgba(255,255,255,.45)}
+.beg .plus{margin-top:10px;font-size:13px;color:var(--gold2)}
+.cd{border-top:1px solid rgba(255,255,255,.12);margin-top:10px;padding-top:10px}
+.cd .n{font-size:13.5px;display:flex;justify-content:space-between;align-items:center}
+.cd .uhr{display:flex;gap:4px;margin-top:6px}.cd .uhr i{flex:1;height:8px;background:rgba(255,255,255,.15);border-radius:2px}.cd .uhr i.x{background:var(--gold2)}
+</style></head><body>
+<div class="kopf"><div class="logo"><img class="em" src="img/emblem.png"><img class="wm" src="img/wordmark-hell.png"><span class="pf"></span></div>
+<nav class="reiter"><a>Charaktere</a><a>Regeln</a><a>Spielleitung</a><a class="an">Gegner</a></nav><div class="knoepfe"></div></div>
+<div class="unter"><a class="an">Gegner</a><a>Umgebungen</a><a>Kampfleitfaden</a><a>Gegnertypen</a><a>Improvisieren</a></div>
+<div class="mit-leiste rel">
+  <nav class="leiste">
+    <div class="suche">Gegner suchen …</div>
+    <a class="an">Rang 1 <span class="zu">‹</span><span class="klein">Stufe 1</span></a>
+    <a>Rang 2<span class="klein">Stufe 2–4</span></a>
+    <a>Rang 3<span class="klein">Stufe 5–7</span></a>
+    <a>Rang 4<span class="klein">Stufe 8–10</span></a>
+  </nav>
+  <main>
+    <div class="typen"><span class="an">Alle</span><span>Schläger</span><span>Horde</span><span>Anführer</span><span>Scherge</span><span>Fernkampf</span><span>Schleicher</span><span>Sozial</span><span>Solo</span><span>Standard</span><span>Unterstützung</span></div>
+    <h2 class="st">Gegner des Rangs 1</h2>
+    <div class="block rel">
+      <div class="li">
+        <h3>Säuregräber<span class="sa">S. 210</span></h3>
+        <div class="typ">Rang 1 · Solo</div>
+        <div class="bes">Ein pferdegroßes Insekt mit Grabklauen und ätzendem Blut.</div>
+        <div class="mot"><b>Motive &amp; Taktik:</b> Graben, wegschleifen, fressen, neu positionieren</div>
+        <div class="werte">
+          <div class="r1"><b>Schwierigkeit:</b> 14 <span class="tr">|</span> <b>Schwellen:</b> 8/15 <span class="tr">|</span> <b>TP:</b> 8 <span class="tr">|</span> <b>Stress:</b> 3</div><div class="r2" style="display:flex;gap:26px"><span><b>TP</b> <span class="box"><i class="x"></i><i class="x"></i><i class="x"></i><i></i><i></i><i></i><i></i><i></i></span></span><span><b>Stress</b> <span class="box s"><i class="x"></i><i></i><i></i></span></span></div>
+          <div class="r2"><b>ANG:</b> +3 <span class="tr">|</span> <b>Klauen:</b> sehr nah <span class="tr">|</span> 1W12+2 phy</div>
+          <div class="r2"><b>Erfahrung:</b> Erschütterungssinn +2</div>
+        </div>
+        <div class="mk"><h4>Merkmale</h4>
+          <p><b>Unerbittlich (3) – Passiv:</b> Der Gräber kann bis zu dreimal pro SL-Zug ins Rampenlicht kommen. Gib wie üblich Furcht aus, um ihn ins Rampenlicht zu holen.</p>
+          <p><b>Erdausbruch – Aktion:</b> <strong>Markiere einen Stress</strong>, damit der Gräber aus dem Boden bricht. Alle Kreaturen in sehr naher Reichweite müssen einen Beweglichkeits-Reaktionswurf schaffen oder werden umgeworfen und sind <i>verwundbar</i>, bis sie das nächste Mal handeln.</p>
+          <p><b>Säure spucken – Aktion:</b> Mach einen Angriff gegen alle Ziele vor dem Gräber in naher Reichweite. Getroffene Ziele erleiden <strong>2W6</strong> physischen Schaden und müssen ein Rüstungsfeld markieren, ohne dessen Vorteil zu erhalten. Können sie keins markieren, markieren sie einen zusätzlichen TP und du erhältst eine Furcht.</p>
+          <p><b>Säurebad – Reaktion:</b> Erleidet der Gräber schweren Schaden, werden alle Kreaturen in naher Reichweite mit seinem Blut übergossen und erleiden <strong>1W10</strong> physischen Schaden. Wer sich durch das Blut in sehr naher Reichweite bewegt, erleidet <strong>1W6</strong> physischen Schaden.</p>
+        </div>
+      </div>
+      <div class="re" style="background-image:url(img/gegner-saeuregraeber.png)"><span class="hand">Säuregräber</span></div>
+      <div class="anm" style="left:560px;top:-60px">Werteblock wie im Buch (beige, rote Titel). TP-Kästchen und Stress-Punkte anklickbar wie die Limits bei Wake</div>
+    </div>
+    <div id="zz"></div>
+    <div class="anm" style="left:640px;top:880px">Alle anderen Gegner zugeklappt als Zeile mit den wichtigsten Werten – Klick klappt auf. Bild klein vorn, wo das Buch eins hat</div>
+  </main>
+  <aside class="beg rel">
+    <h3>Begegnung</h3>
+    <div class="furcht"><div class="lab"><span>Furcht</span><span>5 / 12</span></div><div class="pips"><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    <div class="bg"><div class="n">Säuregräber <span>Solo</span></div><div class="zz">TP <span class="box"><i class="x"></i><i class="x"></i><i class="x"></i><i></i><i></i><i></i><i></i><i></i></span></div><div class="zz">Stress <span class="box s"><i class="x"></i><i></i><i></i></span></div></div>
+    <div class="bg"><div class="n">Riesenratte ×4 <span>Scherge</span></div><div class="zz">besiegt <span class="box"><i class="x"></i><i class="x"></i><i></i><i></i></span></div></div>
+    <div class="bg"><div class="n">Glasschlange <span>Standard</span></div><div class="zz">TP <span class="box"><i></i><i></i><i></i><i></i><i></i></span></div><div class="zz">Stress <span class="box s"><i></i><i></i><i></i></span></div></div>
+    <div class="cd"><div class="n">Der Tunnel stürzt ein <span style="font-size:12px;opacity:.6">Countdown 6</span></div><div class="uhr"><i class="x"></i><i class="x"></i><i></i><i></i><i></i><i></i></div></div>
+    <div class="plus">+ Gegner · + Countdown</div>
+    <div class="anm" style="left:-140px;top:330px"><b>Vorschlag (optional):</b> Begegnungs-Leiste: Furcht 0–12, gewählte Gegner mit TP/Stress, Countdowns. Merkt sich den Stand. Kein Würfeln</div>
+  </aside>
+</div>
+<script src="icons.js"></script>
+<script>
+const Z=[["Bär","Schläger","14","9/17","7","2","+1 · Klauen · Nahkampf · 1W8+3 phy",""],["Höhlenoger","Solo","13","8/15","8","3","+1 · Keule · sehr nah · 1W10+2 phy",""],["Konstrukt","Solo","13","7/15","9","4","+4 · Faustschlag · Nahkampf · 1W20 phy",""],["Höfling","Sozial","12","4/8","3","4","−4 · Dolche · Nahkampf · 1W4+2 phy",""],["Tiefwurzel-Verteidiger","Schläger","10","8/14","7","3","+2 · Ranken · nah · 1W8+3 phy",""],["Schreckenswolf","Schleicher","12","5/9","4","3","+2 · Klauen · Nahkampf · 1W6+2 phy",""],["Riesenratte","Scherge","10","–","1","1","−4 · Klauen · Nahkampf · 1 phy",""],["Glasschlange","Standard","14","6/10","5","3","+2 · Glasfänge · sehr nah · 1W8+2 phy","gegner-glasschlange"],["Kleiner Chaoselementar","Solo","14","7/14","7","3","+3 · Verzerrungsstoß · nah · 1W12+6 mag","gegner-chaoselementar"],["Kleiner Feuerelementar","Solo","13","7/15","9","3","+3 · Elementarstoß · weit · 1W10+4 mag","gegner-feuerelementar"],["Flickwerk-Zombiekoloss","Solo","13","8/15","10","3","+4 · Zu viele Arme · sehr nah · 1W20 phy","gegner-zombies"]];
+zz.innerHTML=Z.map(z=>`<div class="zeile">${z[7]?`<span class="mini" style="background-image:url(img/${z[7]}.png);background-color:#fff;background-size:contain"></span>`:"<span></span>"}<span class="nm">${z[0]}<small>${z[1]}</small></span><span class="w"><b>Schw.</b> ${z[2]}</span><span class="w"><b>TP</b> ${z[4]}</span><span class="w"><b>Schw.-W.</b> ${z[3]}</span><span class="w"><b>Str.</b> ${z[5]}</span><span class="w" style="white-space:normal;font-size:12.5px">${z[6]}</span></div>`).join("");
+</script>
+</body></html>

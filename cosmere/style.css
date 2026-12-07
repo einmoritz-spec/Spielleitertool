@@ -1066,5 +1066,9 @@ body.mb .kab h2 .hico,body.mb .skap .sico{border-radius:50%;object-fit:cover}
 .rkli:hover{border-color:#d4af6a;box-shadow:0 0 0 2px rgba(212,175,106,.35)}
 .rkli i{flex:none;width:44px;height:44px;border-radius:8px;background-size:cover;background-position:50% 30%}
 .rkli b{display:block;font:400 15px/1.15 var(--titel);letter-spacing:.04em;text-transform:uppercase;color:#1d2a48}
-.rkli small{font-size:13px;color:#6b6257}
+.rkli small{display:block;font-size:13px;line-height:1.3;color:#6b6257}
 @media(max-width:1000px){.rkp.on{grid-template-columns:1fr}}
+.rkseg.aus{display:none}
+.rkp.unten.on{grid-template-columns:1fr}
+.rkp.unten .rkl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 10px}
+.rkp.unten .rkl h4{grid-column:1/-1}

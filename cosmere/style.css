@@ -1092,3 +1092,22 @@ body.mb .kab h2 .hico,body.mb .skap .sico{border-radius:50%;object-fit:cover}
 .kvoll .rkli i{width:54px;height:54px}
 .kvoll .rkli b{font-size:17px}
 .kvoll .rkli small{font-size:14px}
+/* kleinere Schauplatz-Pins */
+.rkpin.ort i{width:26px;height:26px;border-width:2px;border-color:#f1e3c0;box-shadow:0 0 0 2px rgba(20,27,46,.8),0 0 10px rgba(241,227,192,.7)}
+.rkpin.ort>b{font-size:12px;padding:4px 8px;background:rgba(244,236,218,.92);color:#1d2a48}
+.kvoll .rkpin.ort i{width:30px;height:30px}
+.kvoll .rkpin.ort>b{font-size:13px}
+.rkpin.ort{transform:translate(-13px,-50%)}.rkpin.ort.li{transform:translate(calc(-100% + 13px),-50%)}
+.kvoll .rkpin.ort{transform:translate(-15px,-50%)}.kvoll .rkpin.ort.li{transform:translate(calc(-100% + 15px),-50%)}
+/* hohe Karte: Bildkacheln daneben */
+.kvoll .rkp.hoch{align-items:stretch;grid-template-columns:minmax(0,600px) minmax(0,1fr)}
+.kvoll .rkp.hoch .rkl{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:12px}
+.kvoll .rkp.hoch .rkl h4{display:none}
+.kvoll .rkp.hoch .rkli{position:relative;margin:0;padding:18px;align-items:flex-end;overflow:hidden;border:0;border-radius:10px;box-shadow:0 6px 18px rgba(14,20,40,.2)}
+.kvoll .rkp.hoch .rkli i{position:absolute;inset:0;width:auto;height:auto;border-radius:0;transition:transform .4s}
+.kvoll .rkp.hoch .rkli:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(12,17,32,.9))}
+.kvoll .rkp.hoch .rkli span{position:relative;z-index:2}
+.kvoll .rkp.hoch .rkli b{color:#fff;font-size:21px}
+.kvoll .rkp.hoch .rkli small{color:#e2c58a;font-size:14px}
+.kvoll .rkp.hoch .rkli:hover i{transform:scale(1.06)}
+.kvoll .rkp.hoch .rkli:hover{box-shadow:0 0 0 3px #e2c58a,0 8px 22px rgba(14,20,40,.28)}

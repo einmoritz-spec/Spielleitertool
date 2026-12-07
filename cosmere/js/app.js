@@ -124,6 +124,7 @@ function render(){
   APP.innerHTML = r.html; scrollTo(0, same ? y : 0);
   kopf(v, r);
   window.onscroll = null; if(r.kap){ kapSpy(); if(window.mradInit) mradInit(); }
+  if(r.kap && h[3] && h[1] !== "a") setTimeout(function(){ kapZu(h[3]); }, 120);
   if(v === "sl" && !h[1]) streifenInit();
   document.title = v === "sl" ? "Stormlight" : v === "mb" ? "Mistborn" : "Cosmere";
 }

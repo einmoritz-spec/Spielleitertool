@@ -311,7 +311,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
           (t.img ? '<span class="kuf" style="background-image:url(img/' + t.img + '.webp)"></span>' : '<span class="kuf leer"><i>' + esc(String(t.n).charAt(0)) + "</i></span>") +
           '<span class="kutx"><b>' + esc(t.n) + "</b><small>" + inl(t.k || "") + "</small></span></a>"; };
       return '<div class="kueb" data-c="' + (b.c || "226,197,138") + '" data-bg="' + (b.bg || "") + '"><div class="kuh"><div class="kuht">' + inl(b.h) + "</div>" + (b.x ? "<p>" + inl(b.x) + "</p>" : "") + "</div>" +
-        b.gruppen.map(function(g){ return '<div class="kugr"><h3>' + inl(g.h) + '</h3><div class="kug ' + (g.art || "") + '">' + g.x.map(kach).join("") + "</div></div>"; }).join("") + "</div>";
+        b.gruppen.map(function(g){ return '<div class="kugr">' + (g.h ? "<h3>" + inl(g.h) + "</h3>" : "") + '<div class="kug ' + (g.art || "") + '">' + g.x.map(kach).join("") + "</div></div>"; }).join("") + "</div>";
     }
     return '<div class="kueb" data-c="' + (b.c || "226,197,138") + '" data-bg="' + (b.bg || "") + '">' + (b.h ? '<div class="kuh"><div class="kuht">' + inl(b.h) + "</div>" + (b.x && typeof b.x === "string" ? "<p>" + inl(b.x) + "</p>" : "") + "</div>" : "") +
       (L.length ? '<div class="kug ' + b.art + (L.length === 1 ? " einzeln" : "") + '">' + L.map(function(t){
@@ -430,6 +430,22 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var A = K.abschnitte.filter(function(a){ return a.id === id; })[0] || {};
     kastenKopf(s, P, A, T);
     seiteSchlank(G);
+  };
+  /* Shadesmar (Stormlight): ganzer Bereich im Stil des Perlenmeers */
+  window.shadesmarThema = function(){
+    var K = window.__kapK, S = window.SHTHEMA; if(!K || !S || K.id !== "shadesmar" || location.hash.indexOf("#sl/") !== 0) return;
+    var b = document.body; b.classList.add("th", "sh");
+    b.style.setProperty("--mcr", "238,184,110"); b.style.setProperty("--mcr2", "170,180,235"); b.style.setProperty("--mta", "url(img/gal/sl-world-guide/full/s172-ganzseitig-01.webp)");
+    if(!document.querySelector(".sh-licht")){ var l = document.createElement("div"); l.className = "sh-licht"; for(var i = 0; i < 22; i++){ var f = document.createElement("i"); f.style.left = (Math.random() * 100).toFixed(1) + "%"; f.style.animationDelay = (-Math.random() * 40).toFixed(1) + "s"; f.style.animationDuration = (28 + Math.random() * 30).toFixed(1) + "s"; f.style.setProperty("--s", (0.5 + Math.random()).toFixed(2)); l.appendChild(f); } document.getElementById("app").appendChild(l); }
+    var s = document.querySelector(".ktext > .kab"), id = s && s.id.replace("kab-", ""), T = S[id]; if(!T) return;
+    var A = K.abschnitte.filter(function(a){ return a.id === id; })[0] || {};
+    var h2 = s.querySelector("h2"), pg = h2 && h2.querySelector(".pg");
+    var k = document.createElement("div"); k.className = "shkopf";
+    k.innerHTML = '<div class="shb' + (T.frei ? " frei" : "") + '" style="background-image:url(img/' + T.img + '.webp)"></div><div class="sht"><em>Shadesmar</em><b>' + inl(A.t) + "</b><small>" + esc(T.en) + "</small></div>";
+    if(pg){ var p = document.createElement("div"); p.className = "okp"; p.appendChild(pg); k.appendChild(p); }
+    if(h2) h2.after(k); else s.prepend(k);
+    [].forEach.call(s.querySelectorAll(".kfig img"), function(im){ if(im.getAttribute("src").indexOf(T.img + ".webp") >= 0) im.closest(".kfig").remove(); });
+    seiteSchlank(S);
   };
   window.kapFold = function(){ window.__kapZu = !window.__kapZu; var k = document.querySelector(".kap"); if(k) k.classList.toggle("zu", window.__kapZu); };
   window.kapSpy = function(){

@@ -307,6 +307,23 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     if(pg){ var p = document.createElement("div"); p.className = "okp"; p.appendChild(pg); k.appendChild(p); }
     if(h2) h2.after(k); else s.prepend(k);
   };
+  /* Surge-Seiten (Stormlight): Glyphe, Bild und die beiden Orden in ihren Farben */
+  window.wogenThema = function(){
+    var W = window.WTHEMA, T = window.OTHEMA, K = window.__kapK; if(!W || !T || !K) return;
+    var s = document.querySelector(".ktext > .kab"), id = s && s.id.replace("kab-", ""), w = W[id]; if(!w) return;
+    var A = K.abschnitte.filter(function(a){ return a.id === id; })[0]; if(!A) return;
+    var att = ""; (A.b || []).forEach(function(b){ var m = b && b.t === "talent" && /Attribut: (\w+)/.exec(b.vor || ""); if(m && !att) att = m[1]; });
+    var o1 = T[w.o[0]], o2 = T[w.o[1]], b = document.body; b.classList.add("th", "wt");
+    b.style.setProperty("--mcr", o1.c); b.style.setProperty("--mcr2", o2.c); b.style.setProperty("--mta", "url(img/wogen/" + id + "-bild.webp)");
+    var on = function(oid, O){ var n = oid.charAt(0).toUpperCase() + oid.slice(1); return '<a class="wkc" style="--oc:' + O.c + '" onclick="go(\'sl/charaktere/radianten/' + oid + '\')"><img src="img/orden/' + oid + '-glyphe.webp" alt=""><em>Orden</em><b>' + esc(n) + "</b><small>" + esc(O.de) + "</small></a>"; };
+    var h2 = s.querySelector("h2"), pg = h2 && h2.querySelector(".pg");
+    var k = document.createElement("div"); k.className = "wkopf";
+    k.innerHTML = '<div class="wkb' + (w.frei ? " frei" : "") + '" style="background-image:url(img/wogen/' + id + '-bild.webp)"></div>' +
+      '<div class="wkt"><img class="wkg" src="img/wogen/' + id + '.webp" alt=""><b>' + esc(A.t) + "</b><small>" + esc(w.sub) + "</small>" +
+      '<div class="wkk">' + on(w.o[0], o1) + on(w.o[1], o2) + (att ? '<div class="wkc a"><em>Attribut</em><b>' + esc(att) + "</b></div>" : "") + "</div></div>";
+    if(pg){ var p = document.createElement("div"); p.className = "okp"; p.appendChild(pg); k.appendChild(p); }
+    if(h2) h2.after(k); else s.prepend(k);
+  };
   window.kapFold = function(){ window.__kapZu = !window.__kapZu; var k = document.querySelector(".kap"); if(k) k.classList.toggle("zu", window.__kapZu); };
   window.kapSpy = function(){
     var secs = [].slice.call(document.querySelectorAll(".kab")); if(!secs.length) return;

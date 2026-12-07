@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1649sq";
+const VERSION = "v1650sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -241,6 +241,28 @@ const FILES = [
   "cosmere/js/data/sl/sl-stonewalkers-k1.js",
   "cosmere/js/data/sl/sl-stonewalkers-k2.js",
   "cosmere/js/data/sl/sl-stonewalkers-k3.js",
+  "cosmere/js/data/sl/sl-stonewalkers-k4.js",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k4-ablauf.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k4-erwachen.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k4-everstorm.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k4-gaben.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k4-hain.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k4-karanak.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k4-karten.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k4-nachhut.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k4-nightwatcher.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k4-sturm.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k4-tal.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k4-verfolgung.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k4-weiter.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s094-journeying-onward-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s081-into-valley-as-storms-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s085-rathalas-greater-hexi-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s087-into-valley-aftermath-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s086-into-valley-rearguard-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s089-into-valley-truthwatchers-folly-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s092-into-valley-ylt-is-wounded-but-kaiana-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s091-into-valley-01.webp",
   "cosmere/img/gal/sl-stonewalkers/ico-s-k3-ablauf.webp",
   "cosmere/img/gal/sl-stonewalkers/ico-s-k3-bruecken.webp",
   "cosmere/img/gal/sl-stonewalkers/ico-s-k3-devotary.webp",

@@ -15,6 +15,29 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     if(arr[0] && arr[0].t === "figur" && arr[0].lage === "f" && !arr[0].x){ var j = -1; arr.forEach(function(b, i){ if(j < 0 && b && b.t === "leute" && !b.h && b.x.every(function(o){ return !o.img; })) j = i; });
       if(j > 0){ arr = arr.slice(); arr[0] = Object.assign({}, arr[0], {x:arr[j].x}); arr.splice(j, 1); } }
     return arr.map(blk).join(""); }
+  /* Bilder eines Abschnitts werden in den Text eingewoben: neben langen Absätzen (abwechselnd rechts/links), breite als Banner */
+  function figH(o, cls){ return '<figure class="kib ' + cls + (o.tr ? " tr" : "") + '"><img loading="lazy" src="' + o.src + '" width="' + o.w + '" height="' + o.h + '" alt="" onclick="zoom(\'' + o.gross + '\')"></figure>'; }
+  function mitBildern(arr, L){
+    arr = arr || []; if(!L || !L.length) return bl(arr);
+    var out = arr.map(blk), slots = [], vor = {}, seite = 0;
+    arr.forEach(function(b, i){ if(typeof b === "string" && b.length > 220 && i + 1 < arr.length + 1) slots.push(i); });
+    var rest = [];
+    var breit = L.filter(function(o){ return o.r > 1.7; }), norm = L.filter(function(o){ return o.r <= 1.7; });
+    norm.forEach(function(o, k){
+      var sl = slots.length ? slots[Math.min(slots.length - 1, Math.floor((k + .5) * slots.length / norm.length))] : -1;
+      if(sl < 0 || vor[sl]) { rest.push(o); return; }
+      vor[sl] = o.r < .9 ? "p" : o.r > 1.25 ? "q" : "s"; vor[sl] = [vor[sl] + " " + (seite++ % 2 ? "l" : "r"), o];
+    });
+    breit.forEach(function(o){ rest.push(o); });
+    var res = out.map(function(h, i){ return vor[i] ? figH(vor[i][1], vor[i][0]) + h : h; });
+    if(rest.length){
+      var ban = rest.map(function(o){ return figH(o, "m"); }).join(""), pos = 0;
+      for(var i = 0; i < arr.length; i++){ if(typeof arr[i] === "string" || arr[i].t === "ul") { pos = i + 1; break; } }
+      res.splice(pos, 0, '<div class="kibm">' + ban + "</div>");
+    }
+    return res.join("");
+  }
+  window.kapMix = mitBildern;
   function blk(b){
     if(typeof b === "string") return "<p>" + inl(b) + "</p>";
     switch(b.t){
@@ -251,8 +274,8 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var extra = function(a){ if(!a.p || !window.abschnittBilder) return ""; var n = ps.filter(function(p){ return p > a.p; }).sort(function(x, y){ return x - y; })[0];
       return abschnittBilder(buch, a.p, n ? n - 1 : a.p + 2, benutzt); };
     var txt = zeig.map(function(a){
-      if (eins) return '<section class="kab" id="kab-' + a.id + '">' + bl(a.b) + extra(a) + "</section>";
-      return '<section class="kab" id="kab-' + a.id + '"><h2>' + (a.ico ? '<img class="hico" src="img/' + a.ico + '.webp" alt="">' : "") + inl(a.t) + (a.p ? pgl(buch, a.p) : "") + "</h2>" + bl(a.b) + extra(a) + "</section>";
+      if (eins) return '<section class="kab" id="kab-' + a.id + '">' + mitBildern(a.b, extra(a)) + "</section>";
+      return '<section class="kab" id="kab-' + a.id + '"><h2>' + (a.ico ? '<img class="hico" src="img/' + a.ico + '.webp" alt="">' : "") + inl(a.t) + (a.p ? pgl(buch, a.p) : "") + "</h2>" + mitBildern(a.b, extra(a)) + "</section>";
     }).join("");
     if (land && V.length && A.length > 1){
       if (vorn.indexOf('class="kueb"') < 0) return vorn;

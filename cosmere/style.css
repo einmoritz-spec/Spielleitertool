@@ -1824,3 +1824,23 @@ body.fb{background:#e7dbc0}
 .kftw{grid-template-columns:auto minmax(0,1fr) auto;gap:6px 12px}
 .kftw span:last-child{white-space:nowrap;text-align:right}
 body.fb .kftw span{font-size:14px}
+
+/* Bilder im Text: neben Absätzen, abwechselnd rechts/links; breite als Band */
+.kib{margin:6px 0 14px;position:relative}
+.kib img{display:block;width:100%;height:auto;border-radius:6px;cursor:zoom-in;box-shadow:0 10px 26px -12px rgba(0,0,0,.55);transition:transform .3s,box-shadow .3s}
+.kib:hover img{transform:translateY(-3px) rotate(-.4deg);box-shadow:0 18px 34px -14px rgba(0,0,0,.65)}
+.kib.tr img{box-shadow:none;border-radius:0;filter:drop-shadow(0 8px 12px rgba(0,0,0,.35))}
+.kib.p{width:27%;max-width:300px}.kib.s{width:32%;max-width:360px}.kib.q{width:40%;max-width:460px}
+.kib.r{float:right;margin-left:26px;margin-right:0}.kib.l{float:left;margin-right:26px}
+.kib.p.r img{transform-origin:top right}
+.kibm{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 22px;clear:both}
+.kibm .kib{margin:0;flex:1 1 0;min-width:0}
+.kibm .kib img{max-height:300px;object-fit:cover}
+.kibm .kib.tr img{object-fit:contain}
+body.th .kib img{box-shadow:0 0 0 1px rgba(var(--mcr),.3),0 14px 30px -14px #000}
+body.th .kib.tr img{box-shadow:none}
+body.fb .kib img{box-shadow:0 0 0 6px #fffdf6,0 10px 22px -8px rgba(60,40,10,.5)}
+.ktbl,.kdg,.ktal,.kbox,.kueb,.kbr{clear:both}
+.bilderzeile.ohne{margin-top:22px}
+.bilderzeile.ohne .bz{gap:14px}
+.bilderzeile.ohne .bz img{height:240px;border-radius:6px;box-shadow:0 12px 28px -14px rgba(18,26,46,.6)}

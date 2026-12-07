@@ -29,18 +29,18 @@ function bildPfad(buch, b, gross){ return "img/gal/" + buch + "/" + (gross ? "fu
 function bildOk(b){ return b[1] * b[2] >= 60000 && b[1] < 4 * b[2] && b[1] > .3 * b[2] && !/brotherwise|dragonsteel|roleplaying-game|cover-|skizze|^s041-02$|^s022-world-01$/.test(b[0]); }
 /* Bilder eines Abschnitts, die im Text noch nicht vorkommen: elegant am Ende des Abschnitts statt als Kapitelstreifen */
 function abschnittBilder(buch, von, bis, benutzt){
-  var L = bilderIn(buch, von, bis).filter(function(b){ return bildOk(b) && benutzt.indexOf(b[0]) < 0; }).slice(0, 6); if(!L.length) return "";
-  return '<div class="kbilder">' + L.map(function(b){ return '<img loading="lazy" class="' + (b[4] ? "tr" : "") + '" src="' + bildPfad(buch, b) + '" style="aspect-ratio:' + b[1] + "/" + b[2] + ";flex-grow:" + (b[1] / b[2]).toFixed(3) + '" alt="" onclick="zoom(\'' + bildPfad(buch, b, 1) + '\')">'; }).join("") + "</div>";
+  return bilderIn(buch, von, bis).filter(function(b){ return bildOk(b) && benutzt.indexOf(b[0]) < 0; }).slice(0, 6).map(function(b){ return {r:b[1] / b[2], tr:!!b[4], w:b[1], h:b[2], src:bildPfad(buch, b), gross:bildPfad(buch, b, 1)}; });
 }
 function bildStreifen(buch, von, bis, titel){
   var L = bilderIn(buch, von, bis).filter(bildOk); if(!L.length) return "";
-  return '<div class="bilderzeile"><h2>' + esc(titel || "Bilder") + '</h2><div class="bz">' + L.map(function(b){
+  return '<div class="bilderzeile' + (titel ? "" : " ohne") + '">' + (titel ? '<h2>' + esc(titel) + '</h2>' : "") + '<div class="bz">' + L.map(function(b){
     return '<img loading="lazy" class="' + (b[4] ? "tr" : "") + '" src="' + bildPfad(buch, b) + '" width="' + Math.round(190 * b[1] / b[2]) + '" height="190" alt="" onclick="zoom(\'' + bildPfad(buch, b, 1) + '\')">';
   }).join("") + "</div></div>";
 }
 /* erstes passendes Bild eines Bereichs (für Kacheln): Figuren/Illustrationen vor Kleinkram */
 function erstesBild(buch, von, bis){
-  var L = bilderIn(buch, von, bis).filter(function(b){ return b[1] * b[2] > 160000; });
+  var L = bilderIn(buch, von, bis).filter(function(b){ return b[1] * b[2] > 160000 && bildOk(b); });
+  if(!L.length) L = bilderIn(buch, von, bis).filter(bildOk);
   L.sort(function(a, b){ return (b[1] * b[2]) - (a[1] * a[2]); });
   return L[0] ? bildPfad(buch, L[0]) : "";
 }
@@ -76,7 +76,7 @@ function viewBereich(set, bid, uid, akt){
       return '<div class="kachel' + aus + '" onclick="openBook(\'' + buch + "'," + t[2] + ')">' + era + '<div class="kb' + (img ? "" : " leer") + '"' + (img ? ' style="background-image:url(' + img + ')"' : "") + '></div><div class="kt"><h3>' + esc(t[0]) + '</h3><div class="ko"><span>' + (t[1] !== t[0] ? esc(t[1]) : "") + "</span>" + pgl(buch, t[2]) + "</div></div></div>";
     }).join("") + "</div>";
   }
-  h += bildStreifen(buch, u[4], ende, "Bilder aus dem Kapitel");
+  if(!teile) h += bildStreifen(buch, u[4], ende, "");
   return {html:h, unter:B.unter.map(function(x){ return [set + "/" + bid + "/" + x[0], x[1], x === u]; }), tab:bid};
 }
 function findeA(set, aid){ return COS_SET[set].abenteuer.filter(function(a){ return a.id === aid; })[0]; }
@@ -84,7 +84,7 @@ function viewAbenteuer(set, aid, ti, akt){
   var A = findeA(set, aid); if(!A) return null;
   var buch = A.buch, last = A.bis || (A.teile ? A.teile[A.teile.length - 1][2] + 30 : A.p);
   var held = '<div class="aheld" style="background-image:url(img/' + A.bild + '.webp)"><div class="at"><small>' + esc(A.art) + "</small><h1>" + esc(A.en) + '</h1><div class="de">' + esc(A.de) + "</div></div>" + pgl(buch, A.p || A.teile[0][2]) + "</div>";
-  if(!A.teile) return {html:held + bildStreifen(buch, A.p, A.bis, "Bilder und Karten")};
+  if(!A.teile) return {html:held + bildStreifen(buch, A.p, A.bis, "")};
   var i = ti != null && ti !== "" ? parseInt(ti, 10) : -1;
   if(i >= 0 && A.teile[i] && A.id === "firststep" && window.FS) return FS.view(set, A, i);
   if(i >= 0 && A.teile[i]){

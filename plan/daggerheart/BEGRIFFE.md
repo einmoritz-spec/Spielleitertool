@@ -42,3 +42,15 @@ Moritz hat die deutsche Pegasus-Ausgabe nicht → diese Liste gilt verbindlich f
 | Withered, Wither token | verwelkt, Welk-Marke |
 | Gold: Handful, Bag, Chest | Gold: Handvoll, Beutel, Truhe |
 | Consumable / Item / Loot | Verbrauchsgut / Gegenstand / Beute |
+
+## Ergänzt in Etappe 1/2 (Bildbenennung, Startseite)
+
+| Englisch | Deutsch |
+|---|---|
+| Communities: Highborne, Loreborne, Orderborne, Ridgeborne, Seaborne, Slyborne, Underborne, Wanderborne, Wildborne | Hochgeborene, Wissensgeborene, Ordnungsgeborene, Kammgeborene, Seegeborene, Listgeborene, Untergeborene, Wandergeborene, Wildgeborene |
+| Ancestries: Clank, Drakona, Dwarf, Elf, Faerie, Faun, Firbolg, Fungril, Galapa, Giant, Goblin, Halfling, Human, Infernis, Katari, Orc, Ribbet, Simiah | Klank, Drakona, Zwerg, Elf, Fee, Faun, Firbolg, Fungril, Galapa, Riese, Goblin, Halbling, Mensch, Infernis, Katari, Ork, Ribbet, Simiah |
+| Subclasses: Troubadour, Wordsmith, Warden of the Elements, Warden of Renewal, Stalwart, Vengeance, Beastbound, Wayfinder, Nightwalker, Syndicate, Divine Wielder, Winged Sentinel, Elemental Origin, Primal Origin, Call of the Brave, Call of the Slayer, School of Knowledge, School of War | Troubadour, Wortschmied, Hüter der Elemente, Hüter der Erneuerung, Standhafter, Rache, Tiergebundener, Pfadfinder, Nachtwandler, Syndikat, Göttlicher Streiter, Geflügelte Wache, Elementarer Ursprung, Urtümlicher Ursprung, Ruf der Tapferen, Ruf des Bezwingers, Schule des Wissens, Schule des Krieges |
+| The Wastes | die Ödlande |
+| Foundation / Specialization / Mastery (Dateinamen) | grundlage / spezialisierung / meisterschaft |
+
+Gegner-, Umgebungs- und Domänenkarten-Namen: siehe `plan/daggerheart/BILDINVENTAR.csv` (Spalte `motiv_en` = Original, Dateiname = deutscher Name).

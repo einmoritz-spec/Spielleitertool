@@ -5,7 +5,7 @@
 (function(){
   var BASE = window.gmToolBase || "";
   /* Systemkennung (toolmenu) -> Info-Datei. Nur ausgebaute Systeme. */
-  var MAP = {triangle:"triangle", savageworlds:"savageworlds", discworld:"discworld", household:"household", hh_garten:"household", moerkborg:"moerkborg", wake:"wake", cityofmist:"cityofmist", cm_rw:"cityofmist", cm_ss:"cityofmist", locallegends:"locallegends", paynetown:"nights", otherscape:"otherscape", vaesen:"vaesen", vae_nord:"vaesen", vae_mbi:"vae_mbi", vae_car:"vae_car", etr:"etr", wildsea:"wildsea", pico:"pico", mausritter:"mausritter", cairn:"cairn", slugblaster:"slugblaster", slayers:"slayers", dragonbane:"dragonbane", heart:"heart", ht_dagger:"heart", spire:"spire", tftl:"tftl", tftl_flood:"tftl_flood", tftl_es:"tftl_es", compass:"compass", cosmere:"cos_sl", cos_sl:"cos_sl", cos_mb:"cos_mb"};
+  var MAP = {triangle:"triangle", savageworlds:"savageworlds", discworld:"discworld", household:"household", hh_garten:"household", moerkborg:"moerkborg", wake:"wake", cityofmist:"cityofmist", cm_rw:"cityofmist", cm_ss:"cityofmist", locallegends:"locallegends", paynetown:"nights", otherscape:"otherscape", vaesen:"vaesen", vae_nord:"vaesen", vae_mbi:"vae_mbi", vae_car:"vae_car", etr:"etr", wildsea:"wildsea", pico:"pico", mausritter:"mausritter", cairn:"cairn", slugblaster:"slugblaster", slayers:"slayers", dragonbane:"dragonbane", heart:"heart", ht_dagger:"heart", spire:"spire", tftl:"tftl", tftl_flood:"tftl_flood", tftl_es:"tftl_es", compass:"compass", cosmere:"cos_sl", cos_sl:"cos_sl", cos_mb:"cos_mb", daggerheart:"daggerheart"};
   window.GM_INFO = window.GM_INFO || {};
   function key(){ try{ return MAP[window.gmToolCur ? window.gmToolCur() : ""] || null; }catch(e){ return null; } }
 

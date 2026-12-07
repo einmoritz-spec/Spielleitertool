@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1632sq";
+const VERSION = "v1633sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -359,6 +359,28 @@ const FILES = [
   "cosmere/js/data/mb/mb-legacy-k2.js",
   "cosmere/js/data/mb/mb-legacy-k3.js",
   "cosmere/js/data/mb/mb-legacy-k4.js",
+  "cosmere/js/data/mb/mb-legacy-k5.js",
+  "cosmere/img/gal/mb-legacy/ico-l-k5-abzeichen.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k5-chaos.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k5-feier.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k5-flucht.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k5-hintergrund.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k5-rennen.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k5-rueckblende.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k5-untergeschoss.webp",
+  "cosmere/img/mb/legacy-karte-5-1.webp",
+  "cosmere/img/mb/legacy-karte-5-2.webp",
+  "cosmere/img/mb/legacy-karte-5-3.webp",
+  "cosmere/img/mb/legacy-karte-5-autos.webp",
+  "cosmere/img/mb/legacy-karte-5-heist.webp",
+  "cosmere/img/mb/legacy-karte-5-route.webp",
+  "cosmere/img/mb/legacy-karte-5-tracker.webp",
+  "cosmere/img/gal/mb-legacy/full/s095-engines-espionage-professor-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s097-prepare-race-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s103-engines-espionage-lawkeeper-legacy-moment-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s106-stealing-badge-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s110-engines-espionage-engines-espionage-107-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s113-engines-espionage-constables-open-fire-01.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k4-bau.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k4-gestaendnis.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k4-hasting.webp",

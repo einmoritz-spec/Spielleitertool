@@ -1230,3 +1230,6 @@ body.atvoll .atzoom button[data-z=v] svg{transform:rotate(180deg)}
 .atp.t-stadt.ohne.l{margin-left:11px}
 .atp.t-ort.ohne i{width:16px;height:16px;margin:3px;background:#e8c98a;border:2px solid #141b26;box-shadow:0 0 0 3px #e8c98a66,0 2px 6px #0008}
 .atp.on.ohne i{transform:scale(1.5)}
+
+/* Seitentitel entfällt: Kopfzeile und Unterleiste nennen den Bereich bereits */
+.kkopf{display:none}

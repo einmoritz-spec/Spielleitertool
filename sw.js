@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1636sq";
+const VERSION = "v1637sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -363,6 +363,23 @@ const FILES = [
   "cosmere/js/data/mb/mb-legacy-k6.js",
   "cosmere/js/data/mb/mb-legacy-k7.js",
   "cosmere/js/data/mb/mb-legacy-k8.js",
+  "cosmere/js/data/mb/mb-legacy-k9.js",
+  "cosmere/img/gal/mb-legacy/ico-l-k9-aufstieg.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k9-epilog.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k9-freiheit.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k9-hintergrund.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k9-hoehlen.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k9-luthadel.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k9-ruinen.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k9-schicksal.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k9-tresor.webp",
+  "cosmere/img/mb/legacy-karte-9-1.webp",
+  "cosmere/img/mb/legacy-karte-9-2.webp",
+  "cosmere/img/gal/mb-legacy/full/s177-assembling-gilded-map-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s179-gilded-trios-base-camp-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s183-all-ends-hundreds-years-after-it-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s186-all-ends-special-rule-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s190-all-ends-monstrosity-01.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k8-augen.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k8-auktion.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k8-ermittlung.webp",

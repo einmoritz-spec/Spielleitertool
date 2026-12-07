@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1650sq";
+const VERSION = "v1651sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -242,6 +242,25 @@ const FILES = [
   "cosmere/js/data/sl/sl-stonewalkers-k2.js",
   "cosmere/js/data/sl/sl-stonewalkers-k3.js",
   "cosmere/js/data/sl/sl-stonewalkers-k4.js",
+  "cosmere/js/data/sl/sl-stonewalkers-k5.js",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k5-ablauf.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k5-anmarsch.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k5-ausbruch.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k5-emul.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k5-herold.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k5-karten.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k5-mauern.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k5-passage.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k5-see.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k5-truppen.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k5-verhandlung.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s100-eightys-war-bolster-emuli-troops-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s098-eightys-war-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s101-eightys-war-tukari-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s103-eightys-war-characteristics-lawful-merciless-unyielding-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s104-eightys-war-herald-honor-or-odium-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s106-eightys-war-captain-vaqqui-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s107-eightys-war-captains-table-01.webp",
   "cosmere/img/gal/sl-stonewalkers/ico-s-k4-ablauf.webp",
   "cosmere/img/gal/sl-stonewalkers/ico-s-k4-erwachen.webp",
   "cosmere/img/gal/sl-stonewalkers/ico-s-k4-everstorm.webp",

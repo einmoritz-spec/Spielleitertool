@@ -281,13 +281,31 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var k = document.querySelector(".kab .kmk"), s = k && k.closest(".kab"), id = s && s.id.replace("kab-", ""), T = window.MTHEMA && MTHEMA[id];
     if(!T) return;
     var b = document.body, A = (window.__kapK.abschnitte.filter(function(x){ return x.id === id; })[0] || {});
-    b.classList.add("mt"); b.style.setProperty("--mcr", T.c); b.style.setProperty("--mcr2", T.c2);
+    b.classList.add("th", "mt"); b.style.setProperty("--mcr", T.c); b.style.setProperty("--mcr2", T.c2);
     b.style.setProperty("--mta", "url(" + T.a + ")"); b.style.setProperty("--mtf", "url(" + T.f + ")");
     var sym = k.querySelector("i").style.backgroundImage;
     var h = document.createElement("div"); h.className = "mvh";
     var nm = String(A.t || "").replace(/ ?\{ERA\d\}/g, ""), era = (String(A.t || "").match(/\{ERA\d\}/) || [""])[0];
     h.innerHTML = '<i style=\'background-image:' + sym.replace(/'/g, '"') + '\'></i><div><b' + (nm.length > 7 ? ' class="lang"' : "") + ">" + inl(nm) + "</b><small>" + esc(T.en) + (era ? " " + inl(era) : "") + "</small></div>";
     k.appendChild(h); k.querySelector("i").style.backgroundImage = "";
+  };
+  /* Ordensseiten (Stormlight): ganze Seite im Stil des Ordens */
+  window.ordenThema = function(){
+    var T = window.OTHEMA, K = window.__kapK; if(!T || !K) return;
+    var s = document.querySelector(".ktext > .kab"), id = s && s.id.replace("kab-", ""), O = T[id]; if(!O) return;
+    var d = null; K.abschnitte.forEach(function(a){ (a.b || []).forEach(function(b){ if(b && b.t === "orden") b.x.forEach(function(o){ if(o.id === id) d = o; }); }); });
+    if(!d) return;
+    var b = document.body; b.classList.add("th", "ot");
+    b.style.setProperty("--mcr", O.c); b.style.setProperty("--mta", "url(img/orden/" + id + "-bild.webp)");
+    var h2 = s.querySelector("h2"), pg = h2 && h2.querySelector(".pg-link, .pg");
+    var k = document.createElement("div"); k.className = "okopf";
+    k.innerHTML = '<i class="okb" style="background-image:url(img/orden/' + id + '-bild.webp)"></i>' +
+      '<div class="okt"><img class="okg" src="img/orden/' + id + '-glyphe.webp" alt=""><b>' + esc(d.n) + "</b><small>" + esc(O.de) + "</small>" +
+      '<p class="okm">' + inl(d.mo) + "</p>" +
+      '<div class="okk"><div class="okc"><img src="img/orden/' + id + '-spren.webp" alt="" onerror="this.remove()"><em>Spren</em><b>' + esc(d.sp) + '</b></div><div class="okc w"><em>Wogen</em><b>' + inl(d.su) + "</b></div></div></div>" +
+      (O.banner ? '<img class="okf" src="img/start/' + O.banner + '.webp" alt="">' : "");
+    if(pg){ var p = document.createElement("div"); p.className = "okp"; p.appendChild(pg); k.appendChild(p); }
+    if(h2) h2.after(k); else s.prepend(k);
   };
   window.kapFold = function(){ window.__kapZu = !window.__kapZu; var k = document.querySelector(".kap"); if(k) k.classList.toggle("zu", window.__kapZu); };
   window.kapSpy = function(){

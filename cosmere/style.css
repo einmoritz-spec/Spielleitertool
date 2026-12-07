@@ -1508,3 +1508,6 @@ body.mrvoll{overflow:hidden}
 .kras.spalt{display:block;column-count:2;column-gap:16px}
 .kras.spalt>.kbr{break-inside:avoid;margin:0 0 16px}
 @media(max-width:800px){.kras.spalt{column-count:1}}
+.kbr.akt{background:rgba(255,252,244,.8);border-color:rgba(120,90,40,.25);box-shadow:none;margin:0 0 16px}
+.kbr.akt .kbrt{font-style:normal}
+.kbr.akt h4{color:var(--gold)}

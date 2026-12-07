@@ -30,7 +30,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       case "tbl": return '<div class="ktbl' + (b.w ? " w" + (b.w == 2 ? " eq" : "") : "") + '">' + (b.h ? "<h4>" + inl(b.h) + "</h4>" : "") + "<table><thead><tr>" + b.head.map(function(x){ return "<th>" + inl(x) + "</th>"; }).join("") + "</tr></thead><tbody>" +
         b.rows.map(function(r){ return "<tr>" + r.map(function(c){ return "<td>" + inl(c) + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>";
       case "talent": return '<div class="ktal"' + (b.id ? ' id="tal-' + b.id + '"' : "") + '><div class="kth">' + (b.ico ? '<img class="tico" src="img/' + b.ico + '.webp" alt="">' : "") + '<b>' + inl(b.n) + "</b>" + (b.akt ? ak(b.akt) : "") + (b.vor ? '<span class="vor">' + inl(b.vor) + "</span>" : "") + "</div>" + (b.fl ? '<p class="fl">' + inl(b.fl) + "</p>" : "") + bl(b.b) + "</div>";
-      case "karte": return '<div class="ktal kkarte"><div class="kth"><b>' + inl(b.n) + "</b>" + (b.k ? '<span class="vor">' + inl(b.k) + "</span>" : "") + "</div>" + bl(b.b) + "</div>";
+      case "karte": return '<div class="ktal kkarte" id="kar-' + String(b.n).toLowerCase().replace(/[^a-z0-9]+/g, "-") + '"><div class="kth"><b>' + inl(b.n) + "</b>" + (b.k ? '<span class="vor">' + inl(b.k) + "</span>" : "") + "</div>" + bl(b.b) + "</div>";
       case "orden": return '<div class="kord">' + b.x.map(function(o){ return '<a class="ko' + (o.np ? " np" : "") + '" style="--c:' + o.c + '" onclick="kapZu(\'' + o.id + '\')"><span class="kob" style="background-image:url(img/orden/' + o.id + '-bild.webp)"></span><span class="koz" style="background-image:url(img/orden/' + o.id + '-zeichen.webp)"></span>' + (o.np ? "" : '<span class="kos" style="background-image:url(img/orden/' + o.id + '-spren.webp)"></span>') + (o.np ? '<span class="konp">' + esc(o.np) + "</span>" : "") + '<span class="kot"><b>' + esc(o.n) + "</b><span>" + esc(o.sp) + "</span><small>" + o.su.split(" · ").map(function(x){ return '<span class="nw">' + inl(x) + "</span>"; }).join(" · ") + "</small><i>" + inl(o.mo) + "</i></span></a>"; }).join("") + "</div>";
       case "wogen": if(b.verborgen) return ""; return '<div class="kwog">' + b.x.map(function(o){ return '<a class="kw" onclick="kapZu(\'' + o.id + '\')"><span class="kwb" style="background-image:url(img/wogen/' + o.id + '-bild.webp)"></span><img class="kwg" src="img/wogen/' + o.id + '.webp" alt=""><span class="kwt"><b>' + esc(o.n) + "</b><small>" + esc(o.att) + "</small><i>" + inl(o.kurz) + "</i><span>" + inl(o.or) + "</span></span></a>"; }).join("") + "</div>";
       case "dinge": return '<div class="kdg' + (b.art ? " " + b.art : "") + '" style="--sp:' + (b.sp || 3) + '">' + b.x.map(function(o){
@@ -246,14 +246,20 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       A.map(function(a){ return '<a data-id="' + a.id + '" class="' + (act && a.id === act.id ? "on" : "") + '" onclick="kapZu(\'' + a.id + '\')">' + (a.ico ? '<img class="sico" src="img/' + a.ico + '.webp" alt="">' : "") + esc(a.t.replace(/ ?\{ERA\d\}/g, "")) + "</a>"; }).join("") + "</nav>";
     var eins = A.length < 2;
     var zeig = A.length > 1 ? [act] : A;
+    var benutzt = JSON.stringify(K) + JSON.stringify([window.MTHEMA, window.HTHEMA]);
+    var ps = K.abschnitte.map(function(x){ return x.p; }).filter(function(p){ return p; });
+    var extra = function(a){ if(!a.p || !window.abschnittBilder) return ""; var n = ps.filter(function(p){ return p > a.p; }).sort(function(x, y){ return x - y; })[0];
+      return abschnittBilder(buch, a.p, n ? n - 1 : a.p + 2, benutzt); };
     var txt = zeig.map(function(a){
-      if (eins) return '<section class="kab" id="kab-' + a.id + '">' + bl(a.b) + "</section>";
-      return '<section class="kab" id="kab-' + a.id + '"><h2>' + (a.ico ? '<img class="hico" src="img/' + a.ico + '.webp" alt="">' : "") + inl(a.t) + (a.p ? pgl(buch, a.p) : "") + "</h2>" + bl(a.b) + "</section>";
+      if (eins) return '<section class="kab" id="kab-' + a.id + '">' + bl(a.b) + extra(a) + "</section>";
+      return '<section class="kab" id="kab-' + a.id + '"><h2>' + (a.ico ? '<img class="hico" src="img/' + a.ico + '.webp" alt="">' : "") + inl(a.t) + (a.p ? pgl(buch, a.p) : "") + "</h2>" + bl(a.b) + extra(a) + "</section>";
     }).join("");
     if (land && V.length && A.length > 1){
       if (vorn.indexOf('class="kueb"') < 0) return vorn;
       var MAPS = [window.MTHEMA, window.OTHEMA, window.WTHEMA, window.GTHEMA, (window.HTHEMA || {})[location.hash.slice(1).split("/")[0]]].filter(Boolean);
-      var R = A.filter(function(a){ return !MAPS.some(function(m){ return m[a.id]; }); });
+      var ZI = {}; V.forEach(function(v){ (v.b || []).forEach(function(b){ (b.gruppen || []).forEach(function(g){ g.x.forEach(function(t){ if(t.ziel) ZI[t.ziel] = 1;
+        if(t.kul) K.abschnitte.forEach(function(a){ if(JSON.stringify(a.b).indexOf('"id":"' + t.kul + '"') >= 0) ZI[a.id] = 1; }); }); }); }); });
+      var R = A.filter(function(a){ return !ZI[a.id] && !MAPS.some(function(m){ return m[a.id]; }); });
       return vorn + (R.length ? '<div class="kregl"><h3>Regeln und Hintergrund</h3><div>' + R.map(function(a){ return '<a onclick="kapZu(\'' + a.id + '\')">' + inl(a.t) + "</a>"; }).join("") + "</div></div>" : "");
     }
     if (eins) return vorn + '<div class="kap ohne"><div class="ktext">' + txt + "</div></div>";
@@ -297,6 +303,16 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
         L.push({id:a.id, n:a.t, en:"", img:T.img || (D.p && D.p.bg), fig:!T.img && D.p ? D.p.fig : null, c:T.c, c2:T.c, l:[["Startskill", D.sk], ["Spezialisierungen", D.sp.join(" · ")]]}); }); }
     if(b.art === "geborene") K.abschnitte.forEach(function(a){ var T = (window.GTHEMA || {})[a.id]; if(!T) return; var p = null; (a.b || []).forEach(function(x){ if(x && x.t === "pfad") p = x; });
       if(p) L.push({id:a.id, n:ohneEra(a.t), en:T.en, img:p.bg, fig:p.fig, c:T.c, c2:T.c2, l:[["Startskill", p.sk]]}); });
+    if(b.gruppen){
+      var kach = function(t){ var ziel = t.ziel, el = t.el || "";
+        if(t.kul){ K.abschnitte.forEach(function(a){ if(JSON.stringify(a.b).indexOf('"id":"' + t.kul + '"') >= 0) ziel = a.id; }); el = "kul-" + t.kul; }
+        if(t.kar) el = "kar-" + t.kar;
+        return '<a class="kut' + (t.img ? "" : " leer") + '" style="--tc:' + (t.c || "226,197,138") + ";--tc2:" + (t.c || "226,197,138") + '" onclick="window.__kapEl=\'' + el + "';kapZu('" + ziel + "')" + '">' +
+          (t.img ? '<span class="kuf" style="background-image:url(img/' + t.img + '.webp)"></span>' : '<span class="kuf leer"><i>' + esc(String(t.n).charAt(0)) + "</i></span>") +
+          '<span class="kutx"><b>' + esc(t.n) + "</b><small>" + inl(t.k || "") + "</small></span></a>"; };
+      return '<div class="kueb" data-c="' + (b.c || "226,197,138") + '" data-bg="' + (b.bg || "") + '"><div class="kuh"><div class="kuht">' + inl(b.h) + "</div>" + (b.x ? "<p>" + inl(b.x) + "</p>" : "") + "</div>" +
+        b.gruppen.map(function(g){ return '<div class="kugr"><h3>' + inl(g.h) + '</h3><div class="kug ' + (g.art || "") + '">' + g.x.map(kach).join("") + "</div></div>"; }).join("") + "</div>";
+    }
     return '<div class="kueb" data-c="' + (b.c || "226,197,138") + '" data-bg="' + (b.bg || "") + '">' + (b.h ? '<div class="kuh"><div class="kuht">' + inl(b.h) + "</div>" + (b.x && typeof b.x === "string" ? "<p>" + inl(b.x) + "</p>" : "") + "</div>" : "") +
       (L.length ? '<div class="kug ' + b.art + (L.length === 1 ? " einzeln" : "") + '">' + L.map(function(t){
         return '<a class="kut' + (t.np ? " np" : "") + '" style="--tc:' + t.c + ";--tc2:" + t.c2 + '" onclick="kapZu(\'' + t.id + '\')">' +

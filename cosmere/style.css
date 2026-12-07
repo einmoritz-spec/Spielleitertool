@@ -1745,3 +1745,20 @@ body.gt .kpfad .kpfb{background-position:50% 15%}
 .kug.pfade{grid-template-columns:repeat(6,minmax(0,1fr));gap:30px 20px}
 @media(max-width:1100px){.kug.pfade{grid-template-columns:repeat(3,minmax(0,1fr))}}
 body.gt .gti small:empty{margin:0 0 18px;height:0}
+/* Bilder eines Abschnitts (ersetzt den Kapitelstreifen) */
+.kbilder{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 8px;clear:both}
+.kbilder img{height:auto;min-width:0;max-height:300px;flex-basis:0;object-fit:cover;border-radius:4px;cursor:zoom-in;box-shadow:0 8px 24px -12px rgba(0,0,0,.45);transition:transform .25s,box-shadow .25s}
+.kbilder img.tr{object-fit:contain;box-shadow:none;filter:drop-shadow(0 6px 10px rgba(0,0,0,.35))}
+.kbilder img:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(0,0,0,.6)}
+body.th .kbilder img{box-shadow:0 0 0 1px rgba(var(--mcr),.25),0 14px 30px -14px #000}
+body.th .kbilder img.tr{box-shadow:none}
+.kugr{margin:0 0 46px}
+.kugr>h3{display:flex;align-items:center;gap:18px;margin:0 0 26px;font:600 13px var(--titel);letter-spacing:.32em;text-transform:uppercase;color:rgba(226,197,138,.9)}
+.kugr>h3:before,.kugr>h3:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(226,197,138,.4),transparent)}
+.kug.zwei{grid-template-columns:repeat(2,260px);justify-content:center;gap:60px}
+.kug.drei{grid-template-columns:repeat(3,240px);justify-content:center;gap:50px}
+.kug.kulturen{grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:26px 16px}
+.kug.kulturen .kutx b{font-size:16px}
+.kuf.leer{display:grid;place-items:center;background:radial-gradient(ellipse at 50% 35%,rgba(226,197,138,.22),rgba(7,9,13,.9) 70%)}
+.kuf.leer i{font:400 64px var(--titel);font-style:normal;color:rgba(226,197,138,.55);z-index:1}
+.kut.leer .kutx{padding-top:10px}

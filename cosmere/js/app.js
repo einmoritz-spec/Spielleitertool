@@ -26,8 +26,14 @@ function bilderIn(buch, von, bis){
   return L.filter(function(b){ return b[3] >= von && b[3] <= bis; });
 }
 function bildPfad(buch, b, gross){ return "img/gal/" + buch + "/" + (gross ? "full/" : "thumb/") + b[0] + ".webp"; }
+function bildOk(b){ return b[1] * b[2] >= 60000 && b[1] < 4 * b[2] && !/brotherwise|dragonsteel|roleplaying-game|cover-|skizze|^s041-02$|^s022-world-01$/.test(b[0]); }
+/* Bilder eines Abschnitts, die im Text noch nicht vorkommen: elegant am Ende des Abschnitts statt als Kapitelstreifen */
+function abschnittBilder(buch, von, bis, benutzt){
+  var L = bilderIn(buch, von, bis).filter(function(b){ return bildOk(b) && benutzt.indexOf(b[0]) < 0; }).slice(0, 6); if(!L.length) return "";
+  return '<div class="kbilder">' + L.map(function(b){ return '<img loading="lazy" class="' + (b[4] ? "tr" : "") + '" src="' + bildPfad(buch, b) + '" style="aspect-ratio:' + b[1] + "/" + b[2] + ";flex-grow:" + (b[1] / b[2]).toFixed(3) + '" alt="" onclick="zoom(\'' + bildPfad(buch, b, 1) + '\')">'; }).join("") + "</div>";
+}
 function bildStreifen(buch, von, bis, titel){
-  var L = bilderIn(buch, von, bis).filter(function(b){ return b[1] * b[2] >= 60000 && b[1] < 4 * b[2] && !/brotherwise|dragonsteel|roleplaying-game|cover-|skizze|^s041-02$|^s022-world-01$/.test(b[0]); }); if(!L.length) return "";
+  var L = bilderIn(buch, von, bis).filter(bildOk); if(!L.length) return "";
   return '<div class="bilderzeile"><h2>' + esc(titel || "Bilder") + '</h2><div class="bz">' + L.map(function(b){
     return '<img loading="lazy" class="' + (b[4] ? "tr" : "") + '" src="' + bildPfad(buch, b) + '" width="' + Math.round(190 * b[1] / b[2]) + '" height="190" alt="" onclick="zoom(\'' + bildPfad(buch, b, 1) + '\')">';
   }).join("") + "</div></div>";
@@ -59,7 +65,7 @@ function viewBereich(set, bid, uid, akt){
   if(u[0] === "bogen" && window.COS_BOGEN && COS_BOGEN[set]) return {html:COS_BOGEN[set].view(), unter:B.unter.map(function(x){ return [set + "/" + bid + "/" + x[0], x[1], x === u]; }), tab:bid, bogen:1};
   var KK = window.COS && COS.K[set] && COS.K[set][u[0]];
   if(KK){
-    h += kapHtml(KK, buch, akt) + bildStreifen(buch, u[4], ende, "Bilder aus dem Kapitel");
+    h += kapHtml(KK, buch, akt);
     return {html:h, unter:B.unter.map(function(x){ return [set + "/" + bid + "/" + x[0], x[1], x === u]; }), tab:bid, kap:1};
   }
   if(teile){
@@ -85,7 +91,7 @@ function viewAbenteuer(set, aid, ti, akt){
     var t = A.teile[i], bis = bisSeite(A.teile, i, last);
     var h = '<div class="kkopf"><div><h1>' + esc(t[1].replace(/^(Chapter|Part|Appendix) [\dA-Z]+: /, "")) + '</h1><div class="en">' + esc(t[0]) + " · " + esc(A.en) + "</div></div>" + pgl(buch, t[2]) + "</div>";
     var KA = window.COS && COS.K[set] && COS.K[set][aid + "-" + i];
-    if(KA) return {html:h + kapHtml(KA, buch, akt) + bildStreifen(buch, t[2], bis, "Bilder und Karten"), unter:aUnter(set, A, i), kap:1};
+    if(KA) return {html:h + kapHtml(KA, buch, akt), unter:aUnter(set, A, i), kap:1};
     return {html:h + bildStreifen(buch, t[2], bis, "Bilder und Karten"), unter:aUnter(set, A, i)};
   }
   var k = '<div class="kacheln">' + A.teile.map(function(t, j){

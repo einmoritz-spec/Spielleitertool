@@ -51,7 +51,7 @@
         {t:"glos", sp:3, x:[
           ["Allomantie","Du schluckst ein Metall und verbrennst es. Die Investiture daraus erzeugt eine Wirkung, die je nach Metall auf dich oder auf deine Umgebung zielt."],
           ["Feruchemie","Du speicherst eine Eigenschaft in einem Metalmind und schwächst dich dabei. Später zapfst du sie an und steigerst dich dafür umso stärker."],
-          ["Hämalurgie","Metalldornen rauben einem Opfer eine Eigenschaft oder Kraft, meist tödlich, und verleihen sie einem neuen Träger. SC nutzen sie nur als Belohnung (Kap. 8)."]
+          ["Hämalurgie","Metallstacheln rauben einem Opfer eine Eigenschaft oder Kraft, meist tödlich, und verleihen sie einem neuen Träger. SC nutzen sie nur als Belohnung (Kap. 8)."]
         ]},
         {t:"mrad", m:R},
         {t:"mtab", x:T},

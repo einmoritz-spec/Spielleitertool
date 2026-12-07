@@ -151,9 +151,11 @@ Eigennamen (Fanewick, Haven, Nikta …) bleiben.
 10. Charakterbogen (zum Schluss).
 11. Gesamtprüfung: jede Route per Screenshot, auch mit eingeklappter Seitenleiste; Text gegen das PDF.
 
-## 12. Offene Fragen an Moritz
+## 12. Entscheidungen (7. Dez. 2026)
 
-1. **Begriffe**: offizielle Pegasus-Begriffe übernehmen (falls du das deutsche Buch hast oder sie mir nennst) oder meine Liste?
-2. **Begegnungs-Leiste** mit Furcht-Zähler, Gegner-TP/Stress und Countdowns – gewünscht oder nimmst du echte Marker?
-3. **Kampagnenrahmen-Karten**: nur anzeigen, oder Orte aus der Liste per Ziehen auf der Karte eintragbar (gespeichert)?
-4. **Kartenansicht**: Domänenkarten wie im Entwurf nachgebaut (Text wächst mit), oder exakt im Kartenformat 5:7 mit kleinerer Schrift?
+1. **Begriffe:** vorläufige eigene Liste (`plan/daggerheart/BEGRIFFE.md`), Moritz hat die Pegasus-Ausgabe nicht. Einheitlich durchziehen, Englisch nur als `en` für die Suche.
+2. **Begegnungs-Leiste** wird gebaut (Etappe 9): Furcht 0–12, Gegner aus der Datenbank per „+“ hinzufügen (Scherge mit Anzahl), TP/Stress anklickbar, Countdowns (Zahl wählbar, Klick rückt vor), alles in `localStorage`; Platz: rechte Spalte auf Gegner-/Umgebungsseiten, sonst über ein Symbol in der Kopfzeile als Seitenpanel. Kein Würfeln.
+3. **Kampagnenkarten:** Karte groß anzeigen; dazu die Ortsliste des Buchs als Chips neben der Karte – ein Chip lässt sich auf die Karte ziehen und wird dort als kleiner Pin mit Namen gespeichert (je Rahmen, `localStorage`, Pin per Ziehen verschiebbar, per Rechtsklick entfernbar). Nichts vorbelegt, das Buch legt keine Positionen fest.
+4. **Domänenkarten:** wie im Entwurf – Original-Look, Karte wächst mit dem Text, Schrift nach Länge gestaffelt, Karten einer Reihe gleich hoch.
+
+Damit ist der Plan freigabereif für den Bau (Etappen in Abschnitt 11, Umsetzung mit Sonnet/Agents).

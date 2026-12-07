@@ -263,7 +263,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     __MR.m.forEach(function(m){ var p = m[art], e = r.querySelector('.kmbc[data-id="' + m.id + '"]'); if(!p){ e.style.left = "50%"; e.style.top = "50%"; return; } var a = (p[0] - 90) * Math.PI / 180; e.style.left = (50 + p[1] * Math.cos(a)).toFixed(2) + "%"; e.style.top = (50 + p[1] * Math.sin(a)).toFixed(2) + "%"; });
     [].forEach.call(r.querySelectorAll(".kmbq"), function(q){ q.textContent = q.dataset[art]; }); }
   window.mradArt = function(art){ var r = document.getElementById("kmb"); r.classList.remove("a", "f"); r.classList.add(art); [].forEach.call(r.querySelectorAll(".kmbt span"), function(s, i){ s.classList.toggle("on", (i ? "f" : "a") === art); }); mrPos(); mradL(); };
-  window.mradH = function(id){ var r = document.getElementById("kmb"), m = __MR.m.filter(function(x){ return x.id === id; })[0], f = r.classList.contains("f");
+  window.mradH = function(id){ var bt = document.body, MT = (window.MTHEMA || {})[id]; if(bt.classList.contains("ov") && MT){ bt.style.setProperty("--mta", "url(" + MT.a + ")"); bt.style.setProperty("--mcr", MT.c); } var r = document.getElementById("kmb"), m = __MR.m.filter(function(x){ return x.id === id; })[0], f = r.classList.contains("f");
     r.classList.add("hov"); [].forEach.call(r.querySelectorAll(".kmbc"), function(e){ e.classList.toggle("on", e.dataset.id === id); e.classList.toggle("pair", e.dataset.id === m.paar); });
     var A = '<div class="kmbk">Allomantie · ' + esc(m.ma) + "</div><p>" + inl(m.wa) + "</p>", F = '<div class="kmbk f">Feruchemie · ' + esc(m.mf) + "</div><p>" + inl(m.wf) + "</p>";
     var i = r.querySelector(".kmbi"); i.style.setProperty("--c", m.c);
@@ -286,7 +286,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   function finde(K, t, art){ var r = null; (K.abschnitte || []).forEach(function(a){ (a.b || []).forEach(function(b){ if(b && b.t === t && (!art || b.art === art) && !r) r = b; }); }); return r; }
   function kueb(b){
     var K = window.__kapK || {abschnitte:[]}, L = [], ohneEra = function(t){ return String(t || "").replace(/ ?\{ERA\d\}/g, ""); };
-    if(b.art === "metalle") K.abschnitte.forEach(function(a){ var T = (window.MTHEMA || {})[a.id], m = (a.b || [])[0]; if(!T || !m || m.t !== "mkopf") return;
+    if(b.art === "metalle") K.abschnitte.forEach(function(a){ var T = (window.MTHEMA || {})[a.id], m = (a.b || [])[0]; if(!T || !m || m.t !== "mkopf" || (b.nur && b.nur.indexOf(a.id) < 0)) return;
       L.push({id:a.id, n:ohneEra(a.t), en:T.en, img:T.a, ico:m.ico || "start/metall-" + m.img, rund:1, c:T.c, c2:T.c2, l:[[m.k ? m.k[0] : "Allomantie", m.a[0]], [m.k ? m.k[1] : "Feruchemie", m.f[0]]]}); });
     if(b.art === "orden") b.x.forEach(function(o){ var T = (window.OTHEMA || {})[o.id] || {c:"226,197,138"};
       L.push({id:o.id, n:o.n, en:T.de, img:"orden/" + o.id + "-bild", ico:"orden/" + o.id + "-glyphe", c:T.c, c2:T.c, np:o.np, l:[["Spren", o.sp], ["Wogen", o.su]], mo:o.mo}); });
@@ -294,13 +294,13 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       L.push({id:o.id, n:o.n, en:W.sub, img:"wogen/" + o.id + "-bild", frei:W.frei, ico:"wogen/" + o.id, c:(O[W.o[0]] || {c:"226,197,138"}).c, c2:(O[W.o[1]] || {c:"226,197,138"}).c, l:[["Attribut", o.att], ["Orden", o.or]], mo:o.kurz}); }); }
     if(b.art === "geborene") K.abschnitte.forEach(function(a){ var T = (window.GTHEMA || {})[a.id]; if(!T) return; var p = null; (a.b || []).forEach(function(x){ if(x && x.t === "pfad") p = x; });
       if(p) L.push({id:a.id, n:ohneEra(a.t), en:T.en, img:p.bg, fig:p.fig, c:T.c, c2:T.c2, l:[["Startskill", p.sk]]}); });
-    return '<div class="kueb" data-c="' + (b.c || "226,197,138") + '" data-bg="' + (b.bg || "") + '"><div class="kuh"><div class="kuht">' + inl(b.h) + "</div>" + (b.x && typeof b.x === "string" ? "<p>" + inl(b.x) + "</p>" : "") + "</div>" +
-      '<div class="kug ' + b.art + '">' + L.map(function(t){
+    return '<div class="kueb" data-c="' + (b.c || "226,197,138") + '" data-bg="' + (b.bg || "") + '">' + (b.h ? '<div class="kuh"><div class="kuht">' + inl(b.h) + "</div>" + (b.x && typeof b.x === "string" ? "<p>" + inl(b.x) + "</p>" : "") + "</div>" : "") +
+      (L.length ? '<div class="kug ' + b.art + (L.length === 1 ? " einzeln" : "") + '">' + L.map(function(t){
         return '<a class="kut' + (t.np ? " np" : "") + '" style="--tc:' + t.c + ";--tc2:" + t.c2 + '" onclick="kapZu(\'' + t.id + '\')">' +
           '<span class="kuf' + (t.frei ? " frei" : "") + '" style="background-image:url(' + (/^img\//.test(t.img) ? t.img : "img/" + t.img + ".webp") + ')">' + (t.fig ? '<img src="img/' + t.fig + '.webp" alt="">' : "") + (t.np ? '<i class="kunp">nicht spielbar</i>' : "") + "</span>" +
           (t.ico ? '<span class="kum' + (t.rund ? " rund" : "") + '"><img src="img/' + t.ico + '.webp" alt=""></span>' : "") +
           '<span class="kutx"><b>' + esc(t.n) + "</b><small>" + inl(t.en || "") + "</small>" + (t.mo ? "<i>" + inl(t.mo) + "</i>" : "") +
-          t.l.map(function(l){ return l[1] ? "<span><em>" + esc(l[0]) + "</em>" + inl(l[1]) + "</span>" : ""; }).join("") + "</span></a>"; }).join("") + "</div></div>";
+          t.l.map(function(l){ return l[1] ? "<span><em>" + esc(l[0]) + "</em>" + inl(l[1]) + "</span>" : ""; }).join("") + "</span></a>"; }).join("") + "</div>" : "") + "</div>";
   }
   /* Detailseiten mit eigenem Stil: schlanke Seitenleiste nur mit den Geschwistern und dem Weg zurück zur Übersicht */
   window.seiteSchlank = function(map){

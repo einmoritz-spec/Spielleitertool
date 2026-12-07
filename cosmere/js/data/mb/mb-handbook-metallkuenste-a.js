@@ -47,14 +47,14 @@
   COS.kap("mb", {
     id: "metallkuenste", buch: "mb-handbook", en: "Metallic Arts", de: "Metallkünste", p: 161,
     abschnitte: [
-      { id: "uebersicht", t: "Übersicht", voll: 1, b: [{t:"kueb", art:"metalle", h:"Die Metallkünste", x:"Zu jedem Metall gehören eine Allomantische und eine Feruchemische Kraft.", c:"226,197,138", bg:"gal/mb-handbook/full/s199-metallic-arts-allomancy-01"}]},
+      { id: "uebersicht", t: "Übersicht", voll: 1, b: [{t:"kueb", art:"kopf", h:"Die Metallkünste", x:"Zu jedem Metall gehören eine Allomantische und eine Feruchemische Kraft.", c:"226,197,138", bg:"gal/mb-handbook/full/s199-metallic-arts-allomancy-01"}, {t:"mrad", m:R}, {t:"kueb", art:"metalle", nur:["haemalurgie"]}]},
       { id: "ueber", t: "Die Metalle von Scadrial", p: 161, b: [
         {t:"glos", sp:3, x:[
           ["Allomantie","Du schluckst ein Metall und verbrennst es. Die Investiture daraus erzeugt eine Wirkung, die je nach Metall auf dich oder auf deine Umgebung zielt."],
           ["Feruchemie","Du speicherst eine Eigenschaft in einem Metalmind und schwächst dich dabei. Später zapfst du sie an und steigerst dich dafür umso stärker."],
           ["Hämalurgie","Metallstacheln rauben einem Opfer eine Eigenschaft oder Kraft, meist tödlich, und verleihen sie einem neuen Träger. SC nutzen sie nur als Belohnung (Kap. 8)."]
         ]},
-        {t:"mrad", m:R},
+        
         {t:"mtab", x:T},
         "Zu jedem Metall gehören eine Allomantische und eine Feruchemische Kraft. Die Paare aus reinem Metall und Legierung wirken entgegengesetzt: Das reine Metall *Pullt*, die Legierung *Pusht*."
       ]},

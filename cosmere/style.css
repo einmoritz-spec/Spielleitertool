@@ -1737,3 +1737,5 @@ body.th .skap.skmin a.on .sico{box-shadow:0 0 10px rgba(var(--mcr),.9);transform
 body.th .skap.skmin .sico{opacity:.75}
 body.th .skap.skmin a.on .sico,body.th .skap.skmin a:hover .sico{opacity:1}
 body.th .kap.zu .skap .skz{display:none}
+.kug.einzeln{grid-template-columns:230px;justify-content:center;margin-top:10px}
+body.ov .kmb{margin:0 auto 40px;max-width:1000px;background:radial-gradient(ellipse at 50% 50%,rgba(197,158,87,.13),transparent 60%),rgba(7,9,13,.55);box-shadow:0 30px 80px -30px #000}

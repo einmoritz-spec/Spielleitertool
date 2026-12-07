@@ -55,6 +55,7 @@ function viewBereich(set, bid, uid){
   if(teile) ende = Math.max(ende, teile[teile.length - 1][2] + 1);
   if(u[0] === "karte") ende = u[4] + 1;
   var h = '<div class="kkopf"><div><h1>' + esc(u[1]) + '</h1><div class="en">' + esc(u[2]) + " · " + esc(COS_BUECHER[buch].name) + "</div></div>" + pgl(buch, u[4]) + "</div>";
+  if(u[0] === "karte" && window.COS_ATLAS && COS_ATLAS[set]) return {html:atlasHtml(), unter:B.unter.map(function(x){ return [set + "/" + bid + "/" + x[0], x[1], x === u]; }), tab:bid, atlas:set};
   var KK = window.COS && COS.K[set] && COS.K[set][u[0]];
   if(KK){
     h += kapHtml(KK, buch) + bildStreifen(buch, u[4], ende, "Bilder aus dem Kapitel");
@@ -118,11 +119,12 @@ function render(){
   }
   if(!r){ location.replace("#start"); return; }
   var same = window.__lh === location.hash, y = scrollY; window.__lh = location.hash;
-  document.body.className = cls + (r.unter ? " mitunter" : "") + (document.body.classList.contains("weg") ? " weg" : "");
+  document.body.className = cls + (r.atlas ? " atlasm" : "") + (r.unter ? " mitunter" : "") + (document.body.classList.contains("weg") ? " weg" : "");
   var start = / start/.test(" " + cls);
   APP.className = start ? "" : "inhalt";
   APP.innerHTML = r.html; scrollTo(0, same ? y : 0);
   kopf(v, r);
+  window.onresize = null; if(r.atlas) atlasInit(r.atlas, h[3]);
   window.onscroll = null; if(r.kap){ kapSpy(); if(window.mradInit) mradInit(); }
   if(r.kap && h[3] && h[1] !== "a") setTimeout(function(){ kapZu(h[3]); }, 120);
   if(v === "sl" && !h[1]) streifenInit();
@@ -169,5 +171,6 @@ document.addEventListener("keydown", function(e){
     else go(h[0]);
   }
   if(e.key === "h" || e.key === "H") document.body.classList.toggle("weg");
+  if((e.key === "m" || e.key === "M") && window.COS_ATLAS){ var s = COS_CUR || "sl"; if(COS_ATLAS[s]) go(s + "/welt/karte"); }
 });
 render();

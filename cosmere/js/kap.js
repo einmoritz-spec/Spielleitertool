@@ -324,6 +324,22 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     if(pg){ var p = document.createElement("div"); p.className = "okp"; p.appendChild(pg); k.appendChild(p); }
     if(h2) h2.after(k); else s.prepend(k);
   };
+  /* Metallgeborenen-Pfade (Mistborn): Pfadkasten als großer Kopfbereich, Seite in den Farben des Pfads */
+  window.geboreneThema = function(){
+    var G = window.GTHEMA, K = window.__kapK; if(!G || !K) return;
+    var s = document.querySelector(".ktext > .kab"), id = s && s.id.replace("kab-", ""), T = G[id]; if(!T) return;
+    var P = s.querySelector(".kpfad"); if(!P) return;
+    var A = K.abschnitte.filter(function(a){ return a.id === id; })[0] || {};
+    var bg = (P.querySelector(".kpfb").style.backgroundImage || "");
+    var b = document.body; b.classList.add("th", "gt"); if(T.nebel) b.classList.add("gnebel");
+    b.style.setProperty("--mcr", T.c); b.style.setProperty("--mcr2", T.c2); b.style.setProperty("--mta", bg);
+    var nm = String(A.t || "").replace(/ ?\{ERA\d\}/g, ""), era = (String(A.t || "").match(/\{ERA\d\}/) || [""])[0];
+    var t = document.createElement("div"); t.className = "gti"; t.innerHTML = "<b>" + inl(nm) + "</b><small>" + esc(T.en) + (era ? " " + inl(era) : "") + "</small>";
+    var k = P.querySelector(".kpfk"); k.after(t);
+    s.insertBefore(P, s.querySelector("h2") ? s.querySelector("h2").nextSibling : s.firstChild);
+    var h2 = s.querySelector("h2"), pg = h2 && h2.querySelector(".pg");
+    if(pg){ var p = document.createElement("div"); p.className = "okp"; p.appendChild(pg); P.appendChild(p); }
+  };
   window.kapFold = function(){ window.__kapZu = !window.__kapZu; var k = document.querySelector(".kap"); if(k) k.classList.toggle("zu", window.__kapZu); };
   window.kapSpy = function(){
     var secs = [].slice.call(document.querySelectorAll(".kab")); if(!secs.length) return;

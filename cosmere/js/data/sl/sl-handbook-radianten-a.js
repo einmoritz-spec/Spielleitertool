@@ -1,8 +1,8 @@
 COS.kap("sl", {
   id: "radianten", buch: "sl-handbook", en: "Radiant Paths", de: "Radiante Pfade", p: 123,
   abschnitte: [
-    { id: "orden-uebersicht", t: "Die zehn Orden", b: [
-      {t:"orden", x:[
+    { id: "orden-uebersicht", t: "Die zehn Orden", voll: 1, b: [
+      {t:"kueb", art:"orden", h:"Die zehn Orden", c:"226,197,138", bg:"orden/windrunners-bild", x:[
       {id:"dustbringers", n:"Dustbringers", sp:"Ashspren", su:"{W:abrasion} Abrasion · {W:division} Division", mo:"Große Macht erfordert starke Disziplin.", c:"#5c2326"},
       {id:"edgedancers", n:"Edgedancers", sp:"Cultivationspren", su:"{W:abrasion} Abrasion · {W:progression} Progression", mo:"Erinnere dich an jene, die andere vergessen.", c:"#5f6678"},
       {id:"elsecallers", n:"Elsecallers", sp:"Inkspren", su:"{W:transformation} Transformation · {W:transportation} Transportation", mo:"Strebe nach deinem wahren Potenzial.", c:"#227879"},

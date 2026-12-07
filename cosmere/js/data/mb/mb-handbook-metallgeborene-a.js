@@ -5,6 +5,7 @@ COS.kap("mb", {
   de: "Metallgeborenen-Pfade",
   p: 127,
   abschnitte: [
+    { id: "uebersicht", t: "Übersicht", voll: 1, b: [{t:"kueb", art:"geborene", h:"Die Metallgeborenen", c:"206,214,228", bg:"gal/mb-handbook/full/s146-ganzseitig-mistborn-01"}]},
     { id: "ueber", t: "Metallgeborenen-Pfade nutzen", p: 127, b: [
       "Zur Zeit des Letzten Reichs durchstreiften Nebelgeborene kühn die dunstige Nacht. Sie nutzten die Metalle des Planeten für Taten wie das Fliegen durch die Luft, das Hören einer fallenden Stecknadel einen Block weit entfernt und das Beeinflussen fremder Gefühle – und wirkten damit als ultimative Macht für die Adelshäuser des Reichs. Verborgen vor dem Blick des Obersten Herrschers nutzten mächtige Feruchemisten im Geheimen dieselben Metalle, um ihre persönlichen Attribute zu verändern und unglaubliche Taten von Stärke, Gedächtnis und mehr zu vollbringen.",
       "Über die Generationen nach dem Fall des Reichs und der weltverändernden Catacendre verbreiteten sich diese Metallgeborenen-Kräfte auf viele weitere Menschen. Manche entwickelten sogar beide Metallkünste und konnten sie auf neue Weise kombinieren. Als Scadrial in die Zukunft wuchs, wurde diese neue Ära eine Zeit der Innovation und des Experimentierens – für Technik wie für die Invested Arts.",

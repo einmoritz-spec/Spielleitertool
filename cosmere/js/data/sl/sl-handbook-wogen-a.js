@@ -1,10 +1,11 @@
 COS.kap("sl", {
   id: "wogen", buch: "sl-handbook", en: "Surges", de: "Wogen", p: 209,
   abschnitte: [
+    { id: "uebersicht", t: "Übersicht", voll: 1, b: [{t:"kueb", art:"wogen", h:"Die zehn Surges", c:"226,197,138", bg:"wogen/gravitation-bild"}]},
     { id: "ueber", t: "Die zehn Surges", p: 209, b: [
       "Auf Roshar treibt Stormlight unglaubliche Invested Fähigkeiten an, die als Surgebinding bekannt sind. Es gibt insgesamt zehn Surges, von denen jede eine grundlegende Naturkraft beherrscht. Indem sie Investiture in Form von Stormlight führen, können Surgebinders wundersame Taten vollbringen – etwa der Schwerkraft trotzen, den Stein der Erde selbst schmelzen oder Illusionen aus dem Nichts erschaffen.",
       "Willst du diese Kräfte selbst führen, musst du ein Radiant werden (siehe Kapitel 5): eine Bindung mit einem Spren eingehen, Talente aus einem Radianten Pfad wählen und Eide schwören, die Ideale deines Ordens zu befolgen.",
-      {t:"wogen", x:[
+      {t:"wogen", verborgen:1, x:[
         {id:"abrasion", n:"Abrasion", att:"Speed", kurz:"Reibung aufheben oder verstärken.", or:"{O:dustbringers} Dustbringers · {O:edgedancers} Edgedancers"},
         {id:"adhesion", n:"Adhesion", att:"Presence", kurz:"Dinge unlösbar aneinander binden.", or:"{O:bondsmiths} Bondsmiths · {O:windrunners} Windrunners"},
         {id:"cohesion", n:"Cohesion", att:"Willpower", kurz:"Stein formen wie weichen Ton.", or:"{O:stonewards} Stonewards · {O:willshapers} Willshapers"},

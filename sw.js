@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1642sq";
+const VERSION = "v1643sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -373,6 +373,9 @@ const FILES = [
   "cosmere/js/data/mb/mb-legacy-anh-d1.js",
   "cosmere/js/data/mb/mb-legacy-anh-d2.js",
   "cosmere/js/data/mb/mb-legacy-anh-e.js",
+  "cosmere/js/data/mb/mb-legacy-anh-f.js",
+  "cosmere/img/gal/mb-legacy/ico-l-f-ausrichtungen.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-f-organisation.webp",
   "cosmere/img/gal/mb-legacy/ico-l-e-elendel.webp",
   "cosmere/img/gal/mb-legacy/ico-l-e-luthadel.webp",
   "cosmere/img/gal/mb-legacy/ico-l-e-ueberblick.webp",

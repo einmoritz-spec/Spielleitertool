@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1651sq";
+const VERSION = "v1652sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -243,6 +243,29 @@ const FILES = [
   "cosmere/js/data/sl/sl-stonewalkers-k3.js",
   "cosmere/js/data/sl/sl-stonewalkers-k4.js",
   "cosmere/js/data/sl/sl-stonewalkers-k5.js",
+  "cosmere/js/data/sl/sl-stonewalkers-k6.js",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k6-ablauf.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k6-axies.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k6-heth.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k6-karten.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k6-kontrolle.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k6-mission.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k6-rall.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k6-rast.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k6-stadt.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k6-tiefe.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k6-widerstand.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k6-ylt.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s109-precipice-change-about-rall-elorim-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s111-precipice-change-audience-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s113-precipice-change-roleplaying-heth-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s115-precipice-change-fabrial-survey-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s116-resolving-endeavor-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s116-axies-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s117-precipice-change-lilinum-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s119-precipice-change-respite-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s112-precipice-change-meeting-heth-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s118-precipice-change-lilinum-attacks-indiscriminately-violently-01.webp",
   "cosmere/img/gal/sl-stonewalkers/ico-s-k5-ablauf.webp",
   "cosmere/img/gal/sl-stonewalkers/ico-s-k5-anmarsch.webp",
   "cosmere/img/gal/sl-stonewalkers/ico-s-k5-ausbruch.webp",

@@ -1517,3 +1517,5 @@ body.mrvoll{overflow:hidden}
 .lga.eins .lgac{border-top-color:#3a6aa8}
 .lga.eins .lgac b{color:#24406b}
 .lga.eins .lgas>.lgac:last-child:nth-child(3n+2){grid-column:1/-1}
+
+.gw .gwi{display:block;width:100%;max-height:300px;object-fit:contain;margin-top:16px}

@@ -1033,3 +1033,38 @@ body.mb .kab h2 .hico,body.mb .skap .sico{border-radius:50%;object-fit:cover}
 .kauf figcaption{margin-top:8px;padding-bottom:6px;font:400 15px/1.1 var(--titel);letter-spacing:.08em;text-transform:uppercase;color:#1d2a48}
 @media(max-width:700px){.kauf img{height:200px}}
 .ksbf:has(> :nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+
+/* Regionen-Übersichtskarte */
+.rk{clear:both;margin:2px 0 10px}
+.rkseg{display:inline-flex;gap:2px;padding:4px;border-radius:22px;background:#1d2540;margin-bottom:16px}
+.rkseg button{border:0;background:none;cursor:pointer;font:600 12px Laski,Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:8px 18px;border-radius:18px;color:#cdd3df}
+.rkseg button.on{background:#e2c58a;color:#1d2540}
+.rkp{display:none;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start}
+.rkp.on{display:grid}
+.rkp.hoch{grid-template-columns:minmax(0,560px) minmax(0,1fr)}
+.rkm{position:relative;border-radius:10px;overflow:visible;box-shadow:0 10px 30px rgba(14,20,40,.28)}
+.rkm>img{display:block;width:100%;border-radius:10px}
+.rkpin{position:absolute;transform:translate(-17px,-50%);display:flex;align-items:center;gap:6px;cursor:pointer;z-index:2;text-decoration:none}
+.rkpin i{flex:none;width:34px;height:34px;border-radius:50%;background-size:cover;border:3px solid #e2c58a;box-shadow:0 0 0 3px rgba(20,27,46,.78),0 0 16px rgba(226,197,138,.85);transition:transform .2s}
+.rkpin>b{font:400 13px/1 var(--titel);letter-spacing:.06em;text-transform:uppercase;background:rgba(20,27,46,.88);color:#f1dcae;padding:5px 9px;border-radius:12px;white-space:nowrap}
+.rkpin.li{flex-direction:row-reverse;transform:translate(calc(-100% + 17px),-50%)}
+.rkpin:hover,.rkpin.hv{z-index:5}
+.rkpin:hover i,.rkpin.hv i{transform:scale(1.18)}
+.rkpin:hover>b,.rkpin.hv>b{background:#e2c58a;color:#1d2540}
+.rkpop{position:absolute;left:0;top:calc(100% + 10px);width:280px;display:none;flex-direction:column;border-radius:10px;overflow:hidden;background:linear-gradient(135deg,#1d2a4b,#111830);box-shadow:0 14px 34px rgba(0,0,0,.45);pointer-events:none}
+.rkpin.li .rkpop{left:auto;right:0}
+.rkpin.ob .rkpop{top:auto;bottom:calc(100% + 10px)}
+.rkpin:hover .rkpop{display:flex}
+.rkpi{display:block;height:120px;background-size:cover;background-position:50% 30%}
+.rkpt{display:block;padding:12px 16px 14px;color:#ebe5d6}
+.rkpt em{display:block;font:400 18px/1.1 var(--titel);font-style:normal;letter-spacing:.06em;text-transform:uppercase;color:#f1dcae}
+.rkpt>span{display:block;margin:7px 0 9px;font:italic 14px/1.45 var(--serif,Georgia)}
+.rkpt small{font:600 11px Laski,Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#e2c58a}
+.rkl h4{margin:2px 0 8px;font:600 11px Laski,Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8a7650}
+.rkl h4:not(:first-child){margin-top:14px}
+.rkli{display:flex;align-items:center;gap:12px;padding:7px 10px;margin-bottom:6px;border-radius:8px;background:rgba(255,255,255,.72);border:1px solid #ddd3c4;cursor:pointer;text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.rkli:hover{border-color:#d4af6a;box-shadow:0 0 0 2px rgba(212,175,106,.35)}
+.rkli i{flex:none;width:44px;height:44px;border-radius:8px;background-size:cover;background-position:50% 30%}
+.rkli b{display:block;font:400 15px/1.15 var(--titel);letter-spacing:.04em;text-transform:uppercase;color:#1d2a48}
+.rkli small{font-size:13px;color:#6b6257}
+@media(max-width:1000px){.rkp.on{grid-template-columns:1fr}}

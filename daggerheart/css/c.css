@@ -1,0 +1,80 @@
+/* Daggerheart – Etappe C: Lesekapitel Regeln und Spielleitung */
+.clay{--SW:196px;display:grid;grid-template-columns:var(--SW) minmax(0,1fr);column-gap:34px;max-width:1500px;margin:0 auto;padding:0 40px 90px 18px;align-items:start;position:relative}
+.clay.ohne{grid-template-columns:minmax(0,1fr);padding-left:40px;max-width:1360px}
+.clay.zu{grid-template-columns:minmax(0,1fr);padding-left:40px}
+.clay.zu .side{display:none}
+.nside{position:sticky;top:calc(var(--TOP) + var(--UNTER) + 22px);max-height:calc(100vh - var(--TOP) - var(--UNTER) - 40px);overflow:auto;padding:0 0 20px;margin-top:26px;scrollbar-width:thin;scrollbar-color:#d8cfbd transparent}
+body:not(.mitunter) .nside{top:calc(var(--TOP) + 22px)}
+.nside .ni1{display:flex;align-items:flex-start;justify-content:space-between;gap:4px}
+.nside .ni1 .ni{flex:1}
+.nside .fold,.fold.fx{background:none;border:0;color:#a59c8f;font-size:22px;line-height:1;cursor:pointer;padding:6px 4px 0}
+.nside .fold:hover,.fold.fx:hover{color:var(--gold-dunkel)}
+.fold.fx{display:none}
+.clay.zu .fold.fx{display:block;position:fixed;left:3px;top:calc(var(--TOP) + var(--UNTER) + 26px);z-index:30;padding:2px 5px}
+body:not(.mitunter) .clay.zu .fold.fx{top:calc(var(--TOP) + 26px)}
+.nside .ni{display:block;padding:8px 10px 8px 12px;font-family:var(--s);font-weight:500;font-size:14px;line-height:1.28;color:#5b554e;border-bottom:1px solid #ebe4d6;border-left:2px solid transparent;margin-left:-2px}
+.nside .ni:hover{color:var(--tinte)}
+.nside .ni.on{color:var(--gold-dunkel);font-weight:700;border-left-color:var(--gold)}
+.nside .ni1 .ni{border-bottom:1px solid #ebe4d6}
+.nside .njs{padding:4px 0 6px 14px;border-bottom:1px solid #ebe4d6}
+.nside .nj{display:block;padding:3px 8px;font-size:12.5px;line-height:1.3;color:#9a9288;font-weight:400}
+.nside .nj:hover,.nside .nj.cur{color:var(--tinte)}
+.nside .slz{font-size:11.5px;color:#9a9288}
+
+.cmain{min-width:0;padding-top:22px}
+.cpg{display:flex;justify-content:flex-end;height:14px;margin:0 0 -2px}
+.ci{position:relative;margin-bottom:34px}
+.ci>h2{font-family:var(--t);font-weight:400;font-size:27px;letter-spacing:.07em;text-transform:uppercase;color:var(--gold-dunkel);line-height:1.15;margin:12px 0 16px;scroll-margin-top:130px}
+.ci>h2:after{content:"";display:block;width:120px;height:3px;margin-top:11px;background:linear-gradient(90deg,var(--gold-dunkel),var(--gold2) 12%,rgba(231,200,115,.55) 70%,rgba(231,200,115,0));border-radius:2px}
+.ci p{font-size:16.5px;line-height:1.62;margin:0 0 13px;max-width:none}
+.ci h3{font-family:var(--t);font-weight:400;font-size:17.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--gold-dunkel);margin:22px 0 9px;display:flex;align-items:center;gap:9px;clear:none}
+.ci h3:before{content:"";flex:none;width:9px;height:9px;background:var(--gold)}
+.ci h4{font-family:var(--t);font-weight:400;font-size:14.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--gold-dunkel);margin:14px 0 6px}
+.ci ul,.ci ol{margin:0 0 14px 22px;font-size:16.5px;line-height:1.58}
+.ci li{margin:3px 0;padding-left:3px}
+.ci li::marker{color:var(--gold)}
+.ci b{font-weight:700}
+.cclr{clear:both}
+.cz{margin:6px 0 16px;padding:12px 18px;background:var(--papier2);border-left:3px solid var(--gold);font-style:italic;font-size:16.5px;line-height:1.55}
+.cfn{font-size:13.5px!important;color:#77716a;font-style:italic}
+
+/* Bilder: ungeschnitten, schwebend, begrenzt breit */
+.cb{margin:4px 0 12px;line-height:0}
+.cb img{display:block;width:100%;height:auto;cursor:zoom-in}
+.cb-r{float:right;width:min(38%,430px);margin:6px 0 14px 28px}
+.cb-rs{float:right;width:min(26%,300px);margin:6px 0 14px 28px}
+.cb-l{float:left;width:min(38%,430px);margin:6px 28px 14px 0}
+.cb-m{width:min(100%,640px);margin:8px 0 18px}
+.cb-b{clear:both;width:100%;margin:8px 0 20px}
+.czoom{position:fixed;inset:0;z-index:90;background:rgba(10,8,25,.88);display:flex;align-items:center;justify-content:center;cursor:zoom-out;padding:24px}
+.czoom img{max-width:100%;max-height:100%;object-fit:contain}
+
+/* Kästen und Raster als Karten */
+.kk{position:relative;background:var(--papier2);padding:15px 20px 8px;margin:0 0 16px;break-inside:avoid}
+.kk>h4{margin:0 0 8px;font-size:15.5px}
+.kk p,.kk li{font-size:15.5px;line-height:1.55}
+.kk p{margin:0 0 9px}
+.kk ul,.kk ol{font-size:15.5px;margin-bottom:10px}
+.kk h3{font-size:15px}
+.kks{position:absolute;right:12px;top:8px}
+.cr{display:grid;gap:16px;margin:8px 0 16px;clear:both;align-items:start}
+.cr.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cr.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cr.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cr .kk{margin:0}
+.ct{margin:8px 0 18px;overflow-x:auto;clear:both}
+.ct>h4{margin:0 0 8px}
+.ct table{border-collapse:collapse;width:100%;background:#fff;font-size:15px;line-height:1.45}
+.ct th,.ct td{padding:8px 13px;text-align:left;vertical-align:top;border-bottom:1px solid #e9e1d1}
+.ct thead th{background:var(--nacht);color:var(--gold2);font-family:var(--t);font-weight:400;font-size:13px;letter-spacing:.07em;text-transform:uppercase;border:0}
+.ct tbody th{font-weight:700;white-space:nowrap;color:var(--gold-dunkel);background:var(--papier2)}
+.ct tbody tr:nth-child(even) td{background:#fbf8f1}
+
+/* Spielbeispiel als Dialog */
+.cd{margin:6px 0 18px;clear:both}
+.dz{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 16px;padding:7px 0;border-bottom:1px dotted #e0d6c3;font-size:16.5px;line-height:1.58}
+.dz .dw{font-family:var(--t);font-weight:400;font-size:13.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--gold-dunkel);padding-top:2px;text-align:right}
+.dz.reg{display:block;padding:9px 16px;margin:6px 0;background:var(--papier2);font-style:italic;color:#5b554e;font-size:15.5px;border:0}
+.dz.reg span{display:block}
+
+@media (max-width:1100px){.cr.c4{grid-template-columns:repeat(2,minmax(0,1fr))}.cr.c3{grid-template-columns:repeat(2,minmax(0,1fr))}}

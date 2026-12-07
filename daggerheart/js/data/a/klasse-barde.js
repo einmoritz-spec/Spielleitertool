@@ -1,0 +1,20 @@
+(window.DHA=window.DHA||{k:{},ab:{},ge:{}}).k.barde={
+ id:"barde",name:"Barde",en:"Bard",seite:28,
+ ein:"Barden sind die charismatischsten Leute aller Reiche. Wer dieser Klasse angehört, beherrscht das Mitreißen und hat sich auf eine Darbietung spezialisiert – Gesang, Musik, Geschichten oder Witze. Ob vor Publikum oder im Gespräch unter vier Augen: In sozialen Situationen blühen Barden auf. Angehörige dieses Berufs verbinden sich und lernen an Schulen oder in Gilden, doch ein Zug von Eigenliebe durchzieht die Barden. Sie sind zwar die Klasse, die am ehesten Menschen zusammenbringt, doch ein schlecht gelaunter Barde kann eine Gruppe ebenso leicht auseinanderreißen.",
+ dom:["grace","codex"],ausweich:10,tp:5,items:"Ein Liebesroman oder ein nie geöffneter Brief",
+ hoffnung:{n:"Eine Szene machen",t:"Gib 3 Hoffnung aus, um ein Ziel in naher Reichweite vorübergehend *abzulenken* – es erhält −2 auf seinen Schwierigkeitsgrad."},
+ merkmale:[{n:"Sammeln",t:"Einmal pro Sitzung beschreibst du, wie du die Gruppe sammelst, und gibst dir und jedem Verbündeten einen Sammelwürfel. Auf Stufe 1 ist dein Sammelwürfel ein W6. Ein SC kann seinen Sammelwürfel ausgeben, würfeln und das Ergebnis zu seinem Aktionswurf, Reaktionswurf oder Schadenswurf addieren – oder so viel Stress abbauen, wie das Ergebnis beträgt. Am Ende jeder Sitzung verfallen alle nicht ausgegebenen Sammelwürfel.\n\nAb Stufe 5 steigt dein Sammelwürfel auf einen W8."}],
+ wahl:"Wähle die Unterklasse Troubadour oder Wortschmied.",
+ unter:[
+  {id:"troubadour",name:"Troubadour",en:"Troubadour",seite:28,bild:"troubadour",wozu:"Spiel den Troubadour, wenn du deine Verbündeten mit Musik stärken willst.",attr:"Präsenz",
+   g:[{n:"Begnadeter Künstler",t:"Beschreibe, wie du für andere auftrittst. Jedes Lied kannst du einmal pro langer Rast spielen:",l:["**Entspannendes Lied:** Du und alle Verbündeten in naher Reichweite heilen einen TP.","**Episches Lied:** Ein Ziel in naher Reichweite wird vorübergehend *verwundbar*.","**Herzzerreißendes Lied:** Du und alle Verbündeten in naher Reichweite erhalten eine Hoffnung."]}],
+   s:[{n:"Maestro",t:"Deine mitreißenden Lieder stärken den Mut der Zuhörer. Gibst du einem Verbündeten einen Sammelwürfel, kann er eine Hoffnung erhalten oder einen Stress abbauen."}],
+   m:[{n:"Virtuose",t:"Du gehörst zu den Größten deines Fachs, und dein Können kennt keine Grenzen. Du kannst jedes Lied deines Merkmals „Begnadeter Künstler“ zweimal statt einmal pro langer Rast spielen."}]},
+  {id:"wortschmied",name:"Wortschmied",en:"Wordsmith",seite:29,bild:"wortschmied",wozu:"Spiel den Wortschmied, wenn du mit klugen Wortspielen die Menge fesseln willst.",attr:"Präsenz",
+   g:[{n:"Mitreißende Rede",t:"Einmal pro langer Rast kannst du eine herzliche, inspirierende Rede halten. Alle Verbündeten in weiter Reichweite bauen 2 Stress ab."},{n:"Herz eines Dichters",t:"Nachdem du einen Aktionswurf gemacht hast, um jemanden zu beeindrucken, zu überzeugen oder zu kränken, kannst du eine Hoffnung ausgeben und einen W4 zum Wurf addieren."}],
+   s:[{n:"Wortgewandt",t:"Deine bewegenden Worte heben die Moral. Einmal pro Sitzung kannst du, wenn du einen Verbündeten ermutigst, eins von Folgendem tun:",l:["Ihm erlauben, einen gewöhnlichen Gegenstand oder ein Werkzeug zu finden, das er braucht.","*Einem Verbündeten helfen*, ohne Hoffnung auszugeben.","Ihm bei seiner nächsten Rast einen zusätzlichen Rastzug geben."]}],
+   m:[{n:"Epische Dichtung",t:"Dein Sammelwürfel steigt auf einen W10. Außerdem kannst du, wenn du *einem Verbündeten hilfst*, den Moment erzählen, als würdest du in einer Denkschrift die Geschichte seines Heldentums niederschreiben. Tust du das, würfle einen W10 als Vorteilswürfel."}]}
+ ],
+ fragen:["Wer aus deiner Gemeinschaft hat dich gelehrt, so viel Selbstvertrauen zu haben?","Du warst einmal verliebt. Wen hast du verehrt, und wie hat diese Person dich verletzt?","Du hast immer zu einem anderen Barden aufgeschaut. Wer ist es, und warum bewunderst du ihn?"],
+ verb:["Was hat dich erkennen lassen, dass wir so gute Freunde werden würden?","Was mache ich, das dich nervt?","Warum greifst du nachts nach meiner Hand?"]
+};

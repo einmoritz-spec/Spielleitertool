@@ -1,0 +1,15 @@
+/* Daggerheart – Kampfrollstuhl (Buch S. 122–123) */
+window.DH_ROLLSTUHL=[
+{"n": "Leichtrahmen-Rollstuhl", "en": "Light-Frame Wheelchair", "r": 1, "m": "leicht", "at": "Beweglichkeit", "rw": "Nahkampf", "sc": "W8", "mg": 0, "ha": 1, "mk": "Schnell: Wenn du angreifst, kannst du einen Stress markieren, um eine weitere Kreatur in Reichweite anzuvisieren", "p": 123},
+{"n": "Verbesserter Leichtrahmen-Rollstuhl", "en": "Improved Light-Frame Wheelchair", "r": 2, "m": "leicht", "at": "Beweglichkeit", "rw": "Nahkampf", "sc": "W8+3", "mg": 0, "ha": 1, "mk": "Schnell: Wenn du angreifst, kannst du einen Stress markieren, um eine weitere Kreatur in Reichweite anzuvisieren", "p": 123},
+{"n": "Fortgeschrittener Leichtrahmen-Rollstuhl", "en": "Advanced Light-Frame Wheelchair", "r": 3, "m": "leicht", "at": "Beweglichkeit", "rw": "Nahkampf", "sc": "W8+6", "mg": 0, "ha": 1, "mk": "Schnell: Wenn du angreifst, kannst du einen Stress markieren, um eine weitere Kreatur in Reichweite anzuvisieren", "p": 123},
+{"n": "Legendärer Leichtrahmen-Rollstuhl", "en": "Legendary Light-Frame Wheelchair", "r": 4, "m": "leicht", "at": "Beweglichkeit", "rw": "Nahkampf", "sc": "W8+9", "mg": 0, "ha": 1, "mk": "Schnell: Wenn du angreifst, kannst du einen Stress markieren, um eine weitere Kreatur in Reichweite anzuvisieren", "p": 123},
+{"n": "Schwerrahmen-Rollstuhl", "en": "Heavy-Frame Wheelchair", "r": 1, "m": "schwer", "at": "Stärke", "rw": "Nahkampf", "sc": "W12+3", "mg": 0, "ha": 2, "mk": "Schwer: −1 auf den Ausweichwert", "p": 123},
+{"n": "Verbesserter Schwerrahmen-Rollstuhl", "en": "Improved Heavy-Frame Wheelchair", "r": 2, "m": "schwer", "at": "Stärke", "rw": "Nahkampf", "sc": "W12+6", "mg": 0, "ha": 2, "mk": "Schwer: −1 auf den Ausweichwert", "p": 123},
+{"n": "Fortgeschrittener Schwerrahmen-Rollstuhl", "en": "Advanced Heavy-Frame Wheelchair", "r": 3, "m": "schwer", "at": "Stärke", "rw": "Nahkampf", "sc": "W12+9", "mg": 0, "ha": 2, "mk": "Schwer: −1 auf den Ausweichwert", "p": 123},
+{"n": "Legendärer Schwerrahmen-Rollstuhl", "en": "Legendary Heavy-Frame Wheelchair", "r": 4, "m": "schwer", "at": "Stärke", "rw": "Nahkampf", "sc": "W12+12", "mg": 0, "ha": 2, "mk": "Schwer: −1 auf den Ausweichwert", "p": 123},
+{"n": "Arkanrahmen-Rollstuhl", "en": "Arcane-Frame Wheelchair", "r": 1, "m": "arkan", "at": "Zauberattribut", "rw": "weit", "sc": "W6", "mg": 1, "ha": 1, "mk": "Verlässlich: +1 auf Angriffswürfe", "p": 123},
+{"n": "Verbesserter Arkanrahmen-Rollstuhl", "en": "Improved Arcane-Frame Wheelchair", "r": 2, "m": "arkan", "at": "Zauberattribut", "rw": "weit", "sc": "W6+3", "mg": 1, "ha": 1, "mk": "Verlässlich: +1 auf Angriffswürfe", "p": 123},
+{"n": "Fortgeschrittener Arkanrahmen-Rollstuhl", "en": "Advanced Arcane-Frame Wheelchair", "r": 3, "m": "arkan", "at": "Zauberattribut", "rw": "weit", "sc": "W6+6", "mg": 1, "ha": 1, "mk": "Verlässlich: +1 auf Angriffswürfe", "p": 123},
+{"n": "Legendärer Arkanrahmen-Rollstuhl", "en": "Legendary Arcane-Frame Wheelchair", "r": 4, "m": "arkan", "at": "Zauberattribut", "rw": "weit", "sc": "W6+9", "mg": 1, "ha": 1, "mk": "Verlässlich: +1 auf Angriffswürfe", "p": 123}
+];

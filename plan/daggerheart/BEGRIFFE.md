@@ -54,3 +54,63 @@ Moritz hat die deutsche Pegasus-Ausgabe nicht → diese Liste gilt verbindlich f
 | Foundation / Specialization / Mastery (Dateinamen) | grundlage / spezialisierung / meisterschaft |
 
 Gegner-, Umgebungs- und Domänenkarten-Namen: siehe `plan/daggerheart/BILDINVENTAR.csv` (Spalte `motiv_en` = Original, Dateiname = deutscher Name).
+
+
+## Ergänzt aus den Etappen A–E (7. Dez. 2026)
+
+| Englisch | Deutsch |
+|---|---|
+| Domain card | Domänenkarte |
+| Primary / Secondary weapon | Primäre / Sekundäre Waffe |
+| Tier (Ausrüstung) | Rang 1–4 |
+| Physical / Magic (Schadensart) | physisch / magisch (Kürzel phys. / mag.) |
+| Burden | Belastung (Einhändig / Zweihändig) |
+| Trait | Attribut |
+| Range | Reichweite (Nahkampf, sehr nah, nah, weit, sehr weit) |
+| Feature | Merkmal |
+| Base Thresholds / Base Score | Grundschwellen / Grundwert |
+| Wheelchair | Kampfrollstuhl |
+| Loot | Beute |
+| Item / Consumable | Gegenstand / Verbrauchsgut |
+| Rarity | Seltenheit (gewöhnlich, ungewöhnlich, selten, legendär) |
+| Roll guide | Würfelleitfaden |
+| Countdown (Standard/Dynamic/Chase/Long-Term) | Standard-/Dynamischer/Verfolgungs-/Langfristiger Countdown |
+| Loop / Ascending / Descending | Schleife / Steigend / Fallend |
+| Fate Roll | Schicksalswurf |
+| Session Zero, CATS, Lines and Veils, X-Card | Session Zero, CATS (Konzept/Ziel/Ton/Thema), Lines and Veils (Linien und Schleier), X-Card |
+| Phased Battles | Phasenkämpfe |
+| Blaze of Glory / Avoid Death / Risk It All | Flammender Abgang / Dem Tod entgehen / Alles riskieren |
+| A-/B-/C-Plot | A-/B-/C-Handlung |
+| Story Arc, Act One/Two/Three | Handlungsbogen, Akt Eins/Zwei/Drei |
+| NPC Feature (Trigger/Effect/Choice) | NSC-Merkmal (Auslöser/Effekt/Wahl) |
+| Handful / Bag / Chest | Handvoll / Beutel / Truhe |
+| Campaign Frame | Kampagnenrahmen (Namen wie Etappe D) |
+| Adversary Types | Gegnertypen |
+| Bruiser | Schläger |
+| Horde | Horde (Mehrzahl: Hordes) |
+| Leader | Anführer |
+| Minion | Scherge |
+| Ranged | Fernkampf (Gegner: Fernkämpfer) |
+| Skulk | Schleicher |
+| Social | Sozial (Gegner: Sozialer) |
+| Solo | Solo |
+| Standard | Standard |
+| Support | Unterstützung (Gegner: Unterstützer) |
+| Environment types | Erkundung, Sozial, Durchquerung, Ereignis |
+| Battle Guide / Battle Points | Kampfleitfaden / Kampfpunkte |
+| Spotlighting Features | Rampenlicht-Merkmale |
+| Summoning Features | Beschwörungsmerkmale |
+| Fear Features | Furcht-Merkmale |
+| Relentless | Unerbittlich |
+| Momentum | Schwung |
+| Group Attack | Gruppenangriff |
+| Slow | Langsam |
+| Impulses | Impulse |
+| Potential Adversaries | Mögliche Gegner |
+| Begegnungs-Leiste | – |
+| Pitch / Tone & Feel / Themes / Touchstones | Pitch / Ton & Gefühl / Themen / Inspiration |
+| Principles (Player / GM) | Grundsätze (für Spieler / für die SL) |
+| Distinctions | Besonderheiten |
+| Inciting Incident | Auslöser (auslösender Vorfall) |
+| Campaign Mechanics | Mechanik (Kampagnenmechaniken) |
+| Session Zero | Session Zero |

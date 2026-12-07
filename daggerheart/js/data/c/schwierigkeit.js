@@ -1,0 +1,133 @@
+/* Daggerheart – Spielleitung › Schwierigkeit & Würfe (Buch S. 148, 157–161). */
+(function(){
+var F = function(t, k, r){ return ["tab", t, k, r]; };
+DHC.reg("sl", "schwierigkeit", {titel: "Schwierigkeit & Würfe", abschnitte: [
+ {id: "slwuerfel", t: "Zentrale SL-Mechaniken", en: "Core GM Mechanics", s: 148, bl: [
+  "In diesem Abschnitt behandeln wir die zentralen Mechaniken, die du beim Leiten von Daggerheart nutzt.",
+  ["h", "Der Würfel der SL"],
+  "Die Spielenden nutzen zwei W12-Dualitätswürfel als ihre Hauptwürfel zur Handlungsauflösung, aber als SL nutzt du einen W20. Das schafft für deine Würfe einen weniger vorhersehbaren Ausgang, während die Spielenden verlässlichere Ergebnisse haben. Du würfelst ebenso wahrscheinlich erschreckend hoch oder niedrig wie eine mittlere Zahl, während zwei W12 eine stabilere Glockenkurve der Ergebnisse erzeugen. Hast du Erfolg, entsteht eine neue und aufregende Herausforderung, und scheiterst du, ist das eine Erleichterung und ein Segen für die Spielenden. Die sprunghafte Natur der Ergebnisse des W20 hilft, in einer Sitzung eine Vielfalt von Ausgängen zu ermöglichen.",
+  ["h", "SL-Würfe machen"],
+  "Greift ein Gegner einen SC an, würfelst du, um den Ausgang zu bestimmen. Das folgt einem ähnlichen Ablauf wie die Aktionswürfe der SC, nur dass du einen W20 statt zwei W12 nutzt:",
+  ["raster", 3, [
+   ["Schritt 1: Den Angriffswurf berechnen", "Wirf deinen W20 und addiere den Angriffsbonus des Gegners (zusammen mit allen anderen Würfeln, etwa einem zusätzlichen W20 bei Vorteil)."],
+   ["Schritt 2: Bestimmen, ob der Angriff trifft", "Erreicht oder übertrifft das Wurfergebnis den Ausweichwert des Ziel-SC, ist der Angriff erfolgreich und trifft das Ziel. Andernfalls misslingt der Angriff und trifft nicht."],
+   ["Schritt 3: Bei einem Treffer Schaden würfeln", "Bei einem Erfolg würfelst du die passenden Schadenswürfel, um zu bestimmen, wie viel Schaden der Angriff verursacht."]
+  ]],
+  "Willst du die Chancen erhöhen oder senken, dass ein Gegner Erfolg hat oder scheitert, kannst du seinen Angriffsmodifikator erhöhen oder senken.",
+  ["kasten", "Kritische Erfolge der SL", [
+   "Nicht nur die SC können einen kritischen Erfolg würfeln – ihre Gegner auch! Wann immer du eine 20 auf dem W20 würfelst, gelingt dein Wurf automatisch.",
+   "Gelingt dir ein Angriffswurf kritisch, verursachst du auch zusätzlichen Schaden. Beginne mit dem höchsten Wert, den die Schadenswürfel würfeln können, und mache dann wie gewohnt einen Schadenswurf, den du zu diesem Wert addierst. Sind die Schadenswürfel zum Beispiel 2W8+2 und du hast einen kritischen Erfolg, verursachst du automatisch 16 Schaden. Dann würfelst du und erhältst eine 5 und eine 7. Du addierst also 16+5+7 = 28, plus 2 für den Modifikator, insgesamt 30 Schaden.",
+   "Ein kritischer Erfolg bei einem Reaktionswurf bringt einem Gegner keinen zusätzlichen Vorteil."
+  ]],
+  ["h", "Aktionswürfe verlangen"],
+  "Nachdem eine spielende Person einen Zug beschrieben hat, den sie im Spiel machen will, könntest du entscheiden, dass ein Aktionswurf nötig ist, um zu bestimmen, wie die Szene weitergeht. Nutze diese Anleitung, um zu bestimmen, was du der spielenden Person anbietest, und wähle die Option, die am besten zur Situation passt:",
+  ["raster", 3, [
+   ["Den Erfolg gegen eine Konsequenz garantieren", "Gibt es eine Gelegenheit für eine interessante Konsequenz, biete der spielenden Person dieses Ergebnis im Tausch dafür an, den Zug ohne Wurf auszuführen; stimmt sie zu, hat der SC Erfolg, und du erzählst die Folgen. Statt zum Beispiel zu würfeln, ob ein SC von einem Dach auf ein anderes springen kann, könntest du ihm erlauben, automatisch Erfolg zu haben, im Tausch dafür, dass Passanten auf der Straße unter ihm ihn bemerken."],
+   ["Den Einsatz festlegen", "Ist ein Zug besonders schwierig oder gefährlich und bietet interessante Konsequenzen für Erfolg oder Misserfolg, lege den Einsatz für den Wurf fest, damit die spielende Person weiß, was sie erwartet. Sind alle einig, bitte die spielende Person zu würfeln und forme die Fiktion um die Ergebnisse. Du kannst zum Beispiel einer spielenden Person, deren SC über Dächer springen will, sagen, dass er bei einem Erfolg springt, ohne jemanden zu alarmieren, ein Misserfolg aber bedeutet, dass er auf die Straße unten kracht und schwere Verletzungen erleidet. Das ermächtigt die spielende Person, informierte Risiken einzugehen und sich in die Fiktion zu lehnen."],
+   ["Garantierte Konsequenzen klarmachen", "Ist ein Zug besonders schwierig oder gefährlich und hat er sicher Folgen, ganz gleich, ob der SC Erfolg hat oder nicht, sage der spielenden Person diese Folgen, bevor der Zug stattfindet. Will die spielende Person den Zug trotzdem ausführen, bitte sie zu würfeln und erzähle die Konsequenzen, ohne bei deinen Folgen Kompromisse zu machen. Du könntest zum Beispiel einer spielenden Person, deren SC vom Dach eines brennenden Gebäudes in Sicherheit springen will, sagen, dass das Dach bei dem Versuch einstürzt. Selbst wenn der Wurf spektakulär gelingt, erzähle, wie das Gebäude ächzt und in sich zusammenstürzt und verhindert, dass jemand danach dieselbe Flucht nutzen kann."]
+  ]],
+  ["h", "Erfahrungen beeinflussen die Fiktion"],
+  "Wenn du bestimmst, ob ein Wurf nötig ist, bedenke immer die Erfahrungen und die erzählerische Geschichte eines SC. Hat ein SC zum Beispiel die Erfahrung „Geübter Kletterer“ und versucht, eine Mauer ohne Gefahr zu erklimmen, könntest du entscheiden, dass er nicht würfeln muss – er kann es einfach tun. Wäre der Aufstieg wegen des Wetters heikel, du willst aber nicht, dass sich die Geschichte darauf konzentriert, was bei einem Misserfolg geschieht, könntest du ihm die Option anbieten, einen Stress zu markieren, um ohne Wurf zu klettern. Die Geschichte einer Figur sollte ihre Notwendigkeit zu würfeln bei Dingen verringern, in denen sie erfahren ist – du solltest Würfe nur einführen, wenn die Umstände außerhalb ihrer Erfahrung liegen, etwa wenn der SC klettern will, während Bogenschützen von den Zinnen oben Pfeile herabregnen lassen."
+ ]},
+ {id: "schwierigkeit", t: "Schwierigkeit eines Wurfs festlegen", en: "Setting Roll Difficulty", s: 157, bl: [
+  ["bild", "spielleitung-s157", "rs"],
+  "Wenn eine spielende Person einen Aktionswurf macht, musst du oft den Schwierigkeitsgrad dieser Herausforderung festlegen, um zu wissen, ob sie Erfolg hatte oder scheiterte. Eine Zielzahl für den Schwierigkeitsgrad festzulegen kann sich anfühlen, als hänge sie von vielen Faktoren ab, aber am besten verkomplizierst du die Frage nicht: Wie schwer ist die Aufgabe, die sie in dieser Szene versuchen? Nutze die folgende Tabelle als allgemeine Richtlinie beim Festlegen des Schwierigkeitsgrads.",
+  F("Schwierigkeitsgrade", ["Stufe", "Schwierigkeitsgrad"], [["Sehr leicht", "5"], ["Leicht", "10"], ["Durchschnittlich", "15"], ["Schwer", "20"], ["Sehr schwer", "25"], ["Nahezu unmöglich", "30"]]),
+  "Der Schwierigkeitsgrad muss kein Vielfaches von 5 sein; wähle also gern Zahlen zwischen zwei Tabellenoptionen. Außerdem liegen die meisten Schwierigkeitsgrade zwischen 5 und 30, aber du kannst Zahlen außerhalb dieses Bereichs wählen, damit sie zur Geschichte passen. Du kannst den Schwierigkeitsgrad geheim halten oder der spielenden Person gleich sagen, worauf sie zielt; beide Spielstile funktionieren in Daggerheart gut.",
+  ["h", "Erfolgs- und Misserfolgsgrade"],
+  "Oft kannst du, statt einen einzigen Wert für den Erfolg festzulegen, einer spielenden Person je nach relativem Erfolg oder Misserfolg ihres Wurfs unterschiedliche Ausgänge geben. Diese Taktik ist besonders nützlich bei Würfen, um ein Gebiet zu untersuchen, sich an etwas aus der Vergangenheit zu erinnern oder einen NSC zu überzeugen, Informationen preiszugeben. Wähle einfach eine Zielzahl und staffele die Menge an Informationen, die du gibst, je nach relativem Wurfergebnis der spielenden Person nach oben oder unten.",
+  ["h", "Schwierigkeitswürfe"],
+  "Würfelt ein SC gegen einen Gegner, liefert der Werteblock einen Schwierigkeitsgrad für den Wurf. Hat ein NSC jedoch keinen Werteblock – oder magst du die Unvorhersehbarkeit des Würfelns –, kannst du diesen NSC einen Wurf machen lassen, um zu bestimmen, wie hoch der Schwierigkeitsgrad wäre. Das kann zwar die Zeit verlängern, die es braucht, die Szene aufzulösen, aber es kann auch ein nützliches Werkzeug in Situationen sein, in denen du dir unsicher bist, wie hoch der Schwierigkeitsgrad sein sollte. Um einen Schwierigkeitswurf zu machen, wirf einen W20 und addiere zur Summe alle relevanten Erfahrungen des NSC oder Gegners.",
+  ["kasten", "Hinweis", "Angriffswürfe gegen Gegner nutzen den zugewiesenen Schwierigkeitsgrad des Werteblocks. Bei anderen Aktionswürfen der SC ist es oft am einfachsten, die relevante Erfahrung zum aktuellen Schwierigkeitsgrad des Gegners zu addieren, um den neuen Schwierigkeitsgrad zu bestimmen."]
+ ]},
+ {id: "bsp-beweglichkeit", t: "Beispiel-Schwierigkeitsgrade: Beweglichkeit und Stärke", en: "Example Difficulty: Agility, Strength", s: 158, bl: [
+  "Hier sind Beispiele für Schwierigkeitsgrade zu jedem Attribut. Du musst im Spiel nicht auf sie zurückgreifen – nutze sie nur, um ein Gefühl dafür zu bekommen, wie Schwierigkeit funktioniert, damit du spontan Ermessensentscheidungen treffen kannst, während deine Spielenden handeln.",
+  F("Beweglichkeit", ["Wurf", "Sprinten", "Springen", "Manövrieren"], [
+   ["5", "Auf offenem Feld mit einem Feind in der Nähe in nahe Reichweite sprinten.", "Einen Sprung mit Anlauf über die halbe eigene Körpergröße machen (bei einem Menschen etwa 3 Fuß).", "Langsam über einen schmalen Balken gehen."],
+   ["10", "Auf offenem Feld mit einem Feind in der Nähe in weite Reichweite sprinten.", "Einen Sprung mit Anlauf über die eigene Körpergröße machen (bei einem Menschen etwa 6 Fuß).", "Schnell über einen schmalen Balken gehen."],
+   ["15", "Auf unwegsamem Gelände mit einem Feind in der Nähe in nahe Reichweite sprinten.", "Einen Sprung mit Anlauf über die doppelte Körpergröße machen (bei einem Menschen etwa 12 Fuß).", "Über einen schmalen Balken rennen."],
+   ["20", "Durch einen aktiven Kampf mehrerer Feinde in nahe Reichweite sprinten.", "Einen Sprung mit Anlauf über die dreifache Körpergröße machen (bei einem Menschen etwa 18 Fuß).", "Bei starkem Wind über einen schmalen Balken rennen."],
+   ["25", "Durch eine offene Feldschlacht auf unwegsamem Gelände in weite Reichweite sprinten.", "Einen Sprung mit Anlauf über die fünffache Körpergröße machen (bei einem Menschen etwa 30 Fuß).", "Bei einem aktiven Regensturm über einen sehr schmalen Balken rennen."],
+   ["30", "In einer offenen Feldschlacht über die Köpfe der Feinde sprinten.", "Einen Sprung mit Anlauf über die zehnfache Körpergröße machen (bei einem Menschen etwa 60 Fuß).", "Bei einem aktiven Regensturm über einen zollbreiten, ölglatten Balken rennen."]
+  ]),
+  F("Stärke", ["Wurf", "Heben", "Zerschmettern", "Ringen"], [
+   ["5", "Einen Stuhl heben.", "Einen Glasbecher zerstören.", "Ein Kind überwältigen."],
+   ["10", "Einen Tisch oder eine kleine Truhe heben.", "Einen kleinen Holztisch zerstören.", "Einen schwachen Erwachsenen überwältigen."],
+   ["15", "Einen erwachsenen Menschen oder eine große Truhe heben.", "Eine Holztür durchbrechen.", "Einen durchschnittlichen Erwachsenen überwältigen."],
+   ["20", "Die Seite eines beladenen Karrens heben oder eine große Truhe eine Treppe hinauftragen.", "Eine Steinmauer durchbrechen.", "Einen geübten Ringer überwältigen."],
+   ["25", "Ein Pferd, einen Ochsen oder ein großes Monster heben.", "Die Zähne eines Drachen durchbrechen.", "Eine große Bestie überwältigen."],
+   ["30", "Ein herabfallendes Fallgatter heben.", "Den Griff eines Gottes brechen.", "Eine legendäre Bestie überwältigen."]
+  ])
+ ]},
+ {id: "bsp-finesse", t: "Beispiel-Schwierigkeitsgrade: Finesse und Instinkt", en: "Example Difficulty: Finesse, Instinct", s: 158, bl: [
+  F("Finesse", ["Wurf", "Lenken", "Verbergen", "Tüfteln"], [
+   ["5", "Ein Pferd durch leichtes Gelände reiten.", "In einer mondlosen Nacht unter voller Deckung unbemerkt bleiben.", "Ein klemmendes Schloss mit dem passenden Schlüssel öffnen."],
+   ["10", "Einen von Ochsen gezogenen Karren lenken.", "In einer mondlosen Nacht bei begrenzter Deckung unbemerkt bleiben.", "Eine einfache Rätselschachtel öffnen."],
+   ["15", "Ein Pferd durch unwegsames Gelände reiten.", "In einer durchschnittlichen Nacht bei begrenzter Deckung unbemerkt bleiben.", "Eine gewöhnliche Falle entschärfen."],
+   ["20", "Einen Karren durch unwegsames Gelände lenken.", "In einer durchschnittlichen Nacht in den Schatten unbemerkt bleiben.", "Eine komplizierte Falle entschärfen."],
+   ["25", "Ein wildes Pferd durch gefährliches Gelände reiten.", "Bei minimaler Deckung und reichlich Licht unbemerkt bleiben.", "Eine Tür öffnen, die durch eine Folge aufwendiger Schlösser gesichert ist."],
+   ["30", "Eine wütende Bestie durch gefährliches Gelände reiten.", "Ohne Deckung bei vollem Tageslicht unbemerkt bleiben.", "Eine unglaublich empfindliche und tödliche Falle entschärfen."]
+  ]),
+  F("Instinkt", ["Wurf", "Wahrnehmen", "Spüren", "Navigieren"], [
+   ["5", "Ein lautes Geräusch in zwanzig Schritt Entfernung hören.", "Einen offensichtlichen Hinterhalt erkennen oder eine offensichtliche Täuschung bemerken.", "Einem ausgetretenen Pfad bei gutem Licht und Wetter folgen."],
+   ["10", "Eine sprechende Stimme in fünfzig Schritt Entfernung hören.", "Eine drohende Gefahr erkennen oder die Lügen eines durchschnittlichen Menschen bemerken.", "Einem durchschnittlichen Pfad bei gutem Licht und Wetter folgen."],
+   ["15", "Jemanden, der in fünfzig Schritt Entfernung durch den Wald geht, hören.", "Feindselige Absicht eines Gegners erkennen oder die Lügen eines Händlers durchschauen.", "Einem schwer erkennbaren Pfad unter schwierigen Bedingungen folgen."],
+   ["20", "Jemanden, der sich in fünfzig Schritt Entfernung durch den Wald schleicht, hören.", "Die verhüllte Feindseligkeit eines Politikers erkennen oder einen nahen Attentäter bemerken.", "Einem schwer erkennbaren Pfad unter rauen Bedingungen folgen."],
+   ["25", "Ein pirschendes Tier in fünfzig Schritt Entfernung hören.", "Das Komplott eines Spionagemeisters erkennen oder die wahren Absichten eines Politikers lesen.", "Seinen Weg ohne Pfad unter gefährlichen Bedingungen finden."],
+   ["30", "Einen herabstoßenden Vogel in hundert Schritt Entfernung hören.", "Einen Funken Zweifel in der Verkündung eines Gottes spüren.", "Seinen Weg durch das Labyrinth eines Trickstergottes finden."]
+  ])
+ ]},
+ {id: "bsp-praesenz", t: "Beispiel-Schwierigkeitsgrade: Präsenz und Wissen", en: "Example Difficulty: Presence, Knowledge", s: 159, bl: [
+  F("Präsenz", ["Wurf", "Bezirzen", "Aufführen", "Täuschen"], [
+   ["5", "Das Vertrauen eines freundlichen Nachbarn gewinnen.", "Sich von einer freundlichen Menge eine Mahlzeit verdienen.", "Einen vertrauensvollen Bekannten täuschen."],
+   ["10", "Das Vertrauen eines freundlichen Fremden gewinnen.", "In einer Kleinstadt Kost und Logis verdienen oder eine kleine Menge beeindrucken.", "Einen durchschnittlichen Fremden täuschen."],
+   ["15", "Das Vertrauen eines vorsichtigen Fremden gewinnen oder sich auf die Feier eines Adligen schwatzen.", "In einer einfachen Taverne Kost und Logis verdienen oder eine große Menge beeindrucken.", "Einen durchschnittlichen Händler täuschen."],
+   ["20", "Das Vertrauen eines mitfühlenden Feindes gewinnen oder sich auf die Feier eines Feindes schwatzen.", "In einer gehobenen Taverne Unterkunft verdienen oder ein volles Theater beeindrucken.", "Einen geschulten Höfling täuschen."],
+   ["25", "Einen Feind gegen seinen Herrscher aufbringen oder sich an einen Feenhof schwatzen.", "Sich an einem königlichen Hof seinen Unterhalt verdienen oder ein volles Kolosseum beeindrucken.", "Einen Spionagemeister täuschen."],
+   ["30", "Einen feindseligen Gott überreden, dir eine Gunst zu gewähren.", "Sich nach einer Beleidigung der Königin vor der Hinrichtung retten.", "Einen Gott täuschen."]
+  ]),
+  F("Wissen", ["Wurf", "Erinnern", "Analysieren", "Begreifen"], [
+   ["5", "Sich an ungewöhnliche Tatsachen über die eigene Gemeinschaft erinnern.", "Eine offensichtliche Metapher in einem einfachen Text entschlüsseln.", "Einfache Fertigkeiten von einer hervorragenden Lehrkraft lernen."],
+   ["10", "Sich an ungewöhnliche Tatsachen über eine benachbarte Gemeinschaft erinnern.", "Offensichtlichen Subtext in einem Gespräch erkennen.", "Einfache Fertigkeiten von einer durchschnittlichen Lehrkraft lernen."],
+   ["15", "Sich an ungewöhnliche Tatsachen über eine ferne Gemeinschaft erinnern.", "Eine durchschnittliche Chiffre in einer verschlüsselten Nachricht brechen.", "Komplizierte Fertigkeiten von einer hervorragenden Lehrkraft lernen."],
+   ["20", "Sich an Fachwissen über eine ferne Gemeinschaft erinnern.", "Eine Schwäche in einem komplizierten Schlachtplan erkennen.", "Komplizierte Fertigkeiten unter schlechten Bedingungen lernen."],
+   ["25", "Sich an Fachwissen über ein untergegangenes Königreich erinnern.", "Den Niedergang einer Nation anhand verborgener Missetaten vorhersagen.", "Komplizierte Fertigkeiten schnell unter gefährlichen Bedingungen lernen."],
+   ["30", "Sich an geheime Informationen über eine obskure historische Gruppe erinnern.", "Die Schwäche in der Kampfform eines göttlichen Streiters erkennen.", "Komplizierte Fertigkeiten schnell aus unvollständigen Informationen lernen."]
+  ])
+ ]},
+ {id: "vorteil-sl", t: "Vorteil und Nachteil geben", en: "Giving Advantage and Disadvantage", s: 160, bl: [
+  "Wann immer es im Rahmen der Erzählung angemessen erscheint, kannst du einem SC Vorteil oder Nachteil auf einen Wurf geben. Dieses Werkzeug zeigt der spielenden Person ausdrücklich, dass die Situation für die Handlung, die sie versucht, hilfreich oder schädlich ist. Versucht eine spielende Person zum Beispiel, durch tiefen Schlamm oder knietiefes Wasser zu sprinten, könntest du ihrem Beweglichkeitswurf Nachteil auferlegen. Sagt sie etwas Kluges zu einer Wache oder nutzt Wissen, das sie von einem NSC über ihren Entführer erhalten hat, könntest du Vorteil auf ihren Präsenzwurf gewähren.",
+  ["raster", 2, [
+   ["Vorteil und Nachteil bei NSC", "Hat ein NSC Vorteil, wirf einen zusätzlichen W20 und nimm das höchste Ergebnis. Ebenso: Hat ein NSC Nachteil, wirf einen zusätzlichen W20 und nutze das niedrigste Ergebnis. Manche SC-Fähigkeiten können dem Wurf eines NSC Nachteil auferlegen, oder du kannst einem NSC aufgrund der erzählerischen Umstände Vorteil oder Nachteil geben."],
+   ["Vorteil gegen Schwierigkeit", "Da du sowohl Schwierigkeit als auch Vorteil oder Nachteil kontrollierst: Warum nicht einfach den Schwierigkeitsgrad eines Wurfs erhöhen oder senken? Das kannst du durchaus, aber Vorteil und Nachteil erlauben den Handlungen und Umständen der Figuren, greifbar zu verändern, wie erfolgreich sie im Umgang mit der Welt sind. Die Spielenden spüren den Vorteil durch zusätzliche Würfel, während ein Nachteil eine schwierige Lage sowohl mechanisch als auch erzählerisch vermittelt.\n\n*Beispiel: „Für jeden durchschnittlichen Abenteurer wäre es Schwierigkeit 15, unbemerkt an der Oberwache vorbeizuschleichen. Aber weil du einen ihrer Handlanger ausgeschaltet und seine Kleidung gestohlen hast, erhältst du Vorteil auf einen Präsenzwurf, um an ihr vorbeizuschleichen, ohne ihren Blick auf dich zu ziehen.“*"]
+  ]],
+  ["h", "Gegnerwürfe"],
+  "Gegner sind nicht auf die Angriffe und einzigartigen Handlungen in ihren Werteblöcken beschränkt; diese stellen ihre besonderen Fähigkeiten dar, aber sie können fast alles tun, was ein SC tun würde, etwa ein Schloss knacken oder eine Klippe erklimmen. Abgesehen von den im nächsten Abschnitt beschriebenen Angriffswürfen machen Gegner jedoch typischerweise keine Aktionswürfe.",
+  "Willst du, dass die Handlung eines Gegners eine Chance zu scheitern hat, kannst du den SC die Gelegenheit bieten, einen Reaktionswurf zu machen oder anderweitig auf die Situation zu antworten. Das betont die Handlungsfreiheit der SC und hält die Geschichte auf sie konzentriert. Greift zum Beispiel ein Kraken das Boot der Gruppe an, um sie ins Meer zu werfen, könntest du alle SC einen Stärke- oder Beweglichkeits-Reaktionswurf machen lassen, um zu sehen, ob sie verhindern können, über Bord zu gehen. Bei dramatischen oder schwierigen Aufgaben, die die SC nicht beeinflussen können, willst du vielleicht würfeln, um zu sehen, ob der Gegner Erfolg hat. Gib dazu eine Furcht aus, um eine relevante Erfahrung des Gegners zu nutzen, und wirf dann einen W20. Diese Würfe sind interessanter, wenn du den Spielenden den Schwierigkeitsgrad sagst und dort würfelst, wo sie das Ergebnis sehen können.",
+  ["h", "Angriffswürfe von Gegnern"],
+  "Greift ein von dir kontrollierter Gegner einen SC an, machst du eine vereinfachte Version des Angriffswurfs der Spielenden. Jeder Gegner kann normale Angriffe mit der Waffe in seinem Werteblock machen, und manche Gegner können auch besondere Züge nutzen, um anzugreifen.",
+  ["raster", 4, [
+   ["Schritt 1: Würfel wählen", "Du machst deinen Angriffswurf mit einem W20. Hat der Gegner bei dem Angriff Vorteil oder Nachteil, füge diesem Wurf einen zusätzlichen W20 hinzu."],
+   ["Schritt 2: Den Angriffsmodifikator finden", "Anders als SC nutzen Gegner bei ihren Angriffen keine Attribute; stattdessen ist der Angriffsmodifikator des Werteblocks der Wert, der zum Angriffswurf des Gegners addiert oder davon abgezogen wird. Du kannst auch eine Furcht ausgeben, um die Erfahrung eines Gegners zum Ergebnis des Wurfs zu addieren. Lege so viele Figurensteine beiseite, wie der Angriffsmodifikator und jede anwendbare Erfahrung beträgt, für die du Furcht ausgegeben hast."],
+   ["Schritt 3: Die Würfel werfen", "Hast du deine Würfel und Steine für den Angriffsmodifikator zusammengesucht, wirf alle gleichzeitig. Zähle jeden Stein als 1 (bzw. −1 bei einem negativen Modifikator) und addiere die Steine und das Würfelergebnis, um die Summe zu bestimmen. Hast du mit Vorteil (oder Nachteil) gewürfelt, zähle nicht beide W20, sondern nur den höchsten (bzw. niedrigsten)."],
+   ["Schritt 4: Die Situation auflösen", "Teile der angegriffenen spielenden Person deine Wurfsumme mit und vergleiche sie mit ihrem Ausweichwert. Erreicht oder übertrifft der Angriff diesen Wert, ist er erfolgreich und verursacht den im Werteblock für diesen Angriff angegebenen Schaden. Liegt er unter ihrem Ausweichwert, geht der Angriff daneben und es wird kein Schaden verursacht; lade die spielende Person ein zu beschreiben, wie sie dem Schlag entgangen ist."]
+  ]]
+ ]},
+ {id: "mehrere-ziele", t: "Mehrere Ziele und Angriffe als Geschichte", en: "Attacking Multiple Targets", s: 161, bl: [
+  ["h", "Mehrere Ziele angreifen"],
+  "Standardmäßig kann ein Gegner mit seinem Standardangriff nur ein Ziel treffen. Erlaubt dir eine Handlung eines Gegners, einen Angriff gegen mehrere Ziele zu machen, machst du einen Angriffswurf und fragst, ob er eines der Ziele trifft. Machst du in demselben SL-Zug einzelne Angriffe mit mehreren Gegnern, mache für jeden Gegner einen Angriffswurf.",
+  ["h", "Angriffswürfe als Geschichte"],
+  "Jeder Angriffswurf ist eine Gelegenheit für dich zu zeigen, wie dieser Angriff die Szene verändert. Trifft dein Angriffswurf, nimmst du den SC Ressourcen weg (Trefferpunkte, Stress, Rüstungsfelder usw.); sorge also dafür, dass du für diesen Verbrauch in der Fiktion einen Zusammenhang lieferst. Ist dein Wurf ein Misserfolg, ist das eine Gelegenheit, die Fähigkeit des SC zu feiern und die spielende Person zu bitten zu beschreiben, wie ihre Figur dem Angriff entgeht.",
+  "Ist eine spielende Person unsicher, wie sie ihren Ausweichwert beschreiben soll, erinnere sie daran, dass es nicht nur darum geht, wie schnell eine Figur ist, sondern wie geschickt sie darin ist, nicht getroffen zu werden. Das könnte sich so zeigen, dass der Zauberer die Hand ausstreckt und einen Pfeil mitten im Flug stoppt oder der Magier eine magische Barriere hochzieht. Es könnte der Schurke sein, der sich in eine wirbelnde Masse aus Dunkelheit verwandelt und die Axt durch sich hindurchgehen lässt, ein Waldläufer, der sich mit einem Rückwärtssalto aus dem Weg bringt, oder alles andere, das zu der Figur passt, die er aufgebaut hat.",
+  ["h", "Reaktionswürfe von Gegnern"],
+  "Manche SC-Züge können einen Gegner oder anderen NSC zwingen, einen Reaktionswurf zu machen. Geschieht das, wirf einen W20, um zu bestimmen, ob er gelingt oder misslingt. Erreichst oder übertriffst du den Schwierigkeitsgrad des Wurfs, hat der NSC Erfolg und entgeht den Konsequenzen. Würfelt er unter der Zielzahl, scheitert der NSC und erleidet die Konsequenzen.",
+  "Da NSC keine Charakterattribute wie SC haben, kannst du eine Furcht ausgeben, um jede relevante Erfahrung des Gegners als Bonus zu seinem Reaktionswurf zu addieren.",
+  ["raster", 2, [
+   ["Beispiel 1", "Rune verfolgt einen Maskierten Dieb und entfesselt den Zauber Feuerball, um ihn zu verlangsamen. Der Maskierte Dieb hat die sehr passende Erfahrung Akrobatik +3, also gibt die SL eine Furcht aus und addiert +3 zum Reaktionswurf."],
+   ["Beispiel 2", "Findest du dagegen, dass der Gegner gegen den Zug des SC besonders schwach wäre, kannst du stattdessen einen Malus auf den Wurf des Gegners auferlegen.\n\nDer Magier Rune wirkt Feuerball auf ein Zombierudel und ihren Kommandanten, einen Skelettritter. Der Schwierigkeitsgrad des Reaktionswurfs ist 13. Die SL entscheidet, dass ein Zombierudel besonders schlecht darauf vorbereitet ist, einem Feuerball auszuweichen, da es schwach gegen Feuer ist und kaum schnell ausweichen wird, und legt deshalb einen Malus von −3 auf den Wurf.\n\nDie SL würfelt einen W20 für das Zombierudel und erhält eine 13. Mit dem Malus von −3 scheitert es und erleidet vollen Schaden. Die SL würfelt erneut für den Skelettritter und erhält eine 18, womit er den Reaktionswurf besteht. Der Skelettritter erleidet nach der Mechanik des Zaubers Feuerball halben Schaden."]
+  ]],
+  ["h", "Hoffnungsmerkmale der Klassen"],
+  "Jede Klasse hat ein Hoffnungsmerkmal, das 3 Hoffnung zur Nutzung verlangt; wann immer ein SC dieses einzigartige und mächtige Merkmal nutzt, sorge dafür, dass es die Szene beeinflusst. Lenke die Aufmerksamkeit auf die Wildheit und Stärke der gestärkten Tierform des Druiden, ermutige den Wächter zu beschreiben, wie seine brennende Entschlossenheit sich beim Ausbessern seiner Rüstung zeigt, während er weiterkämpft – das sind die mächtigen Merkmale deiner Helden, also überlasse der spielenden Person die Bühne, um die Fiktion zu beeinflussen und zu beschreiben, wie die Hoffnung ihres SC das Schicksal ändert."
+ ]}
+]});
+})();

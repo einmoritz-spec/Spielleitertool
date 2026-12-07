@@ -56,6 +56,7 @@ function viewBereich(set, bid, uid, akt){
   if(u[0] === "karte") ende = u[4] + 1;
   var h = '<div class="kkopf"><div><h1>' + esc(u[1]) + '</h1><div class="en">' + esc(u[2]) + " · " + esc(COS_BUECHER[buch].name) + "</div></div>" + pgl(buch, u[4]) + "</div>";
   if(u[0] === "karte" && window.COS_ATLAS && COS_ATLAS[set]) return {html:atlasHtml(), unter:B.unter.map(function(x){ return [set + "/" + bid + "/" + x[0], x[1], x === u]; }), tab:bid, atlas:set};
+  if(u[0] === "bogen" && set === "mb" && window.MBB) return {html:MBB.view(), unter:B.unter.map(function(x){ return [set + "/" + bid + "/" + x[0], x[1], x === u]; }), tab:bid, bogen:1};
   var KK = window.COS && COS.K[set] && COS.K[set][u[0]];
   if(KK){
     h += kapHtml(KK, buch, akt) + bildStreifen(buch, u[4], ende, "Bilder aus dem Kapitel");
@@ -131,6 +132,7 @@ function render(){
   window.onscroll = null; if(r.kap){ kapSpy(); if(window.mradInit) mradInit(); }
   if(r.kap && window.__kapEl){ var ke = window.__kapEl; window.__kapEl = null; setTimeout(function(){ kapEl(ke); }, 120); }
   if(v === "sl" && !h[1]) streifenInit();
+  if(r.bogen && window.MBB) MBB.nach();
   document.title = v === "sl" ? "Stormlight" : v === "mb" ? "Mistborn" : "Cosmere";
 }
 function cosHome(){ var v = (location.hash || "#start").slice(1).split("/")[0]; go(v === "sl" || v === "mb" ? v : "start"); }

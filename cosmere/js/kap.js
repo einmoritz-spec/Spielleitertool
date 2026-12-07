@@ -187,18 +187,22 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   window.igQ = function(id, v){ var b = __IGD[id]; b.S.q = v; document.getElementById("igb-" + id).innerHTML = igBody(b); };
   window.kapBl = bl; window.kapInl = inl;
   /* Darstellung eines Kapitels: Seitenleiste (Abschnitte) + alle Abschnitte flach untereinander */
-  window.kapHtml = function(K, buch){
-    window.__kapBuch = buch;
+  window.kapHtml = function(K, buch, akt){
+    window.__kapBuch = buch; window.__kapK = K;
     var V = K.abschnitte.filter(function(a){ return a.voll; });
     var A = K.abschnitte.filter(function(a){ return !a.voll; });
+    var gef = A.filter(function(x){ return x.id === akt; })[0], land = !gef, act = gef || A[0];
+    if(!land) V = [];
     var vorn = V.map(function(a){ return '<section class="kab kvoll" id="kab-' + a.id + '">' + bl(a.b) + "</section>"; }).join("");
     var side = '<nav class="skap" id="skap"><button class="fold" title="Einklappen" onclick="kapFold()">‹</button>' +
-      A.map(function(a){ return '<a data-id="' + a.id + '" onclick="kapZu(\'' + a.id + '\')">' + (a.ico ? '<img class="sico" src="img/' + a.ico + '.webp" alt="">' : "") + esc(a.t.replace(/ ?\{ERA\d\}/g, "")) + "</a>"; }).join("") + "</nav>";
+      A.map(function(a){ return '<a data-id="' + a.id + '" class="' + (act && a.id === act.id ? "on" : "") + '" onclick="kapZu(\'' + a.id + '\')">' + (a.ico ? '<img class="sico" src="img/' + a.ico + '.webp" alt="">' : "") + esc(a.t.replace(/ ?\{ERA\d\}/g, "")) + "</a>"; }).join("") + "</nav>";
     var eins = A.length < 2;
-    var txt = A.map(function(a){
+    var zeig = A.length > 1 ? [act] : A;
+    var txt = zeig.map(function(a){
       if (eins) return '<section class="kab" id="kab-' + a.id + '">' + bl(a.b) + "</section>";
       return '<section class="kab" id="kab-' + a.id + '"><h2>' + (a.ico ? '<img class="hico" src="img/' + a.ico + '.webp" alt="">' : "") + inl(a.t) + (a.p ? pgl(buch, a.p) : "") + "</h2>" + bl(a.b) + "</section>";
     }).join("");
+    if (land && V.length && A.length > 1) return vorn;
     if (eins) return vorn + '<div class="kap ohne"><div class="ktext">' + txt + "</div></div>";
     return vorn + '<div class="kap' + (window.__kapZu ? " zu" : "") + '">' + side + '<div class="ktext">' + txt + "</div></div>";
   };
@@ -215,8 +219,10 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   window.mradInit = function(){ if(document.getElementById("kmb")){ mrPos(); mradL(); } };
   window.rkTab = function(btn, i){ var r = btn.closest(".rk"); [].forEach.call(r.querySelectorAll(".rkseg button"), function(x, j){ x.classList.toggle("on", j === i); }); [].forEach.call(r.querySelectorAll(".rkp"), function(x, j){ x.classList.toggle("on", j === i); }); };
   window.rkHi = function(el, an){ var p = el.closest(".rkp").querySelector('.rkpin[data-id="' + el.dataset.id + '"]'); if(p) p.classList.toggle("hv", !!an); };
-  window.kapZu = function(id){ var e = document.getElementById("kab-" + id); if(e) scrollTo({top:e.getBoundingClientRect().top + scrollY - 110, behavior:"smooth"}); };
-  window.kapEl = function(id){ var e = document.getElementById(id); if(e){ scrollTo({top:e.getBoundingClientRect().top + scrollY - 120, behavior:"smooth"}); e.classList.remove("blink"); void e.offsetWidth; e.classList.add("blink"); } };
+  window.kapZu = function(id){ var K = window.__kapK; if(!K || !K.abschnitte.some(function(a){ return a.id === id; })) return; var p = location.hash.slice(1).split("/").slice(0, 3); location.hash = p.join("/") + "/" + id; };
+  window.kapEl = function(id){ var e = document.getElementById(id);
+    if(!e && window.__kapK){ var k = id.replace(/^(tal|sp)-/, ""), t = window.__kapK.abschnitte.filter(function(a){ return JSON.stringify(a.b).indexOf('"id":"' + k + '"') >= 0; })[0]; if(t){ window.__kapEl = id; kapZu(t.id); return; } }
+    if(e){ scrollTo({top:e.getBoundingClientRect().top + scrollY - 120, behavior:"smooth"}); e.classList.remove("blink"); void e.offsetWidth; e.classList.add("blink"); } };
   window.kapFold = function(){ window.__kapZu = !window.__kapZu; var k = document.querySelector(".kap"); if(k) k.classList.toggle("zu", window.__kapZu); };
   window.kapSpy = function(){
     var secs = [].slice.call(document.querySelectorAll(".kab")); if(!secs.length) return;

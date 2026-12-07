@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1620sq";
+const VERSION = "v1621sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -339,6 +339,10 @@ const FILES = [
   "cosmere/js/data/mb/mb-wg-welt-a.js",
   "cosmere/js/data/mb/mb-wg-welt-b.js",
   "cosmere/js/data/mb/mb-wg-welt-c.js",
+  "cosmere/js/data/mb/mb-wg-kosmologie-a.js",
+  "cosmere/js/data/mb/mb-wg-kosmologie-b.js",
+  "cosmere/js/data/mb/mb-wg-geschichte-a.js",
+  "cosmere/js/data/mb/mb-wg-geschichte-b.js",
   "cosmere/js/data/mb/mb-wg-regionen-a.js",
   "cosmere/js/data/mb/mb-wg-regionen-b.js",
   "cosmere/js/data/mb/mb-wg-regionen-c.js",
@@ -349,6 +353,22 @@ const FILES = [
   "cosmere/img/gal/mb-world-guide/ico-sueden.webp",
   "cosmere/img/gal/mb-world-guide/ico-bilming.webp",
   "cosmere/img/gal/mb-world-guide/ico-becken.webp",
+  "cosmere/img/gal/mb-world-guide/ico-adonalsium.webp",
+  "cosmere/img/gal/mb-world-guide/ico-welten.webp",
+  "cosmere/img/gal/mb-world-guide/ico-system.webp",
+  "cosmere/img/gal/mb-world-guide/ico-leras.webp",
+  "cosmere/img/gal/mb-world-guide/ico-ati.webp",
+  "cosmere/img/gal/mb-world-guide/ico-harmony.webp",
+  "cosmere/img/gal/mb-world-guide/ico-bavadin.webp",
+  "cosmere/img/gal/mb-world-guide/ico-herrscher.webp",
+  "cosmere/img/gal/mb-world-guide/ico-inquisition.webp",
+  "cosmere/img/gal/mb-world-guide/ico-glaube.webp",
+  "cosmere/img/gal/mb-world-guide/ico-falsch.webp",
+  "cosmere/img/gal/mb-world-guide/ico-klassisch.webp",
+  "cosmere/img/gal/mb-world-guide/ico-reich.webp",
+  "cosmere/img/gal/mb-world-guide/ico-fall.webp",
+  "cosmere/img/gal/mb-world-guide/ico-katacendre.webp",
+  "cosmere/img/gal/mb-world-guide/ico-set.webp",
   "cosmere/img/gal/sl-world-guide/full/s028-029-doppelseite-01.webp",
   "cosmere/img/gal/mb-world-guide/full/s064-regions-cultures-01.webp",
   "cosmere/img/gal/mb-world-guide/full/s061-regions-cultures-01.webp",

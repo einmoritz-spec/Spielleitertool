@@ -44,7 +44,7 @@ function bisSeite(liste, i, sonst){ var n = liste[i + 1]; return n ? Math.max(li
 
 /* ---------- Ansichten ---------- */
 function finde(set, bid){ return COS_SET[set].bereiche.filter(function(b){ return b.id === bid; })[0]; }
-function viewBereich(set, bid, uid){
+function viewBereich(set, bid, uid, akt){
   var B = finde(set, bid); if(!B) return null;
   var u = B.unter.filter(function(x){ return x[0] === uid; })[0] || B.unter[0];
   var buch = u[3], teile = u[5], art = u[6] || "";
@@ -58,7 +58,7 @@ function viewBereich(set, bid, uid){
   if(u[0] === "karte" && window.COS_ATLAS && COS_ATLAS[set]) return {html:atlasHtml(), unter:B.unter.map(function(x){ return [set + "/" + bid + "/" + x[0], x[1], x === u]; }), tab:bid, atlas:set};
   var KK = window.COS && COS.K[set] && COS.K[set][u[0]];
   if(KK){
-    h += kapHtml(KK, buch) + bildStreifen(buch, u[4], ende, "Bilder aus dem Kapitel");
+    h += kapHtml(KK, buch, akt) + bildStreifen(buch, u[4], ende, "Bilder aus dem Kapitel");
     return {html:h, unter:B.unter.map(function(x){ return [set + "/" + bid + "/" + x[0], x[1], x === u]; }), tab:bid, kap:1};
   }
   if(teile){
@@ -115,7 +115,7 @@ function render(){
   else if(v === "sl" || v === "mb"){
     cls = v;
     if(h[1] === "a") r = viewAbenteuer(v, h[2], h[3]);
-    else{ var B = finde(v, h[1]); if(B && !h[2]){ location.replace("#" + v + "/" + B.id + "/" + B.unter[0][0]); return; } r = viewBereich(v, h[1], h[2]); }
+    else{ var B = finde(v, h[1]); if(B && !h[2]){ location.replace("#" + v + "/" + B.id + "/" + B.unter[0][0]); return; } r = viewBereich(v, h[1], h[2], h[3]); }
   }
   if(!r){ location.replace("#start"); return; }
   var same = window.__lh === location.hash, y = scrollY; window.__lh = location.hash;
@@ -127,7 +127,7 @@ function render(){
   kopf(v, r);
   window.onresize = null; if(r.atlas) atlasInit(r.atlas, h[3]);
   window.onscroll = null; if(r.kap){ kapSpy(); if(window.mradInit) mradInit(); }
-  if(r.kap && h[3] && h[1] !== "a") setTimeout(function(){ kapZu(h[3]); }, 120);
+  if(r.kap && window.__kapEl){ var ke = window.__kapEl; window.__kapEl = null; setTimeout(function(){ kapEl(ke); }, 120); }
   if(v === "sl" && !h[1]) streifenInit();
   document.title = v === "sl" ? "Stormlight" : v === "mb" ? "Mistborn" : "Cosmere";
 }

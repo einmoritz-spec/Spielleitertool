@@ -1788,3 +1788,39 @@ body.sh .kfig figcaption{color:rgba(223,227,238,.6)}
 body.sh .ktext a{color:rgb(238,184,110)}
 @media(max-width:900px){body.sh .shkopf{grid-template-columns:1fr}.kug.fuenf{grid-template-columns:repeat(2,minmax(0,1fr))}}
 body.sh .okp{position:absolute;right:0;bottom:12px}body.sh .okp .pg{color:rgba(223,227,238,.5)}
+/* ===== Tiergefährten als Feldbuch eines Naturforschers ===== */
+body.fb main.inhalt{background:radial-gradient(ellipse at 50% 0%,rgba(255,250,235,.7),transparent 60%),repeating-linear-gradient(0deg,transparent 0 31px,rgba(120,90,50,.07) 31px 32px),linear-gradient(#efe5cf,#e7dbc0);min-height:100vh}
+body.fb .kvoll{border:none}
+body.fb .kueb{color:#3b2c1c}
+body.fb .kuht{font:italic 400 72px/1 Plantin,Georgia,serif;letter-spacing:.02em;text-transform:none;color:#3b2a18;text-shadow:none}
+body.fb .kuht:after{width:220px;height:14px;margin-top:14px;background:none;border-bottom:1.5px solid rgba(90,62,30,.55);border-radius:0 0 50% 50%/0 0 100% 100%}
+body.fb .kugr>h3{color:#6b4d2a;font:italic 400 24px Plantin,Georgia,serif;letter-spacing:.04em;text-transform:none}
+body.fb .kugr>h3:before,body.fb .kugr>h3:after{background:linear-gradient(90deg,transparent,rgba(107,77,42,.45),transparent)}
+.kftg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:34px 26px;padding:6px 4px}
+.kft{position:relative;display:flex;flex-direction:column;padding:16px 16px 14px;background:linear-gradient(#fdf9ef,#f6eedb);border:1px solid #d6c39b;box-shadow:0 1px 0 #fff inset,0 12px 22px -14px rgba(70,45,15,.55),0 2px 4px rgba(70,45,15,.12);color:#3b2c1c;text-decoration:none;cursor:pointer;transform:rotate(-.8deg);transition:transform .3s,box-shadow .3s}
+.kft:nth-child(2n){transform:rotate(.9deg)}.kft:nth-child(3n){transform:rotate(-.3deg)}
+.kft:before,.kft:after{content:"";position:absolute;top:-9px;width:64px;height:20px;background:rgba(222,205,160,.78);box-shadow:0 1px 2px rgba(70,45,15,.18)}
+.kft:before{left:14px;transform:rotate(-6deg)}.kft:after{right:14px;transform:rotate(5deg)}
+.kft:hover{transform:rotate(0) translateY(-5px) scale(1.02);box-shadow:0 1px 0 #fff inset,0 24px 34px -16px rgba(70,45,15,.6),0 2px 4px rgba(70,45,15,.12);z-index:2}
+.kftb{display:grid;place-items:center;height:170px;margin-bottom:10px;border-bottom:1px dashed rgba(107,77,42,.35)}
+.kftb img{max-width:100%;max-height:160px;object-fit:contain;mix-blend-mode:multiply;filter:sepia(.15)}
+.kft.ohne .kftb i{display:grid;place-items:center;width:112px;height:112px;border-radius:50%;border:1.5px solid rgba(107,77,42,.6);box-shadow:0 0 0 5px #f8f1e1,0 0 0 6px rgba(107,77,42,.35);font:italic 400 58px Plantin,Georgia,serif;color:rgba(107,77,42,.75)}
+.kftt em{font:600 10.5px var(--titel);font-style:normal;letter-spacing:.24em;text-transform:uppercase;color:#9a6f3a}
+.kftt b{display:block;margin:2px 0 1px;font:400 24px/1.1 var(--titel);letter-spacing:.06em;text-transform:uppercase;color:#2b2016}
+.kftt small{display:block;font:italic 14px Plantin,Georgia,serif;color:#6b5a44}
+.kftw{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:6px;margin-top:10px;padding-top:9px;border-top:1px solid rgba(107,77,42,.25)}
+.kftw span{display:flex;flex-direction:column;font:600 15px Plantin,Georgia,serif;color:#2b2016}
+.kftw i{font:600 9px var(--titel);font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:#9a6f3a}
+body.fb .kregl{border-top-color:rgba(107,77,42,.3);color:#3b2c1c}
+body.fb .kregl h3{color:#6b4d2a}
+body.fb .kregl a{background:#fbf6ea;border-color:#d6c39b;color:#3b2c1c}body.fb .kregl a:hover{border-color:#9a6f3a;background:#fff}
+/* Detailseiten im Feldbuch */
+body.fb .ktext .kstat,body.fb .ktext .kd{position:relative;background:linear-gradient(#fdf9ef,#f6eedb);border:1px solid #d6c39b;border-radius:2px;box-shadow:0 12px 22px -14px rgba(70,45,15,.5),0 2px 4px rgba(70,45,15,.1);overflow:visible}
+body.fb .ktext .kstat:before,body.fb .ktext .kd[id]:before{content:"";position:absolute;top:-9px;left:24px;width:70px;height:20px;background:rgba(222,205,160,.8);transform:rotate(-5deg);box-shadow:0 1px 2px rgba(70,45,15,.18);z-index:2}
+body.fb .ktext .ksimg{mix-blend-mode:multiply}
+body.fb .ktext h3{font-style:italic}
+body.fb .skap a.on{color:#7a4f1f;border-left-color:#9a6f3a}
+body.fb{background:#e7dbc0}
+.kftw{grid-template-columns:auto minmax(0,1fr) auto;gap:6px 12px}
+.kftw span:last-child{white-space:nowrap;text-align:right}
+body.fb .kftw span{font-size:14px}

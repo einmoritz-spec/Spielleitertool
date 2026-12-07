@@ -34,7 +34,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       case "orden": return '<div class="kord">' + b.x.map(function(o){ return '<a class="ko' + (o.np ? " np" : "") + '" style="--c:' + o.c + '" onclick="kapZu(\'' + o.id + '\')"><span class="kob" style="background-image:url(img/orden/' + o.id + '-bild.webp)"></span><span class="koz" style="background-image:url(img/orden/' + o.id + '-zeichen.webp)"></span>' + (o.np ? "" : '<span class="kos" style="background-image:url(img/orden/' + o.id + '-spren.webp)"></span>') + (o.np ? '<span class="konp">' + esc(o.np) + "</span>" : "") + '<span class="kot"><b>' + esc(o.n) + "</b><span>" + esc(o.sp) + "</span><small>" + o.su.split(" · ").map(function(x){ return '<span class="nw">' + inl(x) + "</span>"; }).join(" · ") + "</small><i>" + inl(o.mo) + "</i></span></a>"; }).join("") + "</div>";
       case "wogen": if(b.verborgen) return ""; return '<div class="kwog">' + b.x.map(function(o){ return '<a class="kw" onclick="kapZu(\'' + o.id + '\')"><span class="kwb" style="background-image:url(img/wogen/' + o.id + '-bild.webp)"></span><img class="kwg" src="img/wogen/' + o.id + '.webp" alt=""><span class="kwt"><b>' + esc(o.n) + "</b><small>" + esc(o.att) + "</small><i>" + inl(o.kurz) + "</i><span>" + inl(o.or) + "</span></span></a>"; }).join("") + "</div>";
       case "dinge": return '<div class="kdg' + (b.art ? " " + b.art : "") + '" style="--sp:' + (b.sp || 3) + '">' + b.x.map(function(o){
-          return '<div class="kd' + (o.lage === "l" ? " l" : "") + '">' + (o.bild ? '<div class="kdb"><img src="img/gegenstaende/' + o.bild + '.webp" alt="" loading="lazy"></div>' : (b.art === "waffen" ? '<div class="kdb leer"></div>' : "")) +
+          return '<div class="kd' + (o.lage === "l" ? " l" : "") + '"' + (o.hl && o.n ? ' id="st-' + String(o.n).toLowerCase().replace(/[^a-z0-9äöüß]+/g, "-") + '"' : "") + '>' + (o.bild ? '<div class="kdb"><img src="img/gegenstaende/' + o.bild + '.webp" alt="" loading="lazy"></div>' : (b.art === "waffen" ? '<div class="kdb leer"></div>' : "")) +
             '<div class="kdk"><div class="kdh"><b>' + inl(o.n) + "</b>" + (o.hl ? '<span class="kdhl">' + inl(o.hl) + "</span>" : "") + "</div>" + (o.k ? '<div class="kdu">' + inl(o.k) + "</div>" : "") +
             (o.w ? '<dl class="kdw">' + o.w.map(function(r){ return "<dt>" + inl(r[0]) + "</dt><dd>" + inl(r[1]) + "</dd>"; }).join("") + "</dl>" : "") +
             (o.tg ? '<div class="kltg">' + o.tg.map(function(t){ return "<span>" + inl(t) + "</span>"; }).join("") + "</div>" : "") +
@@ -94,7 +94,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       case "skala": return '<div class="kska">' + (b.h ? "<h4>" + inl(b.h) + "</h4>" : "") + b.x.map(function(r, i){ return '<div class="kskr" style="--st:' + (r[3] != null ? r[3] : i) + '"><span class="ksk1">' + inl(r[0]) + '</span><b>' + inl(r[1]) + "</b><span>" + inl(r[2]) + "</span></div>"; }).join("") + "</div>";
       case "netz": return '<div class="knetz" style="background-image:linear-gradient(180deg,rgba(14,22,44,.55),rgba(14,22,44,.18) 30%,rgba(14,22,44,.30)),url(img/' + b.bg + '.webp)">' + (b.h ? "<h4><span>" + inl(b.h) + "</span></h4>" : "") + '<div class="knz">' + b.x.map(function(sp, i){
           return '<div class="knc"><div class="kn0"><em>Spur ' + (i + 1) + "</em><b>" + inl(sp[0][0]) + "</b><p>" + inl(sp[0][1]) + "</p></div>" + sp[1].map(function(c){ return '<div class="kn1"><b>' + inl(c[0]) + "</b><p>" + inl(c[1]).replace(/\(↔ ([^)]+)\)/g, '<span class="knx">↔ $1</span>') + "</p></div>"; }).join("") + "</div>"; }).join("") + "</div></div>";
-      case "stat": return '<div class="kstat"><div class="ksh"><b>' + inl(b.n) + "</b><span>" + inl(b.tier ? "Tier " + b.tier + " " : "") + inl(b.rolle || "") + (b.typ ? " – " + inl(b.typ) : "") + "</span></div>" + (b.img ? '<img class="ksimg" loading="lazy" alt="" src="img/' + b.img + '.webp">' : "") +
+      case "stat": return '<div class="kstat" id="st-' + String(b.n).toLowerCase().replace(/[^a-z0-9äöüß]+/g, "-") + '"><div class="ksh"><b>' + inl(b.n) + "</b><span>" + inl(b.tier ? "Tier " + b.tier + " " : "") + inl(b.rolle || "") + (b.typ ? " – " + inl(b.typ) : "") + "</span></div>" + (b.img ? '<img class="ksimg" loading="lazy" alt="" src="img/' + b.img + '.webp">' : "") +
           '<div class="ksat">' + [["Physical", "str", "phy", "spd"], ["Cognitive", "int", "cog", "wil"], ["Spiritual", "awa", "spi", "pre"]].map(function(g){
             var A = ["str","spd","int","wil","awa","pre"], nm = {str:"STR",spd:"SPD",int:"INT",wil:"WIL",awa:"AWA",pre:"PRE"};
             return '<div class="ksg"><i>' + g[0] + "</i><span><em>" + nm[g[1]] + "</em><b>" + b.att[g[1]] + "</b></span><span class=\"ksd\"><em>DEF</em><b>" + b.def[g[2]] + "</b></span><span><em>" + nm[g[3]] + "</em><b>" + b.att[g[3]] + "</b></span></div>"; }).join("") + "</div>" +
@@ -303,6 +303,24 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
         L.push({id:a.id, n:a.t, en:"", img:T.img || (D.p && D.p.bg), fig:!T.img && D.p ? D.p.fig : null, c:T.c, c2:T.c, l:[["Startskill", D.sk], ["Spezialisierungen", D.sp.join(" · ")]]}); }); }
     if(b.art === "geborene") K.abschnitte.forEach(function(a){ var T = (window.GTHEMA || {})[a.id]; if(!T) return; var p = null; (a.b || []).forEach(function(x){ if(x && x.t === "pfad") p = x; });
       if(p) L.push({id:a.id, n:ohneEra(a.t), en:T.en, img:p.bg, fig:p.fig, c:T.c, c2:T.c2, l:[["Startskill", p.sk]]}); });
+    if(b.art === "tiere"){
+      var G = {}, ord = [], nr = 0, slug = function(n){ return String(n).toLowerCase().replace(/[^a-z0-9äöüß]+/g, "-"); };
+      var add = function(g, t){ if(!G[g]){ G[g] = []; ord.push(g); } G[g].push(t); };
+      var fuss = function(v){ return String(v || "").replace(/(\d+)\s*ft\./g, "$1 Fuß").replace(/\bfly\b/g, "Flug").replace(/\bswim\b/g, "Schwimmen").replace(/\s*\(.*$/, ""); };
+      var de = function(s){ return String(s || "").replace(/Small Animal/g, "Kleines Tier").replace(/Medium Animal/g, "Mittelgroßes Tier").replace(/Large Animal/g, "Großes Tier").replace(/Special Companion/g, "Besonderer Gefährte").replace(/\baus dem\b/g, "aus"); };
+      var walk = function(bs, sec){ (bs || []).forEach(function(x){ if(!x || typeof x !== "object") return;
+        if(x.t === "stat"){ nr++; add(x.tier ? "Tier " + x.tier : "Besondere Gefährten", {n:x.n, sec:sec, nr:nr, img:x.img, kopf:[x.tier ? "Tier " + x.tier : "", x.rolle, x.typ].filter(Boolean).join(" · "),
+          w:[["Health", String(x.hp || "").split(" ")[0]], ["Bewegung", fuss(x.move)], ["Defense", x.def ? [x.def.phy, x.def.cog, x.def.spi].join(" · ") : ""]]}); }
+        if(x.t === "dinge") x.x.forEach(function(o){ if(!o.hl || !/^(Tier \d|aus )/.test(o.hl)) return; var txt = JSON.stringify(o.b || ""), m = /^Tier (\d)/.exec(o.hl);
+          var hp = (/\*\*Health\*\* (\d+)/.exec(txt) || [])[1], mv = (/\*\*Bewegung\*\* ([^·*"]+)/.exec(txt) || [])[1], df = txt.match(/Def (\d+)/g);
+          nr++; add(m ? "Tier " + m[1] : "Abwandlungen", {n:o.n, sec:sec, nr:nr, img:(b.bilder || {})[o.n], kopf:o.hl, w:m ? [["Health", hp], ["Bewegung", fuss(mv)], ["Defense", df ? df.map(function(d){ return d.slice(4); }).join(" · ") : ""]] : []}); });
+        ["x", "b"].forEach(function(f){ if(Array.isArray(x[f]) && x.t !== "dinge") walk(x[f], sec); }); }); };
+      K.abschnitte.forEach(function(a){ if(!a.voll) walk(a.b, a.id); });
+      return '<div class="kueb" data-stil="feldbuch"><div class="kuh"><div class="kuht">' + inl(b.h) + "</div></div>" + ord.map(function(g){
+        return '<div class="kugr"><h3>' + esc(g) + '</h3><div class="kftg">' + G[g].map(function(t){
+          return '<a class="kft' + (t.img ? "" : " ohne") + '" onclick="window.__kapEl=\'st-' + slug(t.n) + "';kapZu('" + t.sec + "')" + '"><span class="kftb">' + (t.img ? '<img src="img/' + t.img + '.webp" alt="">' : "<i>" + esc(String(t.n).charAt(0)) + "</i>") + '</span><span class="kftt"><em>Nr. ' + (t.nr < 10 ? "0" : "") + t.nr + "</em><b>" + esc(t.n) + "</b><small>" + esc(de(t.kopf)) + "</small>" +
+            (t.w.length ? '<span class="kftw">' + t.w.filter(function(w){ return w[1]; }).map(function(w){ return "<span><i>" + esc(w[0]) + "</i>" + esc(String(w[1]).trim()) + "</span>"; }).join("") + "</span>" : "") + "</span></a>"; }).join("") + "</div></div>"; }).join("") + "</div>";
+    }
     if(b.gruppen){
       var kach = function(t){ var ziel = t.ziel, el = t.el || "";
         if(t.kul){ K.abschnitte.forEach(function(a){ if(JSON.stringify(a.b).indexOf('"id":"' + t.kul + '"') >= 0) ziel = a.id; }); el = "kul-" + t.kul; }
@@ -332,6 +350,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   };
   window.uebersichtThema = function(){
     var u = document.querySelector(".kvoll .kueb"); if(!u) return;
+    if(u.dataset.stil === "feldbuch"){ document.body.classList.add("fb"); return; }
     var b = document.body; b.classList.add("th", "ov"); b.style.setProperty("--mcr", u.dataset.c);
     if(u.dataset.bg) b.style.setProperty("--mta", "url(img/" + u.dataset.bg + ".webp)");
   };
@@ -447,6 +466,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     [].forEach.call(s.querySelectorAll(".kfig img"), function(im){ if(im.getAttribute("src").indexOf(T.img + ".webp") >= 0) im.closest(".kfig").remove(); });
     seiteSchlank(S);
   };
+  window.tiereThema = function(){ var K = window.__kapK; if(K && K.id === "tiere" && /^#(sl|mb)\//.test(location.hash)) document.body.classList.add("fb"); };
   window.kapFold = function(){ window.__kapZu = !window.__kapZu; var k = document.querySelector(".kap"); if(k) k.classList.toggle("zu", window.__kapZu); };
   window.kapSpy = function(){
     var secs = [].slice.call(document.querySelectorAll(".kab")); if(!secs.length) return;

@@ -26,7 +26,7 @@ function bilderIn(buch, von, bis){
   return L.filter(function(b){ return b[3] >= von && b[3] <= bis; });
 }
 function bildPfad(buch, b, gross){ return "img/gal/" + buch + "/" + (gross ? "full/" : "thumb/") + b[0] + ".webp"; }
-function bildOk(b){ return b[1] * b[2] >= 60000 && b[1] < 4 * b[2] && !/brotherwise|dragonsteel|roleplaying-game|cover-|skizze|^s041-02$|^s022-world-01$/.test(b[0]); }
+function bildOk(b){ return b[1] * b[2] >= 60000 && b[1] < 4 * b[2] && b[1] > .3 * b[2] && !/brotherwise|dragonsteel|roleplaying-game|cover-|skizze|^s041-02$|^s022-world-01$/.test(b[0]); }
 /* Bilder eines Abschnitts, die im Text noch nicht vorkommen: elegant am Ende des Abschnitts statt als Kapitelstreifen */
 function abschnittBilder(buch, von, bis, benutzt){
   var L = bilderIn(buch, von, bis).filter(function(b){ return bildOk(b) && benutzt.indexOf(b[0]) < 0; }).slice(0, 6); if(!L.length) return "";
@@ -135,7 +135,7 @@ function render(){
   APP.innerHTML = r.html; scrollTo(0, same ? y : 0);
   kopf(v, r);
   window.onresize = null; if(r.atlas) atlasInit(r.atlas, h[3]);
-  window.onscroll = null; if(r.kap){ kapSpy(); if(window.mradInit) mradInit(); if(window.metallThema) metallThema(); if(window.ordenThema) ordenThema(); if(window.wogenThema) wogenThema(); if(window.geboreneThema) geboreneThema(); if(window.heldenThema) heldenThema(); if(window.uebersichtThema) uebersichtThema(); if(window.shadesmarThema) shadesmarThema(); }
+  window.onscroll = null; if(r.kap){ kapSpy(); if(window.mradInit) mradInit(); if(window.metallThema) metallThema(); if(window.ordenThema) ordenThema(); if(window.wogenThema) wogenThema(); if(window.geboreneThema) geboreneThema(); if(window.heldenThema) heldenThema(); if(window.uebersichtThema) uebersichtThema(); if(window.shadesmarThema) shadesmarThema(); if(window.tiereThema) tiereThema(); }
   if(r.kap && window.__kapEl){ var ke = window.__kapEl; window.__kapEl = null; setTimeout(function(){ kapEl(ke); }, 120); }
   if(v === "sl" && !h[1]) streifenInit();
   if(r.bogen && window.COS_BOGEN) COS_BOGEN[v].nach();

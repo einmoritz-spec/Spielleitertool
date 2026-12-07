@@ -1,4 +1,5 @@
 COS.kap("sl", { id: "tiere", buch: "sl-handbook", en: "Animal Companions", de: "Tiergefährten", p: 368, abschnitte: [
+  { id: "uebersicht", t: "Übersicht", voll: 1, b: [{t:"kueb", art:"tiere", h:"Tiergefährten"}]},
   { id: "nutzung", t: "Tiergefährten nutzen", p: 368, b: [
     "Auf deinen Abenteuern durch Roshar kann dein Spielercharakter vielen Arten von Fauna begegnen, von winzigen Cremlings bis zu Megafauna wie den Greatshells (darunter der berüchtigte Chasmfiend). Vielleicht freundest du dich sogar mit einigen von ihnen an.",
     "Schließt du ein Ziel ab, kann dich die SL mit einem Tiergefährten belohnen; diese Belohnung erlaubt dir, ein bestimmtes Tier zu befreunden und abzurichten. Ein solcher Tiergefährte erfüllt zugleich die Voraussetzungen für das Talent Animal Bond des Hunter-Pfades.",

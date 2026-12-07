@@ -1,6 +1,7 @@
 COS.kap("mb", {
   id: "tiere", buch: "mb-handbook", en: "Animal Companions", de: "Tiergefährten", p: 384,
   abschnitte: [
+  { id: "uebersicht", t: "Übersicht", voll: 1, b: [{t:"kueb", art:"tiere", h:"Tiergefährten", bilder:{"Wolfshund":"gal/mb-handbook/full/s388-actions-01", "Löwe":"gal/mb-handbook/full/s389-animal-companions-tier-2-companions-01"}}]},
   { id: "nutzung", t: "Tiergefährten nutzen", p: 384, ico: "gal/mb-handbook/ico-wolf", b: [
     {t:"bild", src:"gal/mb-handbook/full/s388-actions-01", r:"r k"},
     "Auf deinen Abenteuern durch Scadrials beide Ären kann dein Spielercharakter vielen Arten von Tieren begegnen, von gewöhnlichen Katzen, Hunden, Pferden und Raben bis zu den rätselhaften Mistwraiths. Manche kannst du sogar zum Freund gewinnen, nur wohl keinen Mistwraith.",

@@ -5,6 +5,13 @@
   function D(){ return COS_ATLAS[A.set]; }
   function K(){ return D().karten[A.k]; }
 
+  window.atVoll = function(an){
+    var b = document.body, on = an == null ? !b.classList.contains("atvoll") : an, d = document.documentElement;
+    b.classList.toggle("atvoll", on);
+    try{ if(on && d.requestFullscreen && !document.fullscreenElement) d.requestFullscreen().catch(function(){}); if(!on && document.fullscreenElement) document.exitFullscreen(); }catch(e){}
+    setTimeout(function(){ atTop(); if(A) fit(); }, 60);
+  };
+  document.addEventListener("fullscreenchange", function(){ if(!document.fullscreenElement && document.body.classList.contains("atvoll")) atVoll(false); });
   window.atlasHtml = function(){ return '<div class="atl" id="atl"></div>'; };
   window.atlasInit = function(set, oid){
     var D0 = COS_ATLAS[set], k = 0;
@@ -23,6 +30,7 @@
     if(!document.getElementById("atl")) return;
     if(e.key === "h" || e.key === "H") setTimeout(function(){ atTop(); fit(true); }, 30);
     if(/INPUT/.test((e.target || {}).tagName || "")) return;
+    if(e.key === "v" || e.key === "V") atVoll();
     if(e.key === "+" || e.key === "=") zoomUm(1.4);
     if(e.key === "-") zoomUm(1 / 1.4);
   });
@@ -32,12 +40,12 @@
     h += '<div class="attop"><div class="atseg">' + D0.karten.map(function(k, i){ return '<button data-k="' + i + '">' + E(k.n) + "</button>"; }).join("") + '</div>' +
       '<div class="atsuch"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="atq" placeholder="Ort suchen …" autocomplete="off"><div class="atsr" id="atsr"></div></div></div>';
     h += '<div class="ateb" id="ateb"></div><div class="atleg" id="atleg"></div>';
-    h += '<div class="atzoom"><button data-z="1">+</button><button data-z="-1">−</button><button data-z="0" title="Ganze Karte"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>';
+    h += '<div class="atzoom"><button data-z="1">+</button><button data-z="-1">−</button><button data-z="v" title="Vollbild (v)"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg></button><button data-z="0" title="Ganze Karte"><svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="12" rx="1.5"/><path d="M9 6v12M15 6v12"/></svg></button></div>';
     h += '<aside class="atpan" id="atpan"></aside>';
     if(D0.zeit) h += '<div class="attl" id="attl"></div>';
     var a = document.getElementById("atl"); a.innerHTML = h;
     [].forEach.call(a.querySelectorAll(".atseg button"), function(b){ b.onclick = function(){ karte(+b.dataset.k); }; });
-    [].forEach.call(a.querySelectorAll(".atzoom button"), function(b){ b.onclick = function(){ var z = +b.dataset.z; if(z) zoomUm(z > 0 ? 1.5 : 1 / 1.5); else fit(); }; });
+    [].forEach.call(a.querySelectorAll(".atzoom button"), function(b){ b.onclick = function(){ if(b.dataset.z === "v"){ atVoll(); return; } var z = +b.dataset.z; if(z) zoomUm(z > 0 ? 1.5 : 1 / 1.5); else fit(); }; });
     var q = document.getElementById("atq");
     q.oninput = suche; q.onfocus = suche;
     q.onkeydown = function(e){ if(e.key === "Escape"){ q.value = ""; suche(); q.blur(); } if(e.key === "Enter"){ var f = document.querySelector("#atsr a"); if(f) f.click(); } };
@@ -123,6 +131,7 @@
   function sichtbar(o){
     var k = K(), on = function(id){ return A.eb[k.id + id]; }, rel = A.s / s0();
     if(o === A.sel) return true;
+    if(A.ev && A.ev.ort === o.id) return true;
     if(on("eidtor") && o.eid) return true;
     if(o.typ === "nation") return on("nation") !== false;
     if(o.typ === "ort") return on("ort") !== false;
@@ -142,7 +151,7 @@
     [].forEach.call(box.children, function(p){
       var o = k.orte[+p.dataset.i], vis = sichtbar(o);
       p.style.display = vis ? "" : "none"; if(!vis) return;
-      p.style.transform = "translate(" + (A.tx + o.x * k.w * A.s) + "px," + (A.ty + o.y * k.h * A.s) + "px)";
+      p.style.transform = "translate(" + (A.tx + o.x * k.w * A.s) + "px," + (A.ty + o.y * k.h * A.s) + "px)" + (o.l ? " translateX(-100%)" : "");
       p.classList.toggle("on", o === A.sel); p.classList.toggle("mit-eid", !!(eid && o.eid));
       p.classList.toggle("ev", !!(A.ev && A.ev.ort === o.id));
     });
@@ -188,7 +197,8 @@
     p.innerHTML = kopf + '<button class="atx" title="Schließen">×</button><h2>' + E(o.n) + "</h2></div>" +
       '<div class="atpi">' + ((o.tags || []).length || o.eid ? '<div class="attags">' + (o.tags || []).map(function(t){ return "<span>" + E(t) + "</span>"; }).join("") + (o.eid && (o.tags || []).indexOf("Eidtor") < 0 ? '<span class="e">Eidtor</span>' : "") + "</div>" : "") +
       "<p>" + E(o.t) + "</p>" + (o.f && o.f.length ? "<dl>" + o.f.map(function(f){ return "<dt>" + E(f[0]) + "</dt><dd>" + E(f[1]) + "</dd>"; }).join("") + "</dl>" : "") +
-      '<div class="atgo">' + (o.kap ? '<a class="h" onclick="go(\'' + o.kap + '\')">Zum Kapitel →</a>' : "") + (o.cm ? '<a class="cm" href="https://coppermind.net/wiki/' + o.cm + '" target="_blank" rel="noopener">Coppermind ↗</a>' : "") + "</div></div>";
+      '<div class="atgo">' + (o.zu != null ? '<a class="h" data-zu="' + o.zu + '">' + E(D().karten[o.zu].n) + ' öffnen →</a>' : "") + (o.kap ? '<a class="h" onclick="go(\'' + o.kap + '\')">Zum Kapitel →</a>' : "") + (o.cm ? '<a class="cm" href="https://coppermind.net/wiki/' + o.cm + '" target="_blank" rel="noopener">Coppermind ↗</a>' : "") + "</div></div>";
+    var zb = p.querySelector("[data-zu]"); if(zb) zb.onclick = function(){ karte(+zb.dataset.zu); };
     p.querySelector(".atx").onclick = function(){ A.sel = null; panel(null); pins(); };
     p.classList.add("auf");
   }
@@ -241,10 +251,10 @@
   }
   function evWahl(i){
     var e = D().zeit.ev[i]; A.ev = e;
-    if(A.k !== 0) karte(0);
+    if(A.k !== (e.k || 0)) karte(e.k || 0);
     zeit();
     var o = K().orte.filter(function(x){ return x.id === e.ort; })[0];
-    if(o){ A.sel = null; panel(null); hin(o, Math.max(A.s, s0() * 1.5)); }
+    if(o){ A.sel = null; panel(null); hin(o, Math.max(A.s, s0() * (o.typ === "nation" ? 1.4 : 1.9))); }
     pins();
   }
 })();

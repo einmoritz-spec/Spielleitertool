@@ -1220,3 +1220,13 @@ body.atlasm #app.inhalt{max-width:none;padding:0;margin:0}
 .atp.t-nation.ohne{margin:-7px 0 0 -7px}
 .atp.t-nation.ohne i{width:14px;height:14px;background:#e8c98a;border:2px solid #141b26;transform:rotate(45deg);border-radius:2px}
 .atp.t-nation.ohne b{background:#141b26b8}
+body.atvoll .topbar,body.atvoll .unterleiste{display:none!important}
+body.atvoll .atl{top:0!important}
+.atzoom button[data-z=v]{border-bottom:1px solid #e8c98a26}
+body.atvoll .atzoom button[data-z=v] svg{transform:rotate(180deg)}
+.atp.l{flex-direction:row-reverse;margin-left:17px}
+.atp.t-stadt.l,.atp.t-ort.l{margin-left:11px}
+.atp.t-nation.ohne.l{margin-left:7px}
+.atp.t-stadt.ohne.l{margin-left:11px}
+.atp.t-ort.ohne i{width:16px;height:16px;margin:3px;background:#e8c98a;border:2px solid #141b26;box-shadow:0 0 0 3px #e8c98a66,0 2px 6px #0008}
+.atp.on.ohne i{transform:scale(1.5)}

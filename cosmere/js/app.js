@@ -119,7 +119,8 @@ function render(){
   }
   if(!r){ location.replace("#start"); return; }
   var same = window.__lh === location.hash, y = scrollY; window.__lh = location.hash;
-  document.body.className = cls + (r.atlas ? " atlasm" : "") + (r.unter ? " mitunter" : "") + (document.body.classList.contains("weg") ? " weg" : "");
+  if(!r.atlas && document.fullscreenElement && document.body.classList.contains("atvoll")) document.exitFullscreen();
+  document.body.className = cls + (r.atlas && document.body.classList.contains("atvoll") ? " atvoll" : "") + (r.atlas ? " atlasm" : "") + (r.unter ? " mitunter" : "") + (document.body.classList.contains("weg") ? " weg" : "");
   var start = / start/.test(" " + cls);
   APP.className = start ? "" : "inhalt";
   APP.innerHTML = r.html; scrollTo(0, same ? y : 0);
@@ -161,6 +162,7 @@ function openMenu(on){ if(on) buildMenu(); document.getElementById("mmB").classL
 document.addEventListener("keydown", function(e){
   if(/INPUT|TEXTAREA|SELECT/.test((e.target || {}).tagName || "") || e.ctrlKey || e.metaKey || e.altKey) return;
   if(e.key === "Escape"){
+    if(document.body.classList.contains("atvoll") && window.atVoll){ atVoll(false); return; }
     var z = document.querySelector(".zoom"), m = document.getElementById("mmP").classList.contains("on");
     if(z || m){ if(z) z.remove(); openMenu(false); return; }
     if(document.querySelector(".gal,#bvOverlay:not([hidden])")) return;

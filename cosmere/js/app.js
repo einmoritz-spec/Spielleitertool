@@ -29,7 +29,9 @@ function bildPfad(buch, b, gross){ return "img/gal/" + buch + "/" + (gross ? "fu
 function bildOk(b){ return b[1] * b[2] >= 60000 && b[1] < 4 * b[2] && b[1] > .3 * b[2] && !/brotherwise|dragonsteel|roleplaying-game|cover-|skizze|^s041-02$|^s022-world-01$/.test(b[0]); }
 /* Bilder eines Abschnitts, die im Text noch nicht vorkommen: elegant am Ende des Abschnitts statt als Kapitelstreifen */
 function abschnittBilder(buch, von, bis, benutzt){
-  return bilderIn(buch, von, bis).filter(function(b){ return bildOk(b) && benutzt.indexOf(b[0]) < 0; }).slice(0, 6).map(function(b){ return {r:b[1] / b[2], tr:!!b[4], w:b[1], h:b[2], src:bildPfad(buch, b), gross:bildPfad(buch, b, 1)}; });
+  var D = window.COS_BILDDUP || {}, gesehen = {};
+  Object.keys(D).forEach(function(n){ if(benutzt.indexOf(n) >= 0) gesehen[D[n]] = 1; });
+  return bilderIn(buch, von, bis).filter(function(b){ if(!bildOk(b) || benutzt.indexOf(b[0]) >= 0) return false; var g = D[b[0]]; if(g){ if(gesehen[g]) return false; gesehen[g] = 1; } return true; }).slice(0, 6).map(function(b){ return {r:b[1] / b[2], tr:!!b[4], w:b[1], h:b[2], src:bildPfad(buch, b), gross:bildPfad(buch, b, 1)}; });
 }
 function bildStreifen(buch, von, bis, titel){
   var L = bilderIn(buch, von, bis).filter(bildOk); if(!L.length) return "";

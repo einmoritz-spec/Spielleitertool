@@ -127,7 +127,16 @@ var FillPDF = (function(){
               if(f.al === "center") t.setAlignment(L.TextAlignment.Center); else if(f.al === "right" || f.al === "end") t.setAlignment(L.TextAlignment.Right);
               t.setText(sauber(font, f.v));
               t.addToPage(page, Object.assign(r, {font:font, textColor:L.rgb(.07, .07, .07)}));
-              t.setFontSize(Math.max(o.seite ? 5 : 6, Math.min(f.multi ? 14 : 18, (f.fs || 12) * pt * sc)));
+              var gr = Math.max(o.seite ? 5 : 6, Math.min(f.multi ? 14 : 18, (f.fs || 12) * pt * sc));
+              /* Helvetica läuft breiter als die Bildschirmschrift: so weit verkleinern, dass der Text ins Feld passt */
+              var txt = sauber(font, f.v), passt = function(z){
+                if(!f.multi) return font.widthOfTextAtSize(txt.replace(/\n/g, " "), z) <= r.width - 4;
+                var zeilen = 0; txt.split("\n").forEach(function(abs){ var w = abs.split(" "), cur = ""; zeilen++;
+                  w.forEach(function(x){ var tt = cur ? cur + " " + x : x; if(font.widthOfTextAtSize(tt, z) > r.width - 4 && cur){ zeilen++; cur = x; } else cur = tt; }); });
+                return zeilen * z * 1.17 <= r.height - 2;
+              };
+              while(gr > 4 && txt && !passt(gr)) gr -= .25;
+              t.setFontSize(gr);
             });
           });
         }); }, Promise.resolve()).then(function(){ form.updateFieldAppearances(font); return doc.save(); });

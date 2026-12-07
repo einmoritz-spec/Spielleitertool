@@ -1233,3 +1233,7 @@ body.atvoll .atzoom button[data-z=v] svg{transform:rotate(180deg)}
 
 /* Seitentitel entfällt: Kopfzeile und Unterleiste nennen den Bereich bereits */
 .kkopf{display:none}
+/* Abschnittsüberschrift entfällt (steht schon in der Seitenleiste); nur die Seitenangabe bleibt klein oben rechts */
+.kab>h2{height:0;margin:0;padding:0;border:0;font-size:0;line-height:0;position:relative;overflow:visible}
+.kab>h2>*:not(.pg){display:none}
+.kab>h2 .pg{position:absolute;right:0;top:-18px;font-size:12px;line-height:1;z-index:2}

@@ -390,7 +390,8 @@ function cosBogen(S){
     ST.cur = c.id; sichern();
     return ('<div class="mbw v-' + (ST.ans || "auto") + ' set-' + S + '">' + leiste(c) + seiten(c) + breit(c) + "</div>").replace(/MBB\./g, N + ".");
   }
-  function nach(){ document.querySelectorAll(".mbp .mt,.mbp .mi").forEach(passen); }
+  function breitFit(){ document.querySelectorAll(".mbw .bsk input.kn").forEach(function(el){ el.style.fontSize = ""; var fs = 14; while(el.scrollWidth > el.clientWidth + 1 && fs > 8){ fs -= .5; el.style.fontSize = fs + "px"; } }); }
+  function nach(){ document.querySelectorAll(".mbp .mt,.mbp .mi").forEach(passen); breitFit(); }
   /* Schriftstaffelung: lange Einträge werden kleiner, nie abgeschnitten (in cqw, damit Druck und PDF gleich bleiben) */
   function passen(el){
     var p = el.closest(".mbp"); if(!p || !p.offsetWidth) return;
@@ -407,6 +408,7 @@ function cosBogen(S){
     document.querySelectorAll(".mbw [data-rk]").forEach(function(el){ el.classList.toggle("an", +el.dataset.n <= rang(c, el.dataset.rk)); });
     document.querySelectorAll(".mbw [data-zp]").forEach(function(el){ el.classList.toggle("an", +el.dataset.n <= n(c.zp[+el.dataset.zp])); });
     document.querySelectorAll(".mbw .mzk[onclick]").forEach(function(el){ var m = /zk\((\d)\)/.exec(el.getAttribute("onclick")); if(m) el.classList.toggle("an", !!c.met[+m[1]].z); });
+    breitFit();
     var ch = document.querySelector(".mbch a.on"); if(ch) ch.textContent = c.name || "Ohne Namen";
   }
   function i(el){

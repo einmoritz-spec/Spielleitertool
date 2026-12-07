@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1633sq";
+const VERSION = "v1634sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -360,6 +360,29 @@ const FILES = [
   "cosmere/js/data/mb/mb-legacy-k3.js",
   "cosmere/js/data/mb/mb-legacy-k4.js",
   "cosmere/js/data/mb/mb-legacy-k5.js",
+  "cosmere/js/data/mb/mb-legacy-k6.js",
+  "cosmere/img/gal/mb-legacy/ico-l-k6-anschlag.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k6-battle.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k6-campus.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k6-duell.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k6-hintergrund.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k6-kt.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k6-nebaal.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k6-pruefungen.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k6-raetsel.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k6-vorbereitung.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k6-wilko.webp",
+  "cosmere/img/mb/legacy-karte-6-1.webp",
+  "cosmere/img/mb/legacy-karte-6-2.webp",
+  "cosmere/img/mb/legacy-karte-6-3.webp",
+  "cosmere/img/mb/legacy-karte-6-raetsel.webp",
+  "cosmere/img/gal/mb-legacy/full/s120-elendel-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s117-desire-hungry-wilkos-lockbox-is-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s126-k-t-quiven-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s125-desire-hungry-marthis-elariel-tekiel-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s128-desire-hungry-pledge-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s132-desire-hungry-t3-inner-sanctum-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s134-desire-hungry-nebaal-revealed-01.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k5-abzeichen.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k5-chaos.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k5-feier.webp",

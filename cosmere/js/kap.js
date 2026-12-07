@@ -252,7 +252,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     }).join("");
     if (land && V.length && A.length > 1){
       if (vorn.indexOf('class="kueb"') < 0) return vorn;
-      var MAPS = [window.MTHEMA, window.OTHEMA, window.WTHEMA, window.GTHEMA].filter(Boolean);
+      var MAPS = [window.MTHEMA, window.OTHEMA, window.WTHEMA, window.GTHEMA, (window.HTHEMA || {})[location.hash.slice(1).split("/")[0]]].filter(Boolean);
       var R = A.filter(function(a){ return !MAPS.some(function(m){ return m[a.id]; }); });
       return vorn + (R.length ? '<div class="kregl"><h3>Regeln und Hintergrund</h3><div>' + R.map(function(a){ return '<a onclick="kapZu(\'' + a.id + '\')">' + inl(a.t) + "</a>"; }).join("") + "</div></div>" : "");
     }
@@ -292,6 +292,9 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       L.push({id:o.id, n:o.n, en:T.de, img:"orden/" + o.id + "-bild", ico:"orden/" + o.id + "-glyphe", c:T.c, c2:T.c, np:o.np, l:[["Spren", o.sp], ["Wogen", o.su]], mo:o.mo}); });
     if(b.art === "wogen"){ var w = finde(K, "wogen"); (w ? w.x : []).forEach(function(o){ var W = (window.WTHEMA || {})[o.id] || {o:[]}, O = window.OTHEMA || {};
       L.push({id:o.id, n:o.n, en:W.sub, img:"wogen/" + o.id + "-bild", frei:W.frei, ico:"wogen/" + o.id, c:(O[W.o[0]] || {c:"226,197,138"}).c, c2:(O[W.o[1]] || {c:"226,197,138"}).c, l:[["Attribut", o.att], ["Orden", o.or]], mo:o.kurz}); }); }
+    if(b.art === "pfade"){ var HS = ((window.HTHEMA || {})[location.hash.slice(1).split("/")[0]]) || {};
+      K.abschnitte.forEach(function(a){ var T = HS[a.id]; if(!T) return; var D = pfadDaten(a);
+        L.push({id:a.id, n:a.t, en:"", img:T.img || (D.p && D.p.bg), fig:!T.img && D.p ? D.p.fig : null, c:T.c, c2:T.c, l:[["Startskill", D.sk], ["Spezialisierungen", D.sp.join(" · ")]]}); }); }
     if(b.art === "geborene") K.abschnitte.forEach(function(a){ var T = (window.GTHEMA || {})[a.id]; if(!T) return; var p = null; (a.b || []).forEach(function(x){ if(x && x.t === "pfad") p = x; });
       if(p) L.push({id:a.id, n:ohneEra(a.t), en:T.en, img:p.bg, fig:p.fig, c:T.c, c2:T.c2, l:[["Startskill", p.sk]]}); });
     return '<div class="kueb" data-c="' + (b.c || "226,197,138") + '" data-bg="' + (b.bg || "") + '">' + (b.h ? '<div class="kuh"><div class="kuht">' + inl(b.h) + "</div>" + (b.x && typeof b.x === "string" ? "<p>" + inl(b.x) + "</p>" : "") + "</div>" : "") +
@@ -368,12 +371,33 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     seiteSchlank(W);
   };
   /* Metallgeborenen-Pfade (Mistborn): Pfadkasten als großer Kopfbereich, Seite in den Farben des Pfads */
-  window.geboreneThema = function(){
-    var G = window.GTHEMA, K = window.__kapK; if(!G || !K) return;
-    var s = document.querySelector(".ktext > .kab"), id = s && s.id.replace("kab-", ""), T = G[id]; if(!T) return;
-    var P = s.querySelector(".kpfad"); if(!P) return;
-    var A = K.abschnitte.filter(function(a){ return a.id === id; })[0] || {};
-    var bg = (P.querySelector(".kpfb").style.backgroundImage || "");
+  /* Heroische Pfade (beide Systeme): wie die Metallgeborenen, bei Stormlight wird der Pfadkasten aus Bild und Text gebaut */
+  function pfadDaten(A){ var sk = "", sp = [], p = null;
+    (A.b || []).forEach(function(b){ if(b && b.t === "pfad" && !p) p = b;
+      if(typeof b === "string"){ var m = /\*\*Startskill: ([^.*]+)\.\*\*/.exec(b); if(m && !sk) sk = m[1]; }
+      if(b && b.t === "dl" && !sp.length) sp = b.x.map(function(r){ return String(r[0]).replace(/\.$/, ""); }); });
+    if(p){ sk = p.sk || sk; sp = (p.spez || []).map(function(s){ return s.n; }); }
+    return {p:p, sk:sk, sp:sp}; }
+  window.heldenThema = function(){
+    var H = window.HTHEMA, K = window.__kapK; if(!H || !K || K.id !== "pfade") return;
+    var sys = location.hash.slice(1).split("/")[0], M = H[sys] || {};
+    var s = document.querySelector(".ktext > .kab"), id = s && s.id.replace("kab-", ""), T = M[id]; if(!T) return;
+    var A = K.abschnitte.filter(function(a){ return a.id === id; })[0] || {}, D = pfadDaten(A);
+    var P = s.querySelector(".kpfad");
+    if(!P){
+      P = document.createElement("div"); P.className = "kpfad";
+      var lead = s.querySelector(":scope > p");
+      P.innerHTML = '<div class="kpfb" style="background-image:url(img/' + T.img + '.webp)"></div><div class="kpft"><span class="kpfk">Heroischer Pfad</span></div>';
+      var ft = P.querySelector(".kpft"); if(lead) ft.appendChild(lead);
+      if(D.sk) ft.insertAdjacentHTML("beforeend", '<div class="kpfs"><em>Startskill</em><b>' + esc(D.sk) + "</b></div>");
+      if(D.sp.length) ft.insertAdjacentHTML("beforeend", '<div class="hspz"><em>Spezialisierungen</em>' + D.sp.map(esc).join(" · ") + "</div>");
+      var h = s.querySelector("h2"); if(h) h.after(P); else s.prepend(P);
+    }
+    kastenKopf(s, P, A, {c:T.c, c2:T.c, en:""}, T.bg ? "url(img/" + T.bg + ".webp)" : null);
+    seiteSchlank(M);
+  };
+  function kastenKopf(s, P, A, T, bgUrl){
+    var bg = bgUrl || (P.querySelector(".kpfb").style.backgroundImage || "");
     var b = document.body; b.classList.add("th", "gt"); if(T.nebel) b.classList.add("gnebel");
     b.style.setProperty("--mcr", T.c); b.style.setProperty("--mcr2", T.c2); b.style.setProperty("--mta", bg);
     var nm = String(A.t || "").replace(/ ?\{ERA\d\}/g, ""), era = (String(A.t || "").match(/\{ERA\d\}/) || [""])[0];
@@ -382,6 +406,13 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     s.insertBefore(P, s.querySelector("h2") ? s.querySelector("h2").nextSibling : s.firstChild);
     var h2 = s.querySelector("h2"), pg = h2 && h2.querySelector(".pg");
     if(pg){ var p = document.createElement("div"); p.className = "okp"; p.appendChild(pg); P.appendChild(p); }
+  }
+  window.geboreneThema = function(){
+    var G = window.GTHEMA, K = window.__kapK; if(!G || !K) return;
+    var s = document.querySelector(".ktext > .kab"), id = s && s.id.replace("kab-", ""), T = G[id]; if(!T) return;
+    var P = s.querySelector(".kpfad"); if(!P) return;
+    var A = K.abschnitte.filter(function(a){ return a.id === id; })[0] || {};
+    kastenKopf(s, P, A, T);
     seiteSchlank(G);
   };
   window.kapFold = function(){ window.__kapZu = !window.__kapZu; var k = document.querySelector(".kap"); if(k) k.classList.toggle("zu", window.__kapZu); };

@@ -5,6 +5,7 @@ COS.kap("mb", {
   de: "Heroische Pfade",
   p: 73,
   abschnitte: [
+  { id: "uebersicht", t: "Übersicht", voll: 1, b: [{t:"kueb", art:"pfade", h:"Die Heroischen Pfade", c:"226,197,138", bg:"gal/mb-handbook/full/s083-ganzseitig-heroic-paths-opportunist-agent-key-01"}]},
     { id: "ueber", t: "Pfade und Talente nutzen", p: 73, b: [
       "Die Charaktere in Mistborn-Kampagnen sind Helden: Sie helfen Bedürftigen, retten Unschuldige und kämpfen gegen die Kräfte der Unterdrückung wie den Obersten Herrscher, Ruin und die Menge. Die sechs Heroischen Pfade in diesem Kapitel stehen für die alltäglichen Fähigkeiten, mit denen jeder Held seine Spuren in der Welt hinterlässt. Ob geschickter Agent, gelehrter Scholar oder unbeugsamer Warrior – dein Pfad und seine Talente stehen für die einzigartige Kombination aus Tricks und Techniken, mit der du dich durchs Leben auf Scadrial schlägst.",
       {t:"h", x:"Pfade und Talente nutzen"},

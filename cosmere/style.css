@@ -1739,3 +1739,9 @@ body.th .skap.skmin a.on .sico,body.th .skap.skmin a:hover .sico{opacity:1}
 body.th .kap.zu .skap .skz{display:none}
 .kug.einzeln{grid-template-columns:230px;justify-content:center;margin-top:10px}
 body.ov .kmb{margin:0 auto 40px;max-width:1000px;background:radial-gradient(ellipse at 50% 50%,rgba(197,158,87,.13),transparent 60%),rgba(7,9,13,.55);box-shadow:0 30px 80px -30px #000}
+body.gt .hspz{margin-top:14px;font-size:15px;color:#dfe5ea}
+body.gt .hspz em{display:block;font:600 10.5px var(--titel);font-style:normal;letter-spacing:.2em;text-transform:uppercase;color:rgb(var(--mcr));margin-bottom:2px}
+body.gt .kpfad .kpfb{background-position:50% 15%}
+.kug.pfade{grid-template-columns:repeat(6,minmax(0,1fr));gap:30px 20px}
+@media(max-width:1100px){.kug.pfade{grid-template-columns:repeat(3,minmax(0,1fr))}}
+body.gt .gti small:empty{margin:0 0 18px;height:0}

@@ -1,6 +1,7 @@
 COS.kap("sl", {
   id: "pfade", buch: "sl-handbook", en: "Heroic Paths", de: "Heroische Pfade", p: 69,
   abschnitte: [
+  { id: "uebersicht", t: "Übersicht", voll: 1, b: [{t:"kueb", art:"pfade", h:"Die Heroischen Pfade", c:"226,197,138", bg:"gal/sl-handbook/full/s104-105-doppelseite-heroic-paths-decisive-command-leader-key-01"}]},
   { id: "ueber", t: "Pfade und Talente nutzen", p: 69, b: [
     "Die Charaktere in Stormlight-Kampagnen sind Helden: Sie helfen Bedürftigen, retten Unschuldige und kämpfen gegen die steigende Flut von Odiums Macht. Die sechs Heroischen Pfade in diesem Kapitel stehen für die alltäglichen Fähigkeiten, mit denen jeder Held seine Spuren in der Welt hinterlässt. Ob geschickter Agent, gelehrter Scholar oder unbeugsamer Warrior – dein Pfad und seine Talente stehen für die einzigartige Kombination aus Tricks und Techniken, mit der du dich durchs Leben auf Roshar schlägst.",
     {t:"h", x:"Pfade und Talente nutzen"},

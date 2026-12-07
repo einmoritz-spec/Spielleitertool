@@ -272,6 +272,19 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   window.kapEl = function(id){ var e = document.getElementById(id);
     if(!e && window.__kapK){ var k = id.replace(/^(tal|sp)-/, ""), t = window.__kapK.abschnitte.filter(function(a){ return JSON.stringify(a.b).indexOf('"id":"' + k + '"') >= 0; })[0]; if(t){ window.__kapEl = id; kapZu(t.id); return; } }
     if(e){ scrollTo({top:e.getBoundingClientRect().top + scrollY - 120, behavior:"smooth"}); e.classList.remove("blink"); void e.offsetWidth; e.classList.add("blink"); } };
+  /* Metall-Detailseiten: ganze Seite im Stil des Metalls (Buntglas, Metallplatte, Farben) */
+  window.metallThema = function(){
+    var k = document.querySelector(".kab .kmk"), s = k && k.closest(".kab"), id = s && s.id.replace("kab-", ""), T = window.MTHEMA && MTHEMA[id];
+    if(!T) return;
+    var b = document.body, A = (window.__kapK.abschnitte.filter(function(x){ return x.id === id; })[0] || {});
+    b.classList.add("mt"); b.style.setProperty("--mcr", T.c); b.style.setProperty("--mcr2", T.c2);
+    b.style.setProperty("--mta", "url(" + T.a + ")"); b.style.setProperty("--mtf", "url(" + T.f + ")");
+    var sym = k.querySelector("i").style.backgroundImage;
+    var h = document.createElement("div"); h.className = "mvh";
+    var nm = String(A.t || "").replace(/ ?\{ERA\d\}/g, ""), era = (String(A.t || "").match(/\{ERA\d\}/) || [""])[0];
+    h.innerHTML = '<i style=\'background-image:' + sym.replace(/'/g, '"') + '\'></i><div><b' + (nm.length > 7 ? ' class="lang"' : "") + ">" + inl(nm) + "</b><small>" + esc(T.en) + (era ? " " + inl(era) : "") + "</small></div>";
+    k.appendChild(h); k.querySelector("i").style.backgroundImage = "";
+  };
   window.kapFold = function(){ window.__kapZu = !window.__kapZu; var k = document.querySelector(".kap"); if(k) k.classList.toggle("zu", window.__kapZu); };
   window.kapSpy = function(){
     var secs = [].slice.call(document.querySelectorAll(".kab")); if(!secs.length) return;

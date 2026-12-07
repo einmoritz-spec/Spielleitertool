@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1613sq";
+const VERSION = "v1614sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -332,6 +332,22 @@ const FILES = [
   "cosmere/js/data/mb/mb-wg-welt-c.js",
   "cosmere/js/data/mb/mb-wg-regionen-a.js",
   "cosmere/js/data/mb/mb-wg-regionen-b.js",
+  "cosmere/js/data/mb/mb-wg-regionen-c.js",
+  "cosmere/js/data/mb/mb-wg-regionen-d.js",
+  "cosmere/img/gal/mb-world-guide/full/s061-regions-cultures-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s067-regions-cultures-theres-never-dull-moment-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s068-new-seran-bilming-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s070-regions-cultures-friends-neighbors-majority-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s071-evolving-fashion-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s072-regions-cultures-terris-teenagers-practice-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s073-bleak-living-quarters-his-employees-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s075-regions-cultures-human-koloss-traders-negotiate-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s077-malwish-airfield-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s078-regions-cultures-malwish-01.webp",
+  "cosmere/img/gal/mb-world-guide/ico-karte2.webp",
+  "cosmere/img/gal/mb-world-guide/ico-enklave.webp",
+  "cosmere/img/gal/mb-world-guide/ico-roughs.webp",
+  "cosmere/img/gal/mb-world-guide/ico-maske.webp",
   "cosmere/img/gal/mb-world-guide/full/s038-regions-cultures-01.webp",
   "cosmere/img/gal/mb-world-guide/full/s038-regions-cultures-human-01.webp",
   "cosmere/img/gal/mb-world-guide/full/s038-regions-cultures-kandra-01.webp",

@@ -34,6 +34,26 @@
 <script src="js/app.js"></script>
 <script src="../shared/gsuche.js"></script>
 <script src="js/suche.js"></script>
+<!-- ETAPPE A: Charaktere – nur dieser Block wird von Etappe A bearbeitet -->
+<script src="js/etappe-a.js"></script>
+<!-- /ETAPPE A -->
+<!-- -->
+<!-- ETAPPE B: Domänen, Ausrüstung, Beute – nur dieser Block wird von Etappe B bearbeitet -->
+<script src="js/etappe-b.js"></script>
+<!-- /ETAPPE B -->
+<!-- -->
+<!-- ETAPPE C: Regeln, Spielleitung – nur dieser Block wird von Etappe C bearbeitet -->
+<script src="js/etappe-c.js"></script>
+<!-- /ETAPPE C -->
+<!-- -->
+<!-- ETAPPE D: Gegner, Begegnung – nur dieser Block wird von Etappe D bearbeitet -->
+<script src="js/etappe-d.js"></script>
+<!-- /ETAPPE D -->
+<!-- -->
+<!-- ETAPPE E: Kampagnenrahmen – nur dieser Block wird von Etappe E bearbeitet -->
+<script src="js/etappe-e.js"></script>
+<!-- /ETAPPE E -->
+<!-- -->
 <script>BV.init({ libBase:"../bookviewer/lib/", defaultBook:"dh_core", books:DH_BUECHER.map(function(b){ return {key:b.id, name:b.name+" ("+b.lang+")", off:b.off||0}; }), openSettings:function(){ openMenu(true); } });
 render();</script>
 <script>try{localStorage.setItem("gm_tool_mode_v1","daggerheart");}catch(e){} window.gmBook=function(){return {name:"Daggerheart Grundregelwerk",open:function(){BV.open("dh_core",1);}};};</script>

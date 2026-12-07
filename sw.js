@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1634sq";
+const VERSION = "v1635sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -361,6 +361,26 @@ const FILES = [
   "cosmere/js/data/mb/mb-legacy-k4.js",
   "cosmere/js/data/mb/mb-legacy-k5.js",
   "cosmere/js/data/mb/mb-legacy-k6.js",
+  "cosmere/js/data/mb/mb-legacy-k7.js",
+  "cosmere/img/gal/mb-legacy/ico-l-k7-feltrel.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k7-hintergrund.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k7-merid.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k7-nachspiel.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k7-schiesserei.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k7-stadt.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k7-ueberfall.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k7-wahrheit.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k7-weathering.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k7-zug.webp",
+  "cosmere/img/mb/legacy-karte-7-1.webp",
+  "cosmere/img/mb/legacy-karte-7-2.webp",
+  "cosmere/img/mb/legacy-karte-7-3.webp",
+  "cosmere/img/gal/mb-legacy/full/s155-striking-anvil-unity-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s142-striking-anvil-merid-roughs-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s147-striking-anvil-w4-dust-draft-saloon-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s150-striking-anvil-anvil-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s154-experimental-flamethrower-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s152-striking-anvil-striking-anvil-149-01.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k6-anschlag.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k6-battle.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k6-campus.webp",

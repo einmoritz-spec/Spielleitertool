@@ -27,7 +27,7 @@ function bilderIn(buch, von, bis){
 }
 function bildPfad(buch, b, gross){ return "img/gal/" + buch + "/" + (gross ? "full/" : "thumb/") + b[0] + ".webp"; }
 function bildStreifen(buch, von, bis, titel){
-  var L = bilderIn(buch, von, bis).filter(function(b){ return b[1] * b[2] >= 60000 && !/brotherwise|dragonsteel|roleplaying-game|cover-|skizze|^s041-02$|^s022-world-01$/.test(b[0]); }); if(!L.length) return "";
+  var L = bilderIn(buch, von, bis).filter(function(b){ return b[1] * b[2] >= 60000 && b[1] < 4 * b[2] && !/brotherwise|dragonsteel|roleplaying-game|cover-|skizze|^s041-02$|^s022-world-01$/.test(b[0]); }); if(!L.length) return "";
   return '<div class="bilderzeile"><h2>' + esc(titel || "Bilder") + '</h2><div class="bz">' + L.map(function(b){
     return '<img loading="lazy" class="' + (b[4] ? "tr" : "") + '" src="' + bildPfad(buch, b) + '" width="' + Math.round(190 * b[1] / b[2]) + '" height="190" alt="" onclick="zoom(\'' + bildPfad(buch, b, 1) + '\')">';
   }).join("") + "</div></div>";

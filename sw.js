@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1630sq";
+const VERSION = "v1631sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -357,6 +357,27 @@ const FILES = [
   "cosmere/js/data/mb/mb-legacy-chars.js",
   "cosmere/js/data/mb/mb-legacy-k1.js",
   "cosmere/js/data/mb/mb-legacy-k2.js",
+  "cosmere/js/data/mb/mb-legacy-k3.js",
+  "cosmere/img/gal/mb-legacy/ico-l-k3-aufwiegler.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k3-brand.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k3-duvall.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k3-ermittlung.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k3-hintergrund.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k3-hospital.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k3-kandor.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k3-kundgebung.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k3-verhandlung.webp",
+  "cosmere/img/mb/legacy-karte-3-1.webp",
+  "cosmere/img/mb/legacy-karte-3-2.webp",
+  "cosmere/img/gal/mb-legacy/full/s070-demand-safer-working-conditions-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s062-solve-worlds-problems-bezryl-terris-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s063-many-few-kandor-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s064-many-few-resolving-endeavor-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s066-many-few-kandor-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s067-many-few-collapsed-barracks-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s068-many-few-duvall-haught-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s076-many-few-time-skip-connection-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s075-many-few-demoux-01.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k2-ankunft.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k2-cadme.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k2-gaeste.webp",

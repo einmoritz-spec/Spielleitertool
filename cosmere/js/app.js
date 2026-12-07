@@ -73,7 +73,7 @@ function viewBereich(set, bid, uid, akt){
   return {html:h, unter:B.unter.map(function(x){ return [set + "/" + bid + "/" + x[0], x[1], x === u]; }), tab:bid};
 }
 function findeA(set, aid){ return COS_SET[set].abenteuer.filter(function(a){ return a.id === aid; })[0]; }
-function viewAbenteuer(set, aid, ti){
+function viewAbenteuer(set, aid, ti, akt){
   var A = findeA(set, aid); if(!A) return null;
   var buch = A.buch, last = A.bis || (A.teile ? A.teile[A.teile.length - 1][2] + 30 : A.p);
   var held = '<div class="aheld" style="background-image:url(img/' + A.bild + '.webp)"><div class="at"><small>' + esc(A.art) + "</small><h1>" + esc(A.en) + '</h1><div class="de">' + esc(A.de) + "</div></div>" + pgl(buch, A.p || A.teile[0][2]) + "</div>";
@@ -83,6 +83,8 @@ function viewAbenteuer(set, aid, ti){
   if(i >= 0 && A.teile[i]){
     var t = A.teile[i], bis = bisSeite(A.teile, i, last);
     var h = '<div class="kkopf"><div><h1>' + esc(t[1].replace(/^(Chapter|Part|Appendix) [\dA-Z]+: /, "")) + '</h1><div class="en">' + esc(t[0]) + " · " + esc(A.en) + "</div></div>" + pgl(buch, t[2]) + "</div>";
+    var KA = window.COS && COS.K[set] && COS.K[set][aid + "-" + i];
+    if(KA) return {html:h + kapHtml(KA, buch, akt) + bildStreifen(buch, t[2], bis, "Bilder und Karten"), unter:aUnter(set, A, i), kap:1};
     return {html:h + bildStreifen(buch, t[2], bis, "Bilder und Karten"), unter:aUnter(set, A, i)};
   }
   var k = '<div class="kacheln">' + A.teile.map(function(t, j){
@@ -114,7 +116,7 @@ function render(){
   else if((v === "sl" || v === "mb") && !h[1]){ cls = v + " start " + v + "start"; r = {html:v === "sl" ? viewSlStart() : viewMbStart()}; }
   else if(v === "sl" || v === "mb"){
     cls = v;
-    if(h[1] === "a") r = viewAbenteuer(v, h[2], h[3]);
+    if(h[1] === "a") r = viewAbenteuer(v, h[2], h[3], h[4]);
     else{ var B = finde(v, h[1]); if(B && !h[2]){ location.replace("#" + v + "/" + B.id + "/" + B.unter[0][0]); return; } r = viewBereich(v, h[1], h[2], h[3]); }
   }
   if(!r){ location.replace("#start"); return; }

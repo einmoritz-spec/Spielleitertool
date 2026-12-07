@@ -1,0 +1,3084 @@
+
+=== S. 384 (PDF 387) ===
+Appendix
+
+Animal Companions
+
+T
+
+hroughout your adventures in Scadrial’s
+two eras, your player character can encounter
+many forms of fauna, from mundane cats, dogs,
+horses, and ravens to the enigmatic mistwraiths. You
+might even befriend some of them—but probably not
+a mistwraith.
+Using Animal Companions
+
+When you complete a goal, the GM can reward you
+with an animal companion; this reward allows you to
+befriend and train a particular animal. Having such an
+animal companion also meets the prerequisites for the
+Hunter path’s Animal Bond talent.
+The following section presents companion stat blocks
+for some of the most common Scadrian animals, organized by tier. Following these stat blocks, you can find
+guidance on modifying them to represent other animals.
+
+Reading a Stat Block
+
+Animal companions follow the “Using Adversaries”
+rules in chapter 13 of this book. Like other stat blocks,
+your companion can also use the actions, free actions,
+and reactions in chapter 10; for example, to move,
+they use the Move action.
+
+Your Companion’s Behavior
+
+As with other NPCs, an animal companion is controlled by the GM, unless an effect (like the Hunter’s
+Animal Bond talent) gives you some ability to dictate
+their actions. However, your animal companion generally acts in your best interests and as your character
+requests, though a companion won’t act against their
+own instincts.
+
+Dropping to 0 Health
+
+When your animal companion drops to 0 health,
+they fall Unconscious, much like a PC. Unlike a PC,
+however, your companion can’t voluntarily regain
+consciousness. Instead, your companion can only be
+revived by recovering at least 1 health from another
+source, such as by rolling a recovery die during a
+short rest.
+
+If your companion falls Unconscious in a place where
+they can’t be safely recovered, it’s up to the GM what
+happens to them; depending on the circumstances,
+they might be permanently lost.
+Animal Companion
+Stat Blocks
+
+The following stat blocks are available as animal
+companion rewards. The Mistborn World Guide contains
+additional stat blocks you can use as companions with
+your GM’s permission; see “Customizing Stat Blocks”
+for details on doing so.
+
+Tier 1 Companions
+
+The following are recommended for tier 1 characters.
+
+Cat
+Tier 1 Minion – Small Animal
+
+Physical
+Cognitive
+Spiritual
+str
+def
+spd
+int
+def
+wil
+awa
+def
+pre
+1
+14
+3
+0
+10
+0
+3
+15
+2
+
+Health: 11 (8–14)
+Focus: 2
+Investiture: 0
+Movement: 30 ft.
+Senses: 20 ft. (sight)
+Physical Skills: Agility +4, Stealth +5
+Spiritual Skills: Perception +5, Persuasion +4, Survival +4
+
+Features
+
+Enhanced Senses. The cat gains an advantage on non-attack
+tests that rely on sight.
+
+Furtive Climber. Climbing and sneaking don’t cause the cat
+to become Slowed.
+
+Minion. The cat’s attacks can’t critically hit, and they’re
+immediately defeated when they suffer an injury.
+
+Nimble. The cat can move through enemy spaces and can
+end their turn in the same space as a willing character. While
+occupying the same space as another character, the cat can’t
+be grazed and attacks against the cat gain a disadvantage.
+
+Actions
+
+{A1} Strike: Bite. Attack +4, reach 5 ft., 1d4 + 4 keen damage.
+
+=== S. 385 (PDF 388) ===
+Raven
+Tier 1 Minion – Small Animal
+
+Physical
+Cognitive
+Spiritual
+str
+def
+spd
+int
+def
+wil
+awa
+def
+pre
+0
+13
+3
+1
+11
+0
+3
+14
+1
+
+Health: 10 (7–13)
+Focus: 2
+Investiture: 0
+
+Movement: 30 ft., fly 30 ft.
+Senses: 30 ft. (sight)
+Physical Skills: Agility +5, Stealth +4, Thievery +4
+Cognitive Skills: Deduction +3
+Spiritual Skills: Perception +5
+
+Features
+
+Enhanced Senses. The raven gains an advantage on non-
+attack tests that rely on sight.
+
+Minion. The raven’s attacks can’t critically hit, and they’re
+immediately defeated when they suffer an injury.
+
+Skyborn. The raven doesn’t trigger Reactive Strikes
+while flying.
+
+Swift Swipe. When the raven makes a Claw attack or Thievery
+test, if they moved at least 10 feet in a straight line toward
+the target this turn, they gain an advantage on the test.
+
+Actions
+
+{A1} Strike: Claw. Attack +5, reach 5 ft., 1d4 + 5 keen damage.
+
+Wolfhound
+Tier 1 Rival – Medium Animal
+
+Physical
+Cognitive
+Spiritual
+str
+def
+spd
+int
+def
+wil
+awa
+def
+pre
+3
+16
+3
+0
+11
+1
+3
+14
+1
+
+Health: 15 (11–19)
+Focus: 3
+Investiture: 0
+
+Movement: 40 ft.
+Senses: 40 ft. (smell)
+Physical Skills: Agility +4, Athletics +5
+Cognitive Skills: Intimidation +3
+Spiritual Skills: Perception +5, Survival +5
+
+Features
+
+Enhanced Senses. The wolfhound gains an advantage on
+non-attack tests that rely on smell.
+
+Actions
+
+{A1} Strike: Bite. Attack +5, reach 5 ft., 1d6 + 5 keen damage.
+On a hit, if the target is Large or smaller, the wolfhound can
+spend 1 focus to knock the target Prone, then move up to
+10 feet while dragging the target behind them.
+
+{FREI} Pack Instincts. While within 5 feet of an ally, the wolfhound
+can use the Gain Advantage action as {FREI} .
+
+{REAKT} On the Hunt. After an enemy within 30 feet of the
+wolfhound falls Prone, the wolfhound moves up to half their
+movement rate toward them.
+
+=== S. 386 (PDF 389) ===
+Lion
+Tier 2 Rival – Medium Animal
+
+Physical
+Cognitive
+Spiritual
+str
+def
+spd
+int
+def
+wil
+awa
+def
+pre
+4
+17
+3
+0
+12
+2
+3
+13
+0
+
+Health: 30 (24–37)
+Focus: 4
+Investiture: 0
+
+Movement: 40 ft.
+Senses: 40 ft. (sight)
+Physical Skills: Agility +5, Athletics +7, Stealth +6
+Cognitive Skills: Intimidation +5
+Spiritual Skills: Perception +6
+
+Features
+
+Ambusher. At the start of each scene, if the lion isn’t
+Surprised, they can make a Stealth test against the highest
+Spiritual defense among their enemies. On a success, the lion
+takes a fast turn before any other characters (this doesn’t
+count as their turn this round).
+
+Enhanced Senses. The lion gains an advantage on non-attack
+tests that rely on sight.
+
+Ruthless Predator. When the lion attacks and hits an enemy
+who hasn’t taken a turn yet this round, the attack deals an
+extra 1d8 damage.
+
+Actions
+
+{A1} Strike: Claw. Attack +7, reach 5 ft., 1d8 + 7 keen damage.
+
+{A2} Pounce (Costs 1 Focus). The lion jumps to an unoccupied
+space up to their movement rate away. If they land within
+5 feet of an enemy, the lion makes a Claw attack against
+them. On a hit, if the target is Medium or smaller, the lion
+knocks them Prone.
+
+Tier 2 Companions
+
+The following are recommended for tier 2 characters.
+
+Horse
+Tier 2 Rival – Large Animal
+
+Physical
+Cognitive
+Spiritual
+str
+def
+spd
+int
+def
+wil
+awa
+def
+pre
+3
+17
+4
+0
+11
+1
+3
+14
+1
+
+Health: 25 (19–31)
+Focus: 3
+Investiture: 0
+
+Movement: 40 ft.
+Senses: 20 ft. (sight)
+Physical Skills: Agility +7, Athletics +6
+Spiritual Skills: Perception +5
+
+Features
+
+Beast of Burden. The horse’s carrying capacity is 500 lb.
+
+Actions
+
+{A1} Strike: Hooves. Attack +6, reach 5 ft., 1d6 + 6 keen
+damage.
+
+{A2} Kick. Attack +6, reach 10 ft., 1d8 + 6 impact damage.
+On a hit, if the target is Medium or smaller, they’re pushed
+back 10 feet.
+
+{A2} Charge (Costs 1 Focus). The horse moves up to their
+movement rate in a straight line without triggering Reactive
+Strikes. During this movement, the horse can pass through
+the spaces of Medium and smaller enemies, trampling them
+underfoot. Each Medium or smaller enemy whose space the
+horse enters must succeed on a DC 15 Athletics test or be
+knocked Prone and take 2d6 impact damage.
+
+=== S. 387 (PDF 390) ===
+Customizing Stat Blocks
+
+The animal profiles presented in the previous sections
+are only a small sampling of iconic creatures from
+Scadrial’s rich ecology. If you want to represent other
+beasts in your adventures, you might simply call an
+existing stat block by a different name—perhaps your
+trusty steed isn’t a horse, but a giraffe!
+Alternatively, if your desired animal would have
+unique abilities that aren’t represented by an existing
+stat block, then with your GM’s permission, you can
+modify an existing stat block from this chapter, or
+you can modify an adversary stat block from another
+Cosmere RPG sourcebook (such as the “Animal
+Companions” appendix in the Stormlight Handbook).
+When doing so, consider the following:
+
+◆Rename the stat block to the desired animal.
+
+◆Work with your GM to either add new skills, features,
+
+and abilities, or to replace existing ones, sculpting
+statistics that are a good fit for the animal.
+
+◆Be sure to remove any features that aren’t a good fit
+
+for the desired animal. As a general rule, for each
+skill, beneficial feature, or custom action you add
+to your companion’s stat block, you should remove
+or decrease an existing one. Unless your GM says
+otherwise, the modified stat block should be roughly
+as powerful after the changes as it was before them.
+
+◆If your animal companion uses an adversary stat
+
+block from another Cosmere RPG sourcebook,
+remove any Opportunities and Complications
+section, as that section doesn’t apply to companion
+stat blocks.
+
+Example Customizations
+
+The following sections suggest features and actions
+you could apply to your animal companion, followed
+by examples of how you could adapt specific stat blocks
+to represent another animal.
+
+Example Features
+The following features can aid in representing various
+Scadrian fauna:
+
+Aquatic/Climber/Furtive/Spry (choose one).
+
+Swimming/climbing/sneaking/difficult terrain (choose
+one) doesn’t cause the animal to become Slowed.
+Carapace/Hide/Scales/Shell. Increase the animal’s
+
+deflect value by +2.
+
+Enhanced Senses. The animal gains an advantage
+
+on non-attack tests that rely on their primary sense.
+Evasive/Skyborn/Slippery (choose one). The animal
+
+doesn’t trigger Reactive Strikes while moving/flying/
+swimming (choose one).
+Fleet. Increase one or more of the animal’s movement
+
+rates by 10 feet.
+Flight. Grant the animal a flying rate of 30 feet.
+Hearty. Increase the animal’s health by 10.
+Jumper. The animal can jump twice as far as usual
+
+without making a test.
+Nimble. The animal can move through enemy spaces
+
+and can end their turn in the same space as a willing
+character. While occupying the same space as
+another character, the animal can’t be grazed, and
+attacks against the animal gain a disadvantage.
+Skilled. The animal gains an additional skill rank
+
+in one skill of your choice. This increases to two
+additional ranks when you reach tier 2, and to three
+additional ranks when you reach tier 3.
+Sleek. The animal counts as one size smaller when
+
+squeezing through smaller spaces.
+
+Some of the above features offer multiple options to
+pick from; you can choose these features more than
+once, picking a different effect each time. For example,
+you could pick both the Aquatic and Climber features,
+which affects your companion both when swimming and
+climbing. These features are intended as inspiration,
+and they aren’t all-encompassing, so feel free to work
+with your GM to create new ones.
+
+Example Actions
+If you’d like to adjust a stat block’s actions to better fit
+a different animal, that can be as simple as renaming
+the action or changing its damage type. For more
+significant changes, consider the following ideas:
+
+Increased Reach. Increase the reach of one attack
+
+by 5 feet (for example, from 5 feet to 10 feet).
+Powerful Attack. Increase the size of one attack’s
+
+damage dice (for example, from a d4 to a d6).
+Venomous Attack. Add the following effect to one
+
+attack: On a hit, the animal can spend 1 focus to
+cause the target to become Afflicted [1d4 vital] until
+the target recovers at least 1 health.
+
+=== S. 388 (PDF 391) ===
+Example Stat Block Changes
+To inspire your own modifications, this section presents
+examples of how you could adjust the stat blocks
+presented earlier to create a new animal companion.
+All features added in these examples appear in
+“Example Features.”
+Alligator
+To create an alligator, make the following changes to
+the lion stat block:
+
+◆Add Scales (+2 deflect).
+
+◆Add the Aquatic feature (allowing them to swim
+
+without becoming Slowed).
+
+◆Change the Claw attack to Bite (no changes
+
+to damage).
+
+◆Remove the Pounce action.
+
+◆Reduce their movement rate by 10 feet (to 30 feet).
+
+Dolphin
+To create a dolphin, make the following changes to
+the wolfhound stat block:
+
+◆Grant them a 40-foot swimming rate.
+
+◆Reduce their non-swimming movement rate by
+
+30 feet (to 10 feet).
+
+◆Change their primary sense from smell to hearing
+
+(including in their Enhanced Senses feature).
+
+◆Add the Slippery feature (avoiding Reactive Strikes
+
+while swimming).
+
+◆Add the Jumper feature (doubling their jump
+
+distance).
+
+◆Remove the Intimidation skill ranks.
+
+Falcon
+To create a falcon, make the following changes to
+the raven stat block:
+
+◆Add the Fleet feature (increasing their flying rate
+
+by 10 feet).
+
+◆Add the Skilled feature (choosing Survival as
+
+the skill).
+
+◆Make their Claw attack more powerful by increasing
+
+the damage die from 1d4 to 1d6 (see “Example
+Actions”).
+
+◆Remove the Deduction skill ranks.
+
+◆Remove the Thievery skill ranks.
+
+◆Remove the Swift Swipe feature.
+
+Snake
+To create a snake, make the following changes to
+the cat stat block:
+
+◆Add Scales (+2 deflect).
+
+◆Change their primary sense from sight to taste
+
+(including in their Enhanced Senses feature).
+
+◆Add the Sleek feature (helping them squeeze through
+
+smaller spaces).
+
+◆Make their Bite attack venomous (see “Example
+
+Actions”).
+
+◆Remove the Stealth skill ranks.
+
+◆Remove the Persuasion skill ranks.
+
+◆Remove the Furtive Climber feature.
+
+=== S. 389 (PDF 392) ===
+Glossary and Index
+
+action (▶): A task you undertake on your
+
+turn by using the specified number of
+actions. 76, 318–320
+advantage: Positive circumstances
+
+can grant an advantage on a test,
+allowing a character to choose a die
+from the upcoming test and roll two
+of it, then choose which result to use.
+61–62, 358
+adventure: A self-contained story within
+
+a campaign. 367
+adversary: An NPC who has a profile
+
+describing them and a stat block to
+use in gameplay. See also enemy.​
+359–363
+adversary actions: 362–363
+adversary feature: 362
+adversary module: 363
+adversary role: 360–361, 364–365
+adversary tier: 360, 364
+Afflicted (condition): You take damage
+
+over time. 310
+Agent (heroic path): A talented opera­
+
+tive who solves problems with a keen
+mind or deft hand. 78–85
+Agility (skill, uses Speed): Maneuver
+
+your environment and perform
+acrobatic feats. 65
+Aid ↻ (reaction): Spend 1 focus to help
+
+an ally, granting them an advantage. 321
+airship (reward): 272, 292
+Allomancy (Invested skill, Metallic Art,
+
+uses Willpower): One of Scadrial’s
+three Metallic Arts, Allomancy grants
+the ability to ingest and burn a metal,
+and in so doing, wield powerful
+Invested abilities. See also metals,
+Allomantic, and power, Allomantic.
+128–131, 161
+Allomancy, Aluminum (power,
+
+talent tree): Aluminum is burned to
+empty all of the Allomancer’s own
+Allomantic reserves. 172
+
+Allomancy, Atium (power): Atium
+
+is burned to see shadows of others’
+immediate futures—and to intuitively
+process and react to those potential
+futures. 173–175
+Allomancy, Bendalloy (power,
+
+talent tree): Bendalloy is burned to
+create a bubble of quickened time
+around the Allomancer. 176–178
+Allomancy, Brass (power, talent
+
+tree): Brass is burned to dampen
+emotions in others. 179–181
+Allomancy, Bronze (power, talent
+
+tree): Bronze is burned to detect the
+use of Allomancy—and with sufficient
+skill, to identify the pulses from
+different metals. 182–184
+Allomancy, Cadmium (power, talent
+
+tree): Cadmium is burned to create
+a bubble of slowed time around the
+Allomancer. 185–187
+Allomancy, Chromium (power,
+
+talent tree): Chromium is burned
+to drain the Allomantic reserves of
+someone the Allomancer touches.
+188–189
+Allomancy, Copper (power, talent
+
+tree): Copper is burned to hide the
+use of Allomancy in an area around
+the Allomancer. Burning copper also
+grants immunity to the emotional
+Allomancy of zinc and brass. 190–191
+Allomancy, Duralumin (power,
+
+talent tree): Duralumin is burned
+to expend the Allomancer’s own
+Allomantic reserves, manifesting their
+power in an explosive burst. 192–193
+Allomancy, Electrum (power, talent
+
+tree): Electrum is burned to reveal
+shadowy projections of what the Allomancer might do in the immediate
+future. 194–195
+
+Allomancy, Gold (power, talent
+
+tree): Gold is burned to reveal
+shadowy projections of who the Allomancer might’ve been if they’d made
+other choices in their past. 196–197
+Allomancy, Iron (power, talent
+
+tree): Iron is burned to Pull nearby
+metals toward the Allomancer.
+198–200
+Allomancy, Nicrosil (power, talent
+
+tree): Nicrosil is burned to expend
+the Allomantic reserves of someone
+the Allomancer touches, manifesting
+the target’s power in an explosive
+burst. 201–202
+Allomancy, Pewter (power, talent
+
+tree): Pewter is burned to enhance
+the Allomancer’s strength, agility,
+and endurance. 203–204
+Allomancy, Steel (power, talent
+
+tree): Steel is burned to Push nearby
+metals away from the Allomancer.
+205–207
+Allomancy, Tin (power, talent
+
+tree): Tin is burned to enhance the
+Allomancer’s senses. 208–209
+Allomancy, Zinc (power, talent
+
+tree): Zinc is burned to enflame
+emotions in others. 210–212
+Allomantic grenade (reward): A device
+
+that stores an Allomantic power to be
+released when the grenade is thrown.
+292–293
+Allomantic power: See power, Allo­
+
+mantic.
+Allomantically inert: Non-metal objects
+
+and those made of aluminum can’t be
+affected by Allomantic powers. 165,
+256, 275
+alloy: See metals, alloy.
+ally: A character who considers you with
+
+friendliness or neutrality. You aren’t
+your own ally. 325
+
+=== S. 390 (PDF 393) ===
+aluminum (rare metal): Unlike other
+
+metals, aluminum is Allomantically
+inert. See also Allomancy, Aluminum
+and Feruchemy, Aluminum. 165,
+167–171, 275–276
+Aluminum Gnat (Misting name): See
+
+also Allomancy, Aluminum. 172
+aluminum-lined hat (reward): 293
+always active (∞): A talent that’s al­
+
+ways active doesn’t require an action
+or other means to activate it. 76
+ammunition: 256, 275
+ancestry: Your ancestry can grant
+
+special talents and abilities. 18, 32
+ancestry talent: See talent, ancestry.
+ancestry, human: Humans are
+among the sapient humanoid species
+on Scadrial. 32
+ancestry, kandra: Kandra are among
+the sapient humanoid species on
+Scadrial. 33–37
+ancestry, koloss-blooded:
+Kolossblooded people are among the
+sapient humanoid species on Scadrial
+in Era 2. 38–39
+animal companion: See companion,
+
+animal.
+Archivist (Ferring name): See also
+
+Feruchemy, Copper. 229
+area attack: See attack, area.
+area effect: An effect that applies to
+
+all valid targets within a certain area.
+324–325, 328–329
+armor: 264–266
+
+armor expertise: See expertise,
+armor.
+armor trait: See trait, armor.
+Athletics (skill, uses Strength): Use
+
+your physical prowess and endurance
+to jump, climb, and perform other
+feats of strength. 65
+atium (God Metal, rare metal): See also
+
+Allomancy, Atium and Feruchemy,
+Atium. 167–171, 173–174
+attack: An attempt to deal damage to
+
+a target by making an attack test.
+321–326
+attack multiple targets: 322–323
+
+attack test: A special skill test that
+includes both a d20 and damage dice.
+The d20 determines if the attack hits,
+
+while the damage dice determine
+how much damage the attack deals.
+321–322
+attack, area: An attack that applies
+to all valid targets within a certain
+area. 323
+attack, improvised weapon: See
+weapon, improvised.
+attack, melee: An attack against a
+target within your reach using a non-
+ranged weapon. 322
+attack, ranged: An attack using a
+projectile or other means of attacking
+from a distance. 322
+attack, unarmed: 261
+attack, weapon: 322
+attribute: A number that represents
+
+your innate characteristics in a certain area. The six attributes include
+Strength, Speed, Intellect, Willpower,
+Awareness, and Presence. 20, 50–53
+attribute score, maximum: 27
+Augur (Misting name): See also
+
+Allomancy, Gold. 196
+automatic success: See success,
+
+automatic.
+Avoid Danger ↻ (reaction): Make an
+
+Agility test to evade an imminent
+threat. 321
+Awareness (attribute): A number that
+
+represents your wisdom and connection to the world. 52
+Banter ▷ (free action): Freely speak to
+
+characters near you. 320
+bendalloy (rare metal): See also
+
+Allomancy, Bendalloy and Feruchemy,
+Bendalloy. 167–171
+Blast (weapon trait): When you hit
+
+or graze with this weapon, you
+also graze other characters in its
+blast radius. Spend {OPP}
+to hit them
+instead. 257
+Blessing, kandra: See kandra Blessing.
+Bloodmaker (Ferring name): See also
+
+Feruchemy, Gold. 236
+Boss (adversary role): A challenging
+
+adversary who can threaten an entire
+party. 360, 364
+
+boxing: Boxings, a currency commonly
+
+used on Scadrial, are large coins
+made of precious metals like gold and
+silver. 254
+Brace ▶ (action): Take cover against
+
+incoming attacks, giving them a
+disadvantage. 319
+brass (common metal): See also
+
+Allomancy, Brass and Feruchemy,
+Brass. 167–171
+Brawler (Warrior specialty): 122–123
+bronze (common metal): See also
+
+Allomancy, Bronze and Feruchemy,
+Bronze. 167–171
+Brute (Ferring name): See also
+
+Feruchemy, Pewter. 241
+Burn action (Metallic Art action): Each
+
+Allomantic power grants a Burn
+action, which activates that power’s
+effects. 161
+cadmium (rare metal): See also Allo­
+
+mancy, Chromium and Feruchemy,
+Chromium. 167–171
+campaign: A long and evolving story
+
+that spans many sessions of gameplay. 13, 353, 367
+carrying capacity: Determined by
+
+Strength, this represents the heaviest
+weight you can comfortably carry.
+50–51
+cat (companion stat block): 384
+character: A person, sapient creature,
+
+non-sapient creature, or similar entity
+who acts within the story, such as a
+player character (PC) or non-player
+character (NPC). 7, 325
+character advancement: PCs
+advance by completing goals and by
+gaining levels, increasing their power
+and granting them access to new
+abilities. 13, 27–29, 368–369
+character creation: 17–26, 354
+character creation, higher-level:
+369–370
+character sheet: A regularly updated
+record of your PC’s statistics and
+unique abilities. 17–26, 402–404
+character size: Represents the area
+your character occupies and controls
+in combat. 325–326, 328–329
+
+=== S. 391 (PDF 394) ===
+charge: Used to power item effects. 253
+
+charge, metalmind: See metalmind
+charge.
+chromium (rare metal): See also Allo­
+
+mancy, Chromium and Feruchemy,
+Chromium. 167–171
+climb: 326
+clip: Worth a fraction of a boxing, clips
+
+are small coins made of common
+metals. 254
+Cognitive defense: See defense.
+cognitive skill: See skill, cognitive.
+Coinshot (Misting name): See also
+
+Allomancy, Steel. 205
+combat (scene type): A scene where
+
+the PCs engage in a physically hostile
+conflict. 305, 317–329
+combat difficulty: 364
+combat, building: 363–366
+common metals: See metals, common.
+companion (reward): An NPC who is
+
+devoted to a PC and generally acts to
+assist them. 286–288, 384–388
+companion, animal (reward):
+100–101, 384–388
+Complication ( {KOMP}
+): A negative narrative
+effect that applies to the current skill
+test. Usually gained via the plot die or
+a natural 1. 11, 62, 329, 357–358
+Complication bonus: A +2 or +4
+bonus to the current skill roll, gained
+when a Complication is rolled. 11
+Complication range: You gain a
+Complication if your d20 rolls within
+your Complication range; by default,
+this begins and ends at 1. 63
+Complication, adversary rolling a:
+363
+Compounder (Twinborn name): A
+
+colloquial name for a Twinborn whose
+Allomantic and Feruchemical metals
+are the same. 152
+condition: An effect, such as Deter­
+
+mined or Slowed, that affects a
+character for a specific duration.
+310–311
+connection: An NPC who a PC has an
+
+established relationship with and
+can likely call on for resources or
+help. Usually gained as a reward. 26,
+53, 286
+
+Connector (Ferring name): See also
+
+Feruchemy, Duralumin. 232
+contribution: A meaningful addition to a
+
+conversation. 332–333
+conversation (scene type): A scene
+
+that focuses on communicating
+something that’s important and has
+uncertain outcomes. 305, 331–337
+copper (common metal): See also
+
+Allomancy, Copper and Feruchemy,
+Copper. 167–171
+coppercloud: See Allomancy, Copper.
+Coppercloud (Misting name): See
+
+Smoker.
+cover: A nearby obstacle you can use the
+
+Brace action to shelter behind. 327
+Crafting (skill, uses Intellect):
+
+Ingeniously design, build, and repair
+objects. 65
+crafting items: 65, 273–279
+crafting with aluminum: 276
+crafting with nonstandard
+materials: 275
+crawl: 326
+critical hit: See hit, critical.
+cultural expertise: See expertise,
+
+cultural.
+Cumbersome (armor trait): If your
+
+Strength is lower than the specified
+value, you’re Slowed and gain a disadvantage on tests that use Speed. 266
+Cumbersome (weapon trait): If your
+
+Strength is lower than the specified
+value, you’re Slowed and gain a
+disadvantage on attacks. 257
+currency: 254
+damage: Damage reduces your current
+
+health but can be mitigated by your
+deflect value or other effects. 255,
+312, 321–322
+damage dice: Dice rolled with an
+attack test to determine how much
+damage it deals. 321–322
+damage type: 312
+Dangerous (weapon trait): While
+
+attacking with this weapon, a
+Complication can cause you to graze
+a nearby ally. 257
+dangerous terrain: Terrain that deals
+
+damage to characters within it. 327
+
+Deadly (weapon trait): While attacking
+
+with this weapon, you can spend an
+Opportunity to cause the target to
+suffer an injury. 257
+death of NPCs: 314, 361, 384
+death of PCs: 315, 369
+Deception (skill, uses Presence): Mis­
+
+lead and manipulate others through
+word or deed. 65
+Deduction (skill, uses Intellect): Un­
+
+derstand the world through careful
+observation and logical analysis. 66
+defense: Represents your resilience
+
+against attacks, coercion, and other
+unwanted effects. A character’s three
+defense values (Physical, Cognitive,
+and Spiritual) set the DC for tests
+against them. 26, 53
+Defensive (weapon trait): You can
+
+Brace without cover while wielding
+this weapon. 257
+deflect value: Reduce all impact, keen,
+
+and energy damage by this value.
+23, 53
+Depleted (condition): You don’t have
+
+access to the Investiture needed to
+use the specified power. 131, 310
+Determined (condition): You can add an
+
+Opportunity to a failed test. 310
+dice: 9–12
+
+die size: A die’s size is determined by
+how many sides it has. 64
+die, Metallic Art: See Metallic Art die.
+difficult terrain: Terrain that’s difficult to
+
+move through makes you Slowed. 327
+difficulty class (DC): To succeed on a
+
+skill test, your result must meet or
+exceed the roll’s DC. 59–60
+Diminished (condition): One of your
+
+attributes gains a temporary
+penalty. 310
+disabled characters: 58, 314–315, 380
+disadvantage: Negative circumstances
+
+can add a disadvantage to a test,
+allowing the character’s opponent to
+choose a die from the upcoming test
+and force the character to roll two
+of it, then use the undesirable result.
+61–62, 358
+
+=== S. 392 (PDF 395) ===
+Discipline (skill, uses Willpower): Act
+
+with composure, self-control, and
+clarity. 66
+Discovery (endeavor type): A scene
+
+that focuses on investigating the
+mysteries of magic, history, and
+current events. 342–344
+Discreet (weapon trait): This subtle
+
+weapon is easy to disguise and
+hide. 257
+Disengage ▶ (action): Move 5 feet with­
+
+out triggering Reactive Strikes. 319
+Disoriented (condition): Your senses
+
+are disrupted, making it hard to
+perceive and react. 310
+distance track: Used in a Pursuit
+
+endeavor to represent the distance
+between pursuer and target. 349
+Dodge ↻ (reaction): Spend 1 focus to
+
+evade an attack, giving it a disadvantage. 321
+downtime: In the downtime between
+
+scenes, PCs can engage in personal
+pursuits. 307–310
+Drink Vial ▶ (Metallic Art action): Drink
+
+a vial of metal flakes, recovering
+Investiture up to your maximum and
+enabling the use of those metals’
+Allomantic powers. 129
+Drop ▷ (free action): Let go of any num­
+
+ber of objects you’re holding. 320
+duralumin (rare metal): See also Allo­
+
+mancy, Duralumin and Feruchemy,
+Duralumin. 167–171
+Duralumin Gnat (Misting name): See
+
+also Allomancy, Duralumin. 192
+duration: 312
+
+duration, Metallic Art: 164–165
+electrum (rare metal): See also
+
+Allomancy, Electrum and Feruchemy,
+Electrum. 167–171
+endeavor (scene type): A scene that
+
+features the party sneaking, exploring, or similarly interacting with the
+environment more than with specific
+characters. 305, 339–351
+endeavor threshold: See threshold,
+collective and threshold, individual.
+enemy: A character who is inclined to
+
+oppose you. See also adversary. 325
+
+energy (damage type): Damage dealt
+
+by heat and energy; can be reduced
+by deflect. 312
+Enhanced (condition): One of your
+
+attributes gains a temporary bonus.
+311–312
+Envoy (heroic path): An insightful
+
+negotiator who adeptly influences
+others. 86–93
+equipment: 267–271
+Era 1: Includes the time period of the
+
+original Mistborn trilogy of novels. 6,
+371–373
+Era 2: Includes the time period of the
+
+Wax and Wayne trilogy of novels. 6,
+371–373
+event: Storytelling tool used to count
+
+down to a dramatic moment by tracking Opportunities and Complications.
+305–306, 358
+Exhausted (condition): You suffer a
+
+penalty on all skill tests. 311
+expert trait: See trait, expert.
+expertise: Your expertises represent
+
+areas of niche knowledge. Each
+expertise can be categorized as an
+armor, cultural, utility, weapon, or
+specialist expertise. 21, 54–56
+expertise, armor: An expertise
+informing your knowledge of how to
+maintain, wear, and create a certain
+type of non-Invested armor. 56
+expertise, cultural: An expertise
+informing your languages known,
+cultural knowledge, and perspectives
+on the world. 18, 40–47, 55
+expertise, specialist: A unique
+expertise in a restricted field of
+knowledge that most people have no
+access to. 56
+expertise, utility: An expertise
+informing your knowledge of a trade,
+tool, or similar technical field. 55
+expertise, weapon: An expertise
+informing your knowledge of how to
+maintain, wield, and create a certain
+weapon. 56
+
+Exploration (endeavor type): A scene
+
+that focuses on traversing an unpredictable and precarious environment,
+usually in search of something.
+345–346
+failing a test: See difficulty class (DC).
+Faithful (Envoy specialty): 90–91
+falling: 327
+fast turn: See turn, fast.
+Ferring (Metalborn path, talent tree):
+
+An Era 2 Metalborn who can wield
+one Feruchemical power. 148–151
+Feruchemical medallion (reward):
+
+A Feruchemical medallion grants
+its wearer limited access to a few
+Feruchemical powers. 293–294
+Feruchemical power: See power,
+
+Feruchemical.
+Feruchemist (Metalborn path, talent
+
+tree): An Era 1 Metalborn who can
+wield all Feruchemical powers.
+144–147
+Feruchemy (Invested skill, Metallic
+
+Art, uses Intellect): One of Scadrial’s
+three Metallic Arts, Feruchemy grants
+the ability to store a specific trait
+within a metalmind, then later tap
+it to augment your abilities. See also
+metals, Feruchemical, and power,
+Feruchemical. 128, 131, 161
+Feruchemy, Aluminum (power,
+talent tree): Aluminum is used to
+store Identity. 213–214
+Feruchemy, Atium (power, talent
+tree): Atium is used to store youth.
+215–216
+Feruchemy, Bendalloy (power,
+talent tree): Bendalloy is used to
+store sustenance. 217–218
+Feruchemy, Brass (power, talent
+tree): Brass is used to store warmth.
+219–221
+Feruchemy, Bronze (power, talent
+tree): Bronze is used to store wakefulness. 222–223
+Feruchemy, Cadmium (power,
+talent tree): Cadmium is used to
+store breath. 224–225
+
+=== S. 393 (PDF 396) ===
+Feruchemy, Chromium (power,
+talent tree): Chromium is used to
+store Fortune. 226–228
+Feruchemy, Copper (power,
+talent tree): Copper is used to store
+memories. 229–231
+Feruchemy, Duralumin (power,
+talent tree): Duralumin is used to
+store Connection. 232–233
+Feruchemy, Electrum (power, talent
+tree): Electrum is used to store
+determination. 234–235
+Feruchemy, Gold (power, talent
+tree): Gold is used to store health.
+236–237
+Feruchemy, Iron (power, talent
+tree): Iron is used to store weight.
+238–239
+Feruchemy, Nicrosil (power): Nicrosil is used to store Investiture. 240
+Feruchemy, Pewter (power,
+talent tree): Pewter is used to store
+strength. 241–242
+Feruchemy, Steel (power, talent
+tree): Steel is used to store physical
+speed. 243–245
+Feruchemy, Tin (power, talent tree):
+Tin is used to store senses. 246–248
+
+Feruchemy, Zinc (power, talent
+tree): Zinc is used to store mental
+speed. 249–250
+firearm: 263–264
+
+firearm, crafting a: 277–279
+Firesoul (Ferring name): See also
+
+Feruchemy, Brass. 219
+flying rate: Some characters can move
+
+using a flying rate instead of their
+usual movement rate. 326
+focus (resource): Determined by Will­
+
+power, focus is a resource pool that
+represents mental resolve. Focus can
+be spent to fuel abilities and resist
+influence. 26, 56, 333–334
+focus, running out of: 334
+Focused (condition): Your abilities
+
+require less focus than usual. 311
+food: 312
+forage: 69, 307
+forced movement: 327
+
+Fragile (armor trait): When hit, an
+
+Opportunity on the attack can cause
+the armor to break. 266
+Fragile (weapon trait): While attacking
+
+with this weapon, a Complication can
+cause the weapon to break. 257
+free action (▷): A task you undertake on
+
+your turn without spending an action.
+76, 320
+gain a level: See character advancement.
+Gain Advantage ▶ (action): Make a skill
+
+test to gain the upper hand, giving
+you an advantage on your next test
+against that enemy. 319
+game master (GM): The guiding sto­
+
+ryteller who prepares an adventure,
+narrates the action, plays the roles of
+NPCs, and adjudicates outcomes as
+the story unfolds. 7, 353–381
+Gasper (Ferring name): See also
+
+Feruchemy, Cadmium. 224
+GM: See game master.
+goal: A tangible objective you’re
+
+personally working toward. Each goal
+unlocks a reward when accomplished.
+23–24, 283–285, 368–369
+goal, advancing a: 283–284, 369
+goal, choosing a: 23–24, 283,
+368–369
+goal, concluding a: 284–285, 369
+goal, Construct Your Metalmind
+(Metalborn goal): 133
+goal, Metalborn: A special goal that
+allows you to unlock the full version of
+a Metalborn power, instead of using a
+nascent power. 132–133
+goal, organization: See organization
+goal.
+goal, Train Your Power (Metalborn
+goal): 133
+God Metal: See Metal, God.
+gold (rare metal): See also Allomancy,
+
+Gold and Feruchemy, Gold. 167–171
+Grapple 2 (action): Make an Athletics
+
+test against Physical defense to
+grab your opponent, making them
+Restrained. 320
+graze: When your attack misses, spend
+
+1 focus to instead deal damage equal
+to just your damage die. 322
+
+grid, using a: 327–329
+Grifter (Envoy specialty): 91–92
+Gunslinger (Warrior specialty):
+
+123–124
+hand free: 255
+harmonium (God Metal, rare metal):
+
+167–171
+Hazekiller (Hunter specialty): 98–99
+hazekiller rounds: 275–276
+health (resource): Determined by
+
+Strength, health is a resource
+pool that represents stamina and
+resistance to minor injuries. When
+your current health drops to 0, you
+become Unconscious and suffer an
+injury. 26, 56, 68, 312
+health, running out of: 315
+Heavy Weaponry (skill, uses Strength):
+
+Wield heavy weapons. 66
+helping with a test: See test, helping
+
+with a.
+Hemalurgic spike (reward): See also
+
+Hemalurgy. 288–292
+Hemalurgic spike, removing:
+289–290
+Hemalurgy (Metallic Art): The most
+
+sinister of Scadrial’s three Metallic
+Arts, Hemalurgy uses metal spikes to
+steal traits from victims. Those spikes
+are later implanted in other people
+to bestow the stolen traits. 251,
+288–292
+Heritage talent: See talent, Heritage.
+heroic path: See path, heroic.
+hide: See Stealth.
+hideout (reward): A hideout provides
+
+PCs and their allies a place to
+recuperate and reequip. 300–301
+hideout upgrade: A hideout can be
+upgraded for additional benefits.
+300–301
+hit: When your attack test succeeds, you
+
+deal damage equal to your damage
+die plus your skill modifier. 322
+hit, critical: When you hit with an
+attack and spend an Opportunity, you
+maximize the results of your damage
+dice. 322
+horse (companion stat block): 386
+
+=== S. 394 (PDF 397) ===
+Hunter (heroic path): A skilled
+
+sharpshooter and outdoorsperson
+who seeks and eliminates problems.
+94–101
+Immobilized (condition): You can’t
+
+move. 311
+impact (damage type): Damage dealt
+
+by crushing and bludgeoning; can be
+reduced by deflect. 312
+improvised weapon: See weapon,
+
+improvised.
+Indirect (weapon trait): This ranged
+
+weapon can be fired over cover and
+other obscuring terrain. 257
+influence: An attempt to change another
+
+character’s opinion or behavior
+through social tests or abilities. 324,
+333–334
+injury: A serious wound that hampers
+
+you in some way, gained from dropping to 0 health or other hazardous
+circumstances. 68, 313–315
+injury roll: When you’re injured, you
+make an injury roll to determine how
+serious the injury is. 313
+Inquiry (conversation type): A scene
+
+that focuses on one party trying to
+acquire information from another
+through conversation. 335
+Insight (skill, uses Awareness): Discern
+
+people’s feelings and see through
+deceptions. 66
+Intellect (attribute): A number repre­
+
+senting your applied intelligence and
+wit. 51
+Interact ▶ (action): Quickly manipulate
+
+an object you can reach, no test
+required. 319
+Intimidation (skill, uses Willpower):
+
+Induce fear in someone to secure
+their compliance. 67
+Inventor (Scholar specialty): 114–115
+Invested: A character or object is
+
+Invested if they’re infused by or
+drawing on Investiture, or if they’re
+otherwise connected to the Cognitive
+or Spiritual Realm. 129, 253
+
+Invested Art: Across the worlds of the
+
+cosmere, each Invested Art allows
+people to access Investiture in unique
+ways. See also Metallic Art. 161
+Invested skill: See skill, Invested.
+investigative web: The GM’s map of a
+
+Discovery scene, including potential
+clues and leads. 342
+Investigator (Agent specialty): 82–83
+Investiture: An energy that suffuses the
+
+cosmere and fuels powerful abilities.
+Scadrial’s Invested Arts are accessed
+through the use of various metals.
+See also Investiture (resource).
+129–131
+Investiture (resource): Determined by
+
+Awareness or Presence, Investiture
+is a resource pool that represents
+ability to hold and channel Investiture.
+Investiture can be spent to fuel
+Allomantic abilities. 57, 129–131
+Investiture, running out of: 129–131
+iron (common metal): See also
+
+Allomancy, Iron and Feruchemy, Iron.
+167–171
+Ironpull: See Iron Allomancy.
+item drawback: 274, 278
+item upgrade: 274-275, 278
+jump: 65, 326
+Kandra (talent tree): See also ancestry,
+
+kandra. 35–37
+kandra Blessing: A pair of Hemalurgic
+
+spikes known as a Blessing grant a
+kandra sapience and other benefits.
+34–35, 291
+kandra True Body (reward): Many
+
+kandra wear artificial bones for
+their aesthetic or practical benefits.
+34, 294
+keen (damage type): Damage dealt by
+
+slicing, puncturing, or impaling; can
+be reduced by deflect. 312
+key talent: See talent, key.
+koloss blade (reward): 261
+Koloss-Blooded (talent tree): See also
+
+ancestry, koloss-blooded. 38–39
+Leader (heroic path): A poised
+
+commander who directs and guides
+others to be their best. 102–109
+
+Leadership (skill, uses Presence):
+
+Inspire and command others. 67
+Leecher (Misting name): See also
+
+Allomancy, Chromium. 188
+lerasium (God Metal, rare metal):
+
+167–171, 295
+level: A number indicating how powerful
+
+you are; new PCs usually start at level
+1 and can eventually advance to level
+20 or higher. 26–28, 368
+level up: See character advancement.
+lifting capacity: Determined by
+
+Strength, this represents the heaviest
+weight you can lift. 50
+Light Weaponry (skill, uses Speed):
+
+Wield light weapons. 67
+line of effect: Abilities that require
+
+line of effect can only be used if an
+imaginary straight line could connect
+you and your target. 324, 328
+lines and veils: Safety tool to help
+
+players communicate which topics
+should be avoided or only hinted at
+during play. 378
+lion (companion stat block): 386
+Loaded (weapon trait): This weapon
+
+expends ammunition and must be
+reloaded after the number of shots
+specified by this trait. 257
+lodging: 272, 300
+long range: See range, long and short.
+long rest: See rest, long.
+Lore (skill, uses Intellect): Recall
+
+information about science, history,
+religion, and other topics. 67
+Lurcher (Misting name): See also
+
+Allomancy, Iron. 198
+main hand: See weapon, wielding a.
+malatium (God Metal, rare metal):
+
+167–171
+Mastermind (Leader specialty):
+
+106–107
+medallion, Feruchemical (reward): See
+
+Feruchemical medallion.
+Medicine (skill, uses Intellect): Heal
+
+people or similarly utilize your understanding of the body and mind. 68
+melee attack: See attack, melee.
+melee weapon: See weapon, melee.
+
+=== S. 395 (PDF 398) ===
+Mentor (Envoy specialty): 92–93
+Metalborn: A person with inherited Allo­
+
+mantic or Feruchemical abilities. 127
+Metalborn goal: See goal, Metalborn.
+Metalborn path: See path, Metalborn.
+Metallic Art: The three Metallic
+
+Arts—Allomancy, Feruchemy, and Hemalurgy—are Invested Arts that use
+Scadrial’s metals to wield fantastical
+powers. 161
+Metallic Art die: As your ranks in
+Allomancy or Feruchemy increase,
+you can roll a larger Metallic Art
+die, increasing the effects of some
+abilities. 163
+Metallic Art limit: As your ranks in
+Allomancy or Feruchemy increase,
+you can spend a greater amount of
+resources on some abilities. 163
+Metallic Art range: As your ranks in
+Allomancy or Feruchemy increase, so
+does the range of some abilities. 163
+Metallic Art skill: See skill, Invested.
+metalmind: A metal object carried by
+
+a Feruchemy user, which stores the
+Feruchemical trait corresponding to
+that Feruchemical metal. 131, 133
+metalmind charge: A Feruchemical
+power’s Store action adds a charge
+to its metalmind, which can later be
+expended using that power’s Tap
+action. 131, 253
+metalminds and resting: 131, 307
+metalminds, backup: 131, 133
+metalminds, crafting: See also goal,
+Construct Your Metalmind. 276–277
+metalminds, repairing and
+replacing: 133, 276–277
+metalminds, using multiple: 131
+metalmind, unkeyed (reward): An
+
+unkeyed metalmind can be used
+by anyone with the corresponding
+Feruchemical power. 294
+metalmind, unsealed: See Feruchemical
+
+medallion.
+metals: Scadrial’s Invested Arts are
+
+accessed through the use of various
+metals. See also Metallic Art. 166–167
+
+metals, Allomantic categories of:
+Allomancers classify most metals as
+either physical, mental, enhancement, or temporal metals, based
+on the type of effect produced by
+burning that metal. 166–169
+metals, alloy: See metals, paired.
+metals, burning: See Burn action.
+metals, cognitive: See metals,
+Feruchemical categories of.
+metals, common: Metals that are
+easy to acquire in both eras. These
+include physical metals and mental
+metals. 167
+metals, enhancement: See metals,
+Allomantic categories of.
+metals, Feruchemical categories of:
+Feruchemists classify most metals as
+either physical, cognitive, spiritual, or
+hybrid metals, based on the type of
+trait that metal can store. 167–171
+Metals, God: A God Metal is an
+exceedingly rare metal comprised of
+a Shard’s Investiture in physical form.
+167
+metals, hybrid: See metals,
+Feruchemical categories of.
+metals, impure: Burning unpurified
+metal can make an Allomancer sick.
+130
+metals, internal and external: 166
+metals, managing: 130
+metals, mental: See metals, Allomantic categories of.
+metals, paired: Most metals are
+categorized in pairs that include a
+pure metal and an alloy of that metal.
+166–167
+metals, physical: See metals,
+Allomantic categories of, and metals,
+Feruchemical categories of.
+metals, Pulling and Pushing: 166
+metals, pure: See metals, paired
+metals, rare: Metals that are
+difficult to acquire (and usually only
+available in one era). These include
+the Allomantic enhancement metals,
+temporal metals, and God Metals.
+131, 167
+
+metals, recurring supplies of rare
+(reward): 295
+metals, spiritual: See metals,
+Feruchemical categories of.
+metals, temporal: See metals,
+Allomantic categories of.
+metals, vial of: 129, 267
+metals, windfalls of rare (reward):
+295
+milestone: Achieved when your PC
+
+makes a significant decision that
+helps advance your goal. You need
+three milestones to complete a
+goal. 283
+miniatures, playing with: 327–329
+Minion (adversary role): A weak adver­
+
+sary who is easily defeated. 360, 364
+miss: When your attack test fails, you
+
+deal no damage. See also graze. 322
+Mission (endeavor type): A scene that
+
+focuses on urgent and tactically
+complex action such as infiltrations,
+heists, or rescues. 346–347
+Mistborn (Metalborn path, talent
+
+tree): An Era 1 Metalborn who can
+wield all Allomantic powers. 138–144
+mistcloak (reward): 266, 292
+mistcoat (reward): 266, 292
+Misting (Metalborn path, talent tree):
+
+A Metalborn of either era who can
+wield one Allomantic power. 134–143
+module: See adversary module.
+Momentum (weapon trait): If you move
+
+10 feet straight toward your target
+before attacking with this weapon,
+you gain an advantage. 257
+mount: 272, 329
+Move ▶ (action): Move a distance up to
+
+your movement rate. 319
+movement rate: Determined by
+Speed, this represents how fast and
+far you can move under pressure. 51,
+326
+moving: 325–328
+nascent power: See power, nascent.
+natural 20 and natural 1: A d20 roll
+
+that shows the number 20 or 1
+on the die. Natural 20s add an
+Opportunity, while natural 1s add
+a Complication. 12
+
+=== S. 396 (PDF 399) ===
+Negotiation (conversation type): A
+
+scene that focuses on multiple par-
+ties attempting to obtain something
+from each other through conversa-
+tion and parleying. 335
+Nicroburst (Misting name): See also
+
+Allomancy, Nicrosil. 201
+nicrosil (rare metal): See also
+
+Allomancy, Nicrosil and Feruchemy,
+Nicrosil. 167–171
+non-Invested: A character or object is
+
+non-Invested if they’re not infused
+by or similarly drawing on Investi-
+ture. 129
+non-player character (NPC): Any char-
+
+acter who isn’t a player character. 7
+note: Worth 10 boxings or more, notes
+
+are paper bills. 254
+NPC: See non-player character.
+object: Something that could
+
+reasonably be moved but that isn’t
+a character. 325
+object size: Represents the area an
+object occupies. 326
+obscured sense: See sense, obscured.
+obstacle: A phrase describing a personal
+
+challenge that stands in your charac-
+ter’s way time and time again. 23, 282
+Offhand (weapon trait): Striking with
+
+this weapon in your offhand only
+costs 1 focus. 257
+offhand: See weapon, wielding a.
+Officer (Leader specialty): 107–108
+one-shot: A story that begins and ends
+
+in a single session of gameplay. 13
+Opportunity ( {OPP}
+): A beneficial narrative
+effect that applies to the current skill
+test. Usually gained via the plot die or
+a natural 20. 11, 62, 329, 357–358
+Opportunity range: You gain an
+Opportunity if your d20 rolls within
+your Opportunity range; by default,
+this begins and ends at 20. 63
+Opportunity, adversary rolling an:
+363
+opposed test: See test, opposed.
+Oracle (Misting name): See also
+
+Allomancy, Electrum. 194
+
+organization (reward): A powerful
+
+group who provides support to
+member PCs. 297–300
+organization goal: When a PC
+completes an organization goal, they
+receive the reward of an organization
+upgrade that increases the benefits
+of membership. 297
+organization scale: An organiza-
+tion’s scale determines how many
+goals its members can maintain. 297
+organization upgrade: 298
+overstimulation: See sense, super-
+
+natural.
+party: A group of PCs who adventure
+
+together. 7
+path: A themed collection of talents that
+
+can be progressively chosen to reflect
+your training, experiences, and
+abilities. 18–19, 73–75
+path, heroic: A path that grants
+mundane, non-Invested abilities.
+18–19, 73–125
+path, Metalborn: A path that grants
+Allomantic or Feruchemical powers.
+18–19, 127–159
+path, starting: When you choose
+a starting path during character
+creation, this determines your first
+path and grants you a starting skill
+and key talent. 18, 75
+patron (reward): A powerful NPC who
+
+provides support in exchange for a
+PC’s service. 296
+PC: See player character.
+Perception (skill, uses Awareness):
+
+Notice details about your surround-
+ings. 68
+Persuasion (skill, uses Presence):
+
+Appeal to others through charisma
+and reason. 68
+pewter (common metal): See also
+
+Allomancy, Pewter and Feruchemy,
+Pewter. 167–171
+Pewterarm (Misting name): See also
+
+Allomancy, Pewter. 203
+Physical defense: See defense.
+physical skill: See skill, physical.
+pickpocket: 69
+
+Pierce (weapon trait): This weapon’s
+
+damage can’t be reduced by
+deflect. 257
+Pinnacle (Ferring name): See also
+
+Feruchemy, Electrum. 234
+player character (PC): A character cre-
+
+ated and controlled by a player. 7, 17
+plot die: A custom six-sided die that can
+
+add unforeseen Opportunities or
+Complications to an important skill
+test. 10, 355–356
+Politico (Leader specialty): 108–109
+power: A remarkable Metalborn ability
+
+(or other Invested ability), generally
+unlocked via a path. 161–166
+power, Allomantic: People who wield
+Allomancy use one or more Alloman-
+tic powers. 161–162, 172–212
+power, ending a: 164
+power, Feruchemical: People who
+wield Feruchemy use one or more
+Feruchemical powers. 161–162,
+213–250
+power, maintaining a: 164
+power, nascent: A limited version of
+an unpracticed power. 127, 132, 162
+prerequisite: Criteria you must meet
+
+before selecting or benefiting from
+certain talents and other abilities.
+28, 75
+Presence (attribute): A number that
+
+represents your charisma and
+bearing. 53
+Presentable (armor trait): This armor is
+
+acceptable to wear in a non-military
+context. 266
+primary sense: See sense, primary.
+profile: A description of an adversary,
+
+including background information
+and combat tactics. 359
+Prone (condition): You’re lying on
+
+the ground and can’t move quickly,
+making you vulnerable to melee
+attacks. 311
+Pulser (Misting name): See also
+
+Allomancy, Cadmium. 185
+pure metals: See metals, pure.
+purpose: A phrase describing your
+
+character’s drive and reason for
+being. 23, 281
+
+=== S. 397 (PDF 400) ===
+Pursuit (endeavor type): A scene that
+
+focuses on one party chasing another.
+348–349
+Quickdraw (weapon trait): You can draw
+
+this weapon as a free action. 257
+raise the stakes: Signify the narrative
+
+importance of a skill test by rolling a
+plot die with it. 10, 355
+range: The farthest distance an
+
+effect can reach from its origin. 256,
+324–325, 328
+range, long and short: 324
+ranged attack: See attack, ranged.
+ranged weapon: See weapon,
+ranged.
+rare metals: See metals, rare.
+raven (companion stat block): 385
+reach: A special range that requires
+
+targets be in your line of effect and
+within 5 feet of you. Some weapons
+and effects can increase your reach.
+256, 324
+reaction (↻): A response to a trigger
+
+that happens any time during a
+round. To react, you must spend your
+reaction. 76, 318, 320–321
+Reactive Strike ↻ (reaction): Spend 1
+
+focus to make a melee attack against
+a retreating enemy. 321
+Ready (▶ varies) (action): Prepare one
+
+of your other actions to respond to
+something else happening on the
+battlefield. 320
+Rebel (Agent specialty): 83–84
+Recover 2 (action): Take a break
+
+during combat, rolling your recovery
+die. 320
+recovery die: Determined by Willpower,
+
+this represents how efficiently you recover health and focus. 52, 306–307
+resist influence: When influenced by
+
+another character, spend 2 focus to
+remain unaffected by the attempt.
+324, 333–334
+resonance: 152, 154
+rest, long: An 8-hour-long period of
+
+relaxation that restores all health and
+focus. 307
+
+rest, short: A 1-hour-long period of re­
+
+laxation, during which characters can
+roll their recovery die or undertake
+other activities. 306–307
+Restrained (condition): You can’t move
+
+willingly and your restraints make
+tests difficult. 311
+reward: When you conclude a goal, you
+
+gain a powerful reward such as a
+companion, a patron, or a valuable
+item. 23–24, 285–286, 368–369
+Rioter (Misting name): See also
+
+Allomancy, Zinc. 210
+Rival (adversary role): An adversary
+
+with no special rules related to their
+role. 360, 364
+roleplaying game (RPG): A collabora­
+
+tive experience of storytelling and
+imagination, joined by one or more
+player characters (PCs) and guided by
+a game master (GM). 7, 303–304
+roleplaying, first-person: Describing
+your character using first-person
+pronouns, subjectively narrating your
+actions and thoughts as if you are
+them. 303
+roleplaying, third-person: Describing your character using third-person
+pronouns, objectively narrating their
+actions and thoughts and referring to
+them by name. 304
+round: Each character in a scene can
+
+take one turn during each round.
+During combat, a round lasts
+approximately ten seconds. 317,
+331–332, 340
+safety guide: 377–381
+safety tools: Resources to support a
+
+fun and safe roleplaying environment. 378
+savantism, Allomantic: 134, 136
+scene: A scene focuses on a partic­
+
+ular sequence of events and the
+outcomes of each PC’s actions
+during that time. Scene types
+include combats, conversations, and
+endeavors. 305
+Scheme (conversation type): A scene
+
+that focuses on one party trying to
+dupe another. 336
+
+Scholar (heroic path): An adroit thinker
+
+who excels at planning and building.
+110–117
+Seeker (Misting name): See also
+
+Allomancy, Bronze. 182
+sensing a target: You sense someone
+
+or something if you can perceive it
+with your vision, hearing, smell, touch,
+or other senses, as determined by
+your primary sense and senses range.
+57–58, 324
+sense, obscured: When your primary
+sense is overwhelmed, such as by a
+roaring crowd or pitch-black night,
+you can’t sense beyond your senses
+range. 58
+sense, primary: Your primary sense
+is the one you most heavily rely on to
+navigate the world, such as sight or
+hearing. 57
+sense, supernatural: Supernatural
+abilities can grant extra sensory
+information, but using them risks
+overstimulation. 58
+senses range: Determined by Awareness, this represents how far you can
+perceive when your primary sense is
+obscured. 58
+Sentry (Ferring name): See also
+
+Feruchemy, Bronze. 222
+session: A period of gameplay usually
+
+lasting around two to four hours.
+8, 358
+session zero: A game session before the
+
+launch of a campaign, during which
+the players create characters, and the
+GM and players set expectations for
+the campaign to come. 377
+Sharpshooter (Hunter specialty):
+
+99–100
+short range: See range, long and short.
+short rest: See rest, short.
+Shove 2 (action): Make an Athletics
+
+test against Physical defense to
+attempt to forcibly move another
+character 5 feet. 320
+Single-Use (weapon trait): After
+
+use, this weapon is permanently
+expended. 257
+
+=== S. 398 (PDF 401) ===
+skill: When you make a test, you use
+
+either one of eighteen basic skills
+or a remarkable Invested skill to
+determine how skilled you are in that
+area. 21, 59–71
+skill modifier: A number that
+represents your overall aptitude in a
+skill, determined by your associated
+attribute plus any ranks in that skill.
+21, 59
+skill rank: To represent your growing
+experience, you can eventually gain
+up to 5 ranks in a skill and increase
+that skill modifier accordingly. 21, 59
+skill rank, maximum: 28
+skill test: See test, skill.
+skill, cognitive: A skill that uses
+the Intellect or Willpower attribute.
+These appear in the second column of
+
+the character sheet. 49
+skill, Invested: A skill available only
+to characters who wield an Invested
+Art. The Invested skills in the
+Mistborn setting are Allomancy and
+Feruchemy. 128
+skill, Metallic Art: See skill, Invested.
+skill, physical: A skill that uses the
+Strength or Speed attribute. These
+appear in the first column of the
+character sheet. 49
+skill, spiritual: A skill that uses the
+Awareness or Presence attribute.
+These appear in the third column of
+
+the character sheet. 49
+skill, starting: Your starting path
+grants a free rank in that path’s
+starting skill. 21, 75
+Skimmer (Ferring name): See also
+
+Feruchemy, Iron. 238
+Slider (Misting name): See also
+
+Allomancy, Bendalloy. 176
+slow turn: See turn, slow.
+Slowed (condition): You move at half
+
+speed. 311
+Smoker (Misting name): See also
+
+Allomancy, Copper. 190
+Snap talent: See talent, Snap.
+sneak: 69, 326
+Social (conversation type): A scene
+
+that focuses on characters seeking
+to bond with each other and build
+relationships. 336
+
+Soldier (Warrior specialty): 124–125
+Soother (Misting name): See also
+
+Allomancy, Brass. 179
+Soulbearer (Ferring name): See also
+
+Feruchemy, Nicrosil. 240
+space: Each character occupies a
+
+space corresponding to their size
+category. 326
+Sparker (Ferring name): See also
+
+Feruchemy, Zinc. 249
+special activation (★): A talent with a
+
+special activation presents specific
+rules for activating it in the talent’s
+description. 76
+specialist expertise: See expertise,
+
+specialist.
+specialty: Each heroic path is divided
+
+into several specialties. 73–74
+Speed (attribute): A number represent­
+
+ing your quickness and dexterity. 51
+Spinner (Ferring name): See also
+
+Feruchemy, Chromium. 226
+spirit (damage type): Damage that
+
+affects both the physical and spiritual
+self; can’t be reduced by deflect. 312
+Spiritual defense: See defense.
+spiritual skill: See skill, spiritual.
+squeeze: Move through a space one size
+
+smaller than you. 326
+starting kit: A collection of equipment
+
+gained during character creation
+that reflects your background and
+interests. 23, 254–255
+starting path: See path, starting.
+starting skill: See skill, starting.
+stat block: The section of an adversary
+
+profile that contains their simplified
+rules and statistics. 359–363
+stat block, customizing a: 387–388
+statistics: The collection of numbers
+
+and unique rules that comprise your
+character’s abilities. 49
+Stealth (skill, uses Speed): Sneak, hide,
+
+or otherwise avoid attention. 69
+steel (common metal): See also
+
+Allomancy, Steel and Feruchemy,
+Steel. 167–171
+Steelpush: See also Allomancy, Steel.
+
+205–206
+Steelrunner (Ferring name): See also
+
+Feruchemy, Steel. 243
+
+Store action (Metallic Art action): Each
+
+Feruchemical power grants a Store
+action, which stores a Feruchemical
+trait in a metalmind. 161, 164
+Strategist (Scholar specialty): 115–116
+Strength (attribute): A number
+
+representing your physical power,
+toughness, and athleticism. 50–51
+Strike ▶ (action): Make an attack
+
+against the Physical defense of a
+target in range. 319
+Stunned (condition): You can only
+
+manage the simplest of actions and
+can’t react. 311
+Subsumer (Ferring name): See also
+
+Feruchemy, Bendalloy. 217
+succeeding on a test: See difficulty class
+
+(DC).
+success, automatic: 60
+supernatural sense: See sense, super­
+
+natural.
+Surgeon (Scholar specialty): 116–117
+Surprised (condition): You’re caught off
+
+guard and can’t act immediately. 311
+Survival (skill, uses Awareness): Forage
+
+for resources and safely navigate your
+environment. 69
+swim: 326
+talent: A talent grants a special benefit
+
+or ability to represent a PC’s unique
+capabilities. 23, 73–77
+talent timing: 77
+talent tree: A series of branching
+talents which you can choose from
+and progress through to reflect your
+training and experience. 74
+talent, activating a: 76
+talent, ancestry: A bonus talent
+granted by your ancestry. 23, 32–39
+talent, Heritage: The key talent
+of the Feruchemist, Ferring, and
+Twinborn paths. It grants one or more
+
+Feruchemical powers and a goal to
+“Construct Your Metalmind.” (For
+
+Twinborn, it also grants the benefits
+
+of a Snap talent.) 128
+talent, key: The key talent at the top
+of each path unlocks access to the
+specialties within that path. 23, 74
+
+=== S. 399 (PDF 402) ===
+talent, Snap: The key talent of
+the Misting and Mistborn paths. It
+unlocks access to Investiture, grants
+one or more Allomantic powers,
+and grants a goal to “Train Your
+Power.” 128
+talents, duplicate: 75, 77
+Tap action (Metallic Art action): Each
+
+Feruchemical power grants a Tap action, which taps a Feruchemical trait
+previously stored in a metalmind. 161
+target: Anyone or anything you can
+
+apply an effect to. 323–325
+target types: 325
+test, skill: A d20 roll to determine
+
+whether an attempted task succeeds
+or fails. 9–12, 59–64, 354
+test, helping with a: 62
+test, opposed: 60
+Thief (Agent specialty): 84–85
+Thievery (skill, uses Speed): Perform
+
+tasks that require dexterity and precision, such as pickpocketing, sleight
+of hand, and tying knots. 69
+threat value: Measures the danger
+
+an individual adversary adds to a
+combat scene. 364–365
+threshold, collective: Used in endeav­
+
+ors to track the group’s progress
+toward an objective. 340–341
+threshold, individual: Occasionally used
+
+in endeavors to track individual progress instead of group progress. 341
+Thrown (weapon trait): This melee
+
+weapon can be thrown as a ranged
+attack at a range specified by this
+trait. 257
+Thug (Misting name): See also Allo­
+
+mancy, Pewter. 203
+tier: As you advance from level 1 to 21+,
+
+you pass through five tiers, each with
+a different narrative focus and play
+experience. 27
+time bubble: See Allomancy, Bendalloy
+
+and Allomancy, Cadmium.
+time, passage of: 304–305
+Timewinder (Ferring name): See also
+
+Feruchemy, Atium. 215
+
+tin (common metal): See also Allomancy,
+
+Tin and Feruchemy, Tin. 167–171
+Tineye (Misting name): See also
+
+Allomancy, Tin. 208
+total threat: Measures the collective
+
+danger of all adversaries in a combat
+scene. 364
+Tracker (Hunter specialty): 100–101
+
+trait, armor: Rules that apply to any
+
+armor with that trait. 266
+trait, expert: A trait that only applies if a
+
+PC has an expertise in that weapon or
+armor. 54, 253
+trait, unique (armor trait, weapon
+
+trait): Unique rules detailed in that
+armor or weapon’s entry on the table.
+257, 266
+trait, weapon: Rules that apply to any
+
+weapon with that trait. 257
+travel: 272
+trellium (God Metal, rare metal):
+
+167–171
+True Body, kandra: See kandra, True
+
+Body.
+Trueself (Ferring name): See also
+
+Feruchemy, Aluminum. 213
+turn: In combat, each character chooses
+
+whether to take a fast turn or slow
+turn each round, determining
+how many actions they can use
+on that turn. Out of combat, turns
+are much more flexible. 317–318,
+331–332, 340
+turn, fast: Characters who take a
+fast turn only gain two actions, but
+they act before characters who take
+a slow turn. 317
+turn, slow: Characters who take a
+slow turn gain three actions, but they
+act after characters who take a fast
+turn. 317
+Twinborn (Metalborn path, talent
+
+tree): An Era 2 Metalborn who can
+wield both an Allomantic power
+and a Feruchemical power. 152–159
+Two-Handed (weapon trait): This
+
+weapon must be wielded in two
+hands. 257
+
+unarmed attack: See attack, unarmed.
+Unconscious (condition): You’re
+
+unconscious and can’t do anything
+other than wake up. 311
+unique trait: See trait, unique.
+unstable footing: 322
+Use a Skill ▶ (action): Perform a
+
+challenging task that requires a skill
+test. 319
+utility expertise: See expertise, utility.
+vehicle: 272
+vial: See metals, vial of.
+vital (damage type): Damage that taxes
+
+the constitution; can’t be reduced by
+deflect. 312
+Void (Misting name): See Aluminum
+
+Gnat.
+Warrior (heroic path): A fighter who
+
+relies on their skill, brute strength,
+or indomitable will. 118–125
+water: 312
+weapon: 255–264
+
+weapon attack: See attack, weapon.
+weapon expertise: See expertise,
+weapon.
+weapon trait: See trait, weapon.
+weapon, improvised: 260
+weapon, melee: 256, 322
+weapon, ranged: 256, 322
+weapon, wielding a: To benefit
+from a weapon, it must currently be
+wielded in either your main hand or
+offhand. To Strike with a weapon in
+your offhand, you must spend focus.
+255–256
+weight: 50–51
+Willpower (attribute): A number
+
+representing your determination and
+mental fortitude. 52
+Windwhisperer (Ferring name): See
+
+also Feruchemy, Tin. 246
+wolfhound (companion stat block): 385
+zinc (common metal): See also Allo­
+
+mancy, Zinc and Feruchemy, Zinc.
+167–171
+
+=== S. 400 (PDF 403) ===
+General Playtesters
+We’re immensely grateful to our devoted playtesters who spent countless hours testing various
+iterations of the Cosmere RPG. Their passion and detailed insights were essential to our design
+
+process and helped shape the game into what it is today. The following names are the people
+
+behind the heroes and Metalborn who worked to make Scadrial the best it can be.
+
+Maxim Abbing, Zion Acosta, Agente_DM_OD7SLP, Abbas
+“Tingratty” Alazawi, Alex Allen, Ryann Allen, Jules Allport-
+
+Cohoon, Richard Allred, Daniel Álvarez, Toni Alves, Mace
+Amber, Zachary Anderson, Aramis, Toni Ashera, Johnathan
+Bailey, Ashton Baker, Kaipo Bandalan, Bangy, Carlos Jurado
+Barrau, Steven Barrett, Laura Barrio, Ryan Beard, Rex
+Becquet, Ben, Martina Benetollo, Melissa Bentz, Mick
+Berghuis, Marc García Bermúdez, Nick “McLovin” Best,
+Porter Biehler, Maximilian Boerner, John Bohman, Brett Boor,
+Jacob Bosecker, Courtney Bowe, Kallum Bowman, Martin
+
+Starcke Boysen, Derrell Branch, Maya Branch, Geoff
+Breedlove, Ramiro Brianza, Yannick Broeks, Andy Broom,
+Laurel Brown, Daniel Buhler, Ryan Busenbark, Noah Butner,
+Merlin Cabanban, Andy Carter, Alexander Casey, Victor
+(Omegavic) Ceron, Shadow cgparmando, Sharat Chinnapa,
+Jacob Chisholm, Chris, Kyryl Chuhaievskyi, Cindy, Heather
+
+Claridge, Kyle Claridge, Coincidence Cosplay, Wyatt “Young
+Thaddeous” Cole, Ben Coltman, David Adamuz Comino,
+
+Conor, Miguel Contreras-Cervantes, Cormroc, Jack Cragg,
+Terance Crosby, Julian Crowe, Olivia Cure, Stephanie Cuson,
+Teddy Dalik, Tyler Dalik, Thomas Ranum Damsgaard,
+
+Cinnamon D’Aubigny, Kairi D’aubigny, Benjiman Davis,
+Branden Day, R.J. Day, Damon de Groot, Hidde de Kort, Jelte
+de Kort, Dustin Dell, Bella Dell’Aira, Maxwell Denson, Pratt
+Despain, Mattia “Jiem” Di Sabatino, Chris Diggins, Ren Donor,
+Alex Drake, Katharina Dubuis, Malthe Bøgelund Emtkjær,
+Nathan Eolin, Collin “Chubypants” Erickson, Eric García
+Esteve, Faija, Sabrina Fay, Ivan Fedoryshyn, Cate Felt, Robert
+Ferguson, Judith Praena Fernández, Brennan Filips, Noah
+Filips, Justin Finger, Madelyn Finger, Kate Fitz Gerald, Corey
+Flynn, Megan Flynn, Vincent Flynn, Aaron Foley, Jordi Jose
+Fragoza Millan, George Frank, Melissa Frost, Aaron Gable,
+Darcy Galwey, Mario García, Celeste Giglio, Mike Gionti,
+Federico “meesayen” Giovagnoli, Glen, Nate Glenn,
+
+Luke Goddard, Jenna Gold, Nathan Goodrich, Kallun
+Grabowski, Douglas Gray, DaKota Greer, Ben Griffith, Elayne
+Grimhawk, Morganne Guier, Jordi Cabrera Gumbau, Víctor
+Gutierrez, William Guyaux, Jeb Hamel, Joshua Harkey, Julia
+Harlow, Ian Harris, Andrew “Troublemaker” Harrison, Aaron
+Haslehurst, Benjamin Hawk, Goose Hawk, Nicklas Helton,
+Jessie Hengy, Tomás “Vulture” Heurtley, Enda Heverin, Tyler
+
+Hildebran, Mark Hoffman III, Jack, Adam Jackson, Cori
+Jackson, Eliza Jackson, Prescott Jackson, Rebecca Jackson,
+
+Aiden James, Jeromy, C.J. Jhan Lewis, JLW, Joel, Jonathan,
+Connor “Royrupurt” Jones, JustASimpleBun (Rebecca), Echo
+Kaczmarczyk, Kaitlyn, Matthew Kasinger, Lara Kastrounis,
+William Keaton, Blake Keller, Kenwell, Krazy Kev, Mike Kiba,
+Jack Kimelman, Anna King, Catie Kjorlien, Tyler Kjorlien, Ryan
+
+Krueger, Jonathan Kruyer, Mario De La Torre García, Sophie
+Lages, Tim Lam, Adam Lane, Tyler Larson, Nathaniel Lau,
+Alejandro Martín Ledesma, Jacob LeFevre, Dax Levine,
+Lorenzo Lingardo, Leo Linning III, Alfonso Llano, Isa Llerena,
+Álvaro López, Duncan Lowther, Gerrit Lubbers-Whitney,
+Olena Luzhanytsia, Justin “KentuckyFriedJedi” M, Laia Bassa
+Madorell, Anthony Mapes [RIP], Marco (GestaltWeiss),
+Valentina Marini, John Markham IV, Andrew Martin, Greg
+Martin, Jesús López Martín, Stephen Martinis, Joseph
+McClatchy, Riley McCune, Antoinette McDonald, Patrick
+McGean, Mr. McGough, Brandon McKeon, Jerika McKeon,
+Curtis McLaws, Kenan Rhoton Meléndez, Mia, Jesse Michael,
+Michael Mobley, Lexy Moddle, ModestCthu, Jen Moir,
+Cackling Moon, Brigham Moore, Raúl “Yusaso” Moreno,
+Owen Morley, Jess Mumma, Lauren Munchel, Iker Muñoz del
+Rio, Taylor Nelson, Nick, Karl Nilsson, Juan Agustín Núñez,
+Fran Núñez Gavira, Aodhan O’ Meara, Scott Ogden, Ray
+Olsen, Kyle Ontiveros, Jack Osborne, Cryptic Panda, Silverixx
+Parkes, Mahogany Patterson, Loghan Paylor, Cheddar
+Penguin, Andrew Perrone, Phenrix, Ian Phillipchuk,
+
+Acknowledgments
+
+=== S. 401 (PDF 404) ===
+Duncan Pickett, Sarah Pickett, Michael Pilgrim, Jeremy
+Porter, Kayla Pressley, Ariel Ravid, Kim Reddick, Jo Rees,
+Nivio “Punished Elder” Reese, Sonja Reinke, Joshua Reminga,
+Amelia Remington, Patricia del Rocío Nievas Rosado, Lorena
+Rodríguez, Blake Romrell, Chris Rowles, Francisco Javier Ruíz
+Caballero, SaturnLena, Timo Schmermbeck, Rasmus
+Borrisholt Schmidt, Kye Settle, Jafr “Drop Loc” Shabazz, Raji
+“Rogi” Shareef, Julie Shepard, Ryan Shepard, Sara Shirley,
+
+Hannah Short, Logan Short, Tyler Shotwell, S. Gordon
+Shryock, Marcos Sierra, Asher Silverman, Kisei Silverwater,
+Rebecca Smith, Ryan Smith, Toker Smith, Meowing Snail,
+Daniel Sorensen, Neil Sorensen, Dean Springmeyer,
+Maximilian Starzinski, MJ Stepanek, McKay Stewart,
+
+Sam Storstein, Matt Sweat, Heather Sweeney, Andrew
+Swope, Diana Taylor, Borja Tersa Rico, Landen Thomas, Chris
+Timmermans, Beck Tippets, Case Tippets, Quinn Tippets,
+ToastSamurai, Anthony Tran, Davide “berserker” Trastulli,
+
+Seth Tye, Preston Tyler, Morgan Tyrrell, Alan-Michael Tyrson,
+Xènia Guerra Valero, Femke van Barneveld, Dylan VanderJagt,
+Concana Vega, Joanna Peluffo Velarde, Izzy Velasco, Sean
+Visser, David Vold, Seren W, Mel Walton, Spencer Watts,
+Braeden Weibel, Clare Weibel, Alexander White, Nicholas
+White, William White, Josh Wilcoski, Chip Willesen, Devon
+Williams, Natalie Williams, Preston “Aeinarr” Winters, Thryi
+“Aisha” Winters, Edward Woodard, Nathan Woods, Julia
+
+Worrell, Yuliia Yereshchenko, Zankas, and Troy Zweber.
+
+Handbook Hazekillers
+To the Hazekillers, our most dedicated, elite strike force of playtesters, thank you for your tireless
+engagement and thorough feedback. Our missions asked a lot of you, and you delivered every time.
+As a design team, it was an honor to be supported by such an energetic, thoughtful, and loyal squad.
+
+Deanna A, Alexander Aguirre, Alt, Skylar Antonides, Ariel,
+Ethan Ashton, Nikki Ashton, Samantha Banner, Anwar
+Baroudi, Tobias “Toby” Berger, Johan “Jojo” Silebäck
+Berneryd, Sarit Bitnun (Cravb), Leonardo Borges São José,
+Jonathan Bowe, Garrett Braiden, Dennis Chen, Nick Chin,
+
+Charlotte Choi, Patrick Christianson, Ronen “The Captain”
+Cohen, Josh “The Corrvyn” Corry, Queila Leandra R. S. de
+Araújo, Robert DeBroeck, Constantinos Demetriades,
+Ewerpointe, Irving “Moonbear” Faverman, Josh Feryance,
+CS Fielder, Julian Fuentes, Steuart G, Chris G., Isaiah Geesey,
+Austin “Autumn” Harmon, Nathan Haworth, Ares Hietala,
+Jonathan Hillis, Johannan Hjersman, Parris Holden, Tanner
+
+Holden, Hyena, Jonathan Janes, Carter “Nox” Jelacic, Caleb
+“44Hydras” Johnson, DJ Johnson, Jordan “Serika Vida”, Zach
+
+Kapphahn, James Kauffman, S. Maxwell Klug, Shawn Koa Ho,
+Ethan Kohlbacher, Christopher “Doc” Krulewicz, Marvin Lee,
+Dustin Long, Emma Lonstrup, Nikki Lower, Alyssa Lundsten,
+Lyremn, Rae M, Anthony de Machado Magno, Anthony
+Maggio, Jessica Maggio, Samantha Maggio, Tammy Maggio,
+
+Michael Maggio Jr, Michael Maggio Sr, Santi Manzur,
+MarshmallowDeer, Preston Millhouse, Ian Mininni, Brandon
+Mohle, Addison Mosby, Rylan Mueller, Musie, Lusbbel Gabriel
+N. de Queiroz, Andrew Niedorowski, Riley O., Jax O’Day, Agá
+Oliveira, Marcus Omer, Connor Oppy, Kyle Oppy, Wiktor
+“Wikoroo” Orzołek, Krishna “Morluin” Patel, Ryan Pierson,
+
+Chris Quiambao, Taylor “Neon” Randall, Thomas Regis, Tris
+Replogle, RJ, Alex Robertson, Fabiam Rocha, Mckenzie Rose,
+William Russell, Sean Ryman, Chase Samuelson, Pedro
+Henrique Santos Souza, Alex Schroeder, Meleena Scott,
+Silvak, Nick Simchak, Andrey “Halzet” Smirnov, Cole Sotack,
+Vivienne “Arlena” Spence, Este Stringham, Tallenvar, Ben
+“System 13” Thomas, Christopher Thomas, Audrey
+“Audonalsium” Vail, Nicholas Vaughan, Angela “Andrid”
+
+Verrips, Luke “Skilfularcher” Verrips, Nathan “Mastermind”
+Verrips, Roy “Drax” Verrips, Andrew Wade, B.J. “Kale”
+Wessels, Isaiah Willis, Jia Wilson, Kyle “Dorksider” Wilson,
+Aaron Winter, Zachary “Nameless Nobody,” and Zestible.
+
+Gamma Readers
+To our keen-eyed gamma readers, we send our deepest appreciation
+
+for helping to safeguard this text against Ruin’s corruption.
+
+Ronen “The Captain” Cohen, Josh “The Corrvyn”
+Corry, Kallun Grabowski, Nathan Haworth, Jessie
+“Wan” Hengy, Chris “Doc” Krulewicz, C.J. Jhann Lewis,
+
+LewsTherinTelescope, Rae M., Owen Morley, Addison Mosby,
+
+Ene Nytch, Kyle Oppy, Wiktor “Wikoroo” Orzołek, Duncan
+Pickett, Caroline Scudder, Logan Short, Tallenvar, Zachary
+Tooker, and Kyle “Dorksider” Wilson.
+
+=== S. 402 (PDF 405) ===
+ancestry
+paths
+
+physical
+
+defense
+cognitive
+
+defense
+spiritual
+
+defense
+strength
+speed
+intellect
+willpower
+awareness
+presence
+
+player name
+
+agility (spd)
+
+athletics (str)
+
+heavy weaponry (str)
+
+light weaponry (spd)
+
+stealth (spd)
+
+thievery (spd)
+
+_____________ ( ___ )
+
+crafting (int)
+
+deduction (int)
+
+discipline (wil)
+
+intimidation (wil)
+
+lore (int)
+
+medicine (int)
+
+_____________ ( ___ )
+
+deception (pre)
+
+insight (awa)
+
+leadership (pre)
+
+perception (awa)
+
+persuasion (pre)
+
+survival (awa)
+
+_____________ ( ___ )
+
+expertises
+
+talents
+weapons
+
+conditions & injuries
+
+recovery die
+lifting capacity
+movement
+senses range
+
+health
+maximum
+current
+focus
+maximum
+current
+investiture
+maximum
+current
+
+deflect
+[Symbole ohne Zeile: {REAKT} {A2}]
+
+=== S. 403 (PDF 406) ===
+Mistborn
+
+boxings
+
+ancestry
+paths
+
+physical
+
+defense
+cognitive
+
+defense
+spiritual
+
+defense
+strength
+speed
+intellect
+willpower
+awareness
+presence
+
+player name
+
+purpose
+
+obstacle
+
+goals
+
+___________________________
+
+___________________________
+
+___________________________
+
+___________________________
+
+___________________________
+
+___________________________
+
+___________________________
+
+___________________________
+
+___________________________
+
+notes
+connections
+
+armor & equipment
+
+talents, continued
+
+character appearance
+
+=== S. 404 (PDF 407) ===
+Mistborn
+
+metallic arts sheet
+
+effect
+
+talents
+
+metal
+
+charges/vials
+
+metalborn goal
+completed
+
+effect
+
+talents
+
+metal
+
+charges/vials
+
+metalborn goal
+completed
+
+effect
+
+talents
+
+metal
+
+charges/vials
+
+metalborn goal
+completed
+
+effect
+
+talents
+
+metal
+
+charges/vials
+
+metalborn goal
+completed
+
+=== S. 405 (PDF 408) ===
+Mistborn
+
+letter
+metal
+
+era 1
+allomantic
+
+era 2
+allomantic
+feruchemical
+
+A {A3}
+Lerasium
+A
+A
+
+I / E
+Tin
+I / E
+I / E
+
+O / U
+Pewter
+O / U
+O / U
+
+B
+Iron
+B
+B
+
+CH (c)
+unknown
+c
+c
+
+D
+Copper
+D
+D
+
+F {SPEZ}
+Malatium
+F
+F
+
+{REAKT} G
+Cadmium
+G
+G
+
+H
+unknown
+H
+H
+
+J
+unknown
+J
+J
+
+K
+Bendalloy
+K
+K
+
+L {FREI}
+Zinc
+L
+L
+
+M
+Gold
+M
+M
+
+N {SPEZ}
+Electrum
+N
+N
+
+P
+Steel
+P
+P
+
+R
+Brass
+R
+R
+
+S {REAKT}
+Duralumin
+S
+S
+
+SH (x)
+unknown
+x
+x
+
+T
+Bronze
+T
+T
+
+{A2} V
+Atium
+V
+V
+
+W
+Chromium
+W
+W
+
+Y
+Nicrosil
+Y
+Y
+
+Z {SPEZ}
+Aluminum
+Z
+Z
+[Symbole ohne Zeile: {A1} {A1}]
+
+=== S. 406 (PDF 409) ===
+
+
+=== S. 407 (PDF 410) ===
+1
+2
+
+3
+4
+
+roleplaying game
+
+cosmererpg.com
+
+Production Batch Number: LongPack.6512326
+9 781966 528067
+
+55999>
+ISBN 978-1-966528-06-7
+
+$59.99
+
+Master the Metallic Arts!
+
+Gather your crew and step into the mists of Scadrial! This core rulebook
+
+for the Cosmere® Roleplaying Game contains everything you need to
+
+build characters in either era of the Mistborn® campaign setting.
+
+Mistborn Era 1 offers a dark fantasy world of heists, horror, rebellion,
+and ballroom intrigue. Era 2 adds pulp adventure, secret societies, and
+
+gunslinging action. In both eras, heroes face personal battles while
+
+defending the world from the influence of nefarious gods.
+
+When you’re ready to become a game master, uncover more secrets with
+
+the Mistborn
+
+World Guide and the Mistborn Legacy adventure.
+[Symbole ohne Zeile: {REAKT} {FREI}]

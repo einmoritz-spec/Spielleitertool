@@ -1,0 +1,1516 @@
+
+=== S. 31 (PDF 34) ===
+Chapter 2
+
+Origins
+
+Y
+
+our character’s life story begins long
+before your game does. You certainly don’t
+need to fill a library (or a coppermind) with
+this backstory, but your campaign will feel more
+meaningful if you have a basic idea of where your
+character is coming from (and how they might be
+connected to the other PCs). This chapter helps you
+build that foundation, including some choices that
+are purely for flavor, and others that significantly
+impact your game statistics.
+Considering Your Origins
+
+As you begin character creation, think about the
+winding path that led your character to the moment
+your adventures start. Who and where do they come
+from? What have they spent their time learning, either
+voluntarily or under duress? How does their personality
+inform their interests? Most importantly, what story
+do you want to set up with their origins? During step
+7 of character creation, you’ll solidify these details,
+but thinking about them now can inspire your other
+character-building decisions.
+Most enjoyable and fulfilling stories tend to focus less
+on the cool things a character can do, and more on the
+sacrifices they make and challenges they overcome to
+accomplish those cool things. Whether your character
+is Metalborn, kandra, or of more ordinary origins,
+their past likely includes some degree of hardship
+and perseverance. Keeping that in mind, it’s time to
+start crafting your character’s story, beginning with
+their origins.
+
+Ancestry and Culture
+
+During step 1 of character creation, you choose your
+ancestry and the cultures that shaped you. The later
+sections of this chapter detail these choices and how
+they impact the rules of this game.
+
+Story Considerations
+
+You’ll decide more about your story during step 7 of
+character creation, but you can start considering the
+following factors now. These don’t affect your game
+statistics, but they certainly shape who you are and
+how you respond to your adventures.
+
+Class
+The Final Empire had a strict class system, separating
+people into nobles, skaa, and Terris. Determining which
+hereditary class your character was born into might
+inform who your character knows, what goals they
+have, and what assets they can access.
+After the Catacendre, class membership was
+still determined by birth, but society became more
+concerned with wealth. Your character might come
+from an old family with connections to high society,
+or they might be part of an up-and-coming enterprise
+changing how the world works. In either era, wealth
+inequality is a driving factor for conflict on Scadrial.
+
+Occupation
+Depending on your character’s age and ability, you might
+decide on a past or present occupation. This experience
+doesn’t have to directly tie to your decisions or role in
+the party, but if you wish, it can inform many decisions.
+For example, your occupation might influence your later
+choice of talents. Your choice of starting equipment
+might reflect your occupation. And when you have a
+break between adventures, you might even ply your trade
+to earn boxings (see “Downtime” in chapter 9).
+Remember, your experience and prowess should
+correspond to your level. A 1st-level character wouldn’t
+yet be a crew leader, but you could work for a thieving
+crew with the appropriate expertise.
+
+Identity
+Your social class and occupation might be part of
+your past, but you carry much of your identity with
+you wherever you go. How old are you? What’s your
+gender identity? Do you belong to any groups (by
+circumstance or by choice) that you consider part
+of your core identity?
+Opposite: A koloss-blooded warrior,
+
+human hazekiller, and kandra
+sharpshooter make a dramatic exit.
+
+=== S. 32 (PDF 35) ===
+Friends and Factions
+The more alone you are, the more important it is to have
+someone you can rely on. Consider which relationships
+have most shaped you. This might include family (and
+chosen family), old friends, trusted colleagues, bitter
+rivals, and more. Is there anyone you’re responsible
+for, owe a debt to, or grieve? In addition to individual
+people, what factions do you owe allegiance to? In Era 1,
+you might be connected to the skaa underground or
+Steel Ministry. In Era 2, you might be connected to a
+government, religion, or union. In either era, you might
+be connected to noble houses or secret organizations.
+Ancestry
+
+Your ancestry reflects who you’re descended from.
+When you choose an ancestry in step 1 of character creation, this affects your identity and general appearance,
+and it also grants talents or other abilities, representing
+unique traits of each species in the game rules.
+Though your ancestry may be an important part of
+your identity, it doesn’t define you. Later in this chapter,
+you’ll choose the culture and society you were raised in,
+and possibly another you embrace today. These impact
+how you view the world and what you want for yourself—
+which might diverge from what others expect of you.
+This section details three sapient species who live
+on Scadrial: humans, kandra, and koloss-blooded.
+
+Human Ancestry
+
+On Scadrial, the Lord Ruler enforced strict segregation
+of ethnic human groups. His attempts at genetic
+tampering and mandated breeding programs furthered
+the idea that the skaa, noble, and Terris peoples in the
+Final Empire had divergent physical characteristics
+(including height, hardiness, and fertility rates). Steel
+Ministry doctrine called this the Balance. In truth, the
+Lord Ruler was largely unsuccessful in creating these
+genetic divides, though he did inflict profound cultural
+harm in the process.
+The main difference between ethnic groups was their
+potential for Metalborn abilities, which passed through
+bloodlines. During the Final Empire, humans could be
+Mistborn, Feruchemists, and Mistings.
+After the Catacendre, Harmony restored any
+directly altered human genetics to their original state,
+and the ethnic segregation of the Final Empire ended,
+leading to more diverse and varied individuals. This
+also resulted in the emergence of Twinborn: rare
+individuals who manifested one Misting power and
+one Ferring power.
+The rules for human ancestry apply to all Scadrian
+humans, including Southern Scadrians who weren’t
+subject to the Final Empire. Metalborn abilities
+are represented by the talents in chapters 5 and 6.
+Meanwhile, ethnic history can be represented through
+your choice of expertises; the “Culture” section of
+this chapter discusses the regions of Scadrial and the
+ethnicities of people who live there.
+
+Choosing Human Ancestry
+If you choose the human ancestry, your size is
+Medium, and you gain the following benefits at the
+specified levels:
+
+Ancestry Bonus Talents (Level 1, 6, 11, 16, and
+
+21). During step 5 of character creation, you gain
+one bonus talent. As a human, you must choose this
+talent from a heroic path (such as those in chapter 4).
+When you reach a new tier (as indicated on the
+Character Advancement table in chapter 1), you
+again gain a bonus talent from a heroic path.
+
+As usual, you must meet the prerequisites for these
+talents (see the “Advancing Through a Path” section
+of chapter 4).
+
+A skaa family shares a meal.
+
+=== S. 33 (PDF 36) ===
+Kandra Ancestry
+
+Created as immortal spies by the Lord Ruler, kandra are
+mistwraiths who were granted sapience via two Hemalurgic spikes called Blessings. The specific Blessing a
+kandra receives imbues them with particular benefits.
+In the “Culture” section of this chapter, the Kandra
+Homeland expertise outlines information that all kandra
+have some familiarity with. You can learn even more
+about kandra in chapter 2 of the Mistborn World Guide.
+
+Kandra Generations
+Under the Final Empire, the kandra created a new
+generation of their people approximately every one
+hundred years. If you’re playing in Era 1, your kandra
+character is likely from the Third Generation through
+the Tenth Generation (though with GM permission,
+you might be instead able to play a kandra from the
+Second Generation or the Eleventh Generation). If
+you’re playing in Era 2, your kandra character is probably from the Eleventh Generation, as very few older
+kandra are alive during this era. (All First Generation
+kandra are NPCs.)
+
+MeLaan reveals her
+
+emerald True Body.
+
+Kandra Bodies
+In their natural state, kandra are gelatinous blobs
+of malleable, translucent flesh. A kandra can shape
+themself around bones that serve as a skeletal structure,
+and in so doing, the kandra can assume the appearance
+of the person whose bones they absorb. The speed of
+this process depends on skill—young kandra may take
+hours or days to form an appearance, whereas practiced
+older kandra may only need a few seconds.
+Kandra bodies are usually indistinguishable from
+the body of the person they’ve mimicked, but there
+are some limits. Creating a body that’s too small
+constricts a kandra’s ability to think clearly. Creating
+a larger body requires a kandra to consume additional
+mass. Additionally, kandra can’t create hair and must
+use existing strands, placing each individually on
+their new body.
+
+=== S. 34 (PDF 37) ===
+When not in the form of another species, such as
+when among other kandra or in private, a kandra might
+wear their “True Body”—proudly displaying a favored
+set of artificial bones visible through the kandra’s
+translucent skin. These bones can be made of wood,
+stone, or more rarely, other materials such as crystal
+or glass. Older generations tend toward conservative,
+human-like True Bodies, but younger generations
+often create more exotic True Bodies or take on animal
+bones. (Your kandra character can earn a True Body as
+a reward, enhancing your attributes and granting other
+benefits, as described in chapter 8.)
+
+Kandra Contracts
+After a kandra is created and receives their Blessing,
+they learn the First Contract: a set of guidelines
+emphasizing dedication to the Lord Ruler, the legal
+rights of kandra, and more (as described by the Kandra
+Homeland expertise later in this chapter).
+In the early days of the Final Empire, the kandra
+created an additional Contract among themselves.
+Because humans feared the kandra ability to replace
+people, Allomancers had hunted the kandra nearly to
+extinction; the kandra created this new Contract to
+save their species from the humans who despised them.
+In the Contract, the kandra vowed to serve humans,
+to stay in the Homeland unless under Contract to a
+human, and to never kill a human. The Contract also
+included rules restricting kandra to changing bones only
+when directed by their contract holder. The Contract
+effectively enslaved the kandra to humans, and many
+kandra resented humans for this control.
+When creating a kandra character in Era 1, collaborate with your GM to design a human patron who holds
+your Contract, and decide how aligned the contract
+holder is with your goals and how involved they might
+be in your adventures. This patron provides you with
+bones to imitate and expects you to complete occasional
+missions. They pay you in atium, which you’re expected
+to bring back to the Homeland. (For more guidance
+on creating a patron, see “Patrons” in chapter 8. Given
+the exploitative power imbalance that exists under the
+Contract, you may also wish to consult “Safety Guide”
+in chapter 13.)
+When creating a kandra character in Era 2, establish
+your current identity in human society. As a kandra of
+that era, you’re no longer bound to the Contract and
+you likely serve as an agent of Harmony. The kandra
+of Era 2 no longer live in the Homeland and can create
+lives for themselves among humans.
+
+Choosing Kandra Ancestry
+If you choose the kandra ancestry, your size is Medium,
+you can’t choose talents from the Metalborn paths in
+chapter 5, and you gain the following benefits at the
+specified levels:
+
+Kandra Attributes (Level 1). During step 3 of
+
+character creation, you distribute only 6 points
+across your six attributes, instead of the normal 12.
+In exchange, during that step of character creation,
+choose one Blessing from the upcoming “Kandra
+Blessings” section. (Note that your Kandra Disguise
+talent temporarily replaces your Strength, Speed, and
+Awareness with the ingested body’s, so you may want
+to prioritize other attributes.)
+Unique Talent Tree (Level 1). Each time you choose
+
+a new talent, you can choose it from the Kandra talent
+tree (in addition to the other trees you have access to).
+Natural Form (Level 1). You gain the Natural Form
+
+(Kandra Key) talent and the Kandra Disguise talent
+from the Kandra tree. Additionally, as a reward later
+in the game, you can earn the bones to form a True
+Body (see “Kandra True Bodies” in chapter 8).
+Ancestry Bonus Talents (Level 6, 11, 16, and 21).
+
+Each time you reach a new tier (as indicated on the
+Character Advancement table in chapter 1), you again
+gain a bonus talent. You must choose it from the
+Kandra tree or from any heroic path (see chapter 4).
+
+As usual, you must meet the prerequisites for these
+talents (see “Advancing Through a Path” in chapter 4).
+
+Creating an Already-Disguised Kandra
+
+Many kandra characters serve as field agents. If you’d
+like to play a kandra who’s already in disguise when
+the campaign begins, you can take the form of a
+commoner with an appearance of your choice (at the
+GM’s discretion). This follows the usual rules for your
+Kandra Disguise talent. While you’re in the form of a
+commoner, your Strength is 0, your Speed is 1, and your
+Awareness is 1.
+
+Kandra Blessings
+Each kandra has at least one Blessing—a pair of three-
+inch-long Hemalurgic spikes that grant them sapience
+and other benefits. During step 3 of character creation,
+choose one of the following Blessings, which applies
+even in your Kandra Disguise form:
+
+Blessing of Awareness. Increase your Awareness by 2.
+
+Your maximum attribute score for Awareness also
+increases by 2.
+
+=== S. 35 (PDF 38) ===
+Blessing of Potency. Increase your Strength by 1, and
+
+increase your Speed by 1. Your maximum attribute
+scores for Strength and Speed also increase by 1.
+Blessing of Presence. Increase your Intellect by 1, and
+
+increase your Presence by 1. Your maximum attribute
+scores for Intellect and Presence also increase by 1.
+Blessing of Stability. Increase your Willpower by 2.
+
+Your maximum attribute score for Willpower also
+increases by 2.
+Blessing of Fortitude. Increase your deflect value by
+
+1. While in your Kandra Disguise form, your deflect
+value reduces impact damage.
+
+Acquiring a Second Blessing. After you reach
+tier 3, you can gain a second Blessing as a reward.
+You must choose a different Blessing than your first,
+and you gain its benefits in addition to those of your
+first Blessing.
+However, each kandra is created with only one
+Blessing, so acquiring a second requires the death of
+the Blessing’s original bearer. Work with your GM to
+determine whether you can obtain a Blessing from a
+kandra someone already killed, or whether you must
+kill a living kandra to take their Blessing.
+Acquiring Other Hemalurgic Spikes. Your
+Blessing spikes don’t impart the negative side effects
+of other Hemalurgic spikes. However, while you
+bear your paired Blessing spikes, you can’t implant
+additional Hemalurgic spikes that aren’t Blessings
+(see “Hemalurgic Spikes” in chapter 8).
+If you remove one of the paired spikes from your
+Blessing, you can implant a Hemalurgic spike—but
+you also temporarily lose the benefit of your Blessing,
+and your grip on your own mental state becomes more
+tenuous. While missing a Blessing spike, the GM can
+spend {KOMP}
+to lessen your grip on reality in a way you and
+the GM feel is most appropriate.
+
+Kandra Talents
+
+The following talents are available to characters with
+kandra ancestry. See “Using Talents” in chapter 4 for
+information on how to read and use these talents.
+
+Natural Form (Kandra Key)
+Prerequisite: Kandra ancestry
+Activation: {PASSIV}
+
+Your amorphous form easily flows around dangers that would
+
+pierce or slash flesh, and you can slip into tight spaces.
+
+As a kandra, your natural form is a malleable, amorphous blob of musculature. While you’re in either your
+natural form or your Kandra Disguise form, you gain
+the following benefits:
+
+◆Your deflect value increases by 5 against keen damage.
+
+◆You ignore the Pierce weapon trait when taking
+
+keen damage.
+
+◆When your injury roll is lower than 0, instead count
+
+it as 0 unless the injury was due to acid, fire, or other
+means that would entirely destroy a kandra’s body.
+
+◆You can’t be affected by emotional Allomancy
+
+(including Brass Allomancy and Zinc Allomancy)
+unless its user spends at least 6 Investiture.
+
+While in your natural form, you also experience
+the following effects:
+
+◆As {A1} , you can change your shape to pass through
+
+openings that are at least 1 foot in diameter.
+
+◆You can’t speak or easily communicate.
+
+◆Most human cultures view you with horror or disdain.
+
+You can use your Kandra Disguise talent to instead
+transform into the form of a human you ingest, thus
+blending unnoticed into human society.
+
+{PASSIV} 
+Natural Form (Kandra Key)
+Prerequisite: Kandra ancestry
+While in your amorphous form, you can’t speak, but you
+can pass through small openings. While in any form,
+you have some resistance to injury and keen damage.
+
+* 
+Kandra Disguise
+
+Over a long rest, ingest and take the form
+of a Small or Medium human, replacing your
+Strength, Speed, and Awareness with theirs.
+
+{PASSIV} Improvised Imitation
+Prerequisite: Insight 2+
+Observe a character for one
+scene to imitate their mannerisms, and gain an advantage
+on related Deception tests.
+
+{A1} Secret Away
+You or a nearby ally can store
+or retrieve an object in a
+secret compartment inside
+your body.
+
+{PASSIV} Rapid Reshaping
+Prerequisite: Medicine 2+
+Ingesting and taking the
+form of a character only
+takes a short rest instead
+of a long rest.
+
+{PASSIV} Organic Tools
+Prerequisite: Thievery 2+
+Precisely shape your appendages into tools, and gain an
+advantage on related Thievery
+and Crafting tests.
+
+{PASSIV} Distasteful Forms
+Prerequisite: Medicine 4+
+Ingest and take the form of
+Small and Medium non-humans,
+gaining additional benefits
+from their physical form.
+
+2 Creative Forms
+Prerequisite: Insight 3+
+Make minor changes to
+your face and other features.
+When imitating a specific
+character, test Deception.
+
+=== S. 36 (PDF 39) ===
+Creative Forms
+Prerequisite: Insight 3+; Rapid Reshaping talent or
+
+Organic Tools talent
+Activation: {A2}
+
+Through generations of practice, you can creatively
+
+shape your muscles instead of just imitating the creature
+you ingested.
+
+Make minor creative alterations to the form from your
+Kandra Disguise talent, such as changing your facial
+features and weight, so you no longer resemble the
+original form of the bones you’re using.
+If you attempt to imitate a specific person in this way,
+you must succeed on a Deception test to avoid suspicion
+when interacting with someone who knew them. However, if you first spend the usual time researching the
+person you’re imitating, you gain an advantage on
+this test.
+
+Distasteful Forms
+Prerequisite: Medicine 4+; Rapid Reshaping talent
+Activation: {PASSIV}
+
+Most kandra find it distasteful to take on the form of
+
+creatures other than humans. However, enterprising kandra
+like yourself have realized the utility of other forms.
+
+When you use your Kandra Disguise, you can ingest
+and assume the form of any Small or Medium character,
+not just humans. While in that form, you also gain any
+of the following benefits that are innate to their natural
+body: weapons, deflect value, movement rates, and
+senses. However, your bones are very vulnerable; if that
+form grants you a deflect value, you can’t reduce impact
+damage by that value.
+
+Improvised Imitation
+Prerequisite: Insight 2+; Kandra Disguise talent
+Activation: {PASSIV}
+
+You improvise better than most kandra, and through a few
+
+simple observations, you can uncannily extrapolate a person’s
+usual mannerisms.
+
+If you carefully observe a character for one scene prior
+to ingesting their bones, you can convincingly imitate
+their mannerisms, and you gain an advantage on
+Deception tests regarding information you lack from
+their past. However, you still need the usual month of
+research to perfectly imitate a character without making
+Deception tests.
+
+Kandra Disguise
+Prerequisite: Natural Form key talent
+Activation: {SPEZ}
+
+You can ingest the bones of a human to perfectly assume
+
+their form—and if you first study them before their death,
+you can also masterfully imitate their mannerisms.
+
+You can forgo the usual benefits of a long rest to
+instead spend that time ingesting the body of a Small
+or Medium human. When you do, you assume that
+character’s form for as long as their bones remain
+inside you. While in this form, you experience the
+following effects:
+
+◆Temporarily replace your Strength, Speed, and
+
+Awareness attributes with those of the character you
+ingested (though your kandra Blessing still applies),
+and update all statistics that rely on that attribute (as
+listed in that attribute’s section in chapter 3). If this
+increases your maximum health, your current health
+increases by the same number. If this decreases your
+maximum health, your current health doesn’t change
+unless it would exceed your new maximum.
+
+◆When you suffer an injury that would break or
+
+remove a bone, you can’t heal the bone, so this
+injury is permanent for as long as you maintain this
+form. If you shed the form’s bones, you lose the
+injury, but if you reassume the form, you regain that
+permanent injury.
+
+◆You’re physically indistinguishable from the character
+
+whose bones you wear, even to people who knew
+them well. Additionally, if you observe or otherwise
+research the character for a month before their death,
+you can perfectly imitate their mannerisms, and when
+having general conversations with people who knew
+them, you don’t need to make Deception tests to pass
+as that character. However, if you discuss incredibly
+specific or private information that wouldn’t have
+come up in your research, the GM might require you
+to succeed on a Deception test to avoid suspicion.
+
+As {A1} , you can choose to shed this form’s bones and
+return to your natural form. If you save these bones,
+you can later use them to reassume that form as
+if ingesting a body for the first time.
+
+=== S. 37 (PDF 40) ===
+OreSeur wears the
+guise of Lord Renoux.
+
+Organic Tools
+Prerequisite: Thievery 2+; Secret Away talent
+Activation: {PASSIV}
+
+Your malleable form is useful not only for imitating people—
+
+you can also mold it into unusual shapes that function as
+lockpicks or other tools.
+
+You can quickly reshape your appendages into tools,
+allowing you to pick locks or perform other delicate
+manipulations. Additionally, you gain an advantage
+on Thievery and Crafting tests that can benefit from
+such tools.
+
+Rapid Reshaping
+Prerequisite: Medicine 2+; Improvised Imitation
+
+talent
+Activation: {PASSIV}
+
+Other kandra take hours, or even days, to imitate the forms
+
+of others. Thanks to your extensive practice, you can change
+your form in a fraction of the time.
+
+You can use your Kandra Disguise talent to ingest the
+body of a character over a short rest, instead of over a
+long rest.
+
+Secret Away
+Prerequisite: Kandra Disguise talent
+Activation: {A1}
+
+You can form a slit in your muscles and hide a foreign object
+
+inside, keeping it hidden from pat-downs—and from the
+effects of Allomancy.
+
+You can use an Interact action to retrieve or store an
+object in an unseen compartment in your body, or you
+can allow a character who can reach you to use that
+action and do so instead.
+This compartment can hide a single object up to
+the length of your forearm. Only characters with at least
+6 ranks in an Invested Art can affect the hidden object
+with those Invested powers.
+
+=== S. 38 (PDF 41) ===
+Koloss-Blooded Ancestry  Era 2
+
+The koloss-blooded people are descended from the
+koloss of the Final Empire. After the Catacendre, the
+koloss became able to have children with each other
+and with humans; these children are born without
+spikes (see “History of the Koloss”), and thus they’re
+koloss-blooded instead of full koloss. The child of a
+koloss-blooded person is also koloss-blooded.
+Koloss have blue skin and red eyes, but their koloss-
+blooded descendants have a range of skin tones, from
+mottled shades of gray to various hues of blue. Koloss-
+blooded people aren’t inherently stronger or bigger
+than humans, but they have the capacity to increase
+their strength and size through intensive physical
+conditioning.
+In the “Culture” section of this chapter, the Koloss-
+Blooded expertise describes the koloss-blooded culture
+and how these people live throughout the Elendel
+Basin and the Roughs. You can learn even more about
+koloss-blooded people in chapter 2 of the Mistborn
+World Guide.
+
+History of the Koloss
+During Era 1, the koloss served as the Lord Ruler’s most
+dangerous troops, patrolling the Outer Dominances,
+deploying against rebellions, and keeping fearful nobles
+in line. Created with four iron Hemalurgic spikes, koloss
+have incredible physical strength, improved resilience,
+and an enhanced drive toward violence. Koloss continue
+to grow throughout their lives, reaching up to twelve
+feet tall.
+After the Catacendre, Harmony modified the koloss,
+turning them into a self-perpetuating species. Due
+to the natural degradation of the ancient Hemalurgic
+spikes used to create koloss, modern koloss are less
+spiritually affected by the transformation process.
+In Era 2, koloss-blooded people live throughout the
+Elendel Basin and the Roughs. Those in the Roughs
+tend to have more immediate family connections with
+koloss clans. Those in the Basin often congregate
+in shared communities or neighborhoods in the
+larger cities.
+
+Becoming Koloss
+In their early teens, most koloss-blooded youths
+must decide if they’ll accept spikes and become a
+koloss, or if they’ll refuse spikes and remain koloss-
+blooded. This is an exciting moment for a koloss clan
+or koloss-blooded community, as the youth is choosing
+to shape the spiritual and physical makeup of their
+
+people. Whether the youth chooses spikes or refuses
+them is a cause for celebration—the clans value a choice
+made honestly more than the result of that choice.
+However, this transformation isn’t restricted to
+the young. An older koloss-blooded person—or even
+a human—might choose to take koloss spikes and
+become a full koloss. PCs could discover spikes during
+their adventures, or they could receive them as the
+culmination of a patronage and relationship with
+a koloss clan. However, if a PC takes these spikes,
+they become a koloss NPC.
+
+Choosing Koloss-Blooded Ancestry
+If you choose the koloss-blooded ancestry, your size
+is Medium, and you gain the following benefits at the
+specified levels:
+
+Koloss Attributes (Level 1). Your maximum attribute
+
+score for Strength increases by 1, and during step 3
+of character creation, you can put up to 4 attribute
+points into Strength (instead of 3).
+Koloss Stamina (Level 1). You gain the Koloss
+
+Stamina (Koloss-Blooded Key) talent from the
+Koloss-Blooded talent tree.
+Unique Talent Tree (Level 1). Each time you choose
+
+a new talent, you can choose it from the Koloss-
+Blooded tree (in addition to the other trees you have
+access to).
+Ancestry Bonus Talents (Level 6, 11, 16, and 21).
+
+Each time you reach a new tier (as indicated on the
+Character Advancement table in chapter 1), you
+again gain a bonus talent. You must choose it from
+the Koloss-Blooded tree or from any heroic path
+(see chapter 4).
+
+As usual, you must meet the prerequisites for these
+talents (see “Advancing Through a Path” in chapter 4).
+
+Koloss-Blooded Talents
+
+The following talents are available to characters
+with koloss-blooded ancestry. See “Using Talents”
+in chapter 4 for information on how to read and use
+these talents.
+
+Koloss Stamina
+(Koloss-Blooded Key)
+Prerequisite: Koloss-blooded ancestry
+Activation: {PASSIV}
+
+You adapt to physical stressors, training your body to
+
+endure more strain than the average person.
+
+During character creation and each time you gain a
+level, your maximum and current health increase by 1.
+
+=== S. 39 (PDF 42) ===
+Koloss Recovery
+Prerequisite: Athletics 2+; Koloss Stamina key talent
+Activation: {SPEZ}
+
+You heal faster and more efficiently than humans, shrugging
+
+off damage that would slow others down.
+
+Before you roll your recovery die, you can choose to roll
+two of that die and add the results together. When you
+do so, you can only recover health, not focus.
+
+Rapid Recovery
+Prerequisite: Athletics 3+; Koloss Recovery talent
+Activation: {A1}
+
+When you’re roughed up, you know how to dust yourself off
+
+and reenter the fray without missing a beat.
+
+Use the Recover action as {A1} . When you do so, you can
+only recover health, not focus. In each scene, you can
+use this talent to Recover an additional number of times
+equal to your tier (instead of only once).
+
+Reactive Recovery
+Prerequisite: Athletics 4+; Rapid Recovery talent
+Activation: {REAKT}
+
+Your wounds heal with remarkable speed, making you more
+
+resilient against injury.
+
+Before you take damage, use the Recover action as {REAKT}
+.
+
+Unchecked Size
+Prerequisite: Level 11+; Koloss Stamina key talent
+Activation: {PASSIV}
+
+Though you don’t grow as large or unchecked as a full koloss,
+
+you’re far larger and stronger than humans, and you even
+loom over many of your fellow koloss-blooded.
+
+When you acquire this talent, your Strength increases
+by 1, and your maximum attribute score for Strength
+increases by 1. Additionally, you count as Large for all
+purposes other than the amount of space you occupy.
+
+{SPEZ} Koloss Recovery
+Prerequisite: Athletics 2+
+Roll two recovery dice instead
+of one, recovering only health
+when you do.
+
+{PASSIV} Unchecked Size
+Prerequisite: Level 11+
+Increase your Strength by
+1, and count as Large for all
+purposes other than occupying
+space.
+
+{A1} Rapid Recovery
+Prerequisite: Athletics 3+
+Use the Recover action as {A1} ,
+recovering only health. You
+can do this a number of times
+equal to your tier.
+
+{REAKT} Reactive Recovery
+Prerequisite: Athletics 4+
+Before you take damage, use
+the Recover action as {REAKT}
+.
+
+{PASSIV} 
+Koloss Stamina
+(Koloss-Blooded Key)
+Prerequisite: Koloss-blooded ancestry
+Your maximum health increases by 1
+for each level.
+
+A koloss-blooded family
+strolls through the
+Third Octant of Elendel.
+
+=== S. 40 (PDF 43) ===
+Culture
+
+Your character’s culture isn’t determined by birth or
+any single moment in time. Instead, cultural awareness
+is shaped by nationality, ethnicity, migration, traveling
+experience, and more. The upcoming sections present
+cultural expertises for player characters; in step
+1 of character creation, you can choose two of these
+expertises.
+Your expertise signifies your character knows
+information about that culture and its region of origin,
+potentially including fluency in an applicable dialect or
+language. (To learn more about using expertises, see
+“Expertises” in chapter 3.) Though each culture provides examples of what you’d know with your expertise,
+these are merely a quick reference; you can learn more
+about Scadrial’s regions and cultures in the Mistborn
+World Guide.
+The cultural landscape of Scadrial changes vastly
+between its eras. PCs who live during the time of the
+Final Empire or the Collapse can choose from the
+expertises in the “Era 1 Cultural Expertises” section.
+Characters living after the Catacendre can choose from
+the “Era 2 Cultural Expertises” section. Expertises that
+can be chosen in either era appear in the “Cross-Era
+Cultural Expertises” section.
+
+Your cultural expertises can be tied to your ancestry
+and ethnicities if you’d like them to be; this is common
+for characters who grew up in or spent significant time
+in cultures tied to their lineage. Alternatively, you might
+know little about any culture related to your lineage,
+but be well-versed in the culture of a dominance or
+region you were raised in. The cultures you choose
+aren’t meant to limit your character’s identity; rather,
+they highlight where your cultural awareness is most
+comprehensive. For example, you don’t need to choose
+the Terris Dominance expertise to create a character
+of Terris ancestry.
+Era 1 Cultural Expertises
+
+The cultures in this section represent Scadrial in
+the final years of the Lord Ruler’s reign, and in the
+years between his defeat and the Catacendre. This
+information can also be adjusted for games set in the
+earlier years of the Final Empire.
+During the Final Empire, the Lord Ruler outlawed
+all languages other than his own. As such, your character almost certainly speaks Imperial, though you may
+also know regional dialects.
+
+Skaa  Era 1
+
+The skaa are the largest ethnic group in the Final
+Empire, outnumbering the nobles by ten to one. By
+the Lord Ruler’s design, they’re downtrodden and
+oppressed by the nobility, and they suffer severe limits
+to their personal freedoms. Many skaa are forced to
+work the Empire’s factories, mines, and plantations,
+while others serve as guards or soldiers. Some skaa
+manage to make a living as tradespeople or skilled
+artisans, particularly in the Empire’s cities.
+Skaa are often strongly community-focused, finding
+joy in family and friends. Most skaa understand the
+need to look out for one another, and camaraderie
+is strong between those who share workplaces or
+tenements. In the city, tight-knit skaa communities
+may be centered around shops and clubs, factory worker
+housing, or even thieving crews. Skaa communities,
+which are often superstitious, commonly bond by
+telling folk stories and “longtales.”
+Most skaa can’t afford ostentation. They tend to wear
+simple, roughspun breeches, shifts, and tunics. Rarely,
+some skaa wear plain metal jewelry, which is passed
+around the community as gifts and heirlooms.
+Skaa Names
+Alder, Bolan, Criden, Fare, Hosahn, Jeller, Karalle,
+Lened, Nendel, Phin, Ruel, Sannson, Thess,
+Venn, Yelin.
+
+skaa
+laborer
+
+=== S. 41 (PDF 44) ===
+Skaa Expertise
+As a character with the Skaa expertise, you can easily
+locate and understand skaa community structures,
+identify and organize meetings with their leaders
+(unless deliberately obfuscated), and find a place to
+stay. Additionally, you know folk tales about Mistings,
+mistwraiths, and other local legends. Choose how
+proficient you are in writing Imperial; most skaa are
+illiterate unless they have a trade or business.
+
+Luthadel  Era 1
+
+Luthadel is the largest Scadrian city and the seat of the
+Lord Ruler. The Lord Ruler’s palace, Kredik Shaw,
+looms over the city as a continuous reminder of his
+absolute power. The concentration of power in the
+capital encourages cutthroat political conflict between
+the city’s nobility—especially between the Great
+Houses. Luthadel’s districts are divided between these
+houses, and each maintains a keep within the city walls.
+The heart of the Empire’s canal network, Luthadel
+serves as a center of trade and commerce. While skaa are
+forced into backbreaking labor in the city’s factories and
+canal docklands, nobles congregate to deal and trade in
+favors and boxings. The Great Houses host ostentatious
+nightly balls, where nobles engage in political contests
+while their Mistborn work the shadows and rooftops.
+The city always teeters on the brink of all-out house war.
+Luthadel Names
+Antou, Carmend, Dormond, Denna, Formont,
+Greston, Jateuse, Lavreux, Melvier, Obson, Quiss,
+Ren, Sebroux, Terneau, Vedent.
+Luthadel Expertise
+With Luthadel at the nexus of the Lord Ruler’s
+power, you’re familiar with the Steel Ministry and
+obligators, and you’ve likely witnessed Steel Inquisitors at
+work. You’re also aware Allomancers and Mistborn exist,
+and you may have seen their conflicts on the rooftops.
+
+Inner Dominances  Era 1
+
+At the populous core of the Final Empire are the
+Central, Northern, Western, Eastern, and Southern
+Dominances. Mostly flat and with relatively “mild”
+weather, the Inner Dominances host some of the world’s
+largest cities, including Luthadel, Urteau, and Fadrex.
+The cultural hegemony of the nobility over the
+skaa defines life in these regions. Though nobles
+vie against one another in Luthadel, their power
+is largely unchecked in their own ancestral lands.
+The noble families (or sometimes, the Cantons of the
+Steel Ministry) are responsible for the upkeep and
+exploitation of their estates. With noble and Ministry
+control so secure, skaa rebellions very rarely take hold.
+
+The Inner Dominances are ideal for agriculture, and
+skaa are worked cruelly to keep the fields clear of ash.
+The dominances also specialize in their own trades;
+for example, the Northern Dominance, where House
+Venture holds sway, is known for its rich coal mines.
+Inner Dominances Names
+Anture, Dammel, Farene, Galea, Japes, Keliera, Lian,
+Mantare, Nomoron, Parteau, Quindees, Seloux,
+Taradare, Vendex.
+Inner Dominances Expertise
+Choose one of the five Inner Dominances; you can
+choose this expertise more than once to reflect knowledge of additional dominances. As a character with an
+Inner Dominances expertise, you know the names of
+the Great Houses and lesser nobles who hold power
+in that dominance, as well as the important industries
+in that dominance. You also know the names of the
+local Ashmounts and other notable landmarks such
+as the Pits of Hathsin or the Black Lake. As such, you
+can easily navigate the roads and canals in your chosen
+dominances. Choose how proficient you are in writing
+Imperial. You can also speak or understand dialects
+from your dominance, such as Eastern street slang.
+
+Luthadel
+gossip (left)
+
+and eastern
+
+noble
+
+=== S. 42 (PDF 45) ===
+Terris Dominance  Era 1
+
+Home to the Terris people, the Terris Dominance
+is a mountainous tundra at the northern edge of
+the Empire. From his seat in Tathingdwen, High
+Prelan Savrian of the Canton of Inquisition rules the
+province directly on behalf of the Steel Ministry. To
+control the Terris population and eradicate hereditary
+Feruchemy, the Ministry operates a brutal breeding
+and stewardship program. The vast majority of
+Terris men are indentured to nobility and leave the
+dominance. The survivors of these programs, mostly
+women, make their living mining, herding, and farming
+in pastoral villages. Under these hardships, the Keepers
+and their leaders in the Synod work secretly to preserve
+both their ancient traditions and their abilities with
+Feruchemy.
+Terris indoctrination values perfectionism,
+patience, resilience, and scholarship.
+Terris people are often tall and lithe. Men often
+shave their heads, while women wear braids. Traditional
+Terris clothing includes a robe with colorful,
+overlapping V shapes, along with metallic jewelry
+such as rings and bangles. Many Terris stretch their
+earlobes to accommodate large earrings.
+Terris Dominance Names
+Arawyl, Cerytith, Deneleze, Forwyn,
+Handal, Idreh, Kwandel, Mylindweth,
+Orzed, Pyndal, Razwym, Tindel,
+Ulwyl, Vwashek, Wanderwyl.
+Terris Dominance Expertise
+As a character with the Terris
+Dominance expertise, you’re aware
+of Terris customs and the extent of
+the Terris breeding and stewardship
+programs. Choose how proficient you are
+in writing Imperial. Though the Terris
+language is mostly lost, you may have
+learned a few words if you’ve had contact
+with Keepers.
+You’ve heard rumors about some Terris
+“mystics” possessing fantastical abilities.
+However, the truth of Feruchemy and the
+Keepers isn’t widely known, even to those
+with this Terris Dominance expertise.
+
+Outer Dominances  Era 1
+
+On the very fringes of the Empire, the Farmost Dominance, Crescent Dominance, and Remote Dominance
+are generally less hospitable than their Inner counterparts. To the east, the Crescent Dominance is parched
+by vast deserts, and to the west, the coastal dominances
+are besieged by storming seas. The Southern Islands
+are lush but promise danger and prosperity in
+equal measure.
+Far from the Inner Dominances, the Final Empire’s
+control wanes in the Outer Dominances. Though some
+nobles successfully exploit their estates and business,
+skaa rebellions are common. The burnlands at the edges
+of the dominances are home to nomadic communities
+and bandit groups composed of rebels and fugitive skaa.
+The Lord Ruler’s koloss armies are stationed at the
+edges of the Outer Dominances, and they’re particularly
+active in the burnlands, where they come into conflict
+with those who resist his order.
+Outer Dominances Names
+Axshon, Colette, Cartoux, Egon, Farlene, Hoxs,
+Janier, Mioux, Oskar, Renli, Seren, Seaban, Thrice,
+Ulla, Yuem.
+
+Terrisman
+Shepherd (left)
+
+and Farmost
+Noblewoman
+
+=== S. 43 (PDF 46) ===
+Elendel Names
+Allriandre, Alvery, Brill, Carmine, Collette, Daius,
+Ennasi, Hedwarn, Hinston, Jackstom, Juli, Karoline,
+Kip, Limmi, Matilda, Mase, Rian, Sindren,
+Windra, Xavian.
+Elendel Expertise
+As a character with the Elendel expertise, you know
+the names of the powerful families in the city as well
+as the city’s common laws and regulations. You’re
+familiar with constabulary operations and how to call
+for law enforcement or avoid it. Even if you’re not a
+Misting, you’re familiar with Allomancy and can recite
+the individual Allomantic metals and the abilities each
+Misting can use.
+Choose a home octant. You know its businesses,
+public organizations, and notable landmarks. Also
+choose the education you’ve received as well as how
+proficient you are in speaking and writing skaa and
+High Imperial. Regardless of your religious beliefs,
+you’re familiar with the basic tenets of Survivorism,
+Sliverism, and the Path.
+
+Outer Dominances Expertise
+Choose one of the Outer Dominances; you can choose
+this expertise more than once to reflect knowledge of
+additional dominances. As a character with an Outer
+Dominances expertise, you know the names of the
+lesser nobles claiming power over your chosen dominance, and you know the industries they favor. You
+know about the reality of the koloss, including the size
+of the Lord Ruler’s armies, and you may have witnessed
+their ferocity firsthand—but you’re well aware the Final
+Empire’s control isn’t absolute and pockets of resistance
+exist on its borders.
+Choose how proficient you are in writing Imperial.
+If you chose the Farmost Dominance, Remote Dominance, or Southern Islands, you know how to safely
+navigate the coastal seas; if you chose the Crescent
+Dominance, you know how to safely navigate the deserts.
+Era 2 Cultural Expertises
+
+The following cultures encompass the state of the
+Elendel Basin and Southern Scadrial during the time
+between the novels The Bands of Mourning and The Lost
+Metal. This information can also be adjusted for games
+set in other years after the Catacendre.
+After the fall of the Final Empire, dialects of
+Imperial remained in use across the Elendel Basin and
+the Roughs, but the language became known as skaa.
+High Imperial emerged as a scholarly tongue, and the
+Terris language flourished. Most Scadrians in the Basin
+and the Roughs can understand skaa, even if they speak
+other languages. Malwish Scadrians speak Malwish,
+and they may understand or speak languages from
+other Southern nations.
+
+Elendel  Era 2
+
+The largest city on Scadrial, Elendel sits on the site
+of the Final Ascension and is a hub for commerce and
+invention. The city is administered by an elected governor plus a senate split between elected and hereditary
+seats. Elendel is rapidly modernizing—in technology,
+infrastructure, and social strides.
+People from Elendel have a variety of skin tones and
+hair colors. Darker skin tones and greater height tend
+to appear more often in the Terris population. Fashion
+is a primary marker of status and success in the city,
+and wealthy residents favor well-tailored suits and
+dresses. Popular designs tend toward dark fabrics or
+single rich colors with accents. Working clothes include
+buttoned shirts and trousers or simple dresses, usually
+in muted colors.
+
+Elendel Organizer (left)
+
+and Koloss-blooded
+
+rancher
+
+=== S. 44 (PDF 47) ===
+Koloss-Blooded  Era 2
+
+Born with at least one koloss or koloss-blooded parent,
+koloss-blooded children grow up in the worlds of both
+peoples. Family, community, and individual authenticity
+are of the utmost importance in koloss-blooded culture.
+Koloss clans in the Roughs send their children to city
+communities to connect with family members, just as
+koloss-blooded families send their children to koloss
+clans to learn their heritage.
+Most settlements in the Elendel Basin have at
+least a small koloss-blooded population, but larger
+cities such as Elendel, Bilming, and New Seran have
+several koloss-blooded neighborhoods. The Roughs
+have dozens of koloss clans as well as relatively large
+koloss-blooded populations—including some majority
+koloss-blooded towns.
+Koloss-Blooded Names
+Augurd, Bailen, Boly, Dav, Dylan, Erma, Hadeline,
+Karoline, Larson, Lizzie, Lunille, Martin, Moe, Mollie,
+Nax, Persephonine, Ray, Roscoe, Tillie, Willium.
+Koloss Clan Names
+Calder, Chennant, Douglan, Dramal, Hinnaird,
+Hudowen, Hukainly, Kobarr, Kogarroch, Kovlair.
+Koloss-Blooded Expertise
+As a character with the Koloss-Blooded expertise, you
+know the names of local koloss clans and major koloss-
+blooded neighborhoods or towns. You can acquire
+services and navigate customs in both koloss clans and
+koloss-blooded communities.
+Choose a koloss or koloss-blooded community
+where you’ve lived. You know that community’s
+territory, leaders, families, and history. Choose the
+education you’ve received as well as how proficient you
+are in speaking and writing skaa. Regardless of your
+religious beliefs, you’re familiar with the basic tenets of
+Survivorism, Sliverism, and the Path.
+
+Malwish  Era 2
+
+The Malwish nation is home to one of five peoples who
+populate the Southern Continent of Scadrial. They’re a
+militant culture with advanced technology and a deep
+regard for propriety and Metalborn.
+Three centuries ago, the Malwish people suffered the
+Ice Death. During Harmony’s work to restore Scadrial
+to the state it was in before the Lord Ruler, he cooled
+the southern climate, causing great hardship. After the
+Malwish civilization collapsed, the Sovereign arrived and
+brought them life-saving technology, which they’ve since
+expanded on. The Malwish worship the Jaggenmire,
+continuing to practice their religion from before the
+
+Sovereign’s arrival. Currently, the Malwish are working
+diligently to unite the Southern nations under one
+banner—their own.
+The Malwish have a variety of skin tones and hair
+colors. Each Malwish wears a painted and decorated
+wooden mask, usually red. People change their masks
+as they follow fashion trends or interests, and they
+might change their mask’s style or ornamentations
+when they change professions or mark achievements.
+The Malwish use hand gestures to convey emotions
+and moods, and younger Malwish may raise their mask
+to emphasize a certain emotion or statement.
+Malwish Names
+Andrid, Astrine, Brigine, Dagmar, Dagnus, Eihannes,
+Ellis, Folse, Hendrik, Hilda, Indraal, Jarika, Julavil,
+Kaanus, Kadri, Osval, Preida, Sveikki, Ulvis, Vilmmes.
+Malwish Expertise
+As a character with the Malwish expertise, you know the
+landscape of Southern Scadrial and the mask customs of
+your people, and you may have at least one mask of your
+own. You’re also familiar with medallion and airship
+technology. Choose how proficient you are in speaking
+and writing Malwish. Regardless of your religious beliefs,
+you’re familiar with the basic tenets of the Jaggenmire.
+
+Outer Cities  Era 2
+
+The outer cities encompass large population centers
+such as Bilming and New Seran as well as small
+settlements such as Doriel, Drypost, Dryport, and
+Garmet. Most outer cities elect their own leaders,
+and for generations they’ve followed Elendel’s lead in
+the areas of policy, economics, and law enforcement.
+In the past few years, however, independence
+movements have gained popularity.
+The fashion and disposition of small communities
+tends toward practical choices. Bilming is a center for
+industrial advancement, and Bilminger fashion features
+brightly colored and eccentric clothing choices. New
+Seran fashion features staid and proper suits and dresses,
+especially railroad-stripe suits and pastel dresses.
+Outer Cities Names
+Attica, Billiam, Brambleton, Dion, Drefan, Gill, Hazy,
+Joshe, Mariola, Marven, Nip, Noal, Porval, Ro’chelle,
+Sebastia, Serefina, Tema, Tielle, Virzal, Vobrier.
+Outer Cities Expertise
+As a character with the Outer Cities expertise, you’re
+familiar with the industries of the Basin, particularly
+the logistics of shipping and transport. Choose a city
+or region in the Elendel Basin that your character has
+lived in; you can choose this expertise more than once
+
+=== S. 45 (PDF 48) ===
+to reflect knowledge of additional regions. You’re familiar with the imports and exports of this area, and you
+know how to find businesses and noteworthy landmarks
+there. Choose the education you’ve received as well as
+how proficient you are in speaking and writing skaa
+and High Imperial. Regardless of your religious beliefs,
+you’re familiar with the basic tenets of Survivorism,
+Sliverism, and the Path.
+
+The Roughs  Era 2
+
+Past the mountain ranges of the Elendel Basin, the
+Roughs are a swath of frontier land that’s desolate by
+comparison. Harsh weather, scant resources, and a
+sparse population have shaped the people into hardy
+homesteaders, conniving industrialists, bold prospectors, and desperate criminals. Mining companies hold
+most of the wealth, and they operate company towns,
+send raw materials into the Basin, and maintain bounty
+rolls to discourage banditry.
+Some koloss clans trade with settlements. Other
+clans raid and fight with the companies, towns, and
+among themselves.
+Most residents grew up in the Basin and moved to the
+Roughs, whether to seek better prospects or to run away
+from something. Some families in the Roughs have been
+around for generations. Ethnically, the people are similar
+
+to those of the Basin, but there is a smaller percentage of
+Terris and a much larger percentage of koloss-blooded
+people. Roughs trousers, button-up shirts, and wide-
+brimmed hats are common for all genders. Some people
+wear long dusters, and many decorate those coats with
+colorful patterns.
+
+Roughs Names
+Abba, Avery, Benjamin, Carmen, Charls, Dora,
+Florence, Flossie, Frederick, Hannah, Herman,
+Jackson, Larker, Mareon, Mark, Nicah, Ryan,
+Sylvester, Vincent, Wanda.
+
+Roughs Expertise
+As a character with the Roughs expertise, you’re familiar
+with rail lines and mining businesses, and you know the
+names of major population centers. Even if you’re not
+trained in survival, you have the basic skills necessary to
+find water or recognize natural landmarks.
+Choose whether you’ve spent time in the Northern
+Roughs, the Southern Roughs, or both. You know the
+names of the smaller settlements in your region, and you
+understand the relative power of local businesses. Choose
+the education you’ve received as well as how proficient
+you are in speaking and writing skaa. Regardless of your
+religious beliefs, you’re familiar with the basic tenets of
+Survivorism, Sliverism, and the Path.
+
+From left to right:
+
+Malwish Mechanic,
+Bilming tycoon, and
+
+roughs cowgirl
+
+=== S. 46 (PDF 49) ===
+Terris Enclaves  Era 2
+
+Several Terris enclaves exist across the Elendel Basin,
+though the largest and most influential is the Village in
+Elendel. Enclaves are overseen by their Synod, usually
+a council of elders, but each enclave has different
+methods of choosing leaders. Traditional Terris culture
+encourages submission, meekness, and respectful
+dignity. In addition, the Terris greatly value scholarship
+and education, focusing both on practical sciences and
+spiritual health.
+Terris skin tones range from pale to dark. Terris
+are usually taller than non-Terris, and they have a
+variety of hair colors, tending more toward dark.
+Some people wear their hair in braids, while others
+shave their heads. Traditional Terris adorn themselves
+with many pieces of jewelry, and they wear the
+tinningdar—a robe with V-shaped designs down the
+chest. Even nontraditional Terris tend to incorporate
+V shapes in their clothing choices.
+Terris Enclave Names
+Arathwyn, Gindanwyl, Hexaldweth, Idashim, Kanderwyl, Kenlew, Kwathendwyl, Marshek, Nessenwy,
+Nilzan, Razendal, Sazzek, Sebaam, Tellingwym, Tessen,
+Vedlip, Vezlanaze, Vorch, Vwadenar.
+
+Terris Enclaves Expertise
+As a character with the Terris Enclaves expertise, you
+know the names of noteworthy Terris teachers, elders,
+and Synod members. You can navigate Terris customs
+and gain access to Terris libraries and records. Even if
+you’re not a Ferring, you’re familiar with Feruchemy
+and can recite the individual Feruchemical metals and
+the attributes each Ferring can store.
+Choose a Terris enclave where you’ve spent time.
+You know its businesses, schools, and specialized areas
+of scholarship. Choose the education you’ve received
+as well as how proficient you are in speaking and
+writing Terris. Decide how proficient you are in Terris
+scholarship and meditative practices. Regardless of your
+religious beliefs, you’re familiar with Harmony and the
+ancient Terris religion.
+Cross-Era Cultural Expertises
+
+The following cultural expertises can be chosen by
+characters from either era. Many of them transcend
+any particular national or ethnic identity.
+
+Kandra Homeland
+During the reign of the Lord Ruler, the kandra
+Homeland is an underground haven with sprawling
+tunnels, large caverns, and cozy chambers. Its
+mysterious people are ruled by the ancient First
+Generation, though the Second Generation handles
+most day-to-day administration.
+The kandra follow a set of laws called the First
+Contract, which emphasize dedication to the Lord
+Ruler, reverence for earlier generations of kandra,
+the legal rights of all kandra, and more. The terms of
+kandra Contracts in the Final Empire also prohibit
+killing humans and require the kandra to return to the
+Homeland if their contract holder dies or if the kandra
+breaks their Contract.
+After the Catacendre, the kandra live among humans
+in the Elendel Basin, and the kandra Homeland
+becomes a place to visit rather than live.
+Kandra Homeland Names
+CharSun, CheOon, DenMar, Draalm, FhorSell,
+JeOrr, JilMaar, KeeLaan, Laahm, LunPook, ParSaag,
+RaDuun, RenKood, SaCaar, SovDell, TaLeur, TeeSar,
+TeSun, VarLuur, ZanMuur.
+Kandra Homeland Expertise
+The Kandra Homeland expertise is generally only
+available to kandra characters. If your character has
+another ancestry but has lived or worked closely with the
+kandra, your GM might give you permission to choose
+this expertise.
+
+Terris Artist (left)
+
+and kandra
+
+True Body
+
+=== S. 47 (PDF 50) ===
+As a character with the Kandra Homeland expertise,
+you know the names of the First Generation as well
+as the areas of expertise and responsibilities of the
+Second Generation. You understand the terms and
+requirements of the First Contract and other secrets
+of the kandra history, including the information in the
+“Kandra Ancestry” section earlier in this chapter.
+If playing in Era 1, choose how experienced you
+are with activities outside the Homeland. If playing in
+Era 2, you’re familiar with kandra activities, businesses,
+and leisure spots, and you’re familiar with modern
+kandra customs and rules. Choose the education you’ve
+received as well as how proficient you are in speaking
+and writing Imperial/skaa and Terris. Regardless of
+your religious beliefs, you’re familiar with the Terris
+gods, Preservation and Ruin; if you’re playing after the
+Catacendre, you’re also familiar with Harmony.
+
+High Society
+In the Final Empire, nobles conduct business and
+politics during lavish balls, at dining tables, and in
+smoking rooms. After the Catacendre, inequalities
+remain rife, though they’re not so strictly enforced;
+even in Harmony’s world, many nobles cling to
+leadership, and a new class of industrialists and
+bankers has emerged into high society.
+You needn’t be nobility to choose this expertise.
+You might simply know how to move in the world of
+the affluent, or you may have meticulously studied
+your enemy.
+High Society Expertise
+As a character with the High Society expertise, you’re
+well-versed in the etiquette, protocol, and fashions
+of the rich and noble. You know the names of local
+nobility and how their influence extends over business
+and politics. You can almost always score an invitation
+to a ball or similar event.
+
+Underworld
+The exploitation of the skaa has driven the emergence
+of a thriving underworld. Rebels and revolutionaries
+make their plans from the shadows, while crews of
+thieves and scammers try to earn their rightful share.
+Strife and inequality are common even after the
+Catacendre, when the machinations of the rich and
+powerful force the poor (or lure the opportunistic) into
+the criminal lifestyle.
+
+Underworld Expertise
+As a character with the Underworld expertise, you
+know or can quickly discover where local authority
+lies—whether it’s considered legitimate or not. You
+can almost always get in touch with thieves, gangs,
+and crews, even if it’s through a contact of a contact.
+You can understand underworld codes, such as
+smugglers’ signs and thieves’ cants. You can easily find
+a fence or a buyer for stolen goods, though the risk is
+commensurate with the reward.
+
+Wayfarer
+There have always been Scadrians who live a life
+of travel, driven by occupation, exile, or tourism.
+You could be a nomad from the burnlands traveling
+inward to spur rebellion, a gentlefolk scholar looking
+for wonders far from home, a drifter from the Roughs
+searching for a new home, or even a Malwish explorer
+keen to see Elendel. Whatever your reason, your
+life of travel has made you familiar with navigation
+and transport in your era, and with the dangers
+of the road.
+Wayfarer Expertise
+As a character with the Wayfarer expertise, you know
+international geography and can read national and
+international maps. You’re adept at navigating cultural
+exchanges between people from distant lands. You’ve
+learned slang and similar cultural touchstones from
+across Scadrial, which help you earn trust and aid.
+You can identify wildlife and livestock from across
+the world.
+
+Other Cultures
+Characters aren’t limited to the specific cultures defined
+in this chapter. With your GM’s approval, you can
+choose other cultural expertises, such as the following:
+
+Other Regions. You might decide to play a character
+
+who’s from (or familiar with) a culture that’s not
+detailed in this chapter. Feel free to create your
+own expertise for any culture your character would
+reasonably be an expert on.
+Subcultures. Like the High Society and Underworld
+
+expertises, many subcultures have values and norms
+that transcend national or ethnic identity. You can
+create an expertise in another subculture within
+society, such as Military Life.
+
+=== S. 48 (PDF 51) ===
+

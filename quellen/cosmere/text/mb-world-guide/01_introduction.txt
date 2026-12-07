@@ -1,0 +1,228 @@
+
+=== S. 3 (PDF 6) ===
+Introduction
+
+Opposite: Kredik Shaw rises over Luthadel,
+the heart and capital of the Lord Ruler’s Final Empire.
+
+Scholars of the cosmere,
+
+I write these words in metal, for the facts of Scadrial’s history
+have long been subject to… reinterpretation. Nevertheless,
+some of the truths of this planet are clear to the historians
+and Realmatic theoreticians among us.
+Though the Shards of Preservation and Ruin seemed
+diametrically opposed, they were able to create the planet and
+its people from nothing—albeit with the understanding the
+world would one day be unmade. Their warring Intents have
+seen Scadrial rise and fall and rise again, though we now find
+their surprising oneness in Harmony.
+When my research first brought me here, I found the world
+all but inhospitable: choked in ash, thick with mists, and upheld by
+a regime of cruelty and inequity. The grip of the Lord Ruler and
+his Inquisitors seemed absolute. In those dark times, wise travelers
+stayed clear of Scadrial—or at least took extreme caution.
+Now, with the Lord Ruler long dead, I find Scadrial among
+the most exciting worlds in the cosmere. I have no doubt the
+technologies developed here will soon permeate other worlds.
+More to my interests, the vast potential of the Metallic Arts may
+now be more fully explored. It seems few can match the soaring
+yet subtle Allomancers burning their vials of metals, save perhaps
+the Terris Feruchemists and their philosophy of balance. Indulge
+in their excesses (as I have), but remain vigilant: As Scadrial’s
+Northern and Southern nations posture against each other,
+the world’s advances have caught attention from elsewhere.
+Whether you be noble or skaa, Malwish or Northerner, I hope
+my research will guide you on your way. Develop your power, find
+your justice, and make the next revolution yours.
+
+—Khrissalla
+
+=== S. 4 (PDF 7) ===
+Using This Book
+
+The Mistborn World Guide is a companion to the
+Cosmere RPG’s Mistborn Handbook. If you’re a game
+master, you can use the information within these chapters to set games on Scadrial—both during the Final
+Empire and after the Catacendre—and to challenge
+your players with dynamic adversaries. If you’re a player,
+you can use the information about regions and cultures
+to add depth to your character’s backstory, then use the
+accounts of historical events to form goals that drive
+their ongoing adventures. Even if you aren’t currently
+playing the Cosmere RPG, any fan of the Mistborn
+books can enjoy the collected lore and new insights
+offered in this richly illustrated guide to Scadrial.
+The information in this book is divided into the
+following parts:
+
+Introduction. This provides an overview of the Mistborn
+
+World Guide and a few basics about the cosmere.
+Chapter 1: The World. This delves into the ecology
+
+and magic of Scadrial with information on the world’s
+flora and fauna, Ashmounts, and Metallic Arts.
+Chapter 2: Regions and Cultures. This presents
+
+information about notable peoples and their domains
+on Scadrial, including important cultural, military,
+economic, and political touchpoints.
+Chapter 3: Cosmology and Religion. This explains
+
+the world’s deities, other sources of extraordinary
+power, and how organized religions interpret and
+worship them.
+Chapter 4: History of Scadrial. This details major
+
+world events from Classical Scadrial through the
+activities of the Set in the Elendel Basin, including
+an examination of false historical accounts perpetuated by the Steel Ministry and Ruin.
+Chapter 5: Allies and Organizations. This intro­
+
+duces key characters from the novels, suggesting how
+to incorporate them into games and how to reward
+player characters who ally with them.
+Chapter 6: Points of Interest in Era 1. This
+
+describes some of the richest campaign locales on
+Scadrial during the Final Empire, including regional
+details, adventure hooks, and inspiration for scenes.
+Chapter 7: Points of Interest in Era 2. This
+
+describes some of the most exciting campaign locales
+on Scadrial after the Catacendre, including regional
+details, adventure hooks, and inspiration for scenes.
+Chapter 8: Adversaries. This presents profiles for
+
+many creatures who inhabit Scadrial, including stat
+blocks the game master can use to challenge or aid
+player characters.
+
+Appendix A: Pronunciation Guide. This presents
+
+important Scadrian terms and their pronunciations.
+Appendix B: Stat Block Index. This presents an
+
+alphabetical list of stat blocks and their page numbers.
+Appendix C: Index of Terms. This provides
+
+page references for where you can find important
+information about major terms.
+Acknowledgments. This expresses profound
+
+appreciation for this book’s gamma readers.
+
+Events From the Novels
+
+This book encompasses the first seven Mistborn novels
+and includes spoilers for those books. Unless otherwise
+specified, each chapter describes the world as it exists
+during the events of The Final Empire (Era 1) and as it
+exists three years after The Bands of Mourning (Era 2).
+The events of The Well of Ascension, The Hero of Ages,
+and The Lost Metal are primarily covered in chapter 4
+and in sidebars within other chapters.
+
+Adapting Mistborn
+
+In adapting the Mistborn novels into a tabletop roleplaying game, great care was taken to remain faithful to
+Scadrial and the cosmere. New lore and powers described
+in this book are canonical, developed in close partnership
+with Brandon Sanderson. However, a few adjustments
+were made to fit the medium of this collaborative game.
+For example, some flexible Metallic Arts have been
+codified into specific mechanical effects and some lore
+is merely hinted at, preserving surprises for new readers
+of the novels. This game is simply a foundation to build
+on, so choose whichever elements work for you—you’re
+embarking on adventures in your Scadrial now.
+
+=== S. 5 (PDF 8) ===
+About the Cosmere
+
+A description of the cosmere would fill endless libraries,
+but since you’re reading this manuscript, surely your
+people know much of it already. In short, the cosmere
+encompasses everything that exists. All the worlds,
+realms, powers, and peoples find their place somewhere
+within the cosmere. (See chapter 3 for information on
+Scadrial’s place in the greater cosmere.)
+
+Investiture
+
+Investiture is the indestructible energy suffusing
+everything that exists across all worlds. All Investiture
+derives from Adonalsium, the very power of creation
+(see “Adonalsium” in chapter 3).
+Though Investiture flows through all living things,
+some creatures are Invested—specially empowered with
+a greater concentration of this energy. A few Invested
+creatures can even pour a measure of their power into
+an object, causing it to become Invested and gain
+unique properties. Some creatures can use destructive
+arts to steal powers and graft them onto other creatures.
+A person needn’t understand Investiture, nor even
+know it exists, to wield its power. Investiture manifests
+differently across the worlds, and its substance changes
+across the Physical, Cognitive, and Spiritual Realms
+as well. On the world of Scadrial, Investiture primarily
+manifests as mist (see “The Mists” in chapter 1). Some
+Scadrians can access Investiture through the Metallic
+Arts of Allomancy and Feruchemy—or steal the powers
+of others through Hemalurgy (see “Metallic Arts” in
+chapter 1).
+
+Shards and Slivers
+
+In both Classical Scadrial and the World of Ash, the
+world was shaped by two Shards: Preservation and Ruin.
+During the Catacendre, the world was reshaped by a
+single Shard: Harmony. These Shards are fragments
+of divinity whom most mortals regard as gods. When a
+mortal holds the power of one of these Shards for a short
+period of time, they become a Sliver; the Lord Ruler is
+an example of a Sliver. For more details on Shards and
+Slivers, see “Shards of Adonalsium” in chapter 3.
+
+The Three Realms
+
+All that exists across all the worlds does so in three
+realms: the Physical, Cognitive, and Spiritual. Mortal
+minds struggle to grasp this, but the realms can be
+conceptualized as if the Physical Realm were the body,
+the Cognitive Realm were the mind, and the Spiritual
+Realm were the soul.
+
+Physical Realm
+The Physical Realm is the realm of the tangible aspects
+of reality, home to particles, mass, and planets. This
+realm is what mortals most readily think of as reality.
+
+Cognitive Realm
+The Cognitive Realm (sometimes called Shadesmar) is
+the realm of thought, home to the cognitive aspects of
+living and nonliving things. It can give form to the sheer
+concepts of things, even those from the Spiritual Realm
+which are normally without form. The denizens of Scadrial are mostly unfamiliar with the Cognitive Realm.
+
+Spiritual Realm
+The Spiritual Realm is the timeless realm of the
+essence of things, home to concepts like Identity and
+Connection. Though this realm is outside space and
+time, everything that exists has a Spiritual aspect.
+Regardless of how these aspects manifest in the other
+realms, in the Spiritual they hold their truest form.
+
+Perpendicularities
+While the three realms are usually separate, it’s
+possible to bend them into a junction—generally in
+areas with enormous amounts of Investiture—forming
+a perpendicularity that allows travel between realms.
+Most perpendicularities are created by Shards.
+
+Stained-glass window with the Allomantic
+symbols for atium, harmonium, and lerasium.
+
+=== S. 6 (PDF 9) ===
+

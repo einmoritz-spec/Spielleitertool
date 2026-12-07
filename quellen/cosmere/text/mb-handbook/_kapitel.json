@@ -1,0 +1,118 @@
+{
+ "slug": "mb-handbook",
+ "versatz_pdf_minus_buch": 3,
+ "kapitel": [
+  {
+   "datei": "00_vorspann.txt",
+   "titel": "Vorspann",
+   "pdf_von": 1,
+   "pdf_bis": 5,
+   "buch_von": -2
+  },
+  {
+   "datei": "01_introduction.txt",
+   "titel": "Introduction",
+   "pdf_von": 6,
+   "pdf_bis": 19,
+   "buch_von": 3
+  },
+  {
+   "datei": "02_chapter-1-character-creation.txt",
+   "titel": "Chapter 1: Character Creation",
+   "pdf_von": 20,
+   "pdf_bis": 33,
+   "buch_von": 17
+  },
+  {
+   "datei": "03_chapter-2-origins.txt",
+   "titel": "Chapter 2: Origins",
+   "pdf_von": 34,
+   "pdf_bis": 51,
+   "buch_von": 31
+  },
+  {
+   "datei": "04_chapter-3-character-statistics.txt",
+   "titel": "Chapter 3: Character Statistics",
+   "pdf_von": 52,
+   "pdf_bis": 75,
+   "buch_von": 49
+  },
+  {
+   "datei": "05_chapter-4-heroic-paths.txt",
+   "titel": "Chapter 4: Heroic Paths",
+   "pdf_von": 76,
+   "pdf_bis": 129,
+   "buch_von": 73
+  },
+  {
+   "datei": "06_chapter-5-metalborn-paths.txt",
+   "titel": "Chapter 5: Metalborn Paths",
+   "pdf_von": 130,
+   "pdf_bis": 163,
+   "buch_von": 127
+  },
+  {
+   "datei": "07_chapter-6-metallic-arts.txt",
+   "titel": "Chapter 6: Metallic Arts",
+   "pdf_von": 164,
+   "pdf_bis": 255,
+   "buch_von": 161
+  },
+  {
+   "datei": "08_chapter-7-items.txt",
+   "titel": "Chapter 7: Items",
+   "pdf_von": 256,
+   "pdf_bis": 283,
+   "buch_von": 253
+  },
+  {
+   "datei": "09_chapter-8-goals-and-rewards.txt",
+   "titel": "Chapter 8: Goals and Rewards",
+   "pdf_von": 284,
+   "pdf_bis": 305,
+   "buch_von": 281
+  },
+  {
+   "datei": "10_chapter-9-adventuring.txt",
+   "titel": "Chapter 9: Adventuring",
+   "pdf_von": 306,
+   "pdf_bis": 319,
+   "buch_von": 303
+  },
+  {
+   "datei": "11_chapter-10-combat.txt",
+   "titel": "Chapter 10: Combat",
+   "pdf_von": 320,
+   "pdf_bis": 333,
+   "buch_von": 317
+  },
+  {
+   "datei": "12_chapter-11-conversations.txt",
+   "titel": "Chapter 11: Conversations",
+   "pdf_von": 334,
+   "pdf_bis": 341,
+   "buch_von": 331
+  },
+  {
+   "datei": "13_chapter-12-endeavors.txt",
+   "titel": "Chapter 12: Endeavors",
+   "pdf_von": 342,
+   "pdf_bis": 355,
+   "buch_von": 339
+  },
+  {
+   "datei": "14_chapter-13-gamemastering.txt",
+   "titel": "Chapter 13: Gamemastering",
+   "pdf_von": 356,
+   "pdf_bis": 386,
+   "buch_von": 353
+  },
+  {
+   "datei": "15_appendix-animal-companions.txt",
+   "titel": "Appendix: Animal Companions",
+   "pdf_von": 387,
+   "pdf_bis": 410,
+   "buch_von": 384
+  }
+ ]
+}

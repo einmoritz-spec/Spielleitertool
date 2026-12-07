@@ -1,0 +1,97 @@
+{
+ "slug": "mb-world-guide",
+ "versatz_pdf_minus_buch": 3,
+ "kapitel": [
+  {
+   "datei": "00_vorspann.txt",
+   "titel": "Vorspann",
+   "pdf_von": 1,
+   "pdf_bis": 5,
+   "buch_von": -2
+  },
+  {
+   "datei": "01_introduction.txt",
+   "titel": "Introduction",
+   "pdf_von": 6,
+   "pdf_bis": 9,
+   "buch_von": 3
+  },
+  {
+   "datei": "02_chapter-1-the-world.txt",
+   "titel": "Chapter 1: The World",
+   "pdf_von": 10,
+   "pdf_bis": 35,
+   "buch_von": 7
+  },
+  {
+   "datei": "03_chapter-2-regions-and-cultures.txt",
+   "titel": "Chapter 2: Regions and Cultures",
+   "pdf_von": 36,
+   "pdf_bis": 79,
+   "buch_von": 33
+  },
+  {
+   "datei": "04_chapter-3-cosmology-and-religion.txt",
+   "titel": "Chapter 3: Cosmology and Religion",
+   "pdf_von": 80,
+   "pdf_bis": 101,
+   "buch_von": 77
+  },
+  {
+   "datei": "05_chapter-4-history-of-scadrial.txt",
+   "titel": "Chapter 4: History of Scadrial",
+   "pdf_von": 102,
+   "pdf_bis": 117,
+   "buch_von": 99
+  },
+  {
+   "datei": "06_chapter-5-allies-and-organizations.txt",
+   "titel": "Chapter 5: Allies and Organizations",
+   "pdf_von": 118,
+   "pdf_bis": 157,
+   "buch_von": 115
+  },
+  {
+   "datei": "07_chapter-6-points-of-interest-in-era-1.txt",
+   "titel": "Chapter 6: Points of Interest in Era 1",
+   "pdf_von": 158,
+   "pdf_bis": 183,
+   "buch_von": 155
+  },
+  {
+   "datei": "08_chapter-7-points-of-interest-in-era-2.txt",
+   "titel": "Chapter 7: Points of Interest in Era 2",
+   "pdf_von": 184,
+   "pdf_bis": 215,
+   "buch_von": 181
+  },
+  {
+   "datei": "09_chapter-8-adversaries.txt",
+   "titel": "Chapter 8: Adversaries",
+   "pdf_von": 216,
+   "pdf_bis": 281,
+   "buch_von": 213
+  },
+  {
+   "datei": "10_appendix-a-pronunciation-guide.txt",
+   "titel": "Appendix A: Pronunciation Guide",
+   "pdf_von": 282,
+   "pdf_bis": 283,
+   "buch_von": 279
+  },
+  {
+   "datei": "11_appendix-b-stat-block-index.txt",
+   "titel": "Appendix B: Stat Block Index",
+   "pdf_von": 284,
+   "pdf_bis": 284,
+   "buch_von": 281
+  },
+  {
+   "datei": "12_appendix-c-index-of-terms.txt",
+   "titel": "Appendix C: Index of Terms",
+   "pdf_von": 285,
+   "pdf_bis": 290,
+   "buch_von": 282
+  }
+ ]
+}

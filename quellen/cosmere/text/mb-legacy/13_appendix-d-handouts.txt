@@ -1,0 +1,743 @@
+
+=== S. 243 (PDF 246) ===
+Eternity awaits. The
+
+Ascension ceremony begins
+
+at nightfall. Only the worthy
+
+will endure what follows;
+
+the fire reveals the purity
+
+of the ore.
+
+—V.
+
+Appendix D
+
+Handouts
+T
+
+his appendix lists all the essential player handouts
+provided in the Mistborn Legacy adventure, presenting
+them in the order they appear in the adventure.
+
+Vadilek Letter 1
+chapter 1
+
+Vadilek Letter 2
+
+chapter 1
+
+Enge Letter
+chapter 1
+
+I’m out for a quick personal errand,
+
+but I’ll be back before nightfall—with
+
+spirits for the ride! Take the day to
+
+relax and rest up. You all deserve it.
+
+Here’s to many more jobs ahead—with
+
+the best bloody crew I could ask for!
+
+—Enge
+
+Engeanthe,
+I deeply regret our last words.
+What I asked of you is what
+I believed necessary. I did not
+understand what I was truly
+asking I now know the full cost.
+You are owed an apology and
+an explanation. Allow me to make
+things right. Return to Velstane’s.
+Know that you are worthy, and
+
+there will always be a place
+for you here.
+
+—V.
+
+=== S. 244 (PDF 247) ===
+Vadilek’s Journal
+
+chapter 1
+
+Entry 47
+Entry 47
+
+The spikes sing louder. Still, I hold the line.
+
+Reflection, sacrifice, nobility. That is what the Lord
+
+Ruler lacked—and what I will perfect.
+
+The Gilded Few are not ready. The Midnight
+
+Trials make that clear. Delina masks ambition as
+
+loyalty, but I see the hunger in her eyes. Engeanthe
+
+refuses me… and perhaps that is her strength.
+
+Willing or not, she is our way forward.
+
+My sacrifice will catalyze our grand future.
+
+My chosen heir shall ascend. And should I
+
+falter at the end, my contingencies are in place
+
+to ensure the Ascension of a worthy successor
+
+for the Empire.
+
+The legacy will endure.
+
+Letter to Idren
+
+chapter 1
+
+Idren,
+You do not need to assent to
+Vadilek’s whims or his damned system.
+He knows many things, but he cannot
+
+measure or judge a man’s worth. You
+do not need to “remake the world” or be
+“forged.” Leave Urteau. It does not
+
+make you a disgrace or failure to choose
+survival. Come home. -Your Father
+
+=== S. 245 (PDF 248) ===
+Dearest Engeanthe (and Friends),
+
+You are cordially invited to a secret masquerade at
+
+the Seeris Estate in Fellise (details enclosed). I look
+
+forward to enjoying your company at the most exclusive
+
+and clandestine event of the season.
+
+Present this invitation to secure admittance. Your
+entire contingent is welcome, regardless of rank or station.
+
+There is no dress code, to suit our new era-but do come
+
+wearing a mask.
+
+Be sure to bring the curio you retrieved from Urteau.
+
+Await my summons after the second dancing set
+
+concludes, and your reward will be as handsome as I,
+
+if not more so!
+
+Your utmost discretion is appreciated, to avoid
+
+unwanted attention.
+
+With Great Affection,
+— Lord Guiverre Seeris
+
+P.S. A little mist-sprite told me you may have brought
+
+an unwanted problem back with you from Urteau. If so,
+
+I might have some insights to consider.
+
+Ball Invitation
+
+chapter 2
+
+=== S. 246 (PDF 249) ===
+Eternity Vault Map
+
+chapter 4
+
+=== S. 247 (PDF 250) ===
+Vault Traps chapter 4
+
+The Vault Traps table and the Trap Modifications table
+list the traps and modifications you can build in your
+vault. Each has the following attributes:
+
+Prerequisites. Requirements for building the trap or
+
+modification. Building doesn’t expend plans (unlike
+labor and materials); if you have a plans score of 2,
+you can build all items that require “Plans 2” or
+lower. For trap modifications, their prerequisites
+include the traps they modify.
+Materials. The number of materials deducted from
+
+your materials total. Expend materials when you
+attempt to build the trap (succeed or fail).
+DC. The test result you need to reach to successfully
+
+build the trap. Lower this by expending labor.
+
+Effect. What the trap does.
+Size. The space the trap covers on the map. This is
+
+expressed in both feet and grid squares. Sizes are
+approximate suggestions.
+
+Base traps can be built any number of times, so
+long as you have the materials to do so. However,
+each modification (such as Acid Coating) can be
+added to a particular trap only once.
+
+Got a Better Idea?
+
+You might have ideas for other components to build in your
+vault. Work with your GM and use the attributes of a similar
+component from this list to help determine the attributes
+of the new component you’d like to propose.
+
+Vault Traps
+
+Type
+Prerequisites
+Materials
+DC
+Effect
+Size
+
+Acid Pool
+Plans 4
+3
+DC 19
+Stepping on the floor over this trap causes it to open up
+into a massive pool of acid. This can harm kandra.
+
+15 ft. by 15 ft. (3×3) or
+20 ft. by 20 ft. (4×4)
+
+Decoy Case
+Plans 2
+1
+DC 16*
+This case looks like the actual case that houses the
+Eternity Spike. This could distract and slow down
+intruders.
+
+5 ft. by 10 ft. (1×2)
+
+Pit Trap
+Plans 1
+1
+DC 17
+This is a pit filled with deadly spikes, with rubble on top
+to make it look like sturdy flooring. This trap damages
+and slows intruders.
+
+10 ft. by 10 ft. (2×2)
+
+Rolling Boulder
+Trap
+
+Plans 3
+2
+DC 16
+When triggered, a boulder drops from the ceiling and
+rolls down the hallway. The PC determines the direction
+it rolls when placing the trap.
+
+10 ft. by 10 ft. (2×2)
+
+Spike Trap
+—
+1
+DC 15
+When triggered, spikes rise from the ground or descend
+from the ceiling, damaging an intruder.
+
+10 ft. by 10 ft. (2×2)
+
+Swinging Axes
+Plans 3
+2
+DC 18
+When triggered, these metal axes begin swinging back
+and forth across the room.
+
+10 ft. by 25 ft. (2×5) or
+15 ft. by 25 ft. (3×5)
+
+Wall Darts
+Plans 1
+1
+DC 15
+When triggered, darts shoot from the walls, damaging
+an intruder.
+
+5 ft. by 15 ft. (1×3)
+
+*Using a real Hemalurgic spike in the decoy’s construction adds an advantage to PC tests to build this trap.
+
+Trap Modifications
+
+Type
+Prerequisites
+Materials
+DC
+Effect
+Size
+
+Acid Coating
+Spike Trap or
+Wall Darts;
+Plans 2
+
+1
+DC 17
+The spikes or darts in this trap are coated in a long-
+lasting acid, which deals more damage. This can harm
+kandra.
+
+Any trap
+
+Reinforced
+Any trap; Plans 1
+1
+DC 13
+Reinforcing a trap makes it sturdier, able to withstand
+the ravages of time.
+
+Any trap
+
+Well-Hidden
+Any trap; Plans 1
+1
+DC 14
+Hiding a trap well makes it more effective.
+Any trap
+
+=== S. 248 (PDF 251) ===
+If you’re reading this, I am gone. After everything you’ve done to help me, you deserve
+
+an explanation.
+
+My real name is NeBaal. I’m a kandra, and my Contract was with Vadilek.
+
+He tortured thousands of people, then left them to die, but I was bound to serve him.
+
+So, I did. I was charged to watch over his niece. Thus, I had the honor of knowing
+
+Enge-and all of you.
+
+Vadilek did one thing right: He saw Enge’s promise. But the only thing she shared
+
+with her uncle was her passion. She was good. I watched her grow up. And when Vadilek
+
+lured her back in, I watched Delina kill her. I grieved for Enge, and then I became her.
+
+I understand if you feel betrayed. While I deceived you, you gave me a gift.
+
+Over these past months, I got to see the world through Enge’s eyes. I saw how much
+
+you all loved her, and I felt how much she loved all of you. How much we loved you.
+
+I am only sorry I didn’t tell you the truth sooner.
+
+For now, the Spike is secure-but when you live as long as I have, you realize how
+
+uncertain our future truly is. I’m not really your boss, so I have no right to ask, but one
+
+last smuggling job awaits this crew. I’ve created a map, pointing to the vault’s location,
+
+so we may safeguard the Spike for the future. . . no matter what happens to me, or you.
+
+I’ve split the map into two pieces and made arrangements with trusted contacts in
+
+Tresting to ensure those pieces are kept safe-by very different groups of people.
+
+I hope to ensure all of humankind, not just one individual, decides how the Eternity
+
+Spike’s story ends. But first, we must smuggle the map pieces safely out of the city,
+
+beyond the grasp of the Gilded Few and those invading Luthadel.
+
+I wish I did not have to ask this of you. The job will be incredibly difficult, made
+
+deadly by the siege, and you might die doing it. But I trust you-just as Enge trusted
+
+you. Vadilek was her blood, but you were her family. And this map is my last, best hope.
+
+Perhaps one day, humankind will learn. Perhaps the future will be kinder. In a world
+
+without the Gilded Few, the Spike could be used for good. Or perhaps knowledge of
+
+the Metallic Arts will grow until someone can finally destroy the Spike. Either way,
+
+the map must survive, to secure the future of the Spike-and the future of the world.
+
+Please, do not make this decision lightly. Take the night to think it over. Refusing
+
+is certainly the safer option. But if you choose to help, rest well tonight, and leave
+
+before the dawn.
+
+I leave you with some final gifts. I hope you’ll accept them, and carry the map
+
+to safety. I hope you’ll survive, and earn a chance to lay down your burdens-as I
+
+have, perhaps, finally laid down mine. I may be gone, but for everything you’ve done,
+
+for everything you’ve given, and for giving Enge a true family-I love you. Always.
+
+Yours with eternal gratitude,
+NeBaal.
+
+NeBaal’s Letter chapter 4
+
+=== S. 249 (PDF 252) ===
+My Legacy
+
+chapter 4
+
+Player Name:
+Character Name:
+Legacy:
+
+What does your character want their legacy to be? How do they want to be remembered?
+
+Does your character show up at dawn to accept NeBaal’s mission, even though they may die doing it?
+
+❍ YES, I accept the mission
+❍ NO, I reject the mission
+
+Date, Time, and Manner of Death:
+
+=== S. 250 (PDF 253) ===
+The 6th of Cladence, 345
+Edition 2C
+
+Newsworthy Co
+Newsworthy Co
+
+accounts of the tumultuous time after
+
+the Final Empire’s fall.
+
+This unusual alignment is largely
+thanks to Kwylliam Elariel, an
+
+alumnus of the University and
+
+now a Director of the National
+
+Sign of Progress or Modern Menace?
+
+The mechanical wonders of our age
+have found eager champions among
+Elendel’s youth, particularly those with
+the leisure and means to acquire the
+newest motorcars. After dusk, these engines roar through otherwise respected
+avenues, their drivers testing speed and
+nerve in contests more resembling sport
+than transport.
+Concerned observers report these
+brazen displays seem organized. While no
+names have been formally attached, the
+motorcars themselves speak volumes. The
+vehicles are costly, yet operated without
+regard to damage sustained or caused,
+suggesting repairs and fines are little more
+than inconveniences to the mavericks who
+drive them.
+Advocates of innovation, such as
+noted industrialist and inventor Bayron
+Conrad, argue such excess is an inevitable companion to progress. Others
+ask whether indulgence, mistaken for
+
+Enjoy EXQUISITE Excursions
+
+Fine Malwish chocolates and heated confections prepared in the southern manner by
+Trellis Draam. A novelty of rare richness—
+
+now serving Elendel!
+
+Trust Tekiel
+Breaknaughts!
+Tekiel Breaknaughts: Linking Elendel
+
+to Opportunity Beyond the Basin.
+Reliable carriage of goods and passengers by rail!
+
+Punctual service and stout security!
+
+Elariel Spring Salon
+Set to Dazzle
+
+The Elariel Spring Salon returns
+with renewed splendor this year,
+hosted by Lady Lysarra Tekiel at
+the newly completed Tekiel Tower.
+Exclusive invitations circulate as
+Elendel anticipates the most selective
+social engagement of the season.
+The Salon’s centerpiece is “Gilt
+and Glamor,” a fashion show and
+auction showcasing Scadrian splendor
+through the ages. Organizers promise
+to revive historic silhouettes with
+designs executed at a level of expense
+few outside the wealthy nobility will
+ever see firsthand. Proceeds benefit
+the Young Ascendants, an Elendel
+charity founded by Lady Tekiel
+herself, dedicated to preparing the
+youth of today to become the leaders
+of tomorrow.
+Society watchers, take note! The
+city’s most prominent families are
+sure to use this annual event to see
+and be seen, ensuring the continuity
+of tradition lives on in an age of
+accelerating change. With Tekiel
+Tower opening its doors to such an
+august body for the first time, this
+year’s Salon promises to set the tone
+for the season!
+
+Historic Scadrial on Display at University
+
+Students of history, rejoice!
+The city is generous this
+season. The University of
+Elendel has opened its
+library for an exhibition
+of the Words of Found­
+
+=== S. 251 (PDF 254) ===
+C5JMSR
+Price 2¢
+
+Content for Every
+Content for Every Octant!
+Octant!
+
+Progress in Practice!
+
+This week, the Elendel constabulary
+began trials with new technological
+marvels furnished by Conrad Industries.
+Sources say these modern wonders could
+revolutionize lawkeeping in the Basin
+and beyond.
+Officers conducted testing on a redesigned pistol whose discharge was
+scarcely perceptible beyond its immediate station. Also trialed were compact
+speaking instruments. These marvelous
+devices carry voices across a distance, allowing precinct offices to communicate
+with hitherto unheard-of speed. Further
+trials are expected as the constabulary
+assesses the new tools at its disposal.
+
+Riled-Up Roughs
+
+The Roughs continue to defy all efforts to
+establish law and order, remaining a violent
+and uncivilized expanse beyond the Basin’s
+reach. Recent attempts by Tekiel interests
+to extend vital rail lines have once again
+been attacked by bandits and outlaws,
+emboldened by distance and disorder.
+
+Academic Ascendancy
+
+During an interview on campus, a
+first-year student opined, “I wouldn’t
+have applied to the University at all
+without the Young Ascendants.” The
+charity covered her fees and arranged
+lodging, allowing her to leave factory work and begin higher studies.
+Founded and directed by philanthropist Lysarra Tekiel, the organization
+partners with the University of Elendel
+to offer advanced placement to promising youths. “It gave me the means
+to begin, and all I need do is maintain
+my grades and help with the occasional event. It’s a dream come true!”
+Story continues on reverse.
+
+Foremost among these threats is the
+menacing figure known only as “The Anvil,” a name increasingly tied to Roughs
+brutality. Reports lay sabotage and
+violence at her feet, stoking fears that
+progress itself has become a provocation
+beyond Basin borders.
+Accounts continue on reverse.
+
+Vif Sparkle Tonic
+
+A brisk, effervescent draught much favored
+
+for lifting the spirits and settling the constitution. Remember what the doctors say:
+
+Drink Vif Sparkle Tonic every day!
+
+A Stitch in Time
+
+Fine tailoring and alterations
+executed with uncommon care.
+Orlen’s Stitch, trusted by professionals whose garments must with­
+
+stand long days and hard use.
+
+WE BUY METALS!
+
+We will purchase your scrap
+We will purchase your scrap
+
+metals at competitive rates!
+metals at competitive rates!
+
+Purity not a problem!
+Purity not a problem!
+
+Briggs & Sons,
+Briggs & Sons,
+Licensed Metallurgists.
+Licensed Metallurgists.
+321
+3217 Smelter’s Row, 6
+Smelter’s Row, 6th
+th Oct.
+Oct.
+
+load, we make for that passage.”
+
+Liza caught her sleeve,
+fingers tight. “You don’t wear
+
+the badge anymore, Vane! No
+
+oath, no duty binds you to
+
+die because I chose to
+
+chase a better fortune for my house.”
+Vane
+turned
+to her then, eyes
+steady in the dim light.
+
+by P. Maylor
+Part 18 of 48
+
+the archway into its narrow shelter. Liza
+pressed back against the stone as Vane
+stood before her, blocking the opening.
+“Dammit, Vane,” Liza murmured.
+“I won’t see you bleeding in the snow
+for me.”
+Vane held her gaze, enough fire
+in her eyes to push back the icy cold.
+“I may not have the badge anymore,”
+she whispered, “but I know something
+worth protecting when I see it.”
+For a breathless moment, there was
+only the heat between them, the cold
+forgotten. Liza’s hand found Vane’s
+
+Love and the Law!
+
+A Continuing Serial
+
+The shot rang out and struck stone
+above them, splinters scattering
+across the ice. Vane swore, hauling
+Liza down behind the low wall.
+Her arm tightened across Liza’s
+shoulders as another report
+cracked through the ruins.
+“Keep low,” Vane growled.
+“This is my undertaking,”
+Liza whispered fiercely. “I
+brought us here. You needn’t
+
+=== S. 252 (PDF 255) ===
+National Archives Heist Map
+
+chapter 5
+
+National Archives Badge
+
+chapter 5
+
+HEROIC MAPS; ANNA VERHOOG
+
+=== S. 253 (PDF 256) ===
+University of Elendel
+
+Wilko’s Note
+
+chapter 6
+
+Good news:
+Good news: I’ve turned up some answers about the crate’s contents.
+I believe we have a “Founder’s Key.” As legend has it, three such keys
+
+were created by an early university teacher, who hid a precious
+treasure underneath the campus. The keys were handed down
+to noble students to safeguard. I believe this treasure is the
+“Gilded Map”… which we should talk about more in person.
+
+Right now, I have a more pressing problem: A former student
+
+of mine has been wolfhounding me about the key—Harmony knows
+how she found out. She’s a reporter for the Student Voice, and if
+she keeps digging, I fear she’ll learn about our recent activities.
+She claims to have important information about the key.
+
+Can you talk to her? I feel foolish for asking, but I’m a terrible liar.
+
+Sincerely,
+
+A. Wilko
+
+P.S. Speaking of feeling foolish—it’s probably just my nerves, but I keep feeling
+
+like I’m being watched. If anything happens to me, the mask and key are hidden
+
+in my copy of Trials of Monument. And please destroy this note!
+And please destroy this note!
+
+=== S. 254 (PDF 257) ===
+Child of Noblest Blood—
+
+The Midnight Trials are at the final bell on the
+16th day of Cladence. Those judged Worthy shall
+inherit our Legacy. In preparation:
+
+• Don proudly the Mask of the Order.
+• Come bearing a Cazzian offering.
+
+The Worthy must seek the Trial’s starting location.
+On the map, chart a Nelazan Route, connecting
+
+the pairs of Strange Eyes. Read the Letters in Steel.
+Hidden at the Crossings are the directions you seek.
+
+The fire reveals the purity of the ore.
+
+Midnight Trials Bid Letter
+
+chapter 6
+
+opposite: University of Elendel Campus Map
+
+chapter 6
+
+MATT DEMINO; RYAN SMITH
+
+=== S. 255 (PDF 258) ===
+LABS

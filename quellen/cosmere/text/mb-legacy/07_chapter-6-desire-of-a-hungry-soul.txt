@@ -1,0 +1,3846 @@
+
+=== S. 111 (PDF 114) ===
+A
+
+n assassination attempt reveals that
+the Era 2 PCs have made dangerous enemies.
+To understand their attackers, the party must
+uncover dark secrets, some centuries old, below the
+University of Elendel.
+Running This Chapter
+
+This chapter begins only days after the National
+Archives heist. Furious about the theft, the Gilded
+Trio sends assassins after the PCs—and after
+Professor Azmine Wilko.
+Chapter Flow
+
+Before beginning, prepare several resources for the
+players—the “Wilko’s Note,” “Midnight Trials Bid
+Letter,” and “University of Elendel Campus Map”
+handouts, along with a copy of the Steel Alphabet page
+from the back of the Mistborn Handbook. Whether the
+campus map is on printed paper or presented digitally,
+players need a way to draw on it during this chapter.
+The chapter starts with a week of downtime, after
+which the party is interrupted by a coordinated bombing attack against them and Wilko. The PCs either save
+Professor Wilko, or she’s injured in an explosion.
+The next day, the PCs head to the University of
+Elendel, where K.T., a student journalist, explains the
+attackers were after the party’s Founder’s Key: a key
+to unlock the Gilded Map below the University of
+Elendel, guarded by a campus fraternity (see “Order
+of a Thousand Eyes”). K.T. suggests infiltrating the
+Order’s masked initiation ceremony, the Midnight
+Trials, happening that night.
+The PCs explore the campus to acquire masks
+to disguise themselves (potentially with help from a
+student named Marthis), acquire bones to present,
+and solve a puzzle to find the Midnight Trials’ starting
+location. Take note of the “Gilded Bickering” scene,
+as this can trigger at multiple locations on campus.
+At midnight, Kwylliam officiates the trials in
+the tunnels below the university. Be sure to review
+“The Midnight Trials” in advance, as each trial
+
+is unique. If the PCs pass the trials, they make it to
+the society’s inner sanctum, containing the Order’s
+secrets—most notably NeBaal, whom the Gilded
+Few has kept imprisoned for centuries, locked in a
+distinctive silvery urn. The chapter ends with the
+PCs rescuing NeBaal, potentially dueling Kwylliam
+on the way out.
+Order of a Thousand Eyes
+
+Once a year, the scions of select noble bloodlines
+receive a bid letter inviting them to join the Order
+of a Thousand Eyes, the most elite fraternity at the
+University of Elendel. Only after passing the Midnight
+Trials do these young nobles learn the truth: Some
+or all of the members’ Metalborn powers come from
+“familial spikes,” Hemalurgic spikes handed down over
+generations—a few were even part of Vadilek’s original
+latticework.
+These chosen few are taught the Eternity Spike is
+their birthright; unjustly stolen, it can only be found
+by following the legendary Gilded Map. They believe
+NeBaal knows that map’s location, and once a year,
+they temporarily release the kandra from imprisonment
+for ceremonial questionings. A few years ago, the
+Gilded Trio were the students who passed the trials
+and questioned NeBaal; they tricked the kandra into
+revealing what all three Gilded Map pieces were (though
+not their locations). The Trio made a pact together to
+find the map and cruelly locked NeBaal back in the urn.
+Full of dark secrets, each class of the Order’s
+inductees become the next generation of the modern
+Gilded Few, inheriting positions of power throughout
+Elendel society.
+Character Advancement
+
+The Era 2 characters start this chapter at 4th level
+and advance to 5th level upon escaping the university
+with NeBaal.
+PCs with a “Learn About Hemalurgy” goal might
+progress it by studying the anatomical diagram during
+“Induction.”
+
+Chapter 6
+
+Desire of a Hungry Soul
+
+=== S. 112 (PDF 115) ===
+Settling the Score
+
+As the chapter begins, the Gilded Trio know that the
+PCs foiled Kwylliam’s bribes meant to redirect the crate
+out of Professor Wilko’s grasp. Willing to do whatever it
+takes to secure the key and the mask, the Trio searches
+Elendel for the party, preparing to deliver an explosive
+counterattack.
+Safe House
+
+Wilko is ecstatic about the party’s successful heist. She
+plans to research the key and mask immediately, hoping
+to have more information soon. Wilko warns the PCs to
+lie low after their public getaway and sets them up with
+a safehouse: a warehouse in the docks.
+The safehouse secretly belongs to the Guardians
+(see appendix F). Wilko blurts this out if pressed, then
+immediately flees the conversation. Depending on the
+Guardians’ focus, the warehouse is full of the following:
+
+◆Wisdom. Glass instruments.
+
+◆Industry. Soonie Pups (stuffed wolfhound toys).
+
+◆Labor. Frozen fish.
+
+The PCs have a windowless private back room with
+one door, a table, and a cot for each person.
+Lying Low: Downtime
+in Elendel
+
+The PCs have one week of downtime in Elendel. In
+addition to normal downtime activities (see “Downtime”
+in chapter 9 of the Mistborn Handbook), Mistborn Legacy
+also offers unique downtime options PCs can experience
+during this adventure. See “Downtime in Elendel”
+in appendix E for a full list of the exclusive downtime
+options available for Era 2 Mistborn Legacy PCs.
+If the party retrieved the Era 1 party’s Hemalurgy
+notes, they can study them during downtime (see
+“Handling Hemalurgy” in this book’s introduction).
+Tell the players Wilko has advised the party lie low,
+as the Trio are sure to be searching for them. If a PC
+ignores this advice and does downtime activities in
+public spaces—for example, researching at a library
+or recuperating in a hospital—have them roll the plot
+die. On a Complication, they feel watched; accrue an
+automatic failure toward the upcoming “Racing to
+Wilko” endeavor.
+
+A Ticking Clock
+
+Downtime ends with an unmarked letter from Wilko.
+The uneasy peace is about to explode, as the PCs’
+hideout (see map 6.1) is attacked, with a bomb in the
+furnace and a strike squad at the door. In the aftermath,
+the party must read the clues and rush to protect Wilko
+from a second bombing attack at her office at the
+University of Elendel.
+To open the scene, read:
+
+This evening, in the drafty back room of the warehouse
+
+safehouse, an unmarked letter awaits. Sitting next to it
+on the table, the bottle of your favorite libations signals
+the letter is from Wilko.
+
+Give the players the “Wilko’s Note” handout
+(from appendix D) or read:
+
+Good news: I’ve turned up some answers about the
+crate’s contents. I believe we have a “Founder’s Key.”
+As legend has it, three such keys were created by
+an early university teacher, who hid a precious treasure
+underneath the campus. The keys were handed down
+to noble students to safeguard. I believe this treasure
+is the “Gilded Map”… which we should talk about more
+in person.
+Right now, I have a more pressing problem: A former
+student of mine has been wolfhounding me about
+the key—Harmony knows how she found out. She’s a
+reporter for the Student Voice, and if she keeps digging,
+I fear she’ll learn about our recent activities.
+She claims to have important information about the
+key. Can you talk to her? I feel foolish for asking, but I’m
+a terrible liar.
+Sincerely,
+A. Wilko
+
+P.S. Speaking of feeling foolish—it’s probably just
+my nerves, but I keep feeling like I’m being watched.
+If anything happens to me, the mask and key are
+hidden in my copy of Trials of Monument.
+And please destroy this note!
+
+=== S. 113 (PDF 116) ===
+Tarcsel
+Electric
+
+Furnace
+
+Conrad Strike Squad
+
+After the party discusses the note (or when a PC begins
+to leave or go to sleep), have each PC make a Perception
+test. Read the following to the character with the
+highest result:
+
+You notice an odd, tinny ticking sound coming from
+
+the northwest corner of the room, where your Tarcsel
+Electric furnace rattles.
+
+Investigating reveals a ticking device placed inside the
+furnace control box. Each PC who went to investigate
+should make a DC 12 Deduction test. On a success,
+the PC knows this explosive is about to blow, and they
+have a split-second chance to warn the entire party to
+Brace ( {A1} ) just before combat begins. Whether the PCs
+investigate or not, the bomb explodes, combat starts,
+and assassins attack.
+
+Starting Combat With a Bang
+The bomb explodes at the start of the round, dealing
+2d6 energy damage in a 25-foot radius and filling that
+area with thick smoke. Characters who used the Brace
+action instead take half damage. Every PC starts combat
+with the Surprised condition unless they succeeded on
+the Deduction test to identify the bomb.
+
+Map 6. 1: Crew Hideout
+
+Three plainclothes Conrad operatives block the
+safehouse exit. The operatives take a slow turn, entering
+unharmed after the bomb goes off.
+
+Battlefield Effects
+The following effects are active for this combat:
+
+Countdown. At the start of the third round and each
+
+round that follows, the party accrues one failure
+toward the “Racing to Wilko” endeavor.
+Smoke. Thick smoke fills the area the bomb exploded
+
+in, obscuring sight.
+
+Aftermath
+The operatives fight for four rounds or until one dies,
+at which point they retreat, saying, “They don’t have it;
+retreat to the second location.”
+
+Racing to Wilko
+
+At this point, every moment counts. The PCs might
+investigate the defeated operatives for clues or search
+the wreckage for evidence. If at any time the PCs move
+to protect Wilko, proceed to “Running the Endeavor.”
+If the party doesn’t attempt to rescue Wilko, jump ahead
+to “A Long Night.”
+If the party remains at the scene for five minutes,
+accrue an automatic failure toward the “Racing to
+Wilko” endeavor. Constabulary sirens can be heard
+coming this way. If the PCs don’t flee, four constables
+arrive. While the PCs aren’t immediately recognized
+for their National Archives theft, the constables are
+suspicious and unhelpful (and deep in Bayron’s pocket).
+
+Operative Clues
+Subdued operatives wish to be delivered to law
+enforcement. If a PC succeeds on a DC 13 Intimidation
+or Persuasion test, an operative spits, “You’re irrelevant.
+We’ll get what we need from your professor friend.”
+The operatives’ firearms have silencers made by
+Conrad Industries. One operative’s jacket pocket
+contains a note reading “Office 141.” On a successful
+DC 12 Deduction test, a PC immediately recalls this
+is Wilko’s office number.
+
+Searching the Wreckage
+A successful DC 12 Crafting or Perception test reveals
+the remnants of a bomb. Though the shrapnel is nearly
+unrecognizable as part of an explosive device, it’s clearly
+engraved with the Conrad Industries logo.
+
+1 square = 5 ft.
+
+=== S. 114 (PDF 117) ===
+Running the Endeavor
+If the PCs realize Wilko is in danger, run an endeavor to
+reach her (see “Resolving the Endeavor”). The endeavor
+begins with up to 4 failures accrued, depending on
+how long the fight lasted, if the PCs dallied after, and
+Complications during downtime. Raise the stakes on all
+tests as the PCs face the following obstacles, in order:
+
+Navigating Elendel. To get to Wilko in time, PCs
+
+might try running ahead (DC 15 Athletics), finding
+a shortcut (DC 14 Survival), or acquiring faster
+transportation (DC 13 Thievery).
+University Gate. For the final endeavor test, the
+
+PCs arrive at the university gates and must either
+climb the wall (DC 17 Athletics), find a gap in the
+gate (DC 18 Perception), or deceive the night gate
+guard (DC 17 Deception).
+
+Explorer Legacy Moment
+
+Ask the Explorer to describe a time they
+had to rush across or sneak into the
+University of Elendel campus, discovering
+a shortcut. Create a positive event, Explorer’s Vindication,
+with one slot. When the PCs trigger the event by spending
+an Opportunity on it, the Explorer’s experience pays off:
+Remove 1 failure from the “Racing to Wilko” endeavor.
+If Wilko remains conscious after the bombing,
+she’s grateful to the Explorer, offering them her
+patronage (see chapter 8 of the Mistborn Handbook).
+As a patron benefit, she provides better access to the
+university library, halving the time required to research
+during downtime.
+
+Resolving the Endeavor
+The endeavor ends when the party accrues 3 successes
+or 5 failures, or if they otherwise complete the objective.
+The endeavor’s outcome depends on the number of
+failures accrued.
+No More Than One Failure. The PCs arrive at
+office 141 to find Azmine Wilko quietly studying in
+a plush chair, too absorbed to hear the ticking from
+her nearby furnace. A similar bomb explodes in three
+rounds if not deactivated with a successful DC 14
+Crafting or Thievery test. Even if the bomb explodes,
+Wilko has been alerted to the danger; her wounds are
+superficial, and she remains conscious.
+
+Two or Three Failures. The PCs arrive just as the
+bomb explodes. Wilko is conscious but requires medical
+attention within two rounds, such as a successful DC 10
+Medicine test, or she falls unconscious; either way, she
+suffers an injury (make an injury roll, as described in
+chapter 9 of the Mistborn Handbook).
+Four or More Failures. The PCs are at the
+university gates when the bomb explodes. In the chaos,
+the PCs can easily leave unnoticed or rush to Wilko’s
+destroyed office. Wilko is unconscious and severely
+hurt (make an injury roll with a −5 modifier).
+
+Wilko’s Lockbox:
+Trials of Monument
+If the bomb at Wilko’s office went off, PCs searching
+for her copy of Trials of Monument find it unharmed in
+the rubble. The book is actually a disguised lockbox;
+inside are the Founder’s Key, the Raven Mask, and
+a business card for K.T. Quiven, from the University
+Voice broadsheet’s office in the student center.
+Searching the wreckage also reveals another bomb
+remnant stamped with the Conrad Industries logo.
+When the PCs are ready to proceed, continue to
+“A Long Night.”
+
+Wilko’s lockbox is
+disguised as a book.
+
+=== S. 115 (PDF 118) ===
+A Long Night
+
+The party’s hideout has been destroyed, and Wilko may
+or may not be conscious.
+If Wilko is conscious, she hosts the PCs with
+her family in the Tekiel Tower’s Clan Estates (see
+“Notable Characters” in this book’s introduction).
+Wilko’s gregarious family members gossip about the
+fashionable Lysarra Tekiel showing around well-dressed
+businesspeople (foreshadowing the Elariel Spring
+Salon in chapter 8), the Tekiels’ money troubles, and
+rumors saying crime connections may have been
+used to finish the Tower. If the PCs show or describe
+the bomb remnants left after either explosion, Wilko
+glumly speculates Bayron Conrad has bought off law
+enforcement to avoid consequences.
+If Wilko is unconscious, her family takes her to the
+Clan Estates, and they don’t let the PCs visit. The PCs
+must find temporary accommodations.
+
+Reestablishing the Hideout
+When the PCs wish to establish a new hideout, the
+characters can leverage their contacts to help find a
+suitable location. Use the New Safehouse table for the
+options available to the PCs, based on their legacies.
+
+New Safehouse
+
+Legacy
+Contact and Location
+
+Entrepreneur
+Legin (merchant, she/her), owner of
+Legin’s Lumber, a lumberyard and small
+construction firm.
+
+Explorer
+Dindrop (advisor, he/him), junior adventurer at
+The Silver Voyager, an exclusive gentleperson’s
+adventuring club.
+
+Heir
+One of the family’s vacant seasonal apartments
+in Madion Ways.
+
+Lawkeeper
+Lady M (informant, she/her), host at the House
+of Wisteria, a flower-filled Soothing parlor.
+
+Rookie
+Boots (rebel, he/him), bartender at the Drunken
+Spur, a tacky Roughs-themed restaurant.
+
+Storyteller
+Reshyn (commoner, they/them), dramaturge
+at the up-and-coming Clarvonne’s Theater,
+known for their operettas.
+
+The contact (or in the case of the Heir, a member of
+the PC’s family) provides safe lodgings at the location.
+If the PC intends to make good, have them start an
+appropriate goal, gaining the location as a permanent
+hideout upon completion (see the “Hideouts” section
+of chapter 8 of the Mistborn Handbook).
+
+The Spin
+The next day, the broadsheets (notably including
+Kwylliam’s paper, The Truth in Elendel) run a story
+reporting the explosions were caused by a Tarcsel
+Electric furnace manufacturing fault. This is the story
+authorities believe. If the PCs didn’t realize Wilko was
+in danger, they can read about the second explosion.
+If the characters told incriminating stories to
+Kwylliam when they met in chapter 5, these are also
+referenced in the broadsheet. No articles mention the
+Archives heist.
+Investigative Journalism
+
+The next day, the PCs are due at the University of
+Elendel for a previously scheduled meeting with
+Wilko. If she’s conscious, she meets up with the party
+and introduces them to K.T. Quiven (informant, she/
+her). If Wilko is unconscious, K.T. finds the
+party instead.
+
+Roleplaying K. T. Quiven
+
+Characteristics: Spunky, wily,
+
+dogged.
+Goal: Discover the secrets of the
+
+Order of a Thousand Eyes.
+Appearance: K.T. Quiven (“KAY-TEE
+
+KWI-ven”; she/her) is a fair-skinned, wavy-
+haired brunette with an intense demeanor. She wears
+a cocked cap, suspenders, and expensive shoes.
+
+K.T. is an Elendel native who’s dreamed of broadsheet
+reporting since childhood. A former urchin with the
+Cobblers street gang, K.T. is attending the University
+of Elendel on a scholarship from the Young Ascendants.
+K.T. asks questions relentlessly, and she’s easily baited
+into arguments about the city, be they on senate politics
+or the best meat pies.
+
+Meeting on Campus
+
+When the PCs enter campus the following day, read:
+
+“Wasing the Always of Wanting of Knowing”: The Lord
+
+Mistborn’s words arc over the University of Elendel’s
+grand gates.
+Flanking the entrance are two blackcoats—the
+colloquial name for campus security. “The campus is
+only open to university students, staff, and guests,”
+one says sternly.
+
+=== S. 116 (PDF 119) ===
+Two blackcoats (constables) guard the gate. If Wilko is
+present, she shows her university pin, the guards let the
+party pass, and the PCs can bring in Discreet weapons.
+Otherwise, the PCs must succeed on a DC 14 Thievery
+test to hide their weapons or leave them off campus.
+
+Lawkeeper Legacy Moment
+
+One of the blackcoats is the principled
+Captain Junkson (she/her), who worked
+with the Lawkeeper in the constabulary.
+Ask the player what shared ethical opinion, taken
+from the Official’s legal ethos, made Junkson and
+the Lawkeeper fast friends.
+Junkson tells the Lawkeeper to “just ask” if they need
+anything. So long as the request doesn’t contradict
+their established ethics, Junkson does one favor for the
+Lawkeeper, such as covering for them (to prevent the
+Midnight Approaches event from progressing) or granting
+access to a building (no test needed). If the Lawkeeper’s
+request runs contrary to those ethics, the PC must first
+succeed on a DC 18 test with a relevant skill. On a failure,
+Junkson doesn’t help, and the friendship ends.
+
+Once the party enters the campus grounds, K.T.
+approaches. Read:
+
+A young brunette woman in suspenders and a cocked
+cap strides up to greet you. She offers a wide smile
+and a handshake. “K.T. Quiven, Editor-in-Chief of the
+University Voice.”
+
+After introductions, K.T. welcomes the party back to the
+University Voice office in the campus student center.
+
+Storyteller Legacy Moment
+
+At some point before midnight, K.T.
+approaches the Storyteller. She’s heard
+of them. Ask the player which of their
+works K.T. knows. She’s interested in their opinions
+on storytelling, especially regarding how it intersects
+with reporting, and she asks if the Storyteller would
+mentor her.
+If the Storyteller agrees, start a goal to “Mentor K.T.”
+Upon completion, the Storyteller gains access to the
+University Voice, a scale 1 social club organization (though
+instead of spreading rumors, they spread news stories).
+Alternatively, if the Explorer has connections with the
+Ashweather’s Friends organization, and if both players
+agree, the Storyteller can arrange for K.T. to publish there
+instead, increasing that organization’s scale by 1.
+
+Campus Newshound
+
+Dominating the University Voice office is K.T.’s
+corkboard, covered in clippings and notes carefully
+connected with string. K.T. waves the party toward
+seats between stacks of old broadsheets. Read:
+
+“So, let’s talk about why you were attacked. I’ve been
+
+investigating an elite campus fraternity for young nobles,
+the Order of a Thousand Eyes. And as it happens, the
+Order uses a Founder’s Key in their yearly initiation
+ceremony, the Midnight Trials. A key that looks exactly
+like the one you and Wilko ‘acquired.’ These keys are said
+to unlock a treasure called the Gilded Map, hidden by the
+Order below the university. And now we know, whatever
+the Gilded Map is, the Order is willing to kill to keep it
+a secret.”
+K.T. smiles, eyes flashing with anticipation. “They tried
+to blow you up? Then let’s blow their secrets wide open.”
+
+K.T. is convinced the party’s attacker was someone
+involved with the Order—someone trying to reclaim
+the Founder’s Key. K.T. hopes to recruit the PCs to
+help her investigate. She shares the following:
+
+Golden Opportunity. K.T. presents a rare chance
+
+to go undercover. The yearly Midnight Trials are
+tonight, during which the hopeful pledges wear
+ceremonial masks to protect their noble identities.
+Order Invitation. K.T. has a bid letter from the Order,
+
+listing instructions for student pledges to follow,
+should they intend to attempt the trials. Give the
+players both the “Midnight Trials Bid Letter” and
+“University of Elendel Campus Map” handouts
+(found in appendix D). Alternatively, for the bid
+letter, you can read:
+
+Child of Noblest Blood—
+
+The Midnight Trials are at the final bell on the
+16th day of Cladence. Those judged Worthy shall
+inherit our Legacy. In preparation:
+
+•
+Don proudly the Mask of the Order.
+
+•
+Come bearing a Cazzian offering.
+
+The Worthy must seek the Trial’s starting location.
+
+On the map, chart a Nelazan Route, connecting
+the pairs of Strange Eyes. Read the Letters in Steel.
+Hidden at the Crossings are the directions you seek.
+
+The fire reveals the purity of the ore.
+[Symbole ohne Zeile: {A1} {A1} {A1} {A1}]
+
+=== S. 117 (PDF 120) ===
+Inside Man. K.T. has an “inside man,” a fellow student
+
+and Order pledge named Marthis (he/him). He owes
+K.T. a favor and can help the party masquerade as
+fellow pledges.
+
+Per the letter, the trials begin a few hours from now
+(see “Event: Midnight Approaches”) at a secret starting
+location. The PCs must follow the letter’s instructions
+to infiltrate the trials (see “Preparing for the Trials”).
+If the PCs decline to bring K.T. along, she conducts
+her own investigation and infiltration, undeterred.
+The next portion of this chapter presents a nonlinear
+puzzle that unfolds as the PCs explore the university.
+It begins with an overview of “University of Elendel
+Locations.” Before running this portion, read through
+“Preparing for the Trials”; at the end of that section,
+“Map Puzzle” explains the puzzle clues encountered
+in some locations.
+
+University of
+Elendel Locations
+
+The following locations appear on the University of
+Elendel Campus Map (see map 6.2). Refer to this
+section as PCs complete “Preparing for the Trials.”
+
+U1: Gates and Grounds
+
+A 15-foot brick wall surrounds the university. “Wasing
+the Always of Wanting of Knowing,” reads the
+
+inscription above the grand gates. Two blackcoats guard
+the entrance. Just inside, students lounge on a manicured
+lawn between centuries-old buildings of brick and stained
+glass. The old fountain in the center shows a woman in a
+sheer dress, standing on ash, beseeching the sky.
+
+The gates offer the only obvious entrance to university
+grounds. The two blackcoats (constables) check
+weapons and keep a visitor ledger. A row of classroom
+buildings known as the Electrum Houses stand to the
+west. If the bomb in Wilko’s office went off, House Six,
+the history department, has a 5-foot hole in the wall
+guarded by four more blackcoats.
+
+Entering the hallowed
+grounds of the University
+of Elendel.
+
+=== S. 118 (PDF 121) ===
+U1
+gates and
+grounds
+
+electrum
+houses
+
+U10
+gymnasium and
+athletic
+fields
+
+U5
+library
+
+U4
+advanced
+science and
+metallurgy
+labs
+
+U6
+chapel and
+graveyard
+
+U7
+bell tower
+
+U9 society row
+
+U3
+student
+center
+
+U2
+copper hall
+
+U8
+
+pashadon hall
+
+lastrum hall
+
+Map 6. 2: University of Elendel Campus Map
+
+=== S. 119 (PDF 122) ===
+U2: Copper Hall
+
+Maple trees flank Copper Hall, the university’s two-story
+administrative building. Its facade has a stained-glass
+window showing an apocryphal scene of debating
+historical scholars: Yomen, Tindwyl, Dilisteni, the Lord
+Mistborn, and others. A bored guard watches the door.
+
+Copper Hall is the university’s administrative building.
+It contains the deans’ offices, a bursar’s office, and a
+dark, claustrophobic records room.
+
+Puzzle Clue
+“LORD” refers to the Lord Mistborn depicted in
+the stained-glass window, where the word “Gaze” is
+written in chalk.
+U3: Student Center
+
+The student center is a two-story brick building with
+
+columns supporting a large second-floor balcony.
+Inside, rooms house student organizations such as the
+yearbook club, a Model Assembly, the Young Ascendants,
+the Fine Arts club, and the University Voice student
+broadsheet. The building also offers a campus store and
+a small theater, where play rehearsals are underway. The
+Young Ascendants office bustles with excited students.
+
+The Young Ascendants is a youth empowerment
+organization started by Lysarra. If the PCs approach
+the office, they see Lysarra Tekiel giving a presentation
+about the upcoming Elariel Spring Salon’s “Gilt and
+Glamour” charity auction (see chapter 8) to a crowd of
+adoring students. She mentions that auction internships
+are available.
+The campus store sells school supplies and university
+paraphernalia.
+U4: Advanced Science
+and Metallurgy Labs
+
+A sign identifies this large brick building as holding the
+advanced science and metallurgy labs. Inside is an
+open-air main hall with anatomical models and academic
+awards on display. At the end of the medical wing lies an
+operating theater. The building also houses three levels
+of science classrooms and labs.
+
+Classes end on the hour with professors teaching topics
+including biology, chemistry, and metallurgical science.
+The monotonous Professor Zhine (advisor, he/him)
+teaches anatomy and Metalborn biology classes and
+may be found doing an instructional dissection in the
+operating theater.
+
+Puzzle Clue
+PCs who follow the “Scholar Statue Gaze” (see area
+U7) to the operating theater discover a loose brick
+in the wall. On the brick is written, “Meet here at
+Midnight.” This location is where the trials are due
+to begin. At this point, if the PCs haven’t already seen
+it, the “Gilded Bickering” scene (found later in this
+chapter) occurs now in the otherwise empty operating
+theater. Then Tiphiny approaches (see “Map Puzzle”).
+U5: Library
+
+Marble steps lead up to the massive university library.
+Scribbling pens, murmured conversation, and squeaking
+book carts can be heard throughout. A librarian
+immediately approaches to offer assistance, blinking
+at you from behind thick glasses. “Can I help you find
+anything? We have an informative public exhibition of
+the Words of Founding, Pledfellow’s edition. Or perhaps
+you wish to peruse our extensive broadsheet archive?”
+
+The University of Elendel Library is the most extensive
+in Scadrial. Trudine (advisor, she/her) promotes various
+offerings. The public exhibition of the Words of Founding,
+Pledfellow’s edition, displays each volume on a pedestal
+beneath a softly glowing electric lamp.
+
+Puzzle Clue
+“PLED” refers to the showcase, where the first book of
+the Words of Founding has a bookmark ribbon showing
+the word “Scholar.”
+U6: Chapel and Graveyard
+
+The school’s interfaith chapel features a domed glass
+
+ceiling and pillars carved with Catacendre-inspired
+reliefs. A Pathian meditation room off the main chamber
+holds nothing but two chairs. Surrounding the chapel is
+a small graveyard dotted with weathered grave markers
+and mistwraith statues.
+
+Fan (advisor, they/them), the enigmatic grass-stained
+Pathian groundskeeper, is exasperated with student
+graverobbers.
+
+Rookie Legacy Moment
+
+The Veteran is buried in this graveyard.
+Ask the Rookie which of the Veteran’s
+deeds inspired historians to transport and
+bury the Veteran’s bones here. Then ask the Veteran’s
+player how much of the story was actually true. The
+Veteran’s bones can be used as the Cazzian offering
+in “Preparing for the Trials.”
+
+=== S. 120 (PDF 123) ===
+U7: Bell Tower
+
+A statue—known on campus as “the scholar”—holds
+a contemplative pose in front of the brick bell tower.
+The tallest building on campus, the tower belfry rings
+
+eight bells of different metals to strike the hours.
+
+The view from the belfry is unmatched, allowing one
+to take in the entire campus.
+
+Puzzle Clue
+If the PCs have solved the puzzle so it says “Scholar
+Statue Gaze,” they now note the scholar statue gazes
+at the lab’s (U4) operating theater.
+
+Time Skip Connection
+
+A plaque on the bell tower’s statue identifies the scholar
+as Guiverre Seeris—but only if he stayed aligned with
+Delina in Era 1. Otherwise, the statue commemorates
+Duvall Haught.
+
+U8: Dormitories: Lastrum
+and Pashadon Halls
+
+Two monolithic three-story brick buildings serve
+
+as the Lastrum and Pashadon student dormitories.
+Both buildings have intimidating stonework accents,
+iron grates, and miniscule windows.
+
+There are two main dormitories for students living
+on campus: Lastrum Hall (the men’s dorm) and
+Pashadon Hall (the women’s dorm). The first
+two floors contain bunk beds, while the top floor
+contains finely appointed singles for the richer
+students, including some nobles pledging the Order.
+The dorms are only open to students and family,
+but the party has little trouble entering Lastrum
+Hall. Marthis is found around Lastrum (see
+“Marthis and Masks” later in this chapter).
+Pashadon is harder to enter, with Madam Penfor
+(bodyguard, she/her), the hall matron, stopping
+visitors at the front desk.
+
+U9: Society Row
+
+Covered in ivy, prestigious society houses stand in a
+rambling row toward the north end of campus. Shared
+interest group housing here includes the Metallurgist’s
+Society, All Athletes’ Club, the Order of a Thousand Eyes,
+and the Cross-Cultural Village.
+
+Only society members are allowed to enter the society
+houses. On a successful DC 13 Athletics test, a PC
+can climb the ivy of the Order’s manor wall to reach
+an open window on the upper floor.
+
+Exploring the Order’s Manor
+The Order’s house has a gilded dining room, a shelldry
+parlor, a private library, and member bedrooms. The
+basement boasts a massive wine cellar. When a PC
+enters the house, if the PCs haven’t already seen the
+“Gilded Bickering” scene (found later in this chapter),
+that scene now plays out.
+
+Students hand out
+a pamphlet promoting
+the Young Ascendants.
+
+=== S. 121 (PDF 124) ===
+While exploring, the PCs find a rosewood
+guitar (musical instrument) worth 100 boxings.
+Additionally, on a successful DC 12 Perception test,
+they discover the metal belts and blindfolds for the
+Midnight Trials’ “Battle Royale” later in this chapter.
+On a failure, progress the Midnight Approaches event
+by 2 as Ylvwa (commoner, she/her) finds the party;
+the harassed Terris head maid is trapped in debt to the
+Order, and if the PCs lend a sympathetic ear to her
+long, tragic life story, she won’t call campus security.
+U10: Gymnasium and
+Athletic Fields
+
+The gymnasium is modern and made of concrete,
+
+encircled by a track and field where a small group does
+target practice. Inside are climbing ropes, pommel
+horses, and rowing machines. One corner is fully padded,
+floor to ceiling, so Coinshots and Lurchers can practice
+their Allomancy.
+
+The ladies’ target club is meeting, with the energetic but
+overwhelmed student instructor Olivora (commoner,
+she/her) teaching first-year students proper firing form
+with six hunting rifles.
+
+Puzzle Clue
+“ROPE” hints that climbing the rope with a successful
+DC 10 Athletics test reveals the word “Statue” scratched
+into the ceiling.
+Preparing for the Trials
+
+As the PCs begin preparing for the trials, introduce
+the Midnight Approaches event to the players. Note
+the “Gilded Bickering” scene, which can trigger in
+different locations. Now three tasks await the party:
+
+Acquire Masks. The PCs must acquire masks, and
+
+Marthis can help. The PCs can easily find him in
+Lastrum Hall (U8). See “Marthis and Masks.”
+Procure a “Cazzian Offering.” Wilko (if present),
+
+a PC with the Religion expertise, or a successful
+DC 18 Lore test reveals that the term “Cazzian
+offering” refers to the Cazzi people, who held a
+religious tradition of presenting a set of bones and
+telling their owner’s story. (Researching at the
+library reveals the same, but progresses the event
+by 1.) See “A Cazzian Offering.”
+Find the Starting Location. The PCs must solve
+
+a puzzle to find the location. See “Map Puzzle.”
+
+Refer to map 6.2 and “University of Elendel Locations”
+to help set the scene as the PCs complete these tasks
+around campus.
+
+Event: Midnight Approaches
+
+Announce you’re beginning an event (see “Events”
+in chapter 9 of the Mistborn Handbook). This negative
+event, Midnight Approaches, has six slots to loosely
+represent time running out before the Midnight
+Trials begin.
+
+Progressing the Event
+When a PC gains a Complication during a scene on
+campus, you can progress the event by 1, trading an
+immediate Complication to reduce the time the PCs
+have left to prepare. Raise the stakes whenever the PCs
+do something suspicious. Attracting campus security
+is a sure way to get hassled, burning precious time.
+Inform the players this event also progresses in these
+special situations:
+
+Taking Time. If a PC fails a test, the player can choose
+
+to turn the failure into a success by describing how
+their PC solves the problem, given plenty of time.
+(This rule can also be used to bypass a step of the
+“Map Puzzle.”) Each time they do this, progress
+the event by 1.
+Leaving Campus. If PCs leave campus, it takes time
+
+to travel elsewhere in the city and back. Each time
+the PCs go off campus, progress the event by 1.
+
+Triggering the Event
+If you fill all six event slots, the bell tower tolls midnight,
+and the PCs know time is up: The trials are beginning.
+If the PCs have found masks and the trials’ starting
+location by midnight, they can join the trials immediately after the event triggers (even if they don’t have
+bones to present), arriving just in time. Otherwise, the
+PCs arrive late, scrambling to complete bare-minimum
+preparations (see “Ill-Prepared” later in this chapter).
+Either way, proceed to “The Midnight Trials.”
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+Midnight Approaches
+Midnight Approaches
+
+=== S. 122 (PDF 125) ===
+Roleplaying Marthis Elariel/Tekiel
+
+Characteristics: Gullible, bumbling, macho.
+Goal: Pass the Midnight Trials and make his parents
+
+proud.
+Appearance: Marthis (“MAR-this”; he/him) is a bronze-
+
+skinned, strapping young man with an aquiline nose
+and clean-cut black hair.
+
+Marthis’s easy, charmed upbringing has protected him
+from his own mediocrity. Both Marthis’s parents were
+Eyes in the Order, and he’s afraid of letting them down.
+His fear makes him an easy mark.
+Marthis speaks with bravado and idolizes Kwylliam.
+He reveals his nervousness by pacing and punching his
+open palm.
+
+Gilded Bickering
+
+The Gilded Trio can be overheard arguing, either in the
+Order’s house on Society Row (U9) or when the PCs
+complete the map puzzle at the lab’s (U4) operating
+theater. To eavesdrop, have each participating PC
+make a DC 18 Stealth test with an advantage, listening
+undetected on a success. If any PC fails, the party still
+witnesses the argument, but Lysarra becomes suspicious
+and summons the blackcoats to investigate afterward;
+progress the Midnight Approaches event by 1.
+As the argument plays out, read:
+
+The first voice belongs to Lysarra: “The mask should’ve
+
+already been ours. Sloppy work, gentlemen.” The Trio
+come into view, clearly mid-argument.
+Bayron bristles and starts to object, but Kwylliam
+cuts in instead, nonchalant: “You’re overreacting,
+Lysarra. A little danger keeps things interesting.”
+In a calm deadpan, Lysarra shoots back, “You’ve
+never experienced real danger, Kwylliam. You’ve always
+had your mother to bail you out.”
+Finally perturbed, Kwylliam announces, “I’m bored.
+I’m going to prepare for the trials.”
+As the others leave him behind, Bayron flares pewter
+and punches a wall in frustration. Eyes watering, he
+follows them out.
+
+Marthis,
+Order pledge
+
+Marthis and Masks
+
+Marthis (society pledge, he/him), who’s easy to find
+outside Lastrum Hall (U8), is a noble student and one
+of this year’s pledges for the Order. He’s desperate to
+pass the trials by any means possible.
+If the PCs mention K.T., Marthis is eager to talk.
+He shares the following:
+
+◆His dad will be so upset if Marthis doesn’t
+
+become an “Eye.”
+
+◆The Order only accepts “good families.”
+
+◆Some famous Eyes are on campus today. Marthis
+
+gushes over Kwylliam’s legendary reputation,
+saying he once rode a horse through the library.
+
+If the PCs agree to help Marthis (or treat him
+with consistent kindness), he also shares:
+
+◆The trials require knowing university history.
+
+Studying campus locations may be helpful.
+
+◆Those who pass the trials must unmask for
+
+a party at the end.
+
+Marthis provides the PCs with masks if they can offer
+any remotely plausible solution to help him pass the
+trials (whether honestly or by cheating). Alternatively,
+Marthis doesn’t have the trials’ starting location yet,
+and he’s happy to trade masks for information. The
+masks are skull masks with star-shaped Inquisitor
+spikes for eyes.
+
+=== S. 123 (PDF 126) ===
+Masks Without Marthis
+If the PCs don’t make a deal with Marthis, run an
+endeavor (similar to “A Cazzian Offering”) to steal or
+create masks, requiring 4 successes before 3 failures to
+succeed. Succeed or fail, the party acquires masks—
+but on a failure, the Midnight Approaches event also
+progresses by 2.
+
+Entrepreneur Legacy Moment
+
+Marthis recognizes the Entrepreneur
+as a relation of the Urchin, seeking
+confirmation by asking the Entrepreneur’s
+last name. Marthis explains that centuries ago, his family
+benefited from the Urchin’s community fund investment,
+using the money to rebuild after the Catacendre. If the
+PCs help Marthis, he repays them by sending Garisel
+Daring (advisor, he/him) of Call and Son and Daughters
+Accounting and Estate to meet the Entrepreneur next
+downtime. Daring provides a seed fund set aside for
+the Urchin’s descendants, totaling 4d4 × the number
+of boxings (to a maximum of 200) staked by the Urchin
+in chapter 4.
+
+Time Skip Connection
+
+If the Era 1 PCs failed to unite Cadme and Anastas in
+chapter 2, Marthis is Marthis Tekiel. Add “entitled”
+to his characteristics. He’s Delina’s descendant and
+Lysarra’s cousin, the latter of whom he mentions often.
+Otherwise, Marthis is Marthis Elariel, Cadme
+and Anastas’s descendant from an insignificant but
+good-natured branch of the family. Add “sincere” to
+his characteristics. His cousin Kwylliam playfully jokes
+Marthis is a clout-chaser, not a “real” Elariel; Marthis
+desperately wants his approval.
+If a PC takes an interest in Marthis, they can start
+a goal, such as, “Help Marthis Tekiel find a better way
+to make his parents proud,” or “Help Marthis Elariel
+find somewhere he belongs.” Upon completion, the PC
+either gains Marthis as a companion or gains his branch
+of the Elariel family as a Scadrian noble house patron
+(see “Patrons” in chapter 8 of the Mistborn Handbook).
+
+A Cazzian Offering
+
+The PCs must find suitable bones to offer during the
+trials. Run this search as an endeavor (see “Resolving
+the Endeavor”). The party’s options include the
+following:
+
+The Chapel (U6). Graverobbing from the chapel’s
+
+small graveyard is tricky due to the watchful
+groundskeeper, Fan (they/them). PCs can distract
+Fan (DC 15 Deception), pick a story-worthy grave
+(DC 14 Lore), dig quickly (DC 16 Athletics), and
+gather what the party needs (DC 16 Medicine).
+This is a good place to raise the stakes.
+The Labs (U4). The labs have bones for teaching
+
+purposes, but they’re in well-observed areas. PCs
+can pose as guest faculty (DC 16 Deception), sneak
+into the back rooms (DC 14 Stealth), find a suitable
+specimen (DC 10 Medicine), and smuggle bones
+out of the building (DC 16 Thievery).
+Student Center (U3). The student center’s
+
+theater has a fake skeleton, but play rehearsals
+are in progress. PCs can audition for the play
+(DC 14 Persuasion), impress students with their
+dramaturgical knowledge (DC 13 Lore), or make
+up a plausible explanation (DC 13 Deception).
+
+Resolving the Endeavor
+The endeavor succeeds if the party accrues 4 successes
+before 3 failures, or if they otherwise complete the
+objective.
+Success. The party acquires bones.
+Failure. The party acquires bones but attracts
+campus security; progress the Midnight Approaches
+event by 2.
+
+K.T. Quiven,
+
+student
+journalist
+[Symbole ohne Zeile: {A1} {A1}]
+
+=== S. 124 (PDF 127) ===
+Map Puzzle
+
+To solve this campus-wide puzzle, the players must
+follow the clues in the bid letter and draw on the
+“University of Elendel Campus Map” handout—
+all eventually leading to the lab’s operating theater.
+Review the Map Puzzle Solution table and diagram
+for more details on each step of the puzzle.
+If the players get stuck, each step in the Map
+Puzzle Solution table offers a hint you can give.
+Failing that, the PCs can use the “Taking Time”
+rule (see “Event: Midnight Approaches”) to
+gain the information necessary to proceed to
+the next step.
+Shortly after solving the puzzle, the PCs are
+approached by snobbish society pledge Tiphiny
+(she/her), who has noticed that the PCs solved the
+puzzle and subtly offers a 200-boxing bribe for
+their campus map.
+
+Map Puzzle
+
+Solution
+
+Map Puzzle Solution
+
+Step
+Clue
+Hint
+Information Gained
+
+1
+“On the map, chart a
+
+Nelazan route…”
+
+Mention the campus map;
+the library (U5) is sure to have
+information on terms like
+“Nelazan route.”
+
+The “Nelazan route” refers to navigating via stars. The PCs could
+ask Wilko, have the Religion expertise, visit the library (U5), or succeed on a DC 14 Lore test to learn the term refers to the Nelazan
+people—ancient practitioners of Trelagism who mapped the stars
+in the night sky, calling them the Thousand Eyes of Trell.
+
+2
+“…connecting the pairs of
+
+Strange Eyes.”
+
+The PC notices one of the odd stars
+(point it out); the party spots another
+group of pledges drawing a line
+between two stars on their map.
+
+On the map’s border, the “Strange Eyes” are stars with 4, 7, and
+8 points. “Connecting the pairs” means drawing lines between
+them on the map. (See the Map Puzzle Solution above.) The lines
+cross at three locations (U2, U5, and U10).
+
+3
+“Read the Letters in
+
+Steel. Hidden at the
+Crossings…”
+
+Each crossing links four specific
+letters.
+
+The two lines for each crossing connect to four symbols on the
+map’s border. PCs recognize the steel alphabet (give the players
+a copy of the Steel Alphabet page from the back of the Mistborn
+Handbook). Translate the symbols and unscramble the four-letter
+words to get LORD, PLED, and ROPE.
+
+4
+“Hidden at the Crossings
+
+are the directions you
+seek.”
+
+NPCs at each location—the guard
+at Copper Hall (U2), Trudine in the
+library (U5), and frustrated athletes
+in the gym (U10)—mention seeing
+pledges near the three solutions.
+
+Visiting the three map intersections reveals the final clue:
+U2: Copper Hall/LORD: The “LORD” Mistborn in the stained-
+
+glass window gives the clue “Gaze.”
+U5: Library/PLED: Doctor “PLED” fellow’s edition of the Words
+
+of Founding gives the clue “Scholar.”
+U10: Gym/ROPE: Climbing to the top of the “ROPE” gives the
+
+clue “Statue.”
+
+5
+Put the clues together
+to read: “Scholar Statue
+Gaze.”
+
+PCs spot two pledges at the bell
+tower (U7), arguing over which way
+the statue is “gazing.”
+
+The scholar statue at the bell tower (U7) gazes at the end of the
+lab’s operating theater (U4). This is the starting location for the
+trials and the end of the map puzzle.
+
+U1
+
+U10
+
+U5
+
+U4
+
+U6
+
+U7
+
+U9
+
+U3
+
+U2
+
+U8
+
+=== S. 125 (PDF 128) ===
+Pledge of
+the Order of a
+Thousand Eyes
+
+the Order’s
+
+wax seal
+
+The Midnight Trials
+
+Once preparations are complete (or the Midnight
+Approaches event triggers), the PCs have one chance
+to infiltrate the Midnight Trials. In the tunnels below
+the University of Elendel, answers about the Founder’s
+Key—and the Order’s darkest secrets—await.
+Ill-Prepared
+
+If the PCs are either missing masks or don’t know the
+starting location when the trials begin, then moments
+after midnight, the party is approached by two society
+initiates who assume the PCs are lost pledges. The
+snickering initiates offer the party masks and the trials’
+starting location—but only if one of the PCs completes
+a dare to first drink an entire bottle of sweet rum and
+sparkle tonic, then moon a blackcoat.
+A PC who accepts must drink the rum and then
+make a DC 18 Discipline test. On a failure, they become
+Exhausted [−1] before mooning campus security. The
+blackcoats simply roll their eyes, unimpressed, but the
+story eventually reaches Kwylliam, who can leverage
+this for his Brutal Blackmail action.
+If the PCs don’t accept, the society initiates can
+alternatively be bribed (500 boxings). They spend focus
+to resist Intimidation tests and fight back if attacked, but
+once either one runs out of focus or is reduced to half
+
+health, they both provide whatever the PCs need and
+flee in abject terror. If this occurs, Kwylliam eventually
+hears; he not only uses the information for his Brutal
+Blackmail action, but he also starts a nasty rumor about
+the PCs “attacking defenseless children.”
+Once the PCs have masks and the trials’ starting
+location, continue to “Running the Trials” (where
+the PCs arrive late).
+Running the Trials
+
+Kwylliam Elariel runs the Midnight Trials, a job
+he relishes, with the assistance of eight fourth-year
+society initiates. To participate, the PCs must wear
+masks and pose as initiates; two society initiates guard
+the entrance to the trials, refusing entry to any unmasked
+characters. Three trials await the party once inside.
+For simplicity, the PCs pass or fail each trial as a group.
+Note how many trials they pass, for “Judgment” later.
+
+K.T. and Marthis
+If K.T. infiltrates with the party, her confidence is inspiring, and the PCs each gain an advantage on their first
+test in the first trial. Otherwise, she infiltrates alone,
+and the party discovers her as the first trial ends. K.T.
+passes the trials unless the PCs interfere. If a PC rolls
+an Opportunity, K.T. might suavely create a distraction,
+allowing a PC to reroll a failed test using a different skill.
+Unless the PCs help him, Marthis fails all three trials
+and isn’t selected in “Induction.” He won’t cause
+trouble for the PCs unless they directly betray him.
+On a Complication, a society pledge might approach
+the PCs and try to make conversation, mistaking them
+for Marthis.
+
+Troublemaking
+
+PCs who disrupt the trials or get caught cheating earn
+a warning from a society initiate. The third time the PCs
+are disruptive, they’re told to hand over their masks and
+leave; proceed to “Dropping Out.”
+
+PIERRE IGNASZEWSKI; MATT DEMINO
+
+=== S. 126 (PDF 129) ===
+Operating Theatrics
+
+As the masked PCs enter the observation theater in the
+labs (U4), begin the Midnight Trials by reading:
+
+The operating theater’s tiered observation semicircles
+
+lie in shadow. There, rows of figures stand. Each wears
+a skull mask with star-shaped Inquisitor spikes for
+eyes. In the center of the theater, illuminated by pale
+starlight, Kwylliam stands in crimson robes, identifiable
+despite his mask.
+
+There are twenty pledges in the room. If the PCs arrived
+on time, read:
+
+Kwylliam’s voice breaks the silence: “Welcome to the
+Midnight Trials. I am your nameless host, and tonight,
+Death himself shall judge your worth. We start tonight’s
+sacred tradition with a Cazzian offering.”
+
+Otherwise, if the PCs arrive late, read:
+
+“Months of rushing, yet you’re late,” Kwylliam playfully
+
+chides. “I’ll generously give you a chance at redemption.
+You’re up first. Present your offering.” He gestures for
+
+you to join him in front.
+
+First Trial:
+Offering the Bones
+
+For the first trial, the PCs must approach the operating
+table, gather their nerve, and present their bones as
+impressively as possible. Other groups of initiates
+offer family bones or skeletons “borrowed” from
+risky locations; one group even has lion bones.
+
+A Brave Face
+First, as the party steps forward under the unnerving
+gaze of the masked pledges, have each PC make a
+DC 10 Discipline test (increase this to DC 16 if the
+party arrived late). On a failure, the PC loses 1 focus
+and, disquieted by the crowd, gains a disadvantage
+on their upcoming test to present the bones.
+
+A Bold Story
+Next, Kwylliam prompts the party to tell the bones’
+story. Ask for each PC’s contribution, having them
+make a relevant DC 15 skill test to help present the
+bones. Depending on which bones the party brought,
+the PCs can gain one or more of the following:
+
+◆Advantages for rare or noble bones.
+
+◆Disadvantages for fake bones, animal bones,
+
+or not bringing a complete skeleton.
+
+Completing the First Trial
+If at least half of the PCs (rounded up) succeed on their
+test to present the bones, Kwylliam gravely says, “This
+offering is accepted,” takes the bones, and the PCs pass
+the first trial. Otherwise, he returns the bones, saying,
+“This offering is unworthy,” and the PCs fail this trial.
+If the PCs brought no bones, they automatically
+fail this trial, earning a nasty laugh from Kwylliam
+and boos from the other pledges.
+
+Second Trial:
+Brains and Brawn
+
+In the second trial, pledges answer questions about
+campus history while proving their physical endurance.
+During this trial’s three rounds, Kwylliam theatrically
+asks questions while the PCs “wall sit,” braced with their
+backs against the wall and their knees deeply bent.
+
+Brawny Competition
+At the start of each round, each PC attempts to
+maintain the wall sit by making an Athletics test with
+a DC of 10, 12, and 14 for rounds one, two, and three,
+respectively. Raise the stakes on this test, resolving the
+results using the Brains and Brawn Opportunities and
+Complications table.
+
+Brainy Trivia
+After the Athletics tests, ask each PC a question
+(refer to the Kwylliam’s Questions table). If the player
+knows the answer to the question before rolling, their
+PC succeeds at answering the question. Otherwise, the
+PC must succeed on a DC 15 Lore test to remember the
+answer; they gain an advantage if they visited a related
+campus location during preparations. On a failure, the
+PC is out. Once each PC answers, a new round begins.
+
+Brains and Brawn
+Opportunities and Complications
+
+Result
+Example
+
+Before making a Lore test, a player can spend {OPP}
+from
+the Athletics test to ask for a different trivia question.
+
+Two PCs are pitted against each other this round; the PC
+who answers last (by failing an opposed Lore test) is out.
+
+Rookie Legacy Moment
+
+If the group presents the Veteran’s bones,
+Kwylliam specifically calls out the Rookie
+to be the first to tell their story. Prompt the
+Rookie to tell another legend about the Veteran, and ask
+whether the story makes them feel proud or intimidated.
+If they succeed on the presentation, each PC gains the
+Determined condition at the start of the second trial.
+[Symbole ohne Zeile: {OPP} {KOMP}]
+
+=== S. 127 (PDF 130) ===
+Kwylliam’s Questions
+
+Question
+Answer
+Campus Location
+
+What is the full name of our illustrious Order?
+The Order of a Thousand Eyes.
+U9: Society Row
+
+What are the teachings of the Cazzi?
+Their knowledge of anatomy (and bones).
+U5: Library
+
+What are the words above the university gates?
+“Wasing the Always of Wanting of Knowing.”
+U1: Gates and Grounds
+
+Name two scholars in the Copper Hall stained glass.
+Yomen, Tindwyl, Lestibournes, and/or Dilisteni.
+U2: Copper Hall
+
+Who is the scholar statue of?
+Either Guiverre Seeris or Duvall Haught.
+U7: Bell Tower
+
+Where on campus is the Order’s illustrious house located?
+Society Row.
+U9: Society Row
+
+Why are the Nelazan revered?
+For charting the stars.
+U5: Library
+
+Which edition of the Words of Founding is in the library?
+Pledfellow’s.
+U5: Library
+
+How many bells are in the bell tower?
+Eight.
+U7: Bell Tower
+
+What lies at the feet of the woman in the fountain?
+Ash.
+U1: Gates and Grounds
+
+What are the words of the Order?
+“The fire reveals the purity of the ore.”
+—
+
+What creature guards the cemetery?
+Groundskeeper Fan or a mistwraith statue.
+U6: Chapel and Graveyard
+
+What organization did the Eye, Lysarra, found?
+The Young Ascendants.
+U3: Student Center
+
+Completing the Second Trial
+After three rounds, if at least one PC remains in the
+competition, the party passes the second trial.
+Third Trial: Battle Royale
+
+The eight society initiates pass out metal belts and
+blindfolds. Kwylliam instructs the pledges to don
+them, saying removal is grounds for immediate failure.
+The society initiates move the operating table and
+unlock a trap door, revealing stairs descending into
+darkness. Holding torches aloft, the society initiates
+lead the pledges down a spiral staircase and into the
+tunnels below the university (see map 6.3), following
+a crumbling stone walkway to an old aqueduct (T1).
+
+T1: Old Aqueduct
+This area connects to the stone room (T2). An uneven
+stone bridge stretches across this old underground
+aqueduct. As the pledges (including the party) arrive
+at the bridge for the third trial, read:
+
+The footsteps of many pledges echo off old stone.
+The sound of rushing water and an earthy musk hang
+
+in the damp air.
+Kwylliam’s words echo in the cavernous room: “Are
+you as nimble as the Lord Mistborn? The rules are simple.
+Your feet must stay on the stone. If you lose your belt or
+
+touch the water, you are disqualified. No drawing blood.
+No peeking. And no metal vials once we begin, so drink
+now. The last six standing pass the trial. We begin in ten,
+nine, eight…”
+
+The PCs can Drink Vial ( {A1} ) or take one single similar
+action to prepare before the trial begins. There are
+twenty hopefuls, but only eight society pledges
+actively fight near the PCs. One of these pledges
+is a Lurcher pledge (who wields Iron Allomancy)
+and another is a Coinshot pledge (who wields Steel
+Allomancy); you can find their statistics in the
+“Society Pledge Variants” section alongside that stat
+block. The non-Misting society pledges use their
+Invoke Status actions to press the PCs to target
+their rivals, and they aren’t above ganging up on
+the PCs. Kwylliam and the society initiates watch
+eagerly as combat begins.
+
+Special Rule: Fog of War
+If a participant’s primary sense is sight, that sense is
+obscured by their blindfold and they’re Disoriented.
+Don’t reveal the map to a player whose character’s
+senses are obscured, unless their PC successfully
+peeks (see “Battlefield Effects”).
+
+Battlefield Effects
+The following effects are active for this combat:
+
+Disqualification. Characters who fall into the
+
+water, remove their belts or blindfolds, get caught
+cheating, deal keen damage (or otherwise draw
+blood), attempt to Drink Vial ( {A1} ), or spend a full
+round not touching the walkway are disqualified.
+Hiding. Characters can Use a Skill ( {A1} ) to make a
+
+Stealth test against the Spiritual defense of each
+participant with obscured senses. On a success
+against a participant, that participant can’t sense
+the character until they reveal their location by
+attacking or performing another loud action.
+
+=== S. 128 (PDF 131) ===
+Peeking. Characters can peek ( {FREI} ) with a DC 13
+
+Thievery test. On a failure, they get caught cheating
+(see the “Troublemaking” sidebar earlier in this
+chapter). On a success, reveal the battle map to that
+PC’s player until the end of their turn; the PC ignores
+the Disoriented condition while the map is revealed
+in this way. Each time a PC succeeds on a test to
+peek, increase the DC by 3 for that PC.
+Sabotage. To frame a participant for cheating via
+
+sabotage—such as removing their blindfold or faking
+bloodshed—a character can Use a Skill ( {A1} ) to make
+a relevant test against the Spiritual defense (15) of
+the observing society initiates. On a success, the
+target is disqualified. On a failure, the saboteur is
+disqualified.
+Last Chance. Characters at risk of falling into the
+
+water can use their reaction to Avoid Danger ( {REAKT}
+),
+even if they’re Disoriented and otherwise can’t use
+their reaction. They make an Agility test with a DC
+equal to the triggering test’s result (or 15 if there was
+no triggering test). On a success, they fall Prone at
+the bridge’s edge.
+
+Completing the Third Trial
+The trial ends when only six participants remain.
+If at least half of the PCs are in the final six, the entire
+party passes the trial. Otherwise, they fail. Either way,
+proceed to “Judgment.”
+Judgment
+
+Once the third trial is complete, society initiates
+collect all the pledges (and PCs) and lead them—
+still blindfolded—into the next room (area T2 on
+map 6.3) for judgment.
+T2: Stone Room
+
+This area connects to the old aqueduct (T1) and the
+inner sanctum (T3). If the PCs enter the stone room
+for judgment, they’re led to seats around a long stone
+table with the other pledges. Read:
+
+Kwylliam declares, “Now, the crucible reveals the truth.
+The worthy among you will become an Eye, beholder of
+
+secrets, and our sibling immortal. Prepare for judgment.”
+
+Ask the players to close their eyes, and have the
+characters repeat after Kwylliam, one line at a time:
+
+“Let the fire reveal.”
+“May the Order judge me worthy.”
+“Let me learn the Gilded truths.”
+“Forge my eternal legacy.”
+
+Map 6. 3: University Tunnels
+
+1 square = 5 ft.
+
+T4
+
+T2
+
+T1
+
+T3
+
+=== S. 129 (PDF 132) ===
+The outcome of the Midnight Trials depends on how
+many trials the party passed:
+
+3 Trials Passed. Only the PCs have proved worthy.
+A society initiate removes their blindfolds and leads
+them further in; proceed to “Induction.”
+1–2 Trials Passed. The PCs and four other pledges
+have proved worthy. Proceed to “Induction.”
+0 Trials Passed. The PCs have proved unworthy.
+They and the other unworthy pledges remain at
+the table. The air is heavy with shame as the PCs
+hear eight other pledges being selected. Proceed to
+“Dropping Out.”
+
+Additionally, K.T. always passes regardless of the party’s
+result. Meanwhile, Marthis always fails the trials unless
+the PCs effectively intervened.
+Induction
+
+If the party proves worthy, their induction begins.
+They and any NPCs who also passed the trials are
+accompanied by a society initiate to the inner sanctum
+(area T3 on map 6.3). The PCs at last gain access to the
+Order’s deepest secrets—including NeBaal.
+
+A portion of the Gilded Few family tree
+
+T3: Inner Sanctum
+
+This area connects to the stone room (T2) and the urn
+room (T4). As the PCs enter, read:
+
+Three walls of this room are white marble, covered in
+
+carvings, inlaid with gold. One carving is a portrait of
+Death; one is a complex anatomical diagram; and one is a
+sprawling family tree. The far wall is smooth black marble,
+with a lone, large door standing closed in its center.
+
+Judged Worthy
+If the party passed the trials and enters the sanctum
+accompanied by a society initiate, also read:
+
+The society initiate’s voice is solemn: “The Founder
+
+forged three keys to secure our inheritance. One was
+lost in the Catacendre’s fire. The second was deceitfully
+stolen. This is the third and last surviving Founder’s Key,
+and you are now its protector.”
+The society initiate presents a golden key—identical
+to the one you took from the Archives.
+
+Ask the players which PC accepts the key from the
+society initiate; if none of the PCs want the key, K.T.
+takes it eagerly.
+
+The masked society initiate gestures above. “The university exists to train us. We are the worthy.” She motions
+to the carvings. “Our power and strength come from
+our blood.” She points at the door. “Your inheritance lies
+beyond. Tonight, you join us as another Eye, searching for
+our Gilded treasure, our eternal legacy.”
+She hands over a small scroll. “Enter the final room.
+Use the key. And then speak these words.”
+
+After handing over the scroll and key, the society
+initiate exits to the stone room (T2). The PCs are
+free to examine the carvings (especially important if
+the Heir is present) and can move on to the door to
+the urn room when ready.
+
+Scroll
+The scroll reads: “We come, Scadrial’s noblest bloodlines, judged worthy of our inheritance. Where does
+our Legacy lie? Reveal to us the Gilded Map.”
+
+Carvings
+Three carvings decorate the walls:
+
+Inquisitor. An Inquisitor sits on a throne above a
+
+golden city. While the Inquisitor resembles Death,
+a successful DC 12 Lore test reveals that the eye
+tattoos and an Elariel signet pin means this is a
+specific individual: Vadilek Elariel.
+
+=== S. 130 (PDF 133) ===
+Diagram. An anatomical diagram shows spikes
+
+inserted at different Hemalurgic bind points. A PC
+who succeeds on a DC 15 Lore or Medicine test and
+spends at least 5 minutes examining the diagram
+can mark a milestone toward the “Learn About
+Hemalurgy” goal (see “Handling Hemalurgy” in
+this book’s introduction).
+Family Tree. Titled “The Gilded Few” in scrolling
+
+script, this family tree shows Gilded Few families,
+including Seeris, Haught, Buvidas, and Tekiel,
+with Vadilek Elariel at the top. The tree shows the
+creation and inheritance of familial Hemalurgic
+spikes—including Vadilek’s original latticework
+of spikes—handed down through the generations.
+Eight-pointed stars represent familial spikes, and
+golden names represent individuals who sacrificed
+themselves to create spikes. Idren Seeris’s name is
+golden. Bayron, Lysarra, and Kwylliam are all in the
+tree, each with stars for their spikes. On a successful
+DC 12 Deduction test, a PC realizes the stars are
+inherited, and a golden name “creates” a new star.
+
+Time Skip Connection
+
+The Era 1 Gilded Few nobles from chapter 2 are all
+included in the tree, but Anastas is only listed if he
+married Delina.
+
+Heir Legacy Moment
+
+The Heir notices their surname on the
+tree with one star next to it, triggering a
+realization: the Heir (or one of their close
+relatives) was secretly implanted with a spike shortly
+after birth, granting them Allomancy or Feruchemy. Ask
+the player to decide who was spiked, and to describe a
+blemish the spiked character has that aligns perfectly
+with a Hemalurgic bind point.
+
+T4: The Urn Room
+
+This area connects to the inner sanctum (T3). When
+the PCs enter, read:
+
+Braziers burn in each corner of this marble room, yet the
+incense can’t cover the musky smell underneath. Two
+pedestals stand here. On the taller rests a distinctive
+silvery urn with a prominent lock. Stoneware pipes run
+from the urn into the back wall. The shorter pedestal
+holds a black marble bowl, filled with bones.
+
+If the PCs passed the first trial, the bones are the ones
+they offered. Otherwise, the bones were submitted by
+another pledge.
+
+The pipes connect to the fountains and dormitory
+refectory, bringing food and water to the urn’s kandra
+occupant. A PC who succeeds on a DC 12 Crafting or
+Deduction test can deduce the pipes’ purpose.
+
+A Distinctive Urn
+The musky smell comes from a distinctive 3-foot-tall
+urn, silvery and decorated with plant motifs, worn
+smooth by time and handling. A successful DC 10
+Crafting test on the urn reveals it’s made of aluminum
+and worth 1,000 boxings. It bears an obvious lock.
+If the Founder’s Key is used, read:
+
+The key turns, opening a spigot on the urn’s side. A mass
+slurps out among the bones. It resembles writhing, translucent slugs pulsing with blood vessels.
+The mass moves, first slowly, then with hunger, to
+surround the bones. The bones spasm, some twitching
+upright. The mass expands, as though inhaling. Sinew
+and organs blossom as it contracts. Flesh webs between
+jawbones, a face forming. Lastly, with a wet plop, two
+eyes balloon into the skull’s sockets, rolling to look at
+you. Their gaze is filled with hatred.
+
+This is NeBaal. Their form is hairless and based on
+the bones in the offering bowl. Describe what the body
+looks like, then read:
+
+A Faceless Immortal. The hairless creature’s voice is a
+dry whisper. “A year already? Here for your ‘treasure,’
+you entitled scum? Let’s get your pointless interrogation
+over with.”
+
+Time Skip Connection
+
+This urn is Delina’s engagement urn from chapter 2. If the
+Era 1 PCs dented it during the job in chapter 1, describe it
+with an obvious dent.
+
+Meeting NeBaal
+
+NeBaal (they/them) has been imprisoned by the
+Gilded Few for centuries. The kandra is only allowed
+to reform during the annual Midnight Trials, when
+they endure a ritualistic questioning about the Gilded
+Map—and ultimately about where the Eternity Spike lies.
+
+NeBaal’s Demeanor
+NeBaal initially assumes the PCs are pledges
+and responds with disdainful anger. As soon as
+the PCs make it clear they aren’t with the Order,
+NeBaal’s demeanor changes, imploring the party
+for help escaping.
+[Symbole ohne Zeile: {A1} {A1} {A1} {A1} {A1} {A2}]
+
+=== S. 131 (PDF 134) ===
+NeBaal Revealed
+
+A successful DC 10 Insight test confirms the truth in
+NeBaal’s words: They’ve been inhumanely imprisoned,
+and they won’t hurt anyone who helps them. If K.T. is
+with the party, she’s strongly in favor of freeing NeBaal.
+
+Talking to NeBaal
+Until NeBaal understands the PCs aren’t pledges, they
+focus on two points: The pledges are unworthy, and
+they should renounce their noble families (who keep
+NeBaal trapped here). Use the following and NeBaal’s
+NPC profile (found under “Notable Characters” in this
+book’s introduction) to guide the conversation:
+
+We come, Scadrial’s Noblest Bloodlines… Reveal
+
+to us the Gilded Map. “You cowards come here year
+after year, begging for your so-called ‘legacy.’ I’ll tell
+you what I’ve told your parents and your parents’
+parents: I judge you unworthy, Vadilek would judge
+you unworthy, so stop this torment and let me go.”
+Where is the Gilded Map/treasure? “Hidden from
+
+unworthy eyes, remembered only by me. I am
+the Gilded Map.”
+What do you want? “Freedom. Dignity. I’ve been here
+
+for centuries. I’m not a human, but I’m still a person.”
+Who did this to you? “The Gilded Few and their
+
+descendants. Though I believe the specifics were
+Delina Tekiel’s idea.”
+Why should we trust you? “I’m a kandra. You know
+
+of us? I can’t harm humans, and our promises, our
+Contracts, can’t be broken. If you oppose my captors,
+freeing me will help you and hurt them—I promise.
+So the question now is: Why should I trust you?”
+
+Helping NeBaal Escape
+NeBaal desperately wants to escape. Nothing keeps them
+physically restrained beyond extreme weakness, but
+they’re Exhausted [−8] and can barely walk. They go
+along with the PCs’ plans to help them, but always refuse
+to harm humans. If NeBaal is in their boneless form,
+they can be smuggled under robes or similar garments.
+When the PCs are ready for a daring escape with
+NeBaal, proceed to “Dropping Out.”
+Dropping Out
+Whatever happens during the Midnight Trials, the
+PCs must always make it to “T4: The Urn Room” and
+rescue NeBaal. The exact flow of events depends on
+when the party’s identity is revealed, as follows:
+
+Trials Passed. If the PCs passed the Midnight Trials
+
+and became fully inducted Order initiates, they
+eventually exit the urn room to find Kwylliam
+Elariel and eight unmasked society initiates
+waiting in the stone room (T2) with an expensive
+bottle of wine. Describe the NPCs insisting that
+
+the PCs unmask and celebrate. If the party refuses,
+Kwylliam eventually gets irritated and approaches
+to rip their masks off. Whenever the PCs are
+discovered, proceed to “Stolen Secrets.”
+Discovered Early. If the PCs are discovered early or fail
+
+the Midnight Trials, ensure they can still proceed to
+the urn room (T4) to rescue NeBaal. Best case, this
+happens during “Induction” (when the PCs are
+already in T4). Worst case, if discovered early in the
+trials, they’re likely in a room with twenty society
+pledges, eight society initiates, and Kwylliam
+Elariel; should this happen, describe the chaos as
+the PCs are discovered, and give the party a chance
+to run for the urn room (T4). Once the PCs reach the
+urn room, have Kwylliam, the society initiates, and
+the pledges retreat to block the exit, giving the PCs
+time to rescue NeBaal. When the PCs attack or
+attempt to leave, proceed to “Stolen Secrets.”
+
+Caught before NeBaal?
+
+In the unlikely scenario the PCs never make it to NeBaal,
+then K.T. sneaks into the urn room during the chaos of the
+trials, discovering NeBaal and helping them escape.
+
+=== S. 132 (PDF 135) ===
+Stolen Secrets
+
+As the chapter hits a climax, the PCs’ identities have
+been uncovered, NeBaal desperately needs help
+escaping, and the party now faces a confrontation with
+Kwylliam—in a room packed with student witnesses.
+A Challenge
+
+With the PCs’ cover blown, the society members and
+Kwylliam all move to block their exit, trapping the
+party (most likely in area T2). Thriving on the chaos,
+Kwylliam makes a play that offers a little risk to the
+Order members and a large boost to his own ego.
+Read:
+
+Kwylliam looks your group up and down. “A bold move,
+I like it.” He glances at the surrounding Order members,
+then raises his voice, warming to his audience. “If you
+want a fight, I’ll bite—I challenge you to a crucible! A duel.
+But let’s make it fair.” He smirks darkly. “All of you,
+against me. If you dare.”
+
+Terms
+The PCs must agree not to attack the students (pledges
+or society initiates) and swear to secrecy; the duel goes
+until one side concedes. If the PCs win, Kwylliam will let
+them go without calling security (and potentially agree
+to other stakes, even letting them take NeBaal). If they
+lose, they agree to owe Kwylliam a favor. To concede,
+a character must say, “The fire reveals, I cede to the
+worthy.” If one PC concedes, the entire party concedes.
+If the PCs try to negotiate the terms, Kwylliam teases
+them for being scared.
+Kwylliam obviously has the upper hand during this
+scene: The PCs are virtually guaranteed to lose if they
+fight the entire Order. However, Kwylliam prefers to
+keep the students and campus security out of it—though
+he does threaten to call security if the PCs “attack
+innocent students.”
+
+Beginning the Duel
+To start the duel, Kwylliam Elariel moves combat
+to T2 (if not already there), and the twenty society
+pledges and eight society initiates surround the
+perimeter, watching the proceedings. The spectators
+won’t join or interfere unless the PCs obviously break
+the terms of the duel. Kwylliam concedes if he’s
+reduced below half health.
+
+Aftermath
+The combat ends if Kwylliam concedes (continue to
+“A Worthy Victory”), or if the PCs concede or flee
+(proceed to “A Trying Defeat”).
+A Worthy Victory
+
+If Kwylliam concedes, read:
+
+His beautiful face bloodied, Kwylliam breathes hard,
+giving an intense look before spitting out the words,
+“The fire reveals, I cede to the worthy.”
+
+After a pregnant pause, he laughs. “That was fun!
+All right, get out.”
+
+If the party lets Kwylliam approach, he whispers, only
+for them, “Plans are going swimmingly for Bayron
+and Lysarra. It’s been ages since anyone outsmarted
+them. Keep things interesting for me, will you?” He
+winks, then shouts for the confused pledges and society
+initiates to move the celebration back to Society Row.
+No one stops the PCs from leaving with NeBaal.
+A Trying Defeat
+
+If the PCs concede, Kwylliam hands them a card with
+an address in the Sixth Octant. If they follow up, they
+spend a week of downtime acting as newsies for The
+Truth in Elendel, hawking embarrassing stories about
+themselves.
+If the PCs don’t follow up by the end of “Downtime
+Before the Salon” in chapter 8 (or if they fled from
+battle), Kwylliam spreads vicious rumors about the
+party’s cowardice, complicating “A Fashionable
+Infiltration” in chapter 8.
+Journeying Onward
+
+With the mystery of the Founder’s Key solved, bigger
+questions about the Gilded Map lie ahead. Having
+uncovered the identity of their enemies—the modern-
+day Gilded Few—the PCs now flee into the night with
+their new kandra ally. The Era 2 characters advance
+to 5th level.
+
+=== S. 133 (PDF 136) ===
+A
+
+fter escaping the University of Elendel
+with NeBaal, the party begins their search
+for the Gilded Map. With the first piece—
+the Raven Mask—already in hand, the party now
+turns north. The next map piece lies in the Roughs,
+held by a fearsome koloss outlaw.
+Running This Chapter
+
+Once the party regroups, NeBaal reveals the next
+Gilded Map fragment: the Unity Medal, awarded
+after the 1024 FE Workers’ Rights Protest (featured
+in chapter 3). The PCs must travel to the Roughs and
+compete with Bayron Conrad to secure the medal.
+
+Chapter Flow
+
+A talk with NeBaal illuminates the kandra’s backstory,
+explains the Gilded Map, and identifies the Unity Medal
+as the party’s next goal. Ten days of downtime follow;
+during that time, either research or a talk with Professor
+Azmine Wilko points to Weathering. The party’s
+train north is ambushed by the Ironbrands—a gang
+of outlaws led by the Anvil (see “Forging the Anvil”).
+Once the party reaches Weathering, a lawman named
+Merid offers help. Review appendix F for information
+on the Guardians secret organization, of which Merid
+is a member.
+The party quickly discovers Bayron Conrad is
+also after the Unity Medal. Bayron has left operatives
+and hazards in Weathering to prevent the party from
+following to the ghost town of Feltrel. He hopes to reach
+the Anvil there and persuade her to part with the medal
+before the PCs can interfere. The PCs must explore
+Weathering and learn about the Anvil’s past and plans
+while dealing with Bayron’s operatives.
+The PCs confront Bayron at the Ironbrands’ hideout, where the party can try to sway the Anvil to their
+side. It may be helpful to review “Roleplaying Bayron
+Conrad” in this book’s introduction before running
+this high-stakes conversation. Once the PCs secure the
+medal, they must contend with Bayron and his armored
+car to get out alive.
+
+Forging the Anvil
+
+The Anvil’s real name is Elanda Wilko. If the PCs
+gather enough clues (by doing research, talking with
+Merid, and investigating around Weathering), they can
+learn the fate of Elanda’s father. He died in a preventable
+accident, when an “innovative” new oil pump from
+Conrad Oil—Bayron’s first major engineering
+accomplishment—malfunctioned. To protect Bayron’s
+reputation, the Conrads buried the story, and the
+Wilkos never got justice.
+The Anvil’s need for vengeance fueled her rise (first
+by accepting koloss spikes, then banditry, and finally
+political freedom-fighting) and eventually drove a wedge
+between her and the rest of the Wilko clan. Persuasively
+leveraging this story is one sure way for the PCs to
+succeed when negotiating with the Anvil at the end
+of this chapter.
+
+Character Advancement
+
+The Era 2 characters start this chapter at 5th level and
+advance to 6th level after the shootout in Feltrel.
+PCs can complete a “Learn About Hemalurgy” goal
+(see “Handling Hemalurgy” in this book’s introduction)
+if they obtain Bayron’s Hemalurgy notes.
+Fading Trail
+
+The chapter begins immediately after the events
+of chapter 6. As the party flees the university with
+NeBaal, read:
+
+The University of Elendel dissolves into the mists, the
+
+hiss of distant rail lines masking your quick footsteps.
+
+Even exhausted as they are, NeBaal looks around
+with palpable curiosity. Their gleaming eyes drink in your
+faces, the towering buildings around you, the paved roads.
+“Luthadel… has changed,” they rasp. “Is there some­
+
+where safe we can talk?”
+
+The Whole Truth
+
+If the party seeks safety with Professor Wilko, see
+“Meeting Wilko” later in this chapter. Otherwise, the
+party can establish a new hideout (see “A Long Night”
+in chapter 6).
+
+Striking the Anvil
+
+chapter 7
+
+=== S. 134 (PDF 137) ===
+Once the party is somewhere safe, NeBaal shares
+what they know, starting with the following:
+
+“I am NeBaal. I claimed to be the Gilded Map, but that’s
+
+not quite true. That wretched Order at the University
+believed I hold the knowledge of where to find a long-
+lost birthright of theirs—but what they see as a treasure,
+I know to be something extraordinary, absolutely unique,
+and terribly dangerous.
+“I’m not the Gilded Map—but I am the map’s creator.
+The ‘treasure’ is actually a centuries-old artifact, and
+
+the map is the only way to locate it. Unfortunately,
+individuals more dangerous than the Order have also
+started looking for this map… which means I—or perhaps
+we—need to find it first.”
+
+NeBaal openly answers questions, revealing everything
+they know (except information about the third map
+piece; they won’t reveal what or where that might be).
+They freely offer the following:
+
+What is the treasure/artifact? “I once served a
+
+noble named Vadilek Elariel. He created an artifact
+of unspeakable power, forged in innocent blood,
+believing he could use it to replace the Lord Ruler
+and shape the future of Scadrial. He called the
+artifact the Eternity Spike. When his hubris became
+his downfall, it fell to me to keep it safe. And for
+centuries, that Spike has remained hidden.”
+What is the Gilded Map? “The Eternity Spike was
+
+hidden beneath Luthadel, in a maze of cavernous
+tunnels nearly impossible to navigate. I mapped those
+tunnels, split the map into pieces, and arranged for
+the pieces to be protected. To keep the knowledge
+secure, I told the map’s original guardians there
+were two pieces—but there is actually a third.
+This combination of three items is what they call
+the ‘Gilded Map.’ And now I fear it’s falling into
+exactly the wrong hands.”
+Who else is after the map? “The Order of a
+
+Thousand Eyes is a feeder group for a dangerous
+secret society called the Gilded Few. The Gilded Few
+are entitled and largely ineffectual nobles obsessed
+with obtaining the Eternity Spike. I kept the map
+secret for centuries. But a few years ago, a trio of
+students from the Order ‘freed’ me—much like you
+have done—and tricked me into revealing everything.
+Only when they imprisoned me again did I realize
+their true intent was not to help me safeguard the
+Eternity Spike, but to use it themselves. I hope…
+I just hope you’re better than they were. For all
+our sakes.”
+
+What exactly is the Eternity Spike? “A spike of rare
+
+metal, supercharged by the dark art of Hemalurgy,
+powered by abhorrent experiments involving the
+torture of thousands of skaa. Once created, the
+Eternity Spike had such monstrous power, a single
+person could not bear it without augmentation.
+So Vadilek and the Gilded Few killed Mistings,
+Mistborn, and Feruchemists to create a latticework
+of spikes, enabling one of their number to bear the
+Eternity Spike.”
+Where are the map pieces? “The world has changed.
+
+Where the map pieces were hidden may not be where
+they lie now—but I can track them down. The first is
+a mask, worn at a ball. The second is a medal, born
+of a workers’ revolt. I should be able to find records
+of both. That being said… the last time I thought
+I’d been granted freedom, it was a mistake for me to
+reveal all I knew. We’ll speak of the third map piece
+once we’ve found the first two.”
+
+If the PCs reveal they already have the Raven Mask,
+NeBaal is incredibly relieved and immediately becomes
+more inclined to trust the PCs. If the PCs don’t mention
+the mask, NeBaal learns about it from Wilko, and fills
+the party in as needed. NeBaal plans to research the
+locations of the mask (if unaware the PCs have it),
+the Unity Medal, and the way to Old Luthadel,
+inviting the PCs to assist.
+
+=== S. 135 (PDF 138) ===
+Explorer Legacy Moment
+
+The Explorer recognizes NeBaal’s
+description of the medal from the
+Chronicler’s records: this is the Unity
+Medal, commemorating the 1024 FE protest that
+advanced labor reforms in Luthadel. NeBaal notices the
+Explorer’s reaction, enthusiastically inquiring about the
+Chronicler’s records. Ask the Chronicler’s player about
+the most important memory they shared with NeBaal,
+and ask the Explorer which key part of it NeBaal has
+forgotten.
+If the Explorer spends “Downtime to Research”
+researching, NeBaal actively helps them, allowing the
+Explorer to simultaneously spend five days of downtime
+on another activity of their choosing.
+
+Downtime to Research
+
+After debriefing with NeBaal, the PCs have ten days
+of downtime to spend assisting NeBaal with research,
+visiting Wilko, or engaging in other downtime activities
+(see “Downtime in Elendel” in appendix E).
+
+Visiting Wilko
+If a PC seeks out Wilko, NeBaal requests to join, keen
+to meet a historian. Refer to “Meeting Wilko.”
+
+Researching
+The National Archives and the university library are
+logical locations to research, but if the PCs triggered
+the Archives Lockdown event or ran afoul of campus
+security, they must disguise themselves with a successful
+DC 15 Thievery test to research at that corresponding location.
+Conducting research requires ten full days of downtime and 3 boxings per day in supplies. Ask whether
+each participating PC is researching the medal or the
+location of Old Luthadel, then have them make a DC 14
+test using Deduction, Lore, or Persuasion. Depending
+on the result, they learn the following about their
+chosen topic:
+
+Unity Medal. Succeed or fail, the party’s research
+
+reveals the medal was lost after the Catacendre
+but has recently surfaced again in Weathering.
+A success on the test also reveals information
+about Bayron Conrad: A rare broadsheet clipping
+reports Bayron’s genius innovations started in the
+Northern Roughs, where he invented a pump for his
+father’s oil operation, Conrad Oil. It was hailed as
+revolutionary, but strangely, the accomplishment is
+never mentioned again.
+
+Old Luthadel. On a success, the party’s research reveals
+
+the location of Old Luthadel, the buried capital of
+the Final Empire. Additionally, it reveals information
+about Lysarra Tekiel: She’s said to be building a
+secret rail line with no known destination. Rumor
+also has it the Roughs is experiencing grain shortages
+and diverted supplies. Taken together, this suggests
+Lysarra already knows the location of Old Luthadel
+and may be moving large amounts of resources there.
+
+Failing to Research
+If the party fails to research successfully, NeBaal still
+discovers the location of Old Luthadel, and Wilko always
+knows the medal is in Weathering. However, if the entire
+party chooses not to research, during this downtime,
+PCs notice they’re being tailed by one of Conrad’s
+operatives (Conrad Tineye informant). Later, the
+operative in “Train to Weathering” has bodyguards.
+
+Hidden History
+A month ago, the Anvil picked up the Unity Medal
+during a Tekiel train heist, stashed in a crate of other
+loot. She guessed the medal is valuable, but has no
+idea about its history—and she’s never heard of the
+Gilded Map.
+
+Meeting Wilko
+
+Wilko can be found lying low with her family in the
+Clan Estates. If the PCs don’t visit before then, she
+tracks down the party on the 10th day of downtime.
+NeBaal is interested in meeting Wilko, asking to join
+the PCs for this conversation. Wilko brings up the
+following:
+
+Wounded Wilko. If Wilko was unconscious after
+
+the bombing, she’s still recovering from her injuries.
+She asks, “Is someone trying to kill us?” and wants
+to know what became of the Founder’s Key.
+Healthy Wilko. If Wilko was conscious, she instead
+
+asks what happened during the Trials. If NeBaal
+is present, she’s shocked and delighted to meet a
+Faceless Immortal. Between her kindness and the
+party’s obvious trust in her, NeBaal quickly warms
+up to her.
+Unity Medal. Wilko can explain offhandedly that
+
+the Unity Medal was created in 1024 FE, and
+can quickly help pinpoint its current location in
+Weathering.
+Raven Mask. Any mention of the mask or the Gilded
+
+Map quickly leads NeBaal to learn the party already
+has Cadme’s masquerade mask. If NeBaal hasn’t
+yet explained the significance of the mask—the first
+piece of the Gilded Map—they do so now.
+
+=== S. 136 (PDF 139) ===
+To Weathering. Wilko recommends traveling to
+
+Weathering by Tekiel train and seeking Merid
+(he/him), a Terris lawkeeper. Wilko hands over
+a wooden token they can show Merid as proof of
+identity (see “What Wilko Knows”). She requests
+they keep it safely hidden.
+
+Wilko is eager to anonymously record the party’s
+adventures, is fascinated by NeBaal, and is highly
+invested in the party obtaining the Gilded Map.
+Before the PCs leave, she has two requests:
+
+Wilko’s Family. Wilko says she has family in the
+
+Roughs, and she asks the PCs to keep an eye out for
+her cousin Elanda (she/her). “Growing up, she was
+like a sister, but I haven’t seen her since childhood.
+Last I heard, she was working as a lawkeeper—that
+was a while back, around when my uncle died.
+If you happen to run into her… tell her I miss her,
+I’m sorry, and to come visit.” Wilko hasn’t talked
+to Elanda in years and has never heard of the Anvil
+(see “Forging the Anvil” at the start of this chapter).
+NeBaal’s Company. Wilko would love NeBaal to
+
+stay with her while the party heads to the Roughs;
+NeBaal accepts unless the PCs request otherwise.
+
+What Wilko Knows
+If questioned about the token she gives them, Wilko
+attempts to cover—poorly—before quickly caving and
+confessing she’s a junior member of a secret society
+called the Guardians of Industry/Wisdom/Labor (the
+focus of the group is determined by the Era 1 party’s
+choices, as described in appendix F). She explains the
+token signifies that the Guardians consider the PCs
+trustworthy. She promises Merid can explain more.
+
+Tricks on the Tracks
+
+Train tickets to Weathering are easy to acquire.
+The journey takes about a day and a half. If Wilko
+was conscious after the bombing, she secures the
+party a private compartment; otherwise, they can
+pay 100 boxings for one.
+Train to Weathering
+
+The party departs from a Tekiel trainyard in the
+Eighth Octant. If they investigate the station
+beforehand, consult “Rumors on the Train.”
+When the PCs are ready to go, read:
+
+Steam hisses as a train rolls into the station, then
+passengers jostle out onto the crowded platform like
+ants swarming a picnic.
+Dabbing sweat from his brow, the station manager
+glances at a group of uniformed company officers.
+They all bear the Tekiel crest, armed and alert.
+
+The conductor hollers, “All aboard!” The Tekiel
+officers march forward, a trickle of other passengers
+pressing in behind them.
+
+The train includes the following cars (listed from front
+to back), depicted on map 7.1:
+
+◆T1: Freight Car
+
+◆T2: Dining Car
+
+◆T3: Passenger Car
+
+◆T4: Caboose
+
+The party’s compartment is in the passenger car (T3).
+An operative of Bayron’s sits in the next adjacent
+compartment, tracking the party. Tekiel officers
+(use the lawkeeper stat block) patrol through
+every car.
+
+Map 7.1: The Train to Weathering
+
+T1: Freight Car
+
+T2: Dining Car
+
+=== S. 137 (PDF 140) ===
+Rumors on the Train
+
+While traveling, the party can freely explore the dining
+car (T2) and passenger car (T3), gathering intel through
+conversation or eavesdropping.
+Each PC who succeeds on a DC 12 Persuasion or
+Perception test can roll on the Rumors on the Train
+table. On a failure or Complication, a PC must succeed
+on a DC 15 Persuasion test to convince Tekiel officers
+they aren’t outlaws, or else the Tekiels become suspicious
+(which matters during “Battle on Board”). After three
+failures, the PCs are detained in the caboose (T4).
+Not all rumors are true, as indicated in parentheses
+after each rumor.
+
+Bayron’s Operative
+In the passenger car (T3), Helina Dobs (Conrad
+Tineye informant, she/her) sits in the compartment
+next to the PCs, eavesdropping.
+If the PCs skipped researching during downtime,
+Helina has been surveilling them for some time now,
+and two bodyguards accompany her to keep intruders
+out of her compartment. Fighting makes the Tekiel
+officers suspicious.
+Helina surrenders immediately if confronted alone.
+A successful DC 14 Persuasion or Intimidation test
+convinces her to turn over her notebook and admit she
+works for Conrad Industries. If she surveilled the PCs
+during downtime, her notes also describe each PC’s
+downtime activities.
+
+1 square = 5 ft.
+
+T3: Passenger Car
+
+T4: Caboose
+
+Rumors on the Train
+
+d8
+Rumor
+
+1
+A koloss army is gathering in an abandoned Roughs town.
+They’ll march on Elendel next. (False)
+
+2
+Opposing or competing with Tekiel’s railway expansion
+brings bad luck—cargo missing, destroyed tracks, and
+mysterious deaths. (True)
+
+3
+Tekiel trains to the Roughs are being attacked.
+Constables are covering it up. (True)
+
+4
+Life in the Roughs is worse than ever. The Tekiels ship
+less and charge more. (True)
+
+5
+A koloss tore open a Tekiel train like tin foil, leaving the
+grain for the town. Folks call them a hero. (True)
+
+6
+The genius gunsmith of the Last Round Armory
+in Weathering is making a gun that shoots wooden
+bullets. (False)
+
+7
+The ghost of Bloody Tan, a notorious Roughs killer,
+haunts Survivorist churches in the Roughs. (False)
+
+8
+On a successful DC 10 Perception test, a PC hears an
+odd noise from the compartment next door (see “Bayron’s
+Operative”). On a failure, reroll a different rumor.
+
+=== S. 138 (PDF 141) ===
+Battle on Board
+
+After the PCs gather intel, a fancy meal is served in
+the dining car—included free with their train tickets.
+Ask which PCs attend dinner, and establish where
+any other PCs are located on the train (see map 7.1).
+The Ironbrands attack during the meal, targeting
+the freight car (T1) for food and supplies. PCs in the
+dining car (T2) witness the ambush. Others can hear
+the commotion from any car. To begin the fight, read:
+
+In the dining car, the clink of forks and porcelain cups is
+drowned by the train’s rumbling. “Excuse me,” a man says,
+hailing a patrolling Tekiel officer. She marches over to him.
+An ear-splitting boom shocks the room into silence.
+The Tekiel officer collapses, blood pooling around her
+
+unmoving body. The man shoots up from his seat and
+throws off his cloak, revealing a shotgun and leather
+duster. An outlaw. Footsteps thud on the train roof
+overhead, audible throughout every train car.
+“Hands up!” the outlaw snarls, grabbing a hostage—
+a noble in a fancy striped New Seran suit. “Everybody
+stay polite, and ain’t nobody else gotta die.”
+
+As this combat begins, three Ironbrands (two freedom
+fighters and one enforcer) draw weapons in the dining
+car (T2) and take a hostage (commoner). Two more
+Ironbrands (freedom fighters) land on the freight
+car (T1) roof, plant charges, and retreat to the dining
+car roof until the charges explode.
+Each round, the Ironbrands try to advance
+their plan:
+
+Round One. The Ironbrands on the rooftop plant
+
+explosives on the freight car, while the Ironbrands
+in the dining car create a diversion. The footsteps
+on the roof are audible from any car.
+Round Two. The explosives in the freight car detonate.
+
+The Ironbrands in the dining car continue fighting.
+The Ironbrands on the rooftops move to subdue the
+Tekiel officers in the freight car.
+Round Three. The Ironbrands in the freight car seize
+
+the supplies. If the hostage hasn’t been rescued, the
+Ironbrands in the dining car attempt to shoot him in
+the leg before releasing him. Finally, all the surviving
+Ironbrands leap from the train.
+
+Battlefield Effects
+During the combat, the following effects are active:
+
+Blocked Doors. The three Ironbrands in the dining
+
+car (T2) block the path to the freight car (T1).
+Until these Ironbrands are defeated, PCs can
+only bypass them via the roof.
+Moving Train. When a character ends their turn
+
+on the roof, they must succeed on a DC 12 Agility
+or Athletics test or fall Prone. Ensuing failures also
+push them 15 feet toward the back end of the train.
+Tekiel Officers. Tekiel officers assist the PCs in the
+
+freight car (unless the party is under suspicion).
+Each round, one enemy takes 2d6 keen damage
+as the officers open fire.
+
+Battle on Board
+Opportunities and Complications
+
+Result
+Example
+
+{OPP}
+One of the rooftop charges fizzles. The Ironbrands
+breach the freight car (T1) in round three instead
+of round two.
+
+{KOMP}
+A frightened civilian stumbles into danger. Unless a
+PC is willing to take 2d6 keen damage to save them,
+the civilian perishes.
+
+Aftermath
+The encounter ends when the Ironbrands are subdued
+or their plan is complete. If the Ironbrands are stopped,
+the freight is secured. Assuming the PCs contributed,
+Tekiel officers tell the party to visit them at the Tekiel
+freight office in Weathering (see area W2 on map 7.2)
+for a 250-boxing reward. If the Ironbrands aren’t
+stopped, they escape with the supplies.
+Either way, the PCs spot the Anvil as combat ends.
+Read:
+
+In the distance, a lone rider observes the train,
+reins in hand. A koloss woman, broad and motionless
+as a mountain. After a moment, she spurs her massive
+horse into a gallop, vanishing into the horizon. The
+train rattles on.
+
+After the raid, Tekiel officers question witnesses
+while other passengers retreat to their compartments.
+The PCs can interrogate the Ironbrands or search their
+bodies to learn:
+
+◆The bandits are called the Ironbrands, and their
+
+leader is known as the Anvil.
+
+◆The Ironbrands are stealing food because folks
+
+in the Roughs are starving.
+
+◆The Ironbrands blame the Tekiels for the supply
+
+shortages.
+
+=== S. 139 (PDF 142) ===
+Rough and Tumble
+
+The remaining trip passes without incident. In Weathering, the party meets Merid (lawkeeper) and begins
+an investigation to find the Anvil and learn about
+her plans.
+
+Roleplaying Merid
+
+Characteristics: Earnest, idealistic, strong-willed.
+Goal: Keep the Eternity Spike out of the wrong hands.
+Appearance: Merid (“MARE-id”; he/him) is a tall Terris
+
+lawkeeper whose terra-cotta skin is adorned with
+silver earrings and bracelets. Under an olive duster,
+he wears a buttoned shirt and holster.
+
+Born and raised in the Roughs, Merid never lost
+the optimism instilled by his parents. Merid is quick
+with a joke and always trying to lift spirits. He became
+a lawkeeper to protect the defenseless, achieving that
+dream alongside Elanda Wilko. During a bust on an
+illicit Gilded Few outpost, the pair unknowingly aided
+the Guardians. Impressed, the Guardians invited them
+both to join. Elanda declined, but Merid accepted.
+
+A Seed Planted
+
+The train arrives just after noon. Read:
+
+The scorching sun is high in the sky as the train screeches
+
+to a halt in Weathering. You’re greeted by wind-scarred
+buildings and two waiting lawkeepers.
+One, thickly built with a hard stare, strides toward the
+conductor. The other, a tall Terris man in an olive duster,
+ambles toward you.
+“Name’s Merid,” he says, tipping his hat and flashing
+a genial smile. “Barl’s gettin’ the story from the crew.”
+He leans in. “Azmine told me you were coming. Let’s
+step somewhere quiet.”
+
+Merid ushers the PCs away from the crowded train
+platform then requests proof of the party’s identity.
+If the PCs do confirm their identities, Merid offers
+assistance, advice, and intel. Continue to “In Good
+With the Guardians.”
+If the PCs don’t provide the token from Azmine,
+he refuses to help. Without Merid’s assistance, the PCs
+must investigate Weathering on their own, and it costs
+5 boxings per PC to rent horses to get to Feltrel; if this
+happens, Merid secretly tails the PCs there, reappearing
+with the Guardians to assist in the climactic battle.
+If the PCs don’t gain Merid’s assistance, proceed to
+“Exploring Weathering.”
+
+Time Skip Connection
+
+If the PCs impressed Demoux in chapter 3, the Guardians
+are influenced by the Survivorist faith, and Merid is a
+Survivorist, identifiable by anyone with the Religion
+expertise by the four thin scars on his arms. If any PC
+is a Survivorist, Merid takes them aside to ask about
+their faith.
+
+Merid, Roughs
+
+lawkeeper
+
+=== S. 140 (PDF 143) ===
+In Good With the Guardians
+
+Once the PCs confirm their identities to Merid, read:
+
+“From Azmine’s description, it sounds like you kicked up
+
+more dust since that Archives heist than most folks do
+in a lifetime,” Merid says approvingly. “I’m impressed,
+and so are the folks I work with. I understand you’re after
+the Unity Medal, tryin’ to put a certain map together…?”
+He gives you a long look, and then breaks into a grin.
+“I think we can help each other out. The good news is,
+I know where the medal is: in the hands of an outlaw by
+name of the Anvil. The bad news is, the Gilded Few are
+plottin’ something. A bunch of city-slickers with fancy
+gadgets came in on the earlier train.”
+
+Merid readily answers questions on topics including:
+
+Azmine Wilko. “We go way back. Azmine stayed out
+
+here for a few years when we were kids, before she
+got all professorial. She’s good people, and I told
+the folks I work with as much.”
+The Anvil. “The Anvil’s the leader of the Ironbrands—
+
+big city types call them outlaws, but they’re mostly
+stealin’ to feed folks, what with the supply shortages.
+I’d leave her be, but she’s got the Unity Medal…
+and I think she’s planning something big. Maybe
+dangerous.”
+Elanda Wilko. When talking about Professor Wilko
+
+or the Anvil, the PCs can make a DC 12 Insight
+test. On a success or if they ask about Azmine’s
+cousin, Elanda Wilko, they sense Merid’s reluctance.
+If pressed, his ever-present smile dims and he shares:
+“Elanda Wilko is the Anvil. It’s a long story, and
+it ain’t much fun. We rode together as lawkeepers
+once. Round when her dad died, she left the ’keepers.
+Wanted me to leave, too. I was just starting up with
+the Guardians, so I told her no—and she got real
+mad, said I cared more about protecting dusty old
+relics than people. She became full koloss, changed
+her name, and won’t talk with me. I didn’t want to
+trouble Azmine, and it’s… complicated, in a way city
+folk don’t understand.”
+The Guardians or the Gilded Map. “I’m with the
+
+Guardians. For now, let’s just say we’re a quiet group
+that likes to keep dangerous things outta dangerous
+hands. And that makes us real interested in helpin’
+you keep the Map away from the Gilded.”
+
+The Gilded Few or the Gilded Trio. “Guardians’ve
+
+been tangling with their kind for too long, if you
+ask me. The Gilded always have some big plan,
+monologuing about their grand legacies and whatnot,
+but it always just boils down to nobles thinkin’
+they can take whatever—or whoever—they please.
+Conrad’s even been nosin’ around here, trying to
+bribe the lawkeepers with fancy weapons. But we
+ain’t for sale.”
+
+Merid won’t tell the PCs much more about the Guardians until they’ve proven themselves.
+
+Merid’s Proposition
+Once questions are answered, Merid has a proposition
+for the PCs. He explains:
+
+“I’m hopin’ you can persuade the Anvil to give up the
+
+Unity Medal—without anybody killing or arresting her,
+seeing as she’s keepin’ folks in the Roughs fed.
+“Investigation is the key. While I muster some horses
+and backup, you poke around town. If you can find out
+where she is, what she cares about, and what she’s
+plannin’, I reckon you can win her over, no problem.
+“The more you find out, the better. I worry she’s got
+more than train jobs in mind.”
+
+If the PCs agree to investigate, Merid promises to
+contact his Guardian allies and secure horses for the
+party—transportation to wherever the Anvil’s hideout
+is located. He says he’ll be back around dusk and points
+out the areas of interest in Weathering (see map 7.2),
+suggesting the PCs start investigating in Barrowcrest,
+on the outskirts of town.
+
+Lawkeeper Legacy Moment
+
+The Lawkeeper notices Merid is carrying
+a book on the Official’s civil theories.
+Ask the Official what this volume of
+essays is called, then ask the Lawkeeper how this book
+helped them during their time with the constabulary.
+If the Lawkeeper discusses the essays with Merid,
+he’s impressed and asks if his deputy can tag along
+to learn from the Lawkeeper’s style. If the PC agrees,
+overenthusiastic deputy Daryl Kant (constable, he/
+him) joins the Lawkeeper as a companion for the rest
+of this chapter.
+[Symbole ohne Zeile: {A1} {A1} {A1} {A1}]
+
+=== S. 141 (PDF 144) ===
+W1
+barrowcrest
+
+W4
+dust and
+draft
+saloon
+
+W3
+last
+round
+armory
+
+W5
+the truth
+press
+
+W6
+church of the
+survivor
+
+W2
+tekiel freight
+office
+
+tekiel
+station
+
+Map 7. 2: Weathering
+
+Exploring Weathering
+
+The party is free to explore Weathering and gather
+information about the Anvil, but they must deal with
+dangerous operatives Bayron left behind.
+Hot on the Anvil’s Trail
+
+The Anvil’s location (an abandoned Survivorist chapel
+in the ghost town of Feltrel) is easy to uncover. More
+investigation is required to piece together the Anvil’s
+history and her current plans, as follows:
+
+History. The Anvil was first a lawkeeper, then a
+
+criminal, and now a freedom-fighter—a chain of
+events sparked by her father’s death, for which she
+blames Bayron Conrad. (See “Forging the Anvil”
+in this chapter’s introduction.)
+
+Plans. The Anvil’s currently trying to gather the
+
+recruits, resources, and dynamite necessary to blow
+up a noble mining operation. Her aim is to establish
+an independent Roughs nation, cutting Elendel
+nobles out of oil fields and mines, building railways,
+and forming a trade authority. What she does, she
+does for the people of the Roughs—and she prefers
+to do so violently.
+Timed Trouble
+
+As the party investigates, Bayron’s operatives surveil
+the PCs and cause as many problems for them as
+possible. After the PCs visit their first two locations
+in town, two Conrad operatives and a Conrad elite
+operative ambush them in a nearby alley. The elite
+operative wears an aluminum-lined hat.
+They fight until the elite operative is subdued,
+then they attempt to retreat, loudly complaining that
+“Mr. Conrad didn’t pay us enough for this.”
+
+=== S. 142 (PDF 145) ===
+W1: Barrowcrest
+
+Barrowcrest is home to koloss and koloss-blooded
+people. Around a stone pit, twenty gather to cheer on
+a match in progress. Read:
+
+A rough circle of packed earth marks a fighting pit.
+The crowd pulses with energy as two koloss-blooded
+
+warriors trade boasts and punches. A koloss woman
+turns to you, sizing you up.
+“If you want something from us,” she calls, “then
+prove yourselves. Step into the ring, one at a time. Tell us
+of your glory. Show us the might of your fists.” She cracks
+her knuckles and grins. “And I’ll best all of you myself!”
+
+To gain the clan’s trust, a PC can enter the pit and
+square off with Vereta “Brickfist” Wilko (koloss
+clan protector, she/her), who issued the challenge.
+A PC with the Koloss-Blooded cultural expertise or
+who succeeds on a DC 12 Lore test knows the rules;
+otherwise, Vereta explains them.
+
+Rookie Legacy Moment
+
+If the Rookie is present, Vereta recognizes
+them as a relative of the Veteran and
+goads them into the ring. If the Rookie
+agrees and acknowledges their connection, the crowd
+roars, and the Rookie gains an advantage on their
+next test—then after the match, Vereta gives them a
+keepsake. Work with the Veteran player to describe a
+piece of the Veteran’s equipment that’s been handed
+down through the ages, now passing from Vereta to the
+Rookie. The equipment can be any Era 1 weapon or armor
+worth less than 200 boxings, and it gains one advanced
+item feature as if it were exceptionally crafted (see
+chapter 7 of the Mistborn Handbook).
+
+Facing Vereta
+Run the match as a special conversation (see “Resolving
+the Conversation”). Only one PC can engage Vereta
+in the ring at any given time. Every round, each PC
+makes a single contribution, the type of which depends
+on whether they’re in the ring with Vereta or in
+the crowd.
+
+In the Ring
+The PC in the ring engages Vereta directly. Whenever
+this PC fails a test, they lose 2 focus. On a success,
+Vereta spends focus to resist influence, believing
+herself to be the better fighter still. Possible contributions include:
+
+Trade Blows. The PC shows Vereta their prowess in
+
+the ring, making an Athletics or Agility test against
+Vereta’s Physical defense (19) to fight her or dodge
+her swings.
+Boast. The PC wins Vereta’s respect by boasting
+
+of their heroic deeds. This test is made against
+her corresponding defense (DC 14) and gains a
+disadvantage if the crowd is against the PCs (due to
+either failed crowd work or the Conrad operative).
+
+In the Crowd
+PCs who aren’t in the ring can’t engage Vereta
+directly, but they can influence the crowd. Possible
+contributions include:
+
+Work the Crowd. A PC might win the crowd over
+
+with a catchy chant (DC 15 Leadership) or by
+speaking to smaller groups (DC 16 Persuasion or
+Intimidation). On a success, the crowd favors the
+PCs, and Vereta resists influence by spending 1 focus.
+On a failure, the crowd turns against the PCs.
+
+Vereta supervises
+two sparring youths.
+
+=== S. 143 (PDF 146) ===
+Tag In. A PC can tag into the ring by making a DC 10
+
+Agility or Leadership test. Regardless of the outcome,
+they swap with the PC in the ring, but on a failure,
+they also lose 1 focus.
+Resist Bayron’s Interference. A Conrad operative
+
+lurks among the crowd, spreading rumors the
+PCs are Elendel spies, turning the crowd against
+the party. A PC can identify the saboteur with a
+successful DC 13 Perception test, and silence her
+with a successful DC 14 Persuasion or Intimidation
+test. If silenced, she reveals Bayron hired her to delay
+the party and find dirt on the Anvil, so that Bayron
+can claim the Unity Medal. Unless this operative
+is dealt with, the conversation can’t fully succeed
+(see “Resolving the Conversation”).
+
+Resisting Influence
+Vereta has a Cognitive defense of 14, a Spiritual
+defense of 14, a Physical defense of 19, and 5 focus.
+She admires bold strength and glory-filled stories.
+
+Resolving the Conversation
+The conversation ends in total success if Vereta no
+longer has enough focus to resist influence—so long
+as Bayron’s operative was dealt with (otherwise, it’s
+only a partial success). The conversation fails if the PC
+currently in the ring runs completely out of focus. If the
+operative wasn’t defeated, she slips into the crowd and
+disappears.
+Total Success. The crowd cheers; Vereta is happy
+to talk. If asked about the Anvil, she shakes her head
+and describes Elanda as a “stubborn young’un and
+frustrating idealist.” When Elanda’s father died, Elanda
+demanded vengeance against the oil company, even
+though everybody in town agreed it was just an accident,
+including the local press. But Elanda was eaten up over
+it, eventually leaving both her family and Weathering
+behind to form the Ironbrands. Vereta mentions that
+Derruk at the church (W6) knew her well, but warns
+he’s superstitious.
+Partial Success. Vereta will still talk about the
+Anvil, but only in exchange for 100 boxings to buy
+food and medical supplies for the clan.
+Failure. The crowd jeers; Vereta dismisses the PCs.
+
+W2: Tekiel Freight Office
+
+When the PCs approach the Tekiel freight office, read:
+
+Outside of the station, angry townsfolk crowd around
+the Tekiel freight office’s brick facade, their accusations
+ringing like gunshots. “My children are starvin’ while
+you Tekiels fatten up Elendel with our supplies!”
+A Tekiel worker shouts back, “Your bandit buddies
+have been targeting Tekiel trains for months! We work
+your rails, guard your shipments, and you steal from
+us!” Spotting you, he quickly adds, “They were on the
+train. They saw an officer shot!” The worker turns to you.
+“Tell them about the Ironbrands’ violence!”
+
+To convince the crowd the Tekiels aren’t to blame, a
+PC must make a DC 17 Leadership test. On a success,
+the crowd disperses, grumbling but satisfied. The Tekiel
+train worker thanks them profusely, ushering them
+inside the office. Once inside, he gives them 100 boxings
+for “defending the railways” and an additional 250
+if they assisted with the outlaws on the train. Have
+each PC make a Perception test; the character with
+the highest test result notices a shipping manifest that
+shows Weathering has been receiving far less than what
+was paid for. Instead, supplies are being redirected to a
+Tekiel trainyard in Elendel’s Eighth Octant.
+If the PCs refuse or fail to convince the crowd, the
+riled-up mob forces the Tekiel employees to retreat
+inside the office. The townsfolk are happy to talk to
+the PCs, sharing complaints about missing supply
+shipments. If asked about the Anvil, they’re staunch
+supporters of her and her Ironbrands, who bring food
+and medicine even when the trains don’t. If a PC who
+expresses support for the Anvil succeeds on a DC 14
+Persuasion or Deception test, they learn the Anvil is
+stocking up on weapons and looking for new recruits.
+If the PCs don’t back up the Tekiel worker now and
+then attempt to collect their reward later, he refuses to
+pay up unless a PC succeeds on a DC 17 Intimidation
+or Persuasion test.
+
+=== S. 144 (PDF 147) ===
+W3: Last Round Armory
+
+The Last Round armory is run by Jaja (rebel, she/her),
+an eccentric but talented gunsmith. Jaja sells firearms
+and armor costing up to 400 boxings; she also has two
+flash grenades, two concussion grenades, and a
+carbine hidden in back. Her one requirement upon
+selling a firearm is that its new owner gives it a name,
+which she engraves on the weapon.
+As the PCs arrive, the Last Round has just been
+sabotaged. An operative fraudulently embossed the
+Tekiel trade crest onto several of Jaja’s inventory crates—
+making them look like stolen stock—and then tipped
+off the Tekiel officers. Read:
+
+Gun oil clings to walls lined with racks of rifles and
+revolvers. An older, weathered woman with deep sepia
+skin chews a piece of straw while examining a shotgun’s
+chamber, ignoring the Tekiel officer standing near her till.
+The officer slaps a warrant down, finally getting her
+attention. “By order of House Tekiel, I’ll be assessing
+your inventory.”
+The gunsmith snorts. “You vultures just want my
+stock.” As she spots you enter, she grimaces at the
+officer. “Get on with it, then, I’ve got paying customers.”
+
+The Tekiel officer (lawkeeper) investigates and
+confiscates the “stolen” crates unless a PC intervenes
+with a successful DC 14 Intimidation test to frighten
+the officer away or a successful DC 15 Lore test to
+refute the warrant’s legitimacy. Meanwhile, PCs who
+investigate can spot the fraud with a successful DC 15
+Thievery or Insight test.
+If Jaja’s stock is confiscated, the officer seizes the
+carbine and all the grenades, and the rest of Jaja’s
+inventory becomes more expensive (add 10% to the
+prices from chapter 7 of the Mistborn Handbook).
+If the PCs prevent the confiscation, Jaja harangues
+the officer out of the shop, cackles with delight, and
+offers to sell the PCs the carbine for only 650 boxings.
+She also freely answers questions about the Anvil, telling
+the PCs that the Ironbrands recently bought several
+crates of dynamite, special order, and hauled them all
+south. The Ironbrands’ boss wanted more weapons than
+Jaja’s tiny armory could provide; Jaja suspects the Anvil
+is holed up in Feltrel, planning something big.
+
+W4: Dust and Draft Saloon
+
+As the PCs enter the Dust and Draft Saloon, read the
+following, including the Guardians organization’s full
+name (see appendix F) in the second verse:
+
+Raucous laughter and the stinging scent of alcohol greet
+you as the wooden saloon doors swing open. Patrons
+drink at rickety tables as the barkeep slides a full glass
+across the bar. A burly musician with flowing, wind-
+tossed hair strums a guitar and belts an upbeat tune:
+
+“Kandor counted silver tall,
+
+Bezryl heard the workers’ call.
+Cyn’s wise hands were worn and sore,
+Still they yearned for something more.
+
+“Now the medal bears the name,
+
+[Industry / Wisdom / Labor] justly won the claim,
+Let the Roughs remember all:
+Stand together, never fall.”
+
+=== S. 145 (PDF 148) ===
+If the PCs mingle, patrons share stories of a haunted
+ghost town southwest of Weathering—Feltrel. It’s said
+to have been abandoned when koloss drove everyone
+out; rumor has it koloss are gathering there again now,
+possibly forming a whole koloss army.
+A PC who eavesdrops or works a local with a successful DC 13 Perception or Persuasion test confirms the
+Anvil’s hideout is in Feltrel, also learning the Ironbrands
+are loved by the locals, who do their best to cover for
+the outlaws.
+
+Taxus the Musician
+PCs can talk to the musician, Taxus (commoner,
+he/him), who knows plenty of songs about the Anvil.
+Buying him a drink persuades him to share freely.
+
+Smoke in the Saloon
+A few minutes after the PCs enter the saloon, a Conrad
+operative launches a canister through the window,
+intending to flood the saloon with thick gray smoke.
+A PC has one chance to intercept the canister with a
+successful DC 16 Agility or Athletics test, throwing it
+back out the window or smothering it long enough to get
+it outside. If the canister goes off inside, the show ends
+and patrons flee.
+If the PCs successfully intercept the canister, Taxus
+rewards them with a preview of his new song about
+the Anvil, based on a recent conversation: “She’ll
+drive iron through dust and dirt, to break the crown with
+common hands.” Taxus explains she aims to build her
+own railway and start a Roughs trade with Elendel,
+as a ploy for independence. He speculates she’ll need
+wealthy allies to fund it.
+
+Storyteller Legacy Moment
+
+Taxus invites the Storyteller to join in the
+performance. Ask the player how they
+weave the Convict’s tale into Taxus’s
+song, and have the Storyteller make a DC 12 Persuasion
+test representing their part in the performance. Even on a
+failure, Taxus is enthused and reveals the Anvil’s history.
+On a success, Taxus also shares an additional detail:
+The Anvil’s not the only one building a new railway—
+Lysarra Tekiel is, too, but no one knows where it leads.
+Additionally, Taxus offers to tag along for a while. If the
+Storyteller accepts, Taxus joins as a companion until the
+PCs return to Elendel, and thanks to his musical backing,
+the Storyteller gains an advantage on Leadership and
+Persuasion tests.
+
+W5: The Truth Press
+
+The Truth Press is Weathering’s branch of Kwylliam’s
+broadsheet. Thanks to Bayron’s operatives, the locked
+door features a small acid trap, which a PC notices on
+a successful DC 10 Perception test. A character can
+disarm it with a successful DC 14 Thievery test; on a
+failure (or if the lock is picked or forced before the trap
+is disarmed), the trap triggers, and characters within
+10 feet of the door whose primary sense is sight must
+succeed on a DC 16 Agility test or become Disoriented
+until they finish a long rest.
+
+When the PCs open the door, read:
+
+Where a larger broadsheet office might thrum with
+clattering typewriters and frantic journalists, the Truth
+Press headquarters is more sedate. Broadsheets hang
+drying on twine, showing the latest headlines in big, bold
+print: “Campus Blackcoats Overrun by Infiltrators” and
+“Outlaw Terror Threatens the Rails.” Old issues stand
+
+in dusty stacks all along the walls, a fading library of
+local lore.
+
+The PCs can search through the old broadsheets.
+
+Old News
+On a successful DC 12 Lore or Deduction test, a PC
+who searches the stacks turns up two relevant articles
+from eight years ago:
+
+“Oil Pump Tragedy.” A front-page headline
+
+covers a local accident: “Locals Lost in Oil Pump
+Tragedy.” A new oil pump the town acquired from
+Conrad Oil malfunctioned catastrophically, killing
+six Weathering citizens and injuring ten others.
+The article speculates the accident may have been
+preventable.
+“Under New Ownership.” The following issue’s
+
+front-page headline is an announcement the Truth
+Press is now under new ownership, vowing to
+bring “the real truth” to the people of Weathering.
+A retraction for the “Oil Pump Tragedy” story
+follows on page 2.
+
+=== S. 146 (PDF 149) ===
+W6: Church of the Survivor
+
+When the PCs enter the church, read:
+
+Stained-glass windows catch the light in this modest
+wooden chapel, colors spilling across pews scattered
+with contemplative worshippers. Along one wall, a broad
+mural depicts the Survivor guiding followers. A koloss-
+blooded man in a gray robe glides toward you, studying
+you with curiosity.
+
+This is Derruk (enforcer, he/him), a former Wilko
+clan member and current chapel caretaker. So long
+as the PCs express no ill intent toward the Anvil,
+a success on a DC 14 Persuasion test can convince
+Derruk to admit he has a history with her. However,
+as soon as he begins to speak, Derruk is interrupted by
+phantom whispers echoing eerily through the chapel.
+Deeply superstitious, Derruk becomes too preoccupied
+to continue.
+On a successful DC 14 Deduction test, a PC
+identifies the culprit as a small phonograph (detail-
+ed in appendix B) left by one of Bayron’s operatives,
+concealed behind the pews. Derruk is relieved and
+resumes his story. He was one of the first Ironbrands,
+helping the Anvil set up a hideout in the old Feltrel
+chapel. Derruk is nostalgic about his time with the
+Anvil; she kicked him out of the Ironbrands for being
+too soft-hearted, accusing him of wasting his strength.
+“I’m still fighting, just in a different way,” he says
+wistfully.
+On a failure, the PCs locate the phonograph, but not
+before Derruk leaves to report the issue to the church’s
+head priest, promising to return tomorrow—too late
+to help with the PCs’ investigation.
+
+Putting the Pieces Together
+
+Once the PCs have had ample time to explore
+Weathering and finish investigating, dusk approaches.
+If the PCs gained Merid’s assistance earlier in this
+chapter, he returns now; read:
+
+As the sun dips below the horizon, Merid moseys up with
+a hopeful grin. “Horses are ready. What’d you find?”
+
+If the PCs didn’t discover that the Anvil’s base is in
+Feltrel, Merid gathered that information from his
+contacts and fills the party in now.
+
+Once the characters have shared their findings, read:
+
+Merid nods. “Sounds like we got our intel sorted. Time
+to put it into action. Now, if the Anvil sees me, she won’t
+talk. So, I’ll hang back once we get close to Feltrel, but
+I’ll be there to back you up if any shootin’ starts. And
+once you get that medal, I’ll tell you more about the folks
+I really answer to. Folks who are serious about takin’
+down the Gilded Few.”
+
+Merid suggests the PCs ride out in the morning,
+as it’s a long trip to Feltrel. The party can take a
+long rest before continuing to “This Town Ain’t
+Big Enough.”
+
+Time Skip Connection
+
+If Merid is a Survivorist, when the party mentions Feltrel,
+Merid predicts they’ll find the Anvil in the Survivorist
+chapel there—which used to be a Guardian hideout and
+has a bloody history. He tells the PCs about the smuggling
+tunnel (see “Arriving at Feltrel”).
+
+This Town Ain’t
+Big Enough
+
+Riding from Weathering to the Ironbrands’ base in
+Feltrel takes the PCs across long stretches of grassy
+plains, red clay desert, and through winding, switchback canyons. If the PCs rode out in the morning as
+Merid suggested, the trip takes two days, and they
+arrive at the ruined chapel not long before sundown for
+their negotiation with the Anvil—and Bayron Conrad.
+
+Arriving in Feltrel
+
+As the party rides into Feltrel, read:
+
+Feltrel is an abandoned carcass of a town, picked clean
+by scavengers and dust-caked by time. One building is
+well lit and well guarded: a Survivorist chapel, four brick
+walls standing, but missing a roof. An armed koloss man
+hovers in the empty doorway, alert.
+Flanked by four uniformed guards, a familiar deep-
+green motorcar with a riveted hull—and now a rotating
+turret and forward-mounted cannon—is parked in front
+of the chapel.
+
+Bayron’s armored car is flanked by four Conrad
+operatives. The car is steel-plated with a riveted
+hull, rotating turret, and a forward-mounted cannon;
+it’s seen some obvious upgrades since the race in
+chapter 5.
+
+=== S. 147 (PDF 150) ===
+A koloss clan protector guards the chapel
+entrance. He demands anyone approaching state their
+business. PCs can make a social test against his Cognitive defense (14), gaining an advantage if they employ
+information from Ironbrand sympathizers (including
+Vereta, Jaja, Derruk, and Taxus). On a success, he lets
+them pass. On a failure, he only lets the PCs in with
+their hands up and a gun at their backs.
+If the PCs seek another way in, they uncover
+(either because of Merid’s tip or a successful DC 17
+Perception test) a smuggling tunnel leading from an
+old store’s cellar to the chapel (see map 7.3), bypassing the guard.
+
+One Last Deal
+
+Despite Bayron’s best efforts to slow the PCs down,
+they arrive while he’s negotiating with the Anvil.
+Disguised in modest clothes and a big fake mustache,
+Bayron poses as a humble businessman, trying to
+purchase the Unity Medal (detailed in appendix B).
+The Anvil has been negotiating hard to see how many
+resources she can wring from this “businessman,”
+unaware this is Bayron Conrad, the wealthy entrepreneur responsible for her father’s death.
+Once the PCs enter the chapel, read:
+
+Slouching in pews and leaning against the walls are
+half a dozen outlaws, glaring at you with open hostility.
+At the front of the chapel, four altars to the Survivor
+persist. One is arrayed with maps. Another is covered
+in valuables from recent heists; the Unity Metal gleams
+from the pile. Spread across a third altar is an open
+briefcase, brimming with boxings.
+Bayron Conrad sits stiffly in a nearby pew across
+from the Anvil. He’s nearly unrecognizable, wearing
+coveralls, a flat cap, and a new mustache. His head snaps
+your direction. “This is a private meeting,” he splutters,
+nostrils flaring.
+The Anvil leans back, relaxed and threatening. Her
+gaze flicks from Bayron to you, sizing you up. “This keeps
+gettin’ more interesting,” she drawls. “You here to join
+the cause, or to get in my way?”
+
+This is the PCs’ long-awaited chance to negotiate with
+the Anvil and acquire the Unity Medal.
+
+Roleplaying the Anvil
+
+Characteristics: Confident, decisive, violent.
+Goal: Establish the Roughs as an independent nation.
+Appearance: Elanda Wilko (“eh-LAHN-dah WILL-koh”;
+
+she/her) is a royal-blue koloss woman who towers at
+7'2". She wears a massive iron breastplate and hefts an
+equally large steel shield. Treasures plucked from unsuspecting nobles glint at her ears, neck, and knuckles. Her
+bald head is crisscrossed with tattoos and old scars.
+
+Elanda “The Anvil” Wilko grew up in the rural Roughs
+with a wild streak, sharp aim, and big dreams. She was a
+lawkeeper in her youth. After her father’s death in an oil
+pump accident, she begged her clan and the lawkeepers
+to retaliate. No one listened. (See “Forging the Anvil” in
+this chapter’s introduction.) Eventually she cast away
+her name and badge, took her koloss spikes, became
+the Anvil, and founded the Ironbrands. Now she has the
+guts and vision to turn the Roughs into an independent
+nation—she just needs the funding.
+
+The Anvil
+
+=== S. 148 (PDF 151) ===
+Negotiating With the Anvil
+
+Characters can attempt to persuade the Anvil to hand
+over the medal with a conversation (see “Resolving the
+Conversation”). Bayron’s only hope of obtaining the
+Unity Medal is to conceal his true identity long enough
+to convince the Anvil to sell.
+
+Special Rule: Conrad Cuts In
+Bayron brought a suitcase full of boxings, promises to
+provide weapons, and a desperate desire to win at all
+costs. After each PC contribution, Bayron cuts in with
+an attempt to undermine their arguments or outbid
+them: PC contributions gain a disadvantage until
+Bayron is removed from the conversation.
+Bayron’s position is precarious. The Anvil blames
+Conrad Oil for her father’s death; she’d sooner kill a
+Conrad than take his money. A PC can use their contribution to attempt to reveal Bayron’s true identity to the
+Anvil with a relevant test. On a failure, the Anvil waves
+away the claim, but on a success, she sees the truth, and
+her Ironbrands bodily throw Bayron—sputtering and
+protesting—out of the chapel.
+Once Bayron is removed from the conversation,
+PC contributions no longer gain a disadvantage, but
+the Anvil must still be persuaded to hand over the
+Unity Medal.
+
+PC contribution gains a disadvantage. If a PC gives a gift
+or succeeds on a test, the Anvil is mollified and spends
+1 focus to resist, conceding that what’s done is done.
+After that, the PCs might discuss topics like the
+following:
+
+Bribes and Barter. The Anvil seeks resources to
+
+further her cause, and she’s receptive to offers of
+money, weapons, or new recruits. If a PC fails a
+test, the Anvil implies they don’t have deep enough
+pockets for her plans. If a PC succeeds, she spends
+focus to resist, bargaining hard for more.
+A Revolutionary Purpose. If the PCs ask about Jaja’s
+
+dynamite or succeed on a test to determine what the
+Anvil wants, she shares her plan to blow up a noble
+mining operation to progress her vision for Roughs
+independence. Voicing support for this goal can win
+her over, but if a PC fails their test, the Anvil sighs
+and dismisses the party as idealists without teeth.
+If a PC succeeds, the Anvil spends focus to resist,
+remaining hard to impress: “Easy words to say.
+Harder to live by.”
+Mentioning Azmine. If the PCs mention Professor
+
+Wilko, the Anvil freezes in surprise, then asks how
+her cousin is doing. She’s curious, but bitter. She only
+has to spend 1 focus to resist arguments that claim
+Azmine wants her to give over the medal, dismissing
+her cousin as a “soft cityfolk academic” who doesn’t
+understand “the real world.”
+Mentioning the Anvil’s Father. If the PCs mention
+
+the Anvil’s father, she immediately loses 1 focus,
+regardless of the test result, launching into an angry
+rant about the abuses and exploitations of the nobility. The Anvil doesn’t resist successful arguments
+that helping the PCs will hurt those responsible
+for her father’s death. This is a good place to raise
+the stakes.
+
+Resisting Influence
+The Anvil has a Cognitive defense of 15, a Spiritual
+defense of 15, and 5 focus. She finds arguments
+extremely strong if they appeal to her hatred of nobles
+or promise to provide weapons, but she only has to
+spend 1 focus to resist arguments claiming problems
+can be solved without violence.
+
+Resolving the Conversation
+The conversation ends successfully when the PCs make
+especially compelling arguments or when the Anvil no
+longer has enough focus to resist influence. If the PCs
+threaten the Anvil or if the party fails multiple attempts
+to sway her, the conversation ends in failure.
+
+Heir Legacy Moment
+
+If the party reveals Bayron’s identity,
+Bayron exposes the Heir’s noble heritage.
+The Anvil spits, “Why should I not gut you
+where you stand?” Ask the Heir if they reject
+their heritage or proudly claim it.
+If they honestly reject it, the Anvil respects their
+defiance and considers the Heir’s ensuing arguments
+extremely strong.
+If they claim it, the Anvil asks what separates the Heir
+from Bayron. If the Heir doesn’t give a reasonable answer
+or fails a relevant social test, a koloss clan protector
+escorts both Bayron and the Heir from the premises.
+
+Beginning the Negotiation
+If the PCs foiled the train raid, the Anvil starts the
+conversation by asking the PCs to make amends for
+the lost food and supplies. A PC can mollify her with a
+gift worth at least 500 boxings, or explain they didn’t
+understand her righteous goals at the time, gaining
+a disadvantage on the test. If a PC fails a test, the
+Anvil grows more suspicious of them, and the next
+[Symbole ohne Zeile: {A1} {A1} {A1} {A1} {A1} {A2}]
+
+=== S. 149 (PDF 152) ===
+Success. The Anvil agrees to give the Unity
+Medal to the PCs. If Bayron wasn’t removed from the
+conversation, his face turns blotchy red as he seethes,
+“Nobody bests a Conrad!” and stomps out the chapel
+doors. Either way, Bayron is waiting outside the chapel
+with his armored car, and he attacks the PCs as soon as
+they emerge; proceed to “Shootout at Sundown.”
+Failure. The Anvil refuses to give the Unity
+Medal to the PCs. If Bayron wasn’t removed from the
+conversation, she gives him the medal in exchange for
+the suitcase of boxings, and Bayron attempts to escape
+in his armored car. Otherwise, the Anvil plans to keep
+the medal, and the PCs must leave empty-handed or
+face the extremely dangerous prospect of fighting the
+Anvil and six Ironbrands (five freedom fighters and
+one koloss clan protector) to take it.
+If the PCs fight the Anvil, Bayron flees and is long
+gone by the time they leave the chapel; proceed directly
+to “Aftermath.”
+Shootout at Sundown
+
+While the PCs were negotiating, Merid was getting
+Guardian reinforcements into position. When the PCs
+exit the chapel, read:
+
+Bayron waits in the long shadow of his armored
+car. “I accounted for this,” he says, raising his fists.
+He bounces on the balls of his feet, a manic glint in his
+eye, muscles bulging. “You think you can walk all over
+me? Well, your calculations are deadly wrong. Boldness
+builds tomorrow!”
+As the sun touches the horizon, the armored car’s
+engine snarls to life, and its rotating turret twists to
+point at you.
+Barely audible over the engine, the sound of many
+pounding footsteps approaches, along with Merid’s
+bellow: “For Weathering!”
+
+The battlefield (shown on map 7.3) erupts into a multi-
+sided shootout. The PCs face an isolated squad of foes
+while, in the background, chaos unfolds. Describe the
+turmoil as the PCs, Conrad’s operatives, the Guardians,
+and (potentially) the Ironbrands clash violently.
+Bayron’s forces include Bayron Conrad, two
+Conrad operatives (one wielding a flamethrower,
+detailed in appendix B), two garrisoners, and two
+commoners driving an armored car (see Battlefield
+Conditions). When Bayron reaches 15 health or less,
+he attempts to retreat to his armored car, unwilling
+
+to die for the medal (see “A Killer Deal”). The PCs
+then have one round to destroy the car before it speeds
+away to Elendel. If Bayron is defeated, any surviving
+operatives pile into the armored car and flee.
+
+What About the Anvil?
+If the PCs succeeded at “Negotiating with the Anvil,”
+the Anvil and the Ironbrands help fight Bayron,
+keeping some of his forces preoccupied. To represent
+this, remove one Conrad operative (but not the one
+with the flamethrower) and two garrisoners from this
+combat scene.
+If the PCs failed the negotiation, the Anvil stays
+out of the combat with Bayron, only fighting to defend
+herself if attacked.
+
+Bayron, after
+
+abandoning
+
+his disguise
+
+=== S. 150 (PDF 153) ===
+Battlefield Effects
+The following effects are active during the combat:
+
+Too Young (and Rich) to Die. When Bayron is
+
+reduced to 0 health, he remains conscious and tries
+to surrender. He dies if he takes any further damage.
+Proceed immediately to “A Killer Deal.”
+Armored Car. Two of Bayron’s crew (commoners)
+
+sit within in his armored car, one as the driver and
+the other as a passenger. The driver spends {A3}
+each
+slow turn to operate the vehicle, moving it up to
+80 feet. The car’s access hatch is locked, but it can
+be opened with a successful DC 22 Athletics test.
+A character can also attack the car directly: It has
+a Physical defense of 18, 60 health, and a deflect
+value of 5. When the car has 30 health remaining,
+the hatch breaks open.
+Rotary Gun. The armored car is fitted with a mounted
+
+rotary gun (see chapter 7 of the Mistborn Handbook),
+which is usable by the armored car’s passenger.
+The passenger uses their turn to Strike with the
+rotary gun as many times as possible, making a
+Heavy Weaponry attack test (+0 bonus) and rolling
+3d4 keen damage.
+
+Map 7. 3: Feltrel Shootout
+
+Shootout at Sundown
+Opportunities and Complications
+
+Result
+Example
+
+{OPP}
+A Guardian shoots an enemy who has been attacking a
+PC. Startled, the enemy takes 1d10 keen damage and
+loses their next reaction.
+
+{OPP}
+The Guardians pin an enemy down. The enemy takes
+1d10 keen damage the first time they move on their
+next turn, and that enemy’s attacks gain a disadvantage until the end of their next turn.
+
+{KOMP}
+The battlefield is alive with muzzle flashes. A PC must
+succeed on a DC 14 Agility test or take 2d6 keen
+damage.
+
+{KOMP}
+It’s hard to tell friend from foe. A PC’s next attack
+hits an ally.
+
+tunnel
+exit
+
+balcony
+
+tunnel
+entrance
+
+bayron’s
+car starting
+location
+
+exit to store
+
+Chapel
+
+Hotel
+
+General
+Store
+
+Cellar
+
+Smuggler
+Tunnel
+
+1 square = 5 ft.
+
+Smithy
+
+=== S. 151 (PDF 154) ===
+Entrepreneur Legacy Moment
+
+The Entrepreneur recognizes a critical
+part of the armored car as a knockoff of a
+design they once studied. Ask the player
+what flaw they spot. The Entrepreneur gains an advantage on tests to interact with the armored car, and they
+can choose one of the following additional benefits:
+
+◆The lock on the car’s hatch can be opened with a
+
+successful DC 17 Thievery test.
+
+◆The armored car has a deflect value of 0.
+
+◆The mounted rotary gun deals 2d4 keen damage
+
+(instead of 3d4).
+
+Conrad Operatives attack with
+
+Baryon’s armored car and an
+experimental flamethrower!
+
+A Killer Deal
+If the PCs reduce Bayron to 0 health, he drops to his
+knees, throws up his hands, and barters for mercy:
+“Wait! I’ll give you 5,000 boxings if you just let me
+leave!” Any remaining operatives similarly surrender.
+Bayron is willing to do anything to survive, begging
+for his life with tears in his eyes; if a PC attempts to
+discern his truthfulness, they sense that he intends
+to make good on his promise to pay. Bayron also
+offers his Hemalurgy notes if pressed (see “Handling
+Hemalurgy” in this book’s introduction), promising
+power and revealing the two railway-like spikes
+through his torso.
+If the PCs agree to let him go, Bayron surrenders the
+Unity Medal if he has it, cuts the PCs a check they can
+cash at the Tekiel freight office in Weathering, gathers
+any surviving lackeys, and speeds away in his motorcar.
+The check is valid and can be cashed without incident;
+Bayron’s operatives have withdrawn from town.
+[Symbole ohne Zeile: {A1} {A1}]
+
+=== S. 152 (PDF 155) ===
+Aftermath
+If Bayron falls, and if he had the Unity Medal, the PCs
+can collect it. Additionally, if a PC has the Hemalurgist
+expertise, they can attempt to remove Bayron’s two
+steel Hemalurgic spikes from his corpse; one
+grants Pewter Allomancy, and the other grants Steel
+Allomancy (see “Handling Hemalurgy” in this book’s
+introduction). If all operatives are defeated, the PCs
+gain a flamethrower (detailed in appendix B). If the
+PCs defeat the Anvil, and she previously gave Bayron
+the medal, the PCs can also collect Bayron’s briefcase
+containing 1,500 boxings.
+After the battle, the Guardian forces disappear back
+into the desert, and Merid approaches the PCs. If she
+survived, the Anvil returns to her chapel hideout to plan
+her next move. When the party is ready to continue,
+proceed to “United.”
+
+United
+
+If the PCs secured the medal without fighting the Anvil
+or taking Bayron’s deal, Merid is overjoyed. If the PCs
+fought the Anvil, Merid is visibly disappointed to hear
+it, taking a sorrowful moment to process the bad news.
+Either way, so long as the Unity Medal is retrieved and
+the PCs didn’t take Bayron’s deal, Merid’s mission is
+accomplished: Increase the Guardians organization
+scale by 1. Merid congratulates the PCs, promises an
+introduction to the Guardians, and finally reveals the
+secret organization’s full purpose (see the “Time Skip
+Connection” sidebar and appendix F). He offers the
+PCs the chance to join and gain access to the organization’s resources.
+If the PCs failed to secure the medal (but didn’t
+take Bayron’s deal), Merid is only momentarily disappointed before visibly bouncing back. Read:
+
+“Well, the good news is, there’s three map pieces,”
+
+he says, tone optimistic. “The fewer pieces the Gilded
+get their pasty paws on, the better. We’re not beat
+’til we quit.”
+
+The Guardian’s scale doesn’t increase, but Merid
+still invites the PCs to join the Guardians.
+Otherwise, if the PCs took Bayron’s deal, read:
+
+“Letting that one go might come back to bite you.”
+
+Merid pauses. Though bloodied, he cracks a smile.
+“But I’m sure y’all will bite back.”
+
+The Guardians scale doesn’t increase, and Merid
+doesn’t offer the PCs a chance to join the Guardians.
+
+Journeying Onward
+
+To close out the chapter, read:
+
+“Folks like the Gilded Few pose a mighty threat.” Merid
+
+looks out across the battlefield. The sun surrenders
+to the horizon, and the veil of purple night drapes over
+Feltrel. “But this is how we beat them,” he says, tipping
+his hat to you. “Together.”
+
+Time Skip Connection
+
+If the PCs join the Guardians, Merid takes the PCs back
+to the Dust and Draft Saloon. There, he shares the
+legend about how the Guardians were founded by the
+two trusted NPCs from chapter 4. Ask the players of
+any Era 1 characters who survived NeBaal’s final mission
+to describe one way they influenced the organization
+as early members. Then Merid explains the Guardians
+organization’s benefits (see appendix F).
+
+With or without the Unity Medal and Bayron’s blood
+on their hands, the party is free to leave Feltrel and
+return to Elendel.
+After their adventures in the Roughs, the Era 2 PCs
+advance to 6th level.
+
+the Unity
+
+Medal

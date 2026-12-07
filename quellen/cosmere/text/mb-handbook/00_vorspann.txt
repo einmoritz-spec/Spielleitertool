@@ -1,0 +1,276 @@
+
+=== S. -2 (PDF 1) ===
+1
+2
+
+3
+4
+
+Mistborn
+
+®
+
+Tabletop Roleplaying in the World of
+
+Brandon Sanderson’s Mistborn Saga
+
+=== S. -1 (PDF 2) ===
+Cosmere Rolep
+ame
+
+mistborn®
+Handbook
+
+=== S. 0 (PDF 3) ===
+Cosmere Rolep
+ame
+
+The Cosmere® RPG was created by Brotherwise Games and Dragonsteel Entertainment.
+
+Executive Producer: Brandon Sanderson
+Producers: Isaac Stewart and Dan Wells
+Creative Director: Johnny O’Neal
+
+Book and Design Leads: Andrew Fischer and Lydia Suen
+Consulting Designer: Max Brooke
+Rules Designers: Imogen Gingell, Laura Hirsbrunner,
+
+Ross Leiser, Amber Litke, and Ruvaid Virk
+Additional Design: ace baldwin, Welden Bringhurst,
+
+Sen H.H.S., Sen-Foong Lim, Meric Moir, and
+Matthew Wiens
+Editors: Laura Hirsbrunner and Eli Scovill
+Continuity Editor: Karen Ahlstrom
+Worldsingers: David Behrens, Joshua Harkey, Eric Lake,
+
+Ben Marrow, Ian McNatt, and Evgeni “Argent” Kirilov
+Sensitivity Coordinator: Basil Wright
+Sensitivity Consultants: Em Carlson, Daniel Delgado,
+
+Basheer Ghouse, and Helen Gould
+Firearm Consultant: Abby Daniel
+Accessibility Consultant: Chris Hopper
+Proofreaders: James Kauffman and Karen Twelves
+Brand and Marketing: Adam Horne, Matt Molandes,
+
+and Jillian Schumacher
+Art Directors: Matt DeMino and Ben McSweeney
+Graphic Designer: Gordon McAlpin
+Concept Artist: Marie Seeberger
+Cover Illustrator: Nia Kovalevski
+Endpaper Illustrator: Svetlana Kostina
+
+Interior Illustrators: David Astruga, Valeria Casale,
+
+Guilherme Castro, Joshua Chia, Andrew Chou, Kari
+Christensen, Billy Christian, Rodrigo Clark, Justine Cruz,
+Daarken, Carson Daniel, Matt DeMino, Tu Do, Micah
+Epstein, Siraj Fakhri, Logan Feliciano, Bear Frymire,
+Doruk Golcu, Ana Grigorieva, Antii Hakosaari, Amirul Hhf,
+It’s Just Hieu, Joel Chaim Holzman, White Horn, Satoshi
+Kamanaka, Jordan Kerbow, Nele Klumpe, Svetlana
+Kostina, Katerina Ladon, Alexandr Leskinen, Linda Lithén,
+Marie Magny, Miranda Meeks, Artur Mosca, Alexander
+Ngo, Alex Ngo, Kevin O’Neill, Gal Or, Anna Pazyniuk,
+Sam Perin, Anna Podedworna, Steve Prescott, Saeed
+Ramez, Kiki Moch Rikzy, Denman Rooke, Sami Rytkönen,
+Deandra Scicluna, Marie Seeberger, Lie Setiawan, Cynthia
+Sheppard, Kevin Sidharta, Janna Sophia, Darko Stojanovic,
+Raymond, Swanland, Jenny Tan, Bryan Taylor, Lucas
+Torquato, Randy Vargas, Anna Verhoog, Joe Watson,
+
+Arif Wijaya, Aleksandra Wojtas, Wayne Wu, Zuzanna
+Wuzyk, Kieran Yanner
+
+Dragonsteel Art Team: Shawn Boyles, Rachael Lynn
+
+Buchanan, Anna Earley, Hayley Lazo, Jennifer Neal,
+Ben McSweeney, and Priscilla Spencer
+
+Cosmere RPG Lead Team
+Lead Designers: Andrew Fischer and Lydia Suen
+Lead Writer: Meric Moir
+Lead Editor: Laura Hirsbrunner
+Lead Graphic Designer: Gordon McAlpin
+Project Lead: Lyla McBeath Fujiwara
+
+© 2026 by Brotherwise Games, LLC. Based on The Mistborn® Saga
+novels by Brandon Sanderson, copyright © 2006, 2007, 2008, 2011,
+2015, 2016, 2022 by Dragonsteel Entertainment, LLC, and used with
+the express permission of Dragonsteel Entertainment, LLC.
+
+Plotweaver™ Game System © 2025 Brotherwise Games, LLC.
+
+ISBN: 978-1-966528-06-7
+First Printing (v1.02)
+Printed in China
+[Symbole ohne Zeile: {REAKT} {FREI}]
+
+=== S. 1 (PDF 4) ===
+Table of Contents
+
+Introduction. . . . . . . . . . . . . . . . . . . . . . . 3
+Using This Book. . . . . . . . . . . . . . . . . . . . . . . . 4
+Welcome to Scadrial. . . . . . . . . . . . . . . . . . . . 5
+What Is a Roleplaying Game?. . . . . . . . . . . . 7
+Using Cosmere RPG Dice . . . . . . . . . . . . . . . 9
+Game Conventions. . . . . . . . . . . . . . . . . . . . 13
+Adventuring and Advancement. . . . . . . . . 13
+Example of Play. . . . . . . . . . . . . . . . . . . . . . . 14
+Chapter 1: Character Creation. . . . . 17
+Character Creation Steps. . . . . . . . . . . . . . 17
+Character Advancement. . . . . . . . . . . . . . . 27
+Chapter 2: Origins. . . . . . . . . . . . . . . . 31
+Considering Your Origins. . . . . . . . . . . . . . . 31
+Ancestry. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+Culture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40
+Chapter 3: Character Statistics. . . 49
+About Your Statistics . . . . . . . . . . . . . . . . . . 49
+Attributes. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 50
+Defenses. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 53
+Deflect . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 53
+Expertises. . . . . . . . . . . . . . . . . . . . . . . . . . . . 54
+Health, Focus, and Investiture. . . . . . . . . . 56
+Senses. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 57
+Skills. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 59
+Chapter 4: Heroic Paths. . . . . . . . . . . 73
+Using Paths and Talents . . . . . . . . . . . . . . . 73
+Agent. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 78
+Envoy. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 86
+Hunter. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 94
+Leader. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 102
+Scholar. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 110
+Warrior. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 118
+Chapter 5: Metalborn Paths . . . . . 127
+Using Metalborn Paths . . . . . . . . . . . . . . 127
+Misting. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 134
+Mistborn. . . . . . . . . . . . . . . . . . . . . . . . . . . . 138
+Feruchemist . . . . . . . . . . . . . . . . . . . . . . . . 144
+Ferring. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 148
+Twinborn. . . . . . . . . . . . . . . . . . . . . . . . . . . . 152
+
+Chapter 6: Metallic Arts . . . . . . . . 161
+Using Metallic Arts . . . . . . . . . . . . . . . . . . . 161
+Metals of Scadrial. . . . . . . . . . . . . . . . . . . 166
+Aluminum Allomancy . . . . . . . . . . . . . . . . 172
+Atium Allomancy . . . . . . . . . . . . . . . . . . . . 173
+Bendalloy Allomancy . . . . . . . . . . . . . . . . . 176
+Brass Allomancy. . . . . . . . . . . . . . . . . . . . . 179
+Bronze Allomancy. . . . . . . . . . . . . . . . . . . 182
+Cadmium Allomancy. . . . . . . . . . . . . . . . . 185
+Chromium Allomancy. . . . . . . . . . . . . . . . 188
+Copper Allomancy. . . . . . . . . . . . . . . . . . . 190
+Duralumin Allomancy. . . . . . . . . . . . . . . . . 192
+
+Electrum Allomancy. . . . . . . . . . . . . . . . . 194
+Gold Allomancy . . . . . . . . . . . . . . . . . . . . . 196
+Iron Allomancy. . . . . . . . . . . . . . . . . . . . . . 198
+Nicrosil Allomancy. . . . . . . . . . . . . . . . . . . 201
+Pewter Allomancy. . . . . . . . . . . . . . . . . . . 203
+Steel Allomancy. . . . . . . . . . . . . . . . . . . . . 205
+Tin Allomancy. . . . . . . . . . . . . . . . . . . . . . . 208
+Zinc Allomancy. . . . . . . . . . . . . . . . . . . . . . 210
+Aluminum Feruchemy. . . . . . . . . . . . . . . . . 213
+Atium Feruchemy. . . . . . . . . . . . . . . . . . . . . 215
+Bendalloy Feruchemy. . . . . . . . . . . . . . . . . 217
+Brass Feruchemy. . . . . . . . . . . . . . . . . . . . 219
+Bronze Feruchemy . . . . . . . . . . . . . . . . . . 222
+Cadmium Feruchemy. . . . . . . . . . . . . . . . 224
+Chromium Feruchemy. . . . . . . . . . . . . . . 226
+Copper Feruchemy. . . . . . . . . . . . . . . . . . 229
+Duralumin Feruchemy. . . . . . . . . . . . . . . 232
+Electrum Feruchemy. . . . . . . . . . . . . . . . . 234
+Gold Feruchemy. . . . . . . . . . . . . . . . . . . . . 236
+Iron Feruchemy. . . . . . . . . . . . . . . . . . . . . .238
+Nicrosil Feruchemy. . . . . . . . . . . . . . . . . . 240
+Pewter Feruchemy . . . . . . . . . . . . . . . . . . 241
+Steel Feruchemy . . . . . . . . . . . . . . . . . . . . 243
+Tin Feruchemy. . . . . . . . . . . . . . . . . . . . . . .246
+Zinc Feruchemy . . . . . . . . . . . . . . . . . . . . . 249
+
+Hemalurgy. . . . . . . . . . . . . . . . . . . . . . . . . . 251
+Chapter 7: Items. . . . . . . . . . . . . . . . . 253
+Using Items. . . . . . . . . . . . . . . . . . . . . . . . . 253
+Currency. . . . . . . . . . . . . . . . . . . . . . . . . . . . 254
+Starting Kits . . . . . . . . . . . . . . . . . . . . . . . . 254
+Weapons . . . . . . . . . . . . . . . . . . . . . . . . . . . 255
+Armor. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .264
+Metal Vials. . . . . . . . . . . . . . . . . . . . . . . . . . 267
+Equipment. . . . . . . . . . . . . . . . . . . . . . . . . . 267
+Travel. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 272
+
+Crafting. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 273
+Chapter 8: Goals and Rewards. . . . 281
+Purpose and Obstacle. . . . . . . . . . . . . . . 281
+Goals. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 283
+Rewards. . . . . . . . . . . . . . . . . . . . . . . . . . . . 285
+Companions. . . . . . . . . . . . . . . . . . . . . . . . . . 286
+Hemalurgic Spikes. . . . . . . . . . . . . . . . . . . . 288
+Rare Creations. . . . . . . . . . . . . . . . . . . . . . . . 292
+Rare Metals . . . . . . . . . . . . . . . . . . . . . . . . . . 295
+Patrons. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 296
+Organizations . . . . . . . . . . . . . . . . . . . . . . . . 297
+Hideouts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 300
+Chapter 9: Adventuring. . . . . . . . . . 303
+Roleplaying . . . . . . . . . . . . . . . . . . . . . . . . . 303
+Time. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 304
+
+Scenes. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 305
+Events. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 305
+
+Resting. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 306
+Downtime . . . . . . . . . . . . . . . . . . . . . . . . . . 307
+Conditions. . . . . . . . . . . . . . . . . . . . . . . . . . 310
+Durations. . . . . . . . . . . . . . . . . . . . . . . . . . . . 312
+Food and Water. . . . . . . . . . . . . . . . . . . . . . 312
+Damage, Injury, and Death. . . . . . . . . . . . 312
+Chapter 10: Combat . . . . . . . . . . . . . 317
+Order of Combat. . . . . . . . . . . . . . . . . . . . . 317
+Actions and Reactions. . . . . . . . . . . . . . . . 318
+Attacking. . . . . . . . . . . . . . . . . . . . . . . . . . . 321
+Targeting and Range. . . . . . . . . . . . . . . . . 323
+
+Movement and Positioning. . . . . . . . . . . 325
+Variant: Using a Grid. . . . . . . . . . . . . . . . . 327
+Mounted Combat . . . . . . . . . . . . . . . . . . . 329
+Chapter 11: Conversations. . . . . . . 331
+Setting the Scene . . . . . . . . . . . . . . . . . . . 331
+Order of Conversations. . . . . . . . . . . . . . 331
+Focus in Conversations . . . . . . . . . . . . . . 333
+Conversation Types . . . . . . . . . . . . . . . . . 335
+Example Conversation. . . . . . . . . . . . . . . 337
+Chapter 12: Endeavors . . . . . . . . . . 339
+Setting the Scene . . . . . . . . . . . . . . . . . . . 339
+Order of Endeavors. . . . . . . . . . . . . . . . . . 340
+Discovery Endeavors . . . . . . . . . . . . . . . . 342
+Exploration Endeavors. . . . . . . . . . . . . . . 345
+Mission Endeavors . . . . . . . . . . . . . . . . . . 346
+Pursuit Endeavors. . . . . . . . . . . . . . . . . . . 348
+Example Endeavor . . . . . . . . . . . . . . . . . . 350
+Chapter 13: Gamemastering. . . . . . 353
+Calling for Skill Tests. . . . . . . . . . . . . . . . . 354
+Using the Plot Die. . . . . . . . . . . . . . . . . . . 355
+Using Opportunities and
+Complications. . . . . . . . . . . . . . . . . . . . . . . 357
+Narrative Advantages and
+Disadvantages. . . . . . . . . . . . . . . . . . . . . . 358
+Structuring a Game Session. . . . . . . . . . 358
+Using Adversaries. . . . . . . . . . . . . . . . . . . 359
+Building Combat Scenes. . . . . . . . . . . . . 363
+Adventures . . . . . . . . . . . . . . . . . . . . . . . . . 367
+Structuring a Campaign. . . . . . . . . . . . . . 367
+Awarding Advancement. . . . . . . . . . . . . . 368
+Starting at Higher Levels. . . . . . . . . . . . . 369
+Using the Eras. . . . . . . . . . . . . . . . . . . . . . . 371
+Using Content From Other Settings . . . 374
+Canon and Continuity . . . . . . . . . . . . . . . 375
+Safety Guide. . . . . . . . . . . . . . . . . . . . . . . . 377
+Another Secret. . . . . . . . . . . . . . . . . 382
+Appendix: Animal Companions . . . . 384
+Glossary and Index. . . . . . . . . . . . . . 389
+Acknowledgments. . . . . . . . . . . . . . . 400
+Character Sheets . . . . . . . . . . . . . . . 402
+
+=== S. 2 (PDF 5) ===
+

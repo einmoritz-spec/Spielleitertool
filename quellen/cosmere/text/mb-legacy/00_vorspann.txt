@@ -1,0 +1,275 @@
+
+=== S. -2 (PDF 1) ===
+g
+
+m
+
+k
+
+n
+
+Legacy
+Mistborn
+
+®
+
+Oppose Two Generations of Evil in this Adventure
+
+for the Cosmere® Roleplaying Game
+
+Legacy
+
+=== S. -1 (PDF 2) ===
+roleplaying game
+
+mistborn®
+
+Legacy
+
+=== S. 0 (PDF 3) ===
+Cosmere Rolep
+ame
+
+The Cosmere® RPG was created by Brotherwise Games and Dragonsteel Entertainment.
+
+Executive Producer: Brandon Sanderson
+Producers: Isaac Stewart and Dan Wells
+Creative Director: Johnny O’Neal
+
+Mistborn Legacy Lead Designer: Lyla McBeath Fujiwara
+Consulting Designer: Imogen Gingell
+Designers: Leon Barillaro, Meric Moir, Johnny O’Neal,
+
+Michael Paylor, Eli Scovill, Brooke Whitney, and
+Matt Wiens
+Additional Design: Jessica Marcrum
+Adventure Editor: Eli Scovill
+Adversary Editor: Laura Hirsbrunner
+
+Continuity Editor: Karen Ahlstrom
+Worldsingers: David Behrens, Joshua Harkey, Eric Lake,
+
+Ben Marrow, Ian McNatt, and Evgeni “Argent” Kirilov
+Sensitivity Coordinator: Basil Wright
+Sensitivity Consultants: Em Carlson, Rue Vincent Dickey,
+
+and quinn b. rodriguez
+Accessibility Consultant: Chris Hopper
+Proofreaders: Laura Hirsbrunner, James Kauffman,
+
+and Karen Twelves
+
+Brand and Marketing: Adam Horne, Matt Molandes,
+
+and Jillian Schumacher
+
+Art Directors: Matt DeMino and Ben McSweeney
+Graphic Designer: Gordon McAlpin
+Concept Artist: Marie Seeberger
+
+Cover and Endpapers Illustrator: Ivana Abatte
+Interior Illustrators: Archie Adiartama, David Alunan,
+
+Cthulhu Architect, Tey Bartolome, Tristan Bideau, Dallin
+Bifano, Darren Calvert, Valeria Casale, Guilherme
+Castro, Joshua Chia, Humble Squid Creatives, Zachary
+Crepeau, Deandra, Matt DeMino, Pedro Dutra, Eledryll,
+Polar Engine, Siraj Fakhri, Logan Feliciano, David
+Frasheski, Miska Fredman, Ana Grigorieva, Oanh Ha,
+Antti Hakosaari, Austin Hartell, Florian Heackh, Amirul
+Hhf, Just Hieu, Pierre Ignaszewski, Russell Jones, Jordan
+Kerbow, Oksanna Kerro, Nele Klumpe, Romain Kurdi,
+Alexandr Leskinen, Heroic Maps, Erel Matita, Miranda
+Meeks, Eduardo Nonato, Kevin O’Neill, Gal Or, Vlad
+Ovoy, Kimberly Pantoni, Steve Prescott, Sami Rytkönen,
+Deandra Scicluna, Marie Seeberger, Lie Setiawan, Steven
+Shan, Kevin Sidharta, Ryan Smith, Isaac Stewart, Darko
+Stojanovic, Brian Taylor, Lucas Torquato, Leon Tukker,
+Anna Verhoog, and Bram Willemot
+Dragonsteel Art Team: Shawn Boyles, Rachael Lynn
+
+Buchanan, Anna Earley, Hayley Lazo, Jennifer Neal,
+Ben McSweeney, and Priscilla Spencer
+
+Cosmere RPG Lead Team
+Lead Designers: Andrew Fischer and Lydia Suen
+Lead Writer: Meric Moir
+Lead Editor: Laura Hirsbrunner
+Lead Graphic Designer: Gordon McAlpin
+Project Lead: Lyla McBeath Fujiwara
+
+© 2026 by Brotherwise Games, LLC. Based on The Mistborn® Saga
+novels by Brandon Sanderson, copyright © 2006, 2007, 2008, 2011,
+2015, 2016, 2022 by Dragonsteel Entertainment, LLC, and used with
+the express permission of Dragonsteel Entertainment, LLC.
+
+Plotweaver™ Game System © 2025 Brotherwise Games, LLC.
+
+ISBN: 978-1-966528-08-1
+First Printing (v1.02)
+Printed in China
+[Symbole ohne Zeile: {REAKT} {FREI}]
+
+=== S. 1 (PDF 4) ===
+Table of Contents
+
+Introduction. . . . . . . . . . . . . . . . . . . . . . . 2
+About This Book. . . . . . . . . . . . . . . . . . . . . . . . 2
+Welcome to Scadrial. . . . . . . . . . . . . . . . . . . . 2
+Running the Adventure . . . . . . . . . . . . . . . . . 4
+Adventure Summary. . . . . . . . . . . . . . . . . . . 10
+Adventure Flowchart . . . . . . . . . . . . . . . . . . 11
+Notable Characters . . . . . . . . . . . . . . . . . . . 12
+Minor Characters. . . . . . . . . . . . . . . . . . . . . . 16
+Pronunciations. . . . . . . . . . . . . . . . . . . . . . . . 18
+Creating Characters. . . . . . . . . . . . . . . . . . . 19
+
+Who Are the Characters?. . . . . . . . . . . . 19
+Character Legacies. . . . . . . . . . . . . . . . . 19
+Character Questions. . . . . . . . . . . . . . . . 24
+Adventure Goals. . . . . . . . . . . . . . . . . . . . 25
+Chapter 1: Echoes of the Lost. . . . . 26
+Chapter Background. . . . . . . . . . . . . . . . . . 26
+Running This Chapter. . . . . . . . . . . . . . . . . . 26
+This Is What We Do. . . . . . . . . . . . . . . . . . . . 27
+
+A Quiet Evening . . . . . . . . . . . . . . . . . . . . . . . 28
+Secret Crucible Locations. . . . . . . . . . . . . . 29
+Escaping Urteau. . . . . . . . . . . . . . . . . . . . . . . 39
+Journeying Onward. . . . . . . . . . . . . . . . . . . . 41
+
+Chapter 2: Behind Gilded Masks. . . 42
+Running This Chapter. . . . . . . . . . . . . . . . . . 42
+Downtime on the Canal. . . . . . . . . . . . . . . . 43
+Same Old City. . . . . . . . . . . . . . . . . . . . . . . . . 43
+A Cordial Invitation. . . . . . . . . . . . . . . . . . . . 43
+Soiree of Secrets. . . . . . . . . . . . . . . . . . . . . . 46
+A Silken Snare. . . . . . . . . . . . . . . . . . . . . . . . . 52
+Journeying Onward. . . . . . . . . . . . . . . . . . . . 57
+
+Chapter 3: The Many and the Few. . 58
+Running This Chapter. . . . . . . . . . . . . . . . . . 58
+Smugglers on the Run . . . . . . . . . . . . . . . . . 58
+Crisis at Kandor Construction. . . . . . . . . . 59
+Following in Footsteps. . . . . . . . . . . . . . . . . 62
+Demonstration Day. . . . . . . . . . . . . . . . . . . . 65
+Duvall’s Domain. . . . . . . . . . . . . . . . . . . . . . . 70
+Getting to the Table. . . . . . . . . . . . . . . . . . . 72
+Journeying Onward. . . . . . . . . . . . . . . . . . . . 73
+
+Chapter 4: Eternity’s Vault. . . . . . . . 74
+Running This Chapter. . . . . . . . . . . . . . . . . . 74
+Gathering Resources . . . . . . . . . . . . . . . . . . 74
+Final Preparations. . . . . . . . . . . . . . . . . . . . . 76
+Building the Vault. . . . . . . . . . . . . . . . . . . . . 81
+Confrontation. . . . . . . . . . . . . . . . . . . . . . . . . 84
+NeBaal’s Confession. . . . . . . . . . . . . . . . . . . 86
+Battle for Tomorrow. . . . . . . . . . . . . . . . . . . 88
+Journeying Onward in the New Empire. . . 91
+
+Chapter 5: Engines and Espionage. . 92
+Running This Chapter. . . . . . . . . . . . . . . . . . 92
+Rev Your Engines. . . . . . . . . . . . . . . . . . . . . . 93
+How Did We Get Here?. . . . . . . . . . . . . . . . . 95
+Motorcar Chaos. . . . . . . . . . . . . . . . . . . . . . . 97
+High Society Heist. . . . . . . . . . . . . . . . . . . 100
+Red Tape and Risk. . . . . . . . . . . . . . . . . . . 104
+Hot Pursuit. . . . . . . . . . . . . . . . . . . . . . . . . .108
+Journeying Onward. . . . . . . . . . . . . . . . . . . 110
+
+Chapter 6: Desire
+of a Hungry Soul . . . . . . . . . . . . . . . . 111
+Running This Chapter. . . . . . . . . . . . . . . . . 111
+Settling the Score. . . . . . . . . . . . . . . . . . . . 112
+A Ticking Clock. . . . . . . . . . . . . . . . . . . . . . . 112
+Investigative Journalism. . . . . . . . . . . . . . 115
+University of Elendel Locations. . . . . . . . 117
+Preparing for the Trials. . . . . . . . . . . . . . . . 121
+The Midnight Trials. . . . . . . . . . . . . . . . . . 125
+
+Induction. . . . . . . . . . . . . . . . . . . . . . . . . . . 129
+Dropping Out . . . . . . . . . . . . . . . . . . . . . . . . 131
+Stolen Secrets. . . . . . . . . . . . . . . . . . . . . . . 132
+Journeying Onward. . . . . . . . . . . . . . . . . . 132
+
+Chapter 7: Striking the Anvil. . . . . 133
+Running This Chapter. . . . . . . . . . . . . . . . 133
+Fading Trail . . . . . . . . . . . . . . . . . . . . . . . . . 133
+Tricks on the Tracks. . . . . . . . . . . . . . . . . . 136
+
+Rough and Tumble. . . . . . . . . . . . . . . . . . . 139
+Exploring Weathering. . . . . . . . . . . . . . . . . 141
+This Town Ain’t Big Enough. . . . . . . . . . . 146
+Journeying Onward. . . . . . . . . . . . . . . . . . 152
+
+Chapter 8: Fatal Fashion. . . . . . . . . 153
+Running This Chapter. . . . . . . . . . . . . . . . . 153
+Eyes on Tekiel. . . . . . . . . . . . . . . . . . . . . . . 154
+Tekiel Investigation. . . . . . . . . . . . . . . . . . . 155
+
+Dressed to Kill. . . . . . . . . . . . . . . . . . . . . . . 158
+A Fashionable Infiltration . . . . . . . . . . . . . 161
+Auction Action . . . . . . . . . . . . . . . . . . . . . . 163
+An Emerald Ending. . . . . . . . . . . . . . . . . . . 167
+A Train to Catch . . . . . . . . . . . . . . . . . . . . . 168
+Journeying Onward. . . . . . . . . . . . . . . . . . . 171
+
+Chapter 9: All Ends in Luthadel. . 172
+Running This Chapter. . . . . . . . . . . . . . . . 172
+Journey to the Past. . . . . . . . . . . . . . . . . . 172
+
+Race Against Eternity. . . . . . . . . . . . . . . . 177
+Threads of Fate. . . . . . . . . . . . . . . . . . . . . . 182
+
+Freedom for Fools. . . . . . . . . . . . . . . . . . . 184
+Epilogue. . . . . . . . . . . . . . . . . . . . . . . . . . . . 187
+Continuing Your Campaign. . . . . . . . . . . 188
+
+Appendix A: Adversaries. . . . . . . . . . 189
+Advisor . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 189
+Anastas Elariel. . . . . . . . . . . . . . . . . . . . . . 190
+The Anvil. . . . . . . . . . . . . . . . . . . . . . . . . . . . 191
+
+Ashweather Cett. . . . . . . . . . . . . . . . . . . . . 192
+Azmine Wilko . . . . . . . . . . . . . . . . . . . . . . . 193
+Bayron Conrad. . . . . . . . . . . . . . . . . . . . . . 194
+Bezryl . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 196
+Bodyguard. . . . . . . . . . . . . . . . . . . . . . . . . . . 197
+Buvidas Twins. . . . . . . . . . . . . . . . . . . . . . . 198
+Captain Eliane Vorn. . . . . . . . . . . . . . . . . . 200
+Commoner. . . . . . . . . . . . . . . . . . . . . . . . . . 202
+Con Artist. . . . . . . . . . . . . . . . . . . . . . . . . . . 203
+Conrad Employees . . . . . . . . . . . . . . . . . . 204
+Constable. . . . . . . . . . . . . . . . . . . . . . . . . . . 207
+Delina Tekiel. . . . . . . . . . . . . . . . . . . . . . . . 208
+Duvall Haught. . . . . . . . . . . . . . . . . . . . . . . 210
+Enforcer. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 212
+Freedom Fighter . . . . . . . . . . . . . . . . . . . . . 213
+Garrisoner. . . . . . . . . . . . . . . . . . . . . . . . . . 214
+Guiverre Seeris. . . . . . . . . . . . . . . . . . . . . . . 215
+Hazekiller. . . . . . . . . . . . . . . . . . . . . . . . . . . 216
+Hemalurgic Beast . . . . . . . . . . . . . . . . . . . 218
+Hemalurgic Monstrosity. . . . . . . . . . . . . 220
+Informant. . . . . . . . . . . . . . . . . . . . . . . . . . . 222
+Instigator. . . . . . . . . . . . . . . . . . . . . . . . . . . 222
+Koloss Clan Protector. . . . . . . . . . . . . . . . 223
+Kwylliam Elariel . . . . . . . . . . . . . . . . . . . . . 224
+Lawkeeper. . . . . . . . . . . . . . . . . . . . . . . . . . 226
+Lysarra Tekiel. . . . . . . . . . . . . . . . . . . . . . . 227
+Merchant. . . . . . . . . . . . . . . . . . . . . . . . . . . 229
+Mistborn. . . . . . . . . . . . . . . . . . . . . . . . . . . . 230
+Mistwraith. . . . . . . . . . . . . . . . . . . . . . . . . . 232
+NeBaal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 233
+Outlaw. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 234
+Outlaw Boss . . . . . . . . . . . . . . . . . . . . . . . . 235
+Rebel. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 236
+Socialite. . . . . . . . . . . . . . . . . . . . . . . . . . . . 237
+Society Member. . . . . . . . . . . . . . . . . . . . . 238
+Appendix B: Items. . . . . . . . . . . . . . . . 240
+Appendix C: Eternity Spike. . . . . . . . 242
+Appendix D: Handouts. . . . . . . . . . . . 243
+Appendix E: Downtime. . . . . . . . . . . . 256
+Downtime in Luthadel (Era 1). . . . . . . . 256
+Downtime in Elendel (Era 2). . . . . . . . . . 259
+Appendix F: The Guardians. . . . . . . . 262
+Acknowledgments. . . . . . . . . . . . . . . 264

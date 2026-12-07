@@ -1,0 +1,5213 @@
+
+=== S. 73 (PDF 76) ===
+Chapter 4
+
+Heroic Paths
+
+C
+
+haracters in Mistborn campaigns are
+heroes: they help others in need, save innocent
+lives, and fight against the forces of oppression
+like the Lord Ruler, Ruin, and the Set. The six heroic
+paths presented in this chapter represent the mundane
+competencies each hero uses to make their mark on the
+world. Whether you’re a skillful Agent, an erudite
+Scholar, or an indomitable Warrior, your path and its
+talents represent the unique combination of tricks and
+techniques you use to navigate life on Scadrial.
+Using Paths and Talents
+
+As a player character, the abilities on your character
+sheet primarily come from your talents (see “Using
+Talents” later in this section). You’ll gain your first
+talent during character creation, then choose more as
+you gain levels.
+Your path provides structure for how you choose
+your talents. It begins with a key talent that, once
+chosen, unlocks access to the talents within that path’s
+three specialties. For example, once you pick the
+Vigilant Stance (Warrior Key) talent, you gain access to
+the Brawler, Gunslinger, and Soldier specialties within
+the Warrior path.
+
+Heroic and Metalborn Paths
+
+Over the course of their adventuring career, player characters can—and most do—choose talents from multiple
+paths and specialties. This can include additional heroic
+paths or a Metalborn path. You might also be able to
+choose unique talents from other sources, such as the
+Kandra talent tree or Koloss-Blooded talent tree in
+chapter 2.
+
+Opposite: Steris proves that a hero with the right
+
+plan can be as effective as any metalborn.
+
+All player characters begin by choosing either a
+heroic path or Metalborn path and gaining one talent
+from it. This chapter presents the six heroic paths:
+
+Agent. A talented operative who solves problems with
+
+a keen mind or a deft hand. Agent specialties include
+the Investigator, Rebel, and Thief.
+Envoy. An insightful negotiator who adeptly influences
+
+others. Envoy specialties include the Faithful, Grifter,
+and Mentor.
+Hunter. A skilled striker and outdoorsperson who seeks
+
+and eliminates problems. Hunter specialties include
+the Hazekiller, Sharpshooter, and Tracker.
+Leader. A poised commander who directs and guides
+
+others to be their best. Leader specialties include the
+Mastermind, Officer, and Politico.
+Scholar. An adroit thinker who excels at planning
+
+and building. Scholar specialties include the
+Inventor  Era 2 , Strategist, and Surgeon.
+Warrior. A fighter who relies on their skill, brute
+
+strength, or indomitable will. Warrior specialties
+include the Brawler, Gunslinger  Era 2 , and Soldier.
+
+Some characters remain focused on these heroic paths as
+they gain levels, but many characters follow a Metalborn
+path from chapter 5, either at character creation or
+as the narrative develops. Metalborn paths grant
+access to Allomancy and Feruchemy—two powerful
+Metallic Arts that use the metals of Scadrial to perform
+wondrous feats.
+
+=== S. 74 (PDF 77) ===
+Terms From Later Chapters
+
+This chapter uses terms from throughout this book, so if
+you haven’t yet explored the remaining chapters, some
+terms may be unfamiliar. If you’d like to read ahead, this
+sidebar highlights important rules from later chapters that
+might affect your talents.
+Chapter 9 contains general rules for adventuring.
+Pay special attention to the following sections:
+
+Resting. When you take a break from adventuring, you
+
+might recover health, forage for resources, or gain
+other benefits.
+Conditions. Some talents apply a detrimental or beneficial
+
+effect that only lasts a short while. For example, the
+Slowed condition temporarily halves the target’s
+movement rate.
+Damage, Injury, and Death. Damage reduces your health,
+
+though some damage types might affect you more
+than others. If your health drops to 0, you gain the
+Unconscious condition, and you risk injury or death.
+
+Chapter 10 contains rules for combat and similar situations
+where time is precious. Pay special attention to the
+following sections:
+
+Rounds and Turns. Combat is divided into rounds. Each
+
+round, you choose whether to take a fast turn or a slow
+turn. A fast turn allows you to act before opponents, while
+a slow turn grants you more actions during your turn.
+Actions and Reactions. Each round, you control what your
+
+character does. You generally use actions on your turn,
+but a few reactions let you act on other characters’ turns.
+Attacking. You can reduce an enemy’s health by attacking
+
+them using a melee weapon, ranged weapon, Metallic
+Art power, or other abilities.
+Targeting and Range. When you target a character in com­
+
+bat, you might face limitations such as their location,
+their distance from you, or whether you can sense them.
+Movement and Positioning. Your ability to move across the
+
+battlefield is determined by your movement rate, the
+nearby terrain, the size of your opponents, and more.
+
+Chapter 11 contains rules for scenes that center on social
+interaction. Pay special attention to the following section:
+
+Resisting Influence. When you resolve an effect to socially
+
+influence a character, they can spend focus to resist
+your influence.
+
+Creating Your Hero
+
+The entry for each path begins with an introduction
+describing its three specialties (for heroic paths), recommending which statistics to prioritize during character
+creation, and suggesting several iconic Mistborn characters you could build with that path. The remainder of
+each entry presents the talents for that path, divided by
+specialty.
+See chapter 1 for instructions on how to create your
+character and choose your first path.
+
+Creation Tips
+As you create your character, be sure to consider how
+your character’s build will serve you in all scene types,
+not just combat (see “Scenes” in chapter 9).
+You can create characters from any path with nearly
+any combination of attributes, skills, and talents, but
+some combinations work especially well together. The
+general advice in each path’s introduction can help you
+get started—but the possibilities are endless, and those
+tips might not apply to the specific role you envision
+your character playing.
+
+Advancing Through a Path
+
+Each path includes a talent tree (or in the case of
+heroic paths, each specialty has a unique tree). Your
+character can advance through a talent tree by gaining
+a level—and with it, a new talent. When you acquire a
+talent, you unlock access to the more potent talents from
+deeper in that path.
+
+Key Talent
+When choosing a new talent, the key talent (the top
+talent of each path) is always available, provided you
+meet any prerequisites (see “Prerequisites” at the end
+of chapter 1). Gaining this key talent unlocks access to
+the specialties and talents in that path.
+You can follow as many paths and specialties as
+you wish. You might even decide to follow a powerful
+Metalborn path (see chapter 5)—if so, its key talent can
+be chosen just like those of heroic paths.
+
+=== S. 75 (PDF 78) ===
+Accessing Other Talents
+You can also choose talents that lie deeper in your
+existing paths, as long as you otherwise meet their
+prerequisites. These deeper talents appear below
+or beside the talent that unlocks them, connected by
+a line; you have access to any talent connected to one
+you’ve already gained. (In addition to these lines on the
+visual tree, you can check each talent’s text to see which
+talents unlock it.)
+Talents With Goals
+If a talent gives you a particular goal, you must complete
+that goal before choosing later talents in that tree. For
+example, if you previously chose the Misting Snap key
+talent from the Misting path, but you haven’t completed
+its “Train Your Power” goal, you can’t yet choose the
+Invested talent or Instinctual Burn talent.
+Talents With Duplicate Names
+Some talents in different paths share the same name
+(for example, the Hardy talent appears in the Agent and
+Warrior paths). If you already have a talent of the same
+name, you’re considered to have that talent in every
+path, so you can (and must) skip that duplicate talent
+in the tree.
+
+Starting Path and Starting Skill
+When you create your character for this game, you
+choose your starting path. This first path grants you
+one free rank in the starting skill listed at the top of
+that path.
+If you later branch out into other paths, you don’t
+gain the starting skill for those paths, as they aren’t your
+starting path. However, as you gain levels, you do gain
+more skill ranks of your choice; the skills associated with
+your paths are a great option for these ranks.
+
+Talent Summaries
+Each path’s talent tree includes a brief summary of its
+talents. These are provided for quick reference, but
+you’ll need to read the talent’s full text to learn all the
+rules associated with it.
+
+Using Talents
+
+Each talent represents a specific ability or other benefit
+you’ve acquired through your experience or training.
+This can be an ability you can activate (such as a new
+attack), a permanent bonus to your statistics (such as
+an increase to your Cognitive defense), or even an effect
+that lets you shape the narrative in special ways.
+
+Anatomy of a Talent
+All talents (including those in other chapters) have
+the following elements:
+
+Name. The name of the talent.
+Prerequisite. To choose a talent, it must either be
+
+a key talent or you must’ve already gained a talent
+linked to it in the talent tree (see “Advancing
+Through a Path”). Additionally, some talents list
+other prerequisites you must meet before choosing
+that talent (see “Prerequisites” at the end of
+chapter 1). These might include gaining skill ranks
+or achieving certain ambitions within the narrative,
+such as gaining the backing of a patron.
+Activation. Each talent lists an activation time,
+
+representing how long it takes to initiate or
+accomplish the ability granted by that talent
+(see the upcoming “Activating a Talent” section).
+For ease of reference, the talent tree shows the
+corresponding icon for that activation type beside
+the talent’s name.
+Narrative Description. Each talent briefly describes
+
+how its effect might fit within your shared story.
+This doesn’t impact the talent’s rules, but it provides
+context and flavor to help you, other players, and
+the GM imagine how that ability might play out
+narratively. Feel free to reflavor these to suit your
+character or the situation.
+Effect Description. Each talent includes at least one
+
+new ability or other mechanical effect that interacts
+with your character’s statistics and abilities. The
+talent explains the new rules for this effect (such
+as a new way to spend your focus), any tests you or
+other characters might need to make for this effect,
+how to resolve this effect’s outcome, and other
+relevant considerations.
+
+He stared at her, his eyes wide, several of the remaining officials
+gathering around and nodding as they looked over her maps,
+instructions, and plans. “Your talents,” the governor whispered,
+“have previously been wasted, Lady Ladrian.”
+
+=== S. 76 (PDF 79) ===
+Special Activation ( {SPEZ} ). Some talents don’t necessarily
+
+cost an action or reaction; instead, you choose to activate them in other specific ways, such as by taking a
+short or long rest, by spending focus as part of another
+action, or by simply choosing to reroll a die (no action
+required). You can find the rules for activating these
+talents in that talent’s description; if a particular
+action type isn’t named, you can freely activate the
+effect when the described circumstances occur.
+Always Active ( {PASSIV}
+). Some talents always affect
+your character. Sometimes known as “passive” or
+“ongoing” effects, these don’t require you to use an
+action or do anything else to benefit from them. For
+example, a talent that permanently increases your
+health is always active and you needn’t choose when
+you benefit from it. By contrast, if a talent requires a
+conscious choice such as rerolling a die, the talent is
+considered a special activation ( {SPEZ}
+), even if you can
+do it any time you encounter that situation.
+
+Activating a Talent
+Each talent lists its activation type after its prerequisites.
+These activation types include the following:
+
+Action ( {A1} ). Many talents require using one or more
+
+actions to activate their effect. To activate these
+talent effects, follow the normal rules for actions
+(see “Actions and Reactions” in chapter 10).
+Free Action ( {FREI} ). Some talents require activation on
+
+your turn, but since they’re a free action, they don’t
+prevent you from doing other things too. These
+follow the normal rules for free actions (see “Actions
+and Reactions” in chapter 10).
+Reaction ( {REAKT}
+). Some talents can only be used in
+response to a trigger—an effect stated in the talent.
+You aren’t required to use the talent when that trigger
+occurs, but if you want to, you use your reaction
+following the normal rules for reactions (see “Actions
+and Reactions” in chapter 10). Some talents allow
+you to use a reaction to activate a separate ability that
+usually requires an action; when that happens, follow
+all that ability’s rules except for its activation time.
+Despite wielding no powers of
+their own, hazekillers train for
+
+years to face Allomancers.
+
+=== S. 77 (PDF 80) ===
+Using Talents Outside Combat
+Though actions and reactions are often used in combat,
+your talents apply in other circumstances too! In these
+non-combat scenes, the GM might grant you the talent’s
+full effect or adapt it to fit the non-combat situation.
+In endeavors and conversations (see chapters 11 and
+12), talent effects that require an action or reaction can
+be used as a single contribution, while those that require
+a free action can be used at any time. Most special activation talents can be used too, at the GM’s discretion.
+In other scenes, the GM determines the amount of
+time a talent requires to use.
+
+Talent Targets
+Some talents merely affect you, while others allow you
+to interact in special ways with other characters, objects,
+or the environment. Effects that target characters and
+objects follow the rules in the “Targeting and Range”
+section of chapter 10.
+
+Talent and Effect Timing
+Talents, NPC abilities, and other effects resolve at
+various timing intervals. You can determine when an
+effect begins and ends by looking for the following terms:
+
+When. If an effect occurs “when” something happens,
+
+this means it occurs during the resolution of its
+trigger. “Before” and “after” (as discussed next)
+are sometimes used to further clarify this timing.
+If an effect has multiple distinct steps, the player
+who controls the effect decides when to resolve
+it. For example, if an effect occurs “when you
+attack,” you can resolve it at any point during the
+attack. However, if it says “when you attack, before
+resolving damage,” you must resolve it sometime
+between when you declare your attack and when
+your target reduces their health.
+Before. If an effect occurs “before” something
+
+happens, this means the effect applies after its
+trigger has been declared but before anyone begins
+resolving that trigger. For example, if an effect
+occurs “before you’re hit by a weapon attack,” you
+resolve that effect once the attacker succeeds on their
+attack test against you, but before you reduce your
+health or apply other effects of that hit.
+After. If an effect occurs “after” something happens,
+
+it this means the effect applies once its trigger is
+resolved. For example, if an effect occurs “after
+you’re hit by a weapon attack,” first you fully resolve
+the attack (including reducing your health), then you
+apply the effect.
+
+While. If an effect occurs “while” something is
+
+happening, this means the effect only applies during
+the specified circumstances, and it ends when those
+circumstances do. For example, if an effect occurs
+“while you wear this armor,” it ends when you take
+the armor off.
+Until. If an effect occurs “until” a specified time or
+
+trigger, this means the effect ends when the stated
+duration does. For example, if an effect occurs
+“until the end of your next turn,” it remains active
+until that time, then ends.
+
+If two or more of your abilities occur during the
+same timing interval, you choose which order to
+resolve them in.
+
+Stacking Talents and Effects
+The following rules determine if a talent or other effect
+can apply multiple times.
+Choosing Duplicate Talents
+Some talent names appear in several paths—these can’t
+be chosen twice. See the earlier “Advancing Through
+a Path” section for instructions on how to skip over
+these talents.
+Duplicate Effect Names
+If two similar effects come from abilities with different
+names, the effects can stack on a target. However, if two
+similar effects come from abilities with the same name,
+they can’t simultaneously affect the same target—even
+if the talents come from different paths. For example,
+if two characters are each using a talent to grant you an
+advantage on a test, you gain two advantages if those
+two talents have different names; however, if those two
+talents have the same name, you can only gain one
+advantage.
+If two abilities have the same name but their effects
+have different durations or intensities, apply the talent
+with the most substantial effect. For example, if one
+character gives you a +2 bonus and another character
+gives you a +3 bonus, you only gain a +3 bonus.
+Duplicate Expertises
+Many talents grant expertises. If a talent grants a
+cultural, utility, weapon, or armor expertise you already
+have, you can instead choose another expertise from the
+same category (with your GM’s permission).
+
+=== S. 78 (PDF 81) ===
+Agent
+
+Heroic Path
+
+Artists of duplicity and sabotage, Agents grasp the
+threads of fate in the palms of their hands, waiting for
+the perfect moment to pull and unravel the carefully laid
+plans of others. Whether they work as independent self-
+starters, tools of divine beings, or employees of private
+organizations, Agents of all factions fight or die for their
+secrets in the cover of shadows.
+Formal education matters little to an Agent. Most
+are fiercely observant and either self-taught or trained in
+action by their crew. Rules and regulations from outside
+entities are but playthings to work around or disregard
+altogether, and Agents answer only to their own code.
+They meet impossible tasks with a sly smile and
+razor-sharp wit, living for the thrill of cheating death
+yet again.
+
+Agent Specialties
+
+The Agent path presents talents in three specialties:
+
+Investigator. Hunches tend to be unreliable—but
+
+Investigators cultivate trustworthy instincts, learning
+to listen, collaborate, and pursue answers to questions
+others don’t think to ask. (Recommended for Era 2.)
+Rebel. When those in power act unjustly, the
+
+downtrodden inevitably rise up in opposition. Rebels
+embody the people’s discontent, fighting for reform
+and buoying hope. Too often, violence is the only
+language the powerful understand, and so Rebels
+become fluent in it—sometimes yelling, sometimes
+whispering, but always fighting against oppression.
+(Recommended for Era 1.)
+Thief. Although a quick mind is an invaluable asset,
+
+Thieves train their bodies to keep pace. Whether out
+of necessity or ambition, they risk it all to beat the
+insurmountable odds standing between them and
+their prize. (Recommended for Era 1.)
+
+Building an Agent
+
+The following “Agents of Scadrial” section suggests
+example builds for iconic characters. If you have a
+different idea in mind, consider these general tips for
+building an effective Agent:
+
+Attributes. It’s usually a good idea to prioritize
+
+Awareness, Intellect, and Speed.
+Skills. Useful skills include Agility, Deception,
+
+Deduction, Insight, Light Weaponry, and Thievery.
+Other Heroic Paths. The Hunter and Scholar paths
+
+make excellent multi-path choices.
+Rewards. When choosing rewards, you can’t go wrong
+
+with a bodyguard companion and patrons from the
+criminal world or high society.
+
+Agents of Scadrial
+
+If you’d like to draw on the Mistborn novels for
+inspiration, consider these builds for iconic Agent
+characters.
+
+Ghostblood Initiate  Era 2
+
+Serving as boots on the ground for the Ghostbloods,
+these new members are recruited on account of their
+actions and accomplishments. In exchange for access to
+a vast pool of secret knowledge, initiates handle much
+of the massive organization’s everyday work. They
+keep their ears on the local rumor mills, relaying any
+strange or curious gossip that might lead to something
+more; they ingratiate themselves with locals, always
+seeking useful contacts in case of need; and they relay
+information, supplies, and administrative help. Initiates
+anticipate joining the Ghostbloods’ higher ranks, and in
+the meantime, they’re ready to do whatever it takes in
+the fight to protect Scadrial.
+Building a Ghostblood Initiate. Choose any
+ancestry, the Wayfarer expertise, and one other cultural
+expertise. Start with high Awareness and Intellect.
+In addition to the Insight skill rank you gain from
+Agent, put 1 rank into Deduction, Insight, Persuasion,
+and Stealth.
+In addition to the Opportunist (Agent Key) talent,
+if you’re human, use your bonus talent to choose the
+Get ’Em Talking talent in the Investigator specialty;
+if you’re kandra or koloss-blooded, acquire that talent at
+a later level. Finally, choose the Underworld starting kit.
+As you level up, consider the Gather Evidence and
+Close the Case talents. You might also consider the
+Underworld Contacts talent in the Thief specialty,
+representing your access to the network of Ghostblood
+informational resources.
+
+Survivor of the Streets
+No matter a society’s progress, the establishments that
+benefit many still forsake others. Comfort is a gift rarely
+given, and so those people must persevere, relying only
+on their own savvy, connections, and a little bit of luck.
+
+=== S. 79 (PDF 82) ===
+Whether influenced by the Church of the Survivor,
+or simply too stubborn to give up no matter how many
+times they’re knocked down, these survivors forge a
+path forward from the corner they were forced into,
+doing what they must to survive and see another sunrise.
+Building a Survivor. Choose human ancestry, the
+Underworld cultural expertise, and one other cultural
+expertise. Start with high Speed and Willpower. In
+addition to the Insight skill rank you gain from Agent,
+put 2 ranks in Thievery, and put 1 rank into Agility
+and Survival.
+In addition to the Opportunist (Agent Key) talent,
+use your human ancestry to choose the Cheap Shot
+talent in the Thief specialty. Finally, choose the
+Underworld or Runaway starting kit.
+As you level up, consider the Trickster’s Hand talent.
+
+Symbol of Rebellion
+Many people are stepped on, but not all can fight and
+stand up by themselves. They need someone to look
+to, to lead them. This is where the symbol of rebellion
+thrives—a figure who becomes not only a person, but
+an idea. They’re the driving force, spurring movement
+
+for change even after they’re gone. Though mortal
+bodies might be material, dreams and motivations can
+live long after flesh has decayed. A particularly powerful
+symbol might even fuel a religious group and become
+immortalized through them.
+Building a Symbol. Choose any ancestry and any
+two cultural expertises. Start with high Presence and
+Willpower. In addition to the Insight skill rank you gain
+from Agent, put 2 ranks into Leadership and 1 rank into
+Deception and Discipline.
+In addition to the Opportunist (Agent Key talent),
+if you’re human, use your bonus talent to choose the
+True Grit talent in the Rebel specialty; if you’re kandra
+or koloss-blooded, acquire that talent at a later level.
+Finally, choose the Researcher starting kit.
+As you level up, consider the Raise the Banner and
+Martyr’s Boon talents to cement your status as an idea.
+To further ingratiate yourself with others, also consider
+the Risky Behavior and Fast Talker talents from the
+Thief specialty.
+
+Marasi Colms investigates the Set,
+
+allomantic grenade at the ready…
+
+=== S. 80 (PDF 83) ===
+Investigator
+
+{SPEZ} Opportunist (Agent Key)
+
+Once per round, when you roll a plot die, you can reroll
+that result. The original roll has no effect and you must
+use the new result.
+
+{REAKT} Watchful Eye
+Prerequisite: Deduction 1+
+Use Opportunist on the plot
+die of a willing ally within
+20 feet.
+
+{A2} Get ’Em Talking
+Prerequisite: Insight 2+
+Spend 1 focus to test
+Deduction vs. Spiritual to learn
+the target’s motivation. During
+this scene, you can raise the
+stakes on tests to leverage
+this motivation.
+
+{FREI} Quick Analysis
+Spend 2 focus to gain {A2}
+for
+cognitive tests with Use a Skill,
+Gain Advantage, or an Agent
+talent.
+
+{PASSIV} Baleful
+To resist your influence, a character must spend additional
+focus equal to your tier.
+
+{PASSIV} Gather Evidence
+Prerequisite: Insight 2+
+Gain Legal Codes expertise.
+When you succeed on a
+cognitive test against a target,
+you become Focused.
+
+{PASSIV} Hardy
+Gain +1 max health per level
+(including previous levels).
+
+{PASSIV} Sleuth’s Instincts
+Prerequisite: Deduction 3+
+Gain an advantage on
+cognitive tests against
+characters whose motivation
+you know. You know when
+those characters lie to you.
+
+{A3} Close the Case
+Prerequisite: Deduction 3+
+Spend 3 focus to test Deduction vs. Cognitive, gaining an
+advantage if you know the
+target’s motivation. On failure,
+the target gains an advantage
+against you. On success, they
+back down.
+
+icon meaning
+{A1}
+1 action
+{A2}
+2 actions
+{A3}
+3 actions
+{FREI}
+Free action
+{REAKT}
+Reaction
+{SPEZ}
+Special activation
+{PASSIV}
+Always active
+
+=== S. 81 (PDF 84) ===
+{PASSIV} True Grit
+Prerequisite: Leadership 1+
+After you or an ally gain {KOMP}
+, you
+recover 1 focus.
+
+{A1} Defiant Glare
+Prerequisite: Insight 2+
+Spend 2 focus to test Insight
+vs. Spiritual to make the target
+Exhausted [−2].
+
+{PASSIV} Raise the Banner
+Prerequisite: Leadership 2+
+When you Aid an ally, they
+recover 1 focus.
+
+{SPEZ} Combat Training
+Gain expertise in a weapon,
+armor, and Military Life. Once
+per round, graze without
+spending focus.
+
+{PASSIV} Leverage Dissent
+Gain Public Speaking expertise. Add your ranks in
+Leadership to {KOMP}
+on the
+plot die.
+
+{PASSIV} Merciless
+Gain an advantage on
+attacks against Exhausted,
+Immobilized, and Restrained
+targets.
+
+★ Through the
+
+Grapevine
+Prerequisite: Insight 3+
+After a long rest, test Insight
+to learn two pieces of information. On success, both pieces
+are true. On failure, one piece
+is true and the other false.
+
+★ Martyr’s Boon
+
+Prerequisite: Leadership 3+
+After you’re hit, choose allies
+up to your ranks in Leadership.
+They gain {REAKT}
+for the Recover
+action.
+
+Rebel
+Thief
+
+★ Risky Behavior
+
+Prerequisite: Insight 2+
+Spend 1 focus to raise the
+stakes on your test.
+
+{A1} Cheap Shot
+Spend 1 focus to make an
+unarmed attack with Thievery
+vs. Cognitive, raising the
+stakes. On a hit, the target
+is Stunned.
+
+★ Double Down
+
+You can reroll again with
+Opportunist, but on {KOMP}
+, you
+lose 2 focus.
+
+{PASSIV} Surefooted
+Your movement increases
+by 10. Reduce damage from
+falling and dangerous terrain
+by twice your tier.
+
+★ Underworld
+
+Contacts
+Prerequisite: Patron or companion in criminal underworld
+Gain Criminal Groups
+expertise. Spend 2 focus to
+add {OPP}
+to a social test against
+criminals.
+
+{FREI} Shadow Step
+Prerequisite: Thievery 3+
+After you Disengage, spend
+2 focus to test Thievery vs.
+each enemy’s Cognitive to
+hide from them. You gain
+an advantage if in cover
+or obscured.
+
+{FREI} Fast Talker
+Prerequisite: Insight 3+
+Spend 2 focus to gain {A2}
+for
+spiritual tests with Use a Skill,
+Gain Advantage, or an Agent
+talent.
+
+{FREI} Trickster’s Hand
+Prerequisite: Thievery 3+
+Spend 2 focus to gain {A2}
+for
+physical tests with Use a Skill,
+Gain Advantage, or an Agent
+talent.
+
+Agent
+
+Heroic Path
+
+=== S. 82 (PDF 85) ===
+Agent Key Talent
+
+The Agent key talent, Opportunist, unlocks access to
+the Agent specialties.
+Starting Skill: Insight. If you choose Agent as your
+starting path, gain a free skill rank in Insight.
+
+Opportunist (Agent Key)
+Prerequisite: none
+Activation: {SPEZ}
+
+You instinctively sense moments of consequence. In these
+
+moments where the scale teeters between disaster and glory,
+you can push yourself—and your luck—to tip the outcome in
+your favor.
+
+Once per round, when you roll a plot die, you can reroll
+that result. The original roll has no effect and you must
+use the new result.
+
+Investigator Specialty
+
+The following talents, presented here in alphabetical
+order, appear in the Investigator specialty on the Agent
+talent tree.
+
+Baleful
+Prerequisite: Get ’Em Talking talent
+Activation: {PASSIV}
+
+With a severe stare, you crack the resolve of all but the most
+
+composed adversaries.
+
+To resist your influence, a character must spend
+additional focus equal to your tier.
+
+Close the Case
+Prerequisite: Deduction 3+; Hardy talent
+Activation: {A3}
+
+You’ve compiled information on your target’s motive and
+
+circumstances. Now, by pressing on your target’s desires,
+weaknesses, or guilt, you can convince them to back down.
+
+Once per scene, spend 3 focus to make a Deduction
+test against the Cognitive defense of a character you
+can influence. You gain an advantage on this test if you
+know the target’s current motivation, and a disadvantage
+if you don’t.
+On a failure, the target gains an advantage on all tests
+against you until the end of their next turn.
+On a success, you influence the target to back down.
+They stop opposing your immediate aims in this scene
+and might even leave the scene. A target can resist this
+influence, but after they do, they gain a disadvantage on
+all tests until the end of their next turn.
+
+Gather Evidence
+Prerequisite: Insight 2+; Quick Analysis talent
+Activation: {PASSIV}
+
+Observing clues in your environment, you slowly but surely
+
+build a mental model of the mysteries before you.
+
+After you succeed on a cognitive test against another
+character, you become Focused until the end of your
+next turn.
+Additionally, when you acquire this talent, gain a
+utility expertise in Legal Codes.
+
+Get ’Em Talking
+Prerequisite: Insight 2+; Opportunist key talent
+Activation: {A2}
+
+With a leading question or cutting remark, you goad others
+
+into revealing their motives.
+
+Spend 1 focus to make a Deduction test against the
+Spiritual defense of a character you can influence. On
+a success, you learn the target’s motivation for being in
+the scene. Until the end of the scene, when you make a
+test to leverage this motivation against the target, you
+can raise the stakes.
+
+Hardy
+Prerequisite: Baleful talent
+Activation: {PASSIV}
+
+You’ve trained your body to endure pain and fatigue, keeping
+
+you in the fight until the bitter end.
+
+When you acquire this talent, your maximum and
+current health increase by 1 per level. This applies
+to all previous and future levels; for example, if you
+choose this talent at level 6, retroactively increase your
+health by 6.
+
+Quick Analysis
+Prerequisite: Watchful Eye talent
+Activation: {FREI}
+
+Your mind quickly files and organizes data, and you swiftly
+
+act on that information while under pressure.
+
+Spend 2 focus to gain {A2}
+, which you can only use
+to make cognitive tests via the following actions:
+Use a Skill, Gain Advantage, or an action from any
+Agent talent.
+During a conversation or endeavor, at the GM’s
+discretion, you can instead use both {A2}
+to make an
+additional contribution for the round.
+
+=== S. 83 (PDF 86) ===
+Leverage Dissent
+Prerequisite: Raise the Banner talent
+Activation: {PASSIV}
+
+Your voice is clear through the commotion of a crowd,
+
+convincing others to rise up and take action.
+
+When you roll a Complication on the plot die, add
+your ranks in Leadership to the bonus you receive.
+Additionally, when you acquire this talent,
+gain a utility expertise in Public Speaking.
+
+Sleuth’s Instincts
+Prerequisite: Deduction 3+; Hardy talent
+Activation: {PASSIV}
+
+When cracking mysteries, you know that “why” can be
+
+as important as “who” or “how.” Once you understand
+motivations, other details easily fall into place.
+
+You gain an advantage on cognitive tests against a
+character whose motivation you know; you might learn
+this motivation from the Get ’Em Talking talent, or
+from other activities such as researching them.
+Additionally, after a character whose motivation you
+know lies to you, you automatically know they’re being
+deceitful (but not the nature of their lie).
+
+Watchful Eye
+Prerequisite: Deduction 1+; Opportunist key talent
+Activation: {REAKT}
+
+Allies can be an asset or a liability, so you keep an eye on
+
+them for their protection and yours.
+
+When a willing ally you can influence within 20 feet
+of you rolls a plot die, you can use this reaction to use
+Opportunist on that plot die as if it were your own.
+Rebel Specialty
+
+The following talents, presented here in alphabetical
+order, appear in the Rebel specialty on the Agent
+talent tree.
+
+Combat Training
+Prerequisite: Defiant Glare talent
+Activation: {SPEZ}
+
+You’ve been trained in the basics of weaponry and
+
+elementary battle tactics.
+
+Once per round, when you miss on a weapon attack,
+you can graze one target without spending focus.
+Additionally, when you acquire this talent, gain a
+weapon expertise and an armor expertise of your choice,
+and gain a cultural expertise in Military Life.
+
+Defiant Glare
+Prerequisite: Insight 2+; Opportunist key talent
+Activation: {A1}
+
+The spark of rebellion burns bright in you, undermining
+
+your enemy’s authority and wearing them down.
+
+Spend 2 focus to make an Insight test against the
+Spiritual defense of a character you can influence.
+On a success, if your target wasn’t already Exhausted,
+they become Exhausted [−2].
+
+Long after the Lord Ruler’s fall, workers
+
+continue the fight against oppression.
+
+=== S. 84 (PDF 87) ===
+Martyr’s Boon
+Prerequisite: Leadership 3+; Leverage Dissent talent
+Activation: {SPEZ}
+
+When your enemies harm you, your inspiring presence sparks
+
+indignation in others. In a rush of fervor, they find renewed
+purpose to keep fighting the good fight.
+
+Once per scene, after an enemy hits you with an attack,
+choose a number of allies you can influence up to your
+ranks in Leadership. These allies gain {REAKT}
+, which they
+can only use to gain the benefits of the Recover action.
+
+Merciless
+Prerequisite: Combat Training talent
+Activation: {PASSIV}
+
+It’s time to make good on your threats. Your enemy never
+
+cared for a fair fight, so this time, you’ll play by their rules.
+
+You gain an advantage on attack tests against targets
+who are Exhausted, Immobilized, or Restrained.
+
+Raise the Banner
+Prerequisite: Leadership 2+; True Grit talent
+Activation: {PASSIV}
+
+United under a momentous cause, you inspire your fellow
+
+insurgents by deftly supporting them in time of need.
+
+When you use the Aid reaction on an ally, they
+recover 1 focus.
+
+Through the Grapevine
+Prerequisite: Insight 3+; Leverage Dissent talent
+Activation: {SPEZ}
+
+With connections in high and low places, you gather
+
+information and reinforcements that could prove invaluable
+to your cause.
+
+After a long rest, you can make an Insight test to collect
+information about a person or group of your choosing.
+The GM sets the DC based on how secretive and
+obscure your subject is. On a success, the GM shares
+two pieces of information that are true. On a failure,
+the GM shares two pieces of information, one true and
+the other false, without identifying which is which.
+
+True Grit
+Prerequisite: Leadership 1+: Opportunist key talent
+Activation: {PASSIV}
+
+You thrive amid chaos. When others would be flustered by
+
+unexpected problems, you press on with renewed focus.
+
+After you or an ally within 20 feet of you gain a
+Complication, you recover 1 focus.
+
+Thief Specialty
+
+The following talents, presented here in alphabetical
+order, appear in the Thief specialty on the Agent
+talent tree.
+
+Cheap Shot
+Prerequisite: Opportunist key talent
+Activation: {A1}
+
+You know exactly where to strike to leave your foe reeling in
+
+pain. Some might not view it as sporting, but it certainly works.
+
+While you have a hand free, spend 1 focus to make an
+unarmed attack using Thievery against the Cognitive
+defense of an enemy of your size or smaller, raising the
+stakes when you do. On a hit, the target also becomes
+Stunned until the end of their next turn. On a hit or
+graze, you can also spend an Opportunity to steal one
+item on the target’s person that they aren’t holding or
+wielding (such as an Allomancer’s vial of metals). The
+exact item you can steal is up to the GM’s discretion.
+
+Double Down
+Prerequisite: Risky Behavior talent
+Activation: {SPEZ}
+
+When you decide to take a risk, you commit fully in pursuit
+
+of the greatest reward.
+
+After you use your Opportunist talent, you can reroll the
+die one additional time. You must use this final result,
+and if it includes {KOMP}
+, you lose 2 focus.
+
+Fast Talker
+Prerequisite: Insight 3+; Double Down talent
+Activation: {FREI}
+
+Speaking quickly gets you out of trouble as often as it gets you
+
+into it, and you never miss a chance to get a word in edgewise.
+
+Spend 2 focus to gain {A2}
+, which you can only use to
+make spiritual tests via the following actions: Use a Skill,
+Gain Advantage, or an action from any Agent talent.
+During a conversation or endeavor, at the GM’s
+discretion, you can instead use both {A2}
+to make an
+additional contribution for the round.
+
+Risky Behavior
+Prerequisite: Insight 2+; Opportunist key talent
+Activation: {SPEZ}
+
+You know that risk and reward are inseparable traveling
+
+companions, and you love seeing where this pair takes you.
+
+Before you make a test, you can spend 1 focus to raise
+the stakes.
+
+=== S. 85 (PDF 88) ===
+Shadow Step
+Prerequisite: Thievery 3+; Surefooted talent
+Activation: {FREI}
+
+You know every con artist’s trick for avoiding comeuppance,
+
+and you can slip from sight with ease.
+
+After you Disengage, you can spend 2 focus to make
+a Thievery test and compare the result against the
+Cognitive defense of each enemy who can sense you.
+You gain an advantage on this test if you’re in cover or
+an area where your target’s primary sense is obscured
+(such as darkness).
+If you succeed against an enemy, you’re hidden as if
+you’d succeeded on a Stealth test to hide from them.
+
+Surefooted
+Prerequisite: Cheap Shot talent
+Activation: {PASSIV}
+
+You move through treacherous terrain with confidence
+
+and speed.
+
+When you acquire this talent, increase your movement
+rate by 10.
+Additionally, before you take damage from dangerous
+terrain or falling, reduce that damage by 2 × your tier.
+
+Trickster’s Hand
+Prerequisite: Thievery 3+; Surefooted talent
+Activation: {FREI}
+
+You execute your acts of skulduggery with such subtlety and
+
+dexterity that your marks struggle to follow.
+
+Spend 2 focus to gain {A2}
+, which you can only use to
+make physical tests via the following actions: Use a Skill,
+Gain Advantage, or an action from any Agent talent.
+During a conversation or endeavor, at the GM’s
+discretion, you can instead use both {A2}
+to make an
+additional contribution for the round.
+
+Underworld Contacts
+Prerequisite: Have a patron or companion who is a
+
+member of the criminal underworld; Double Down
+talent
+Activation: {SPEZ}
+
+When you travel in circles of ill repute, your patron or
+
+companion’s name carries remarkable weight.
+
+Before you make a test to interact socially with criminal
+individuals or groups, you can spend 2 focus to add an
+Opportunity to the result.
+Additionally, when you acquire this talent, gain a
+utility expertise in Criminal Groups.
+
+A misting pickpocket uses ironlines
+
+to pinpoint potential loot.
+
+“I’m a thief, not a prophet.
+
+Sometimes, we just have to
+
+be what the job requires.”
+
+=== S. 86 (PDF 89) ===
+Envoy
+
+Heroic Path
+
+When hope is flimsy and the future bleak, Envoys
+across Scadrial offer comfort and inspire others to press
+on. They know the power of the mind and heart can
+overcome most anything. With impassioned words, they
+guide rather than command, helping others confront
+inner struggles and realize their fullest potential.
+Each Envoy’s moral code shapes the way they interact with the world around them. These ethics may be
+informed by established belief systems or by a nontraditional system of their own design. Even more important
+than what they believe in, Envoys must choose carefully
+who to believe in. Their guidance is a forge that can
+transform normal people into permanent fixtures
+in history.
+
+Envoy Specialties
+
+The Envoy path presents talents within three specialties:
+
+Faithful. Searching for meaning and direction from
+
+deities, Faithful know the path forward isn’t always
+easy, but it must be pursued. They find miracles
+in mundane places and cling to the example of
+the divine.
+Grifter. Untethered by standard moral codes, Grifters
+
+know the best lies have truth to them. Trust in a
+Grifter is generally misplaced, but their trust in
+others is as valuable as it is rare.
+Mentor. Ever observant, Mentors work to understand
+
+the many facets of their pupils, with the intent to
+reconfigure and build them up to greatness.
+
+Building an Envoy
+
+The following “Envoys of Scadrial” section suggests
+example builds for iconic characters. If you have a
+different idea in mind, consider these general tips for
+building an effective Envoy:
+
+Attributes. It’s usually a good idea to prioritize
+
+Presence and Willpower.
+Skills. Discipline is an essential skill for most Envoys.
+
+Other useful skills include Deception, Leadership,
+Lore, and Persuasion.
+Other Heroic Paths. The Agent, Leader, and Scholar
+
+paths make excellent multi-path choices.
+Rewards. When choosing rewards, you can’t go wrong
+
+with influential patrons.
+
+Envoys of Scadrial
+
+If you’d like to draw on the Mistborn novels for
+inspiration, consider these builds for iconic Envoy
+characters.
+
+Con Artist
+Contrary to popular belief, many con artists dream of a
+better world. They see the patterns and rules of society
+differently—sometimes interpreting them a little too
+creatively—and they mete out justice more casually than
+most vigilantes. Con artists wield their duplicity as finely
+tuned instruments. Every artifice is designed to teach a
+sorely needed lesson, to even the playing field, or to right
+a serious wrong. If the con artist looks dapper while
+doing it, well, that’s just a perk.
+Building a Con Artist. Choose any ancestry and
+the Underworld and High Society cultural expertises.
+Start with a high Awareness and Presence. In addition
+to the Discipline skill rank you gain from Envoy, put
+2 ranks into Deception, and put 1 rank into Insight and
+Persuasion.
+In addition to the Rousing Presence (Envoy Key)
+talent, if you’re human, use your bonus talent to choose
+the False Flattery talent from the Grifter specialty; if
+you’re kandra or koloss-blooded, acquire that talent at a
+later level. Finally, choose the Underworld starting kit.
+As you level up, consider the Plausible Excuse,
+Outrageous Quip, and Got ’Em Good talents.
+
+Priest of the Survivor
+Emulating the Survivor of Hathsin, priests of the
+Survivor are calculating and resolute. They generally
+approach problems with practicality and aren’t afraid
+to go against the grain. Often introspective, priests
+of the Survivor assert that trusting in oneself is of
+utmost importance. They look to heroes of the past for
+inspiration, tenacity, and fortitude to face the onslaught
+of challenges ahead.
+Building a Priest of the Survivor. Choose
+human ancestry, either the Central Dominance
+cultural expertise or Elendel cultural expertise
+(depending on your era), and one other cultural
+expertise. Start with high Awareness and Intellect.
+In addition to the Discipline skill rank you gain from
+Envoy, put 2 ranks into Survival, and put 1 rank into
+Intimidation and Lore.
+In addition to the Rousing Presence (Envoy Key)
+talent, use your human ancestry to choose the Galvanize
+talent from the Faithful specialty. Finally, choose the
+Researcher starting kit.
+As you level up, consider the Applied Motivation,
+Composed, and Customary Garb talents.
+
+=== S. 87 (PDF 90) ===
+Terris Steward  Era 1
+
+Acting as both servants and advisors, a Terris steward
+typically keeps their head shaved and wears a colorful,
+ornate robe with V-shaped accents. Much of a steward’s
+origin story deals with loss, yet they’re tasked with
+a lifetime of giving—service, companionship, and
+empathy—to their masters. Their calling forces them to
+act submissively, but Terris stewards are individuals with
+their own perspectives, traditions, and hopes. Through
+strategically counseling those they serve, they instill
+their influence in a world desperately in need of change.
+Building a Terris Steward. Choose human
+ancestry and the Terris Dominance and High Society
+cultural expertises. Start with a high Intellect and
+Presence. In addition to the Discipline skill rank you
+gain from Envoy, put 2 ranks into Leadership, and put
+1 rank into Lore and Persuasion.
+In addition to the Rousing Presence (Envoy Key)
+talent, use your human ancestry to choose the Sound
+Advice talent from the Mentor specialty. Finally, choose
+the Noble starting kit.
+As you level up, consider the Lessons in Patience,
+Mighty, and Foresight talents.
+
+Envoy Key Talent
+
+The Envoy key talent, Rousing Presence, unlocks access
+to the Envoy specialties.
+Starting Skill: Discipline. If you choose Envoy as
+your starting path, gain a free skill rank in Discipline.
+
+Rousing Presence (Envoy Key)
+Prerequisite: none
+Activation: {A1}
+
+With a gesture, a facial expression, or a few scant words,
+
+you inspire others to excel.
+
+Choose an ally you can influence. They become
+Determined until they benefit from that condition
+or until the scene ends.
+
+Sazed helps the skaa find hope
+
+even in an age of ruin.
+
+=== S. 88 (PDF 91) ===
+{A1} Rousing Presence (Envoy Key)
+
+Choose an ally you can influence. They become
+Determined until they benefit from that condition
+or until the scene ends.
+
+Faithful
+
+{PASSIV} Customary Garb
+While wearing Presentable
+armor or appropriate clothing,
+increase your Physical and
+Spiritual defenses by 2.
+
+2 Galvanize
+An ally rolls their recovery die
+and recovers that much focus.
+
+{SPEZ} Devoted Presence
+Prerequisite: Lore 1+
+When you use Rousing Presence, spend 1 focus to remove
+Prone, Slowed, Stunned, and
+Surprised from your target.
+
+{PASSIV} Composed
+Increase your max and current
+focus by your tier.
+
+{SPEZ} Stalwart Presence
+Prerequisite: Discipline 2+
+When you use Rousing
+Presence, spend 1 focus to
+increase one of the target’s
+defenses by 2.
+
+{PASSIV} Applied Motivation
+Prerequisite: Discipline 2+
+When you cause a character
+to recover focus, they recover
+additional focus equal to half
+your ranks in Lore.
+
+{SPEZ} Sage Counsel
+Prerequisite: Lore 3+
+When you Aid a character,
+spend 1 focus to grant them
+Rousing Presence.
+
+{SPEZ} Inspired Zeal
+Prerequisite: Discipline 3+
+When an ally uses Determined, choose other allies
+to recover 1 focus, up to your
+ranks in Discipline.
+
+=== S. 89 (PDF 92) ===
+Envoy
+
+Heroic Path
+
+grifter
+
+{PASSIV} False Flattery
+You can use Rousing Presence
+on non-allies, then steal
+the Opportunity from their
+Determined condition.
+
+{REAKT} This One’s on Me
+Prerequisite: Discipline 1+
+Spend 1 focus to Move
+between an ally and their
+ranged attacker. The attack
+hits you instead, and your ally
+is Determined.
+
+{REAKT} Plausible Excuse
+Prerequisite: Deception 1+
+Gain Sleight of Hand
+expertise. When discovered
+skulking, spend 2 focus to
+feign innocence.
+
+{PASSIV} The Long Con
+Gain a patron with fancy
+amenities you can use to
+travel, shelter, and create
+disguises.
+
+{A1} Outrageous Quip
+Prerequisite: Deception 2+
+Test Deception vs. Spiritual to
+make your target Surprised.
+
+{REAKT} Got ’Em Good!
+Prerequisite: Discipline 2+
+Make a clever jab when an
+ally succeeds vs. Cognitive or
+Spiritual defense. The target
+loses 2 focus, then if their
+focus is 0, they’re Disoriented.
+
+★ Exceptional Bluff
+
+Prerequisite: Deception 3+
+Spend 2 focus before making
+a cognitive or spiritual test to
+influence a character, then
+test Deception instead of the
+other skill.
+
+★ Insult to Injury
+
+Prerequisite: Discipline 3+
+Spend {OPP}
+from False Flattery
+to make the target suffer an
+injury.
+
+Mentor
+
+{REAKT} Sound Advice
+Spend 1 focus to use Rousing
+Presence on an ally who failed
+a skill test.
+
+{FREI} Practical
+
+Demonstration
+Prerequisite: Leadership 1+
+When you Gain Advantage or
+hit with an attack, use your
+Rousing Presence as {FREI} .
+
+{PASSIV} Lessons in Patience
+Prerequisite: Discipline 2+
+Gain Motivational Speech
+expertise. When you use
+Rousing Presence, your target
+recovers 1 focus.
+
+{PASSIV} Mighty
+When you hit with a weapon
+or unarmed attack, for each
+
+{A1} spent, deal extra damage
+equal to 1 + your tier.
+
+{SPEZ} Instill Confidence
+Prerequisite: A companion
+Rousing Presence can make
+an ally Focused instead of
+Determined.
+
+{PASSIV} Guiding Oration
+Prerequisite: Leadership 2+
+After you Gain Advantage,
+an ally within 10 feet of your
+target gains an advantage on
+their next test against your
+target.
+
+{PASSIV} Foresight
+Prerequisite: Discipline 3+
+Gain an additional {REAKT}
+each
+turn.
+
+{PASSIV} Rallying Shout
+Prerequisite: Leadership 3+
+Rousing Presence can revive
+an Unconscious ally, and
+if they have 0 health, they
+recover health equal to their
+recovery die + your ranks in
+Leadership.
+
+icon meaning
+{A1}
+1 action
+{A2}
+2 actions
+{A3}
+3 actions
+{FREI}
+Free action
+{REAKT}
+Reaction
+{SPEZ}
+Special activation
+{PASSIV}
+Always active
+
+=== S. 90 (PDF 93) ===
+Galvanize
+Prerequisite: Rousing Presence key talent
+Activation: {A2}
+
+You speak to an ally with infectious fervor, renewing their
+
+focus on your shared goals.
+
+Once per scene, choose an ally you can influence.
+They can roll their recovery die (no action required)
+and recover focus equal to the result.
+
+Inspired Zeal
+Prerequisite: Discipline 3+; Applied Motivation talent
+
+or Stalwart Presence talent
+Activation: {SPEZ}
+
+When an ally achieves new heights, your proclamations
+
+of their success inspire those around you.
+
+After an ally you can sense uses their Determined
+condition to add an Opportunity to a test, you can
+choose a number of other allies you can influence up to
+your ranks in Discipline. Each target recovers 1 focus
+(no action required).
+
+Faithful Specialty
+
+The following talents, presented here in alphabetical
+order, appear in the Faithful specialty on the Envoy
+talent tree.
+
+Applied Motivation
+Prerequisite: Discipline 2+; Galvanize talent
+Activation: {PASSIV}
+
+You skillfully motivate others with your words to keep them
+
+focused on the goal.
+
+When you cause a character to recover focus, they
+recover additional focus equal to half your ranks in
+Lore (rounded up).
+
+Composed
+Prerequisite: Galvanize talent
+Activation: {PASSIV}
+
+Through practiced composure, you push your limits without
+
+becoming distracted or losing track of threats.
+
+When you acquire this talent, your maximum and
+current focus increase by a number equal to your tier.
+When your tier increases by 1, your maximum and
+current focus do as well.
+
+Customary Garb
+Prerequisite: Rousing Presence key talent
+Activation: {PASSIV}
+
+You’ve worn your uniform or traditional clothing for so long
+
+that it feels like a second skin, freeing your movements and
+granting you a deep well of confidence.
+
+While you’re visibly wearing Presentable armor or
+clothing appropriate for your station, your Physical
+and Spiritual defenses increase by 2.
+
+Devoted Presence
+Prerequisite: Lore 1+; Customary Garb talent
+Activation: {SPEZ}
+
+Your words fill your compatriots with purpose, helping them
+
+shrug off discomfort or surprise.
+
+When you use your Rousing Presence on one or more
+allies, you can spend 1 focus per target to remove any
+number of the following conditions from them: Prone,
+Slowed, Stunned, and Surprised.
+
+A Survivorist priest
+preaches to a crowd
+
+in Bilming.
+
+=== S. 91 (PDF 94) ===
+Sage Counsel
+Prerequisite: Lore 3+; Stalwart Presence talent
+Activation: {SPEZ}
+
+You offer reassuring guidance alongside physical assistance,
+
+making your allies confident of your approval.
+
+After you use the Aid reaction on an ally, spend 1 focus
+to grant that ally the benefits of your Rousing Presence
+(no action required).
+
+Stalwart Presence
+Prerequisite: Discipline 2+; Devoted Presence talent
+Activation: {SPEZ}
+
+Your words carry the certainty of your beliefs, bolstering the
+
+endurance of even those who don’t share your faith.
+
+When you use your Rousing Presence, you can spend
+1 focus to increase one of the target’s defenses (your
+choice) by 2 until the end of the next round.
+
+Grifter Specialty
+
+The following talents, presented here in alphabetical
+order, appear in the Grifter specialty on the Envoy
+talent tree.
+
+Exceptional Bluff
+Prerequisite: Deception 3+; Outrageous Quip talent
+Activation: {SPEZ}
+
+You feign unsurpassed authority on topics you’re only vaguely
+
+familiar with. As you sprinkle relevant buzzwords into a
+lengthy spiel, the uninitiated often become lost in your torrent
+of information.
+
+Before making a cognitive or spiritual test to influence
+a character, you can spend 2 focus to make a Deception
+test instead of using the other skill.
+
+False Flattery
+Prerequisite: Rousing Presence key talent
+Activation: {PASSIV}
+
+Your smooth words disarm even those who ought to know
+
+better, giving you the upper hand when things get dicey.
+
+You can use your Rousing Presence on a character
+who is not your ally and who is not already Determined.
+The next time that character fails a test, they must use
+their Determined condition to add an Opportunity,
+but you gain that Opportunity, not them.
+
+Got ’Em Good!
+Prerequisite: Discipline 2+; This One’s on Me talent
+Activation: {REAKT}
+
+You patiently wait for your allies to best someone in a battle of
+
+wits, then you further fluster the unfortunate soul by cleverly
+pointing out their mistakes.
+
+After an ally succeeds on a test against the Cognitive or
+Spiritual defense of a target you can influence, you can
+use this reaction to make a clever jab. The target loses
+2 focus, and if they have 0 focus afterward, they also
+become Disoriented until the start of your next turn.
+
+Insult to Injury
+Prerequisite: Discipline 3+; Outrageous Quip talent
+Activation: {SPEZ}
+
+Sometimes, poetic justice needs a helping hand… and you’re
+
+delighted to be that helping hand.
+
+Once per scene, when you gain an Opportunity from
+your False Flattery, you can spend that Opportunity to
+make that character suffer an injury.
+
+Outrageous Quip
+Prerequisite: Deception 2+; Plausible Excuse talent
+Activation: {A1}
+
+While keeping a straight face, you make a joke, insult,
+
+or absurd observation that leaves your opponent completely baffled.
+
+Make a Deception test against the Spiritual defense of
+a character you can influence. On a success, your target
+becomes Surprised until the start of your next turn.
+
+Plausible Excuse
+Prerequisite: Deception 1+; False Flattery talent
+Activation: {REAKT}
+
+Years of covert operations have taught you to dissemble
+
+on the spot, concocting a reasonable excuse for the most
+incriminating behavior.
+
+After you’re discovered while hiding or otherwise
+skulking about, you can use this reaction and spend
+2 focus to pass yourself off as doing something innocent.
+You influence each character who can sense you to
+believe your excuse.
+A character can resist this influence, but after they
+do, they lose additional focus equal to your ranks in
+Deception.
+Additionally, when you acquire this talent, gain a
+utility expertise in Sleight of Hand.
+
+=== S. 92 (PDF 95) ===
+The Long Con
+Prerequisite: This One’s on Me talent
+Activation: {PASSIV}
+
+You can achieve anything with the right connections.
+
+Through years of careful planning, you’ve ingratiated yourself
+
+with the rich and powerful.
+
+When you acquire this talent, you gain a patron. Work
+with the GM to determine who this person is and what
+your history is with them. When determining patron
+amenities, you count as one tier higher (see “Patron
+Benefits” in chapter 8).
+Additionally, while you have access to that patron’s
+amenities, those include clothing and accessories to
+make any mundane disguise.
+
+This One’s on Me
+Prerequisite: Discipline 1+; Rousing Presence key
+
+talent
+Activation: {REAKT}
+
+Sure, you’re a con artist, but you’re a loyal one. You’ll even
+take a bullet—or coin—to protect an ally in harm’s way.
+
+Before an ally is hit or grazed by a ranged attack, you
+can spend 1 focus to use the Move action as a reaction;
+when you do, you must end that movement in a space
+between that ally and their attacker. You become the
+new target of that attack, which automatically hits you
+regardless of your defense, and the ally you protected
+becomes Determined.
+
+He’d missed this. The con.
+The excitement of playing
+
+people like flutes, twisting
+them about themselves,
+tying their minds in knots.
+
+Mentor Specialty
+
+The following talents, presented here in alphabetical
+order, appear in the Mentor specialty on the Envoy
+talent tree.
+
+Foresight
+Prerequisite: Discipline 3+; Instill Confidence talent
+Activation: {PASSIV}
+
+Through hard personal experience, you’ve learned to remain
+
+alert and aware even when your surroundings appear safe.
+
+At the beginning of combat and at the start of each of
+your turns, gain an additional {REAKT}
+.
+
+Guiding Oration
+Prerequisite: Leadership 2+; Mighty talent
+Activation: {PASSIV}
+
+Your quick and effective communication enables your allies to
+
+make the most of your actions.
+
+After you succeed on a test to Gain Advantage, you can
+choose an ally you can influence within 10 feet of your
+target. Until the end of their next turn, that ally gains
+an advantage on their next test against your target.
+
+Instill Confidence
+Prerequisite: Have a companion; Lessons in Patience
+
+talent
+Activation: {SPEZ}
+
+Your presence brings clarity and encouragement, keeping
+
+others focused on their goal.
+
+When you use your Rousing Presence, instead of the
+target becoming Determined, you can make them
+Focused until the end of the scene.
+
+Lessons in Patience
+Prerequisite: Discipline 2+; Sound Advice talent
+Activation: {PASSIV}
+
+Amid the uncertainties of life, you encourage others to
+
+slowly and persistently pursue their goals rather than push
+themselves to burnout.
+
+After you use your Rousing Presence, the target
+recovers 1 focus.
+Additionally, when you acquire this talent, gain a
+utility expertise in Motivational Speech.
+
+=== S. 93 (PDF 96) ===
+Mighty
+Prerequisite: Practical Demonstration talent
+Activation: {PASSIV}
+
+You deliver your swings, punches, and kicks with practiced
+
+efficiency.
+
+When you hit with a weapon or unarmed attack, for
+each {A1} you used on that attack’s action, increase the
+damage you deal by 1 + your tier. For example, if you’re
+level 6 and you make an attack that costs {A2}
+, each {A1}
+deals an extra 1 + 2 damage, for a total of 6 damage.
+
+Practical Demonstration
+Prerequisite: Leadership 1+; Rousing Presence key
+
+talent
+Activation: {FREI}
+
+Your lessons are functional and direct, providing an excellent
+
+example for others to follow.
+
+After you succeed on a test to attack or Gain Advantage,
+you can use your Rousing Presence as {FREI} .
+
+Gemmel, Kelsier’s mentor,
+in the city of Mantiz.
+
+Rallying Shout
+Prerequisite: Leadership 3+; Guiding Oration talent
+Activation: {PASSIV}
+
+Your words cut through pain, fatigue, and even unconscious­
+
+ness, helping your allies regain their feet at critical moments.
+
+When you use your Rousing Presence, you can target an
+Unconscious ally you can sense. When you do, the target
+is no longer Unconscious, and if they have 0 health, they
+roll their recovery die and recover health equal to the
+result + your ranks in Leadership.
+
+Sound Advice
+Prerequisite: Rousing Presence key talent
+Activation: {REAKT}
+
+You know failure can be an excellent teacher, but only if its
+
+origin is understood, so you encourage your allies to grow
+from their inevitable setbacks.
+
+After an ally you can influence fails a skill test, you
+can spend 1 focus to use your Rousing Presence on
+them as {REAKT}
+.
+
+“Now you listen. Listen for once.
+
+I’m here to teach you how to fight.
+Not how to talk. You already do that.
+We didn’t come here so you could
+
+saunter in playing nobleman, like
+you did in the old days. I won’t
+
+let you talk through this, I won’t.
+You’re Mistborn. You fight.”
+
+=== S. 94 (PDF 97) ===
+Hunter
+
+Heroic Path
+
+The thrill of the chase thrums in a Hunter’s mind as
+they patiently surveil their target. No detail is too small
+or insignificant to ignore. Experience teaches the most
+important lesson: You don’t have to be more powerful
+than your quarry, so long as you’re better prepared.
+Even Allomancers have weaknesses that can be exploited
+with the right tools and techniques.
+Through careful planning, Hunters choose when
+and where to strike, securing an upper hand through
+clever use of traps, high ground, and the element of
+surprise. If all goes well, the quarry won’t perceive their
+assailant until it’s too late. Some Hunters prefer a clean
+kill from afar. Others make their work personal, striking
+in close quarters and taking pleasure in their prey’s
+visceral panic; nothing feels sweeter than methodical
+preparation culminating in an exhilarating onslaught.
+
+Hunter Specialties
+
+The Hunter path presents talents in three specialties:
+
+Hazekiller. Trained and outfitted specifically to combat
+
+enemy Allomancers, Hazekillers often utilize specialized equipment like wooden armor or soundsticks to
+nullify enemy advantages. (Recommended for Era 1.)
+Sharpshooter. Regardless of their ranged weapon of
+
+choice, a Sharpshooter offers their allies invaluable
+support in nearly any conflict—albeit from a cautious
+distance. With their keen eye, meticulous aim, and
+steady hand, an expert Sharpshooter is a formidable
+foe. (Recommended for Era 2.)
+Tracker. Whether in a city or on the frontier, Trackers
+
+deftly navigate shifting landscapes to track their
+quarry. Animal companions—or rarely, kandra in
+animal form—help them scout unfriendly terrain,
+track elusive prey, and set perilous traps.
+
+Building a Hunter
+
+The following “Hunters of Scadrial” section suggests
+example builds for iconic characters. If you have a
+different idea in mind, consider these general tips
+for building an effective Hunter:
+
+Attributes. It’s usually a good idea to prioritize
+
+Awareness, Strength, and Speed.
+Skills. Useful skills include Agility, Perception,
+
+Stealth, Survival, and either Heavy Weaponry
+or Light Weaponry.
+
+Other Heroic Paths. The Warrior and Agent paths
+
+make excellent multi-path choices.
+Rewards. When choosing rewards, you can’t go
+
+wrong with an animal companion, an organization
+membership, or a personal hideout.
+
+Hunters of Scadrial
+
+If you’d like to draw on the Mistborn novels for inspiration, consider these builds for iconic Hunter characters.
+
+House Scout  Era 1
+
+When highborn houses are fighting, it’s of paramount
+importance to know as much as possible about rival
+operations, from finding their safehouses to analyzing
+their patterns of behavior. House scouts skillfully
+follow Mistings and other house agents, gather vital
+information, plan (and avoid) clever traps, and survive
+long enough to relay their findings to their house heads.
+Building a House Scout. Choose human ancestry
+and the Luthadel and High Society cultural expertises.
+Start with high Awareness and either high Intellect
+or Speed. In addition to the Perception skill rank you
+gain from Hunter, put 1 rank into Agility, Deduction,
+Stealth, and Survival.
+In addition to the Seek Quarry (Hunter Key) talent,
+use your human ancestry to choose the Deadly Trap
+talent in the Tracker specialty. Finally, choose the
+Courtier or Underworld starting kit.
+As you level up, work toward the Hunter’s Edge
+talent, and consider talents from the Agent’s Investigator
+specialty to help track the movements of enemy agents.
+
+Kill Squad Member
+Training trumps talent—such is the motto of kill squads
+sent to fight enemy Metalborn. Employed by houses and
+private organizations, kill squads are specially trained
+and utilize equipment like aluminum weapons, thus
+nullifying many of their enemy’s advantages.
+Building a Kill Squad Member. Choose any
+ancestry and any two cultural expertises. Start with
+high Awareness and either high Strength or Speed.
+In addition to the Perception skill rank you gain from
+Hunter, put 1 rank into Discipline, Heavy Weaponry,
+Light Weaponry, and Perception.
+In addition to the Seek Quarry (Hunter Key) talent,
+if you’re human, use your bonus talent to choose the
+Seek Allomancer talent in the Hazekiller specialty; if
+you’re kandra or koloss-blooded, acquire that talent at a
+later level. Finally, choose the Mercenary starting kit.
+As you level up, work toward the Hazekiller
+Weaponry and Delicate Touch talents.
+
+=== S. 95 (PDF 98) ===
+Outlaw Sniper  Era 2
+
+When working as part of a crew in the Roughs, it’s vital
+to have a person with a high vantage point to keep an
+eye on the larger picture. Providing supporting fire,
+taking out an unaware adversary, or simply remaining
+out of reach of pewter-burning Thugs can make the
+difference between success and failure.
+Building an Outlaw Sniper. Choose human or
+koloss-blooded ancestry, the Roughs cultural expertise,
+and one other cultural expertise. Start with high
+Awareness and Strength. In addition to the Perception
+skill rank you gain from Hunter, put 2 ranks into Heavy
+Weaponry, and put 1 rank into Stealth and Survival.
+In addition to the Seek Quarry (Hunter Key) talent,
+if you’re human, use your ancestry to choose the Fire
+Discipline talent from the Sharpshooter specialty; if
+you’re koloss-blooded, acquire that talent at a later level.
+Finally, choose the Mercenary starting kit.
+As you level up, choose the Sharp Eye talent, and
+work toward the Deadly Aim talent. Also consider the
+Seek Allomancer talent in the Hazekiller specialty and
+the Shadow Step talent in the Agent’s Thief specialty.
+
+Hunter Key Talent
+
+The Hunter key talent, Seek Quarry, unlocks access to
+the Hunter specialties.
+Starting Skill: Perception. If you choose Hunter
+as your starting path, gain a free skill rank in Perception.
+
+Seek Quarry (Hunter Key)
+Prerequisite: none
+Activation: {SPEZ}
+
+Once you’ve found your prey’s trail, you unrelentingly pursue
+
+them and study their movements across the harshest of terrain.
+
+After spending 1 minute mentally preparing, you choose
+a character who you can sense or who you’ve previously
+encountered. That character becomes your quarry until
+you choose to end this effect ( {FREI} ) or select a new quarry.
+Additionally, you gain an advantage on tests made
+to find, attack, or study your quarry (such as the Gain
+Advantage action).
+
+A sharpshooter turns to meet her foe.
+
+=== S. 96 (PDF 99) ===
+{SPEZ} Seek Quarry (Hunter Key)
+
+Choose a character to be your quarry, gaining an
+advantage on tests to find, attack, and study them.
+
+Hazekiller
+
+{REAKT} Seek Allomancer
+Prerequisite: Perception 1+
+Spend 1 focus to choose an
+Investiture-spending target as
+your quarry. Additionally, your
+senses range doubles while an
+enemy quarry is within 200
+feet.
+
+{PASSIV} Hazekiller
+
+Weaponry
+Gain expertise in one weapon
+or in Munitions Crafting.
+Weapons that counter
+Invested Arts gain the
+Quickdraw trait and deal extra
+damage equal to your ranks in
+Insight.
+
+{PASSIV} Collected
+Increase your Cognitive and
+Spiritual defenses by 2.
+
+{PASSIV} Delicate Touch
+Prerequisite: Perception 2+
+Ignore the Fragile trait. Your
+Opportunity range increases
+by 2 with Fragile weapons.
+
+{PASSIV} Two Steps Ahead
+Prerequisite: Perception 2+
+While your enemy quarry is
+within reach, you can’t be
+grazed, and your quarry must
+spend an additional {A1} to
+Disengage.
+
+{REAKT} Extinguish
+Prerequisite: Insight 3+
+Make a Reactive Strike
+before your quarry recovers
+Investiture. On a hit or graze,
+they recover half as much and
+are Stunned.
+
+2 Reckless Ferocity
+Make two melee weapon
+attacks vs. Physical defense.
+The second attack gains a
+disadvantage.
+
+{PASSIV} Foresight
+Prerequisite: Perception 3+
+Gain an additional {REAKT}
+each turn.
+
+icon meaning
+{A1}
+1 action
+{A2}
+2 actions
+{A3}
+3 actions
+{FREI}
+Free action
+{REAKT}
+Reaction
+{SPEZ}
+Special activation
+{PASSIV}
+Always active
+
+=== S. 97 (PDF 100) ===
+Hunter
+
+Heroic Path
+
+sharpshooter
+
+★ Crack Shot
+
+Prerequisite: Agility 3+
+When testing with a
+Two-Handed ranged weapon
+while Prone, spend 1 focus
+to increase your Opportunity
+range by 2, and choose a die
+to avoid disadvantage on.
+
+★ Sharp Eye
+
+Prerequisite: Perception 1+
+Observe a target, then test
+Perception vs. Cognitive to
+learn their lowest attribute,
+lowest defense, or if their
+health, focus, or Investiture
+are below half.
+
+★ Fire Discipline
+
+Gain expertise in a Loaded
+weapon, and in Crossbow
+Maintenance or Gun Maintenance. When your Loaded
+weapon misses, graze without
+spending focus.
+
+{A1} Steady Aim
+Prerequisite: Agility 1+
+Increase your weapon
+range by half and deal extra
+damage equal to your ranks in
+Perception.
+
+{A1} Deft Drop
+Prerequisite: Agility 1+
+Dismount and drop Prone,
+then either Ready an action or
+reload your weapon.
+
+{PASSIV} Composed
+Increase your max and current
+focus by your tier.
+
+{FREI} Swift Targeting
+Prerequisite: Agility 2+
+Gain Advantage, spending
+0 focus if you’re Prone or
+2 focus if you’re not. On
+success, the target also
+becomes your quarry.
+
+{PASSIV} Deadly Aim
+Prerequisite: Perception 3+
+After you Gain Advantage with
+Perception, your Two-Handed
+ranged weapons gain the
+Deadly trait against that
+target.
+
+Tracker
+
+2 Deadly Trap
+Prerequisite: Survival 1+
+Conceal a 5-foot trap.
+Entangling Trap: Survival
+vs. Cognitive, 2d4 impact
+damage. Target is Immobilized
+and area is difficult terrain.
+Impaling Trap: Survival vs.
+Physical, 2d4 keen damage.
+Target is Afflicted [vital
+damage equal to 3 + ranks in
+Survival].
+
+★ Animal Bond
+
+Prerequisite: Animal
+companion
+Increase your defenses by 1
+while your companion is within
+10 feet. Use {FREI} to give them {A1}
+or 2. As 2, they can Track,
+making one target within their
+reach your quarry.
+
+★ Experienced Trapper
+
+Prerequisite: Perception 2+
+Forage for characters up to
+your ranks in Survival. Fashion
+natural tools using Survival.
+Your Deadly Traps increase
+to 2d6 damage and 2 rounds
+duration.
+
+{A1} Protective Bond
+An ally within 30 feet is
+protected by your animal
+companion, and you give the
+ally your Animal Bond bonus.
+
+{PASSIV} Hunter’s Edge
+Prerequisite: Survival 3+
+Your animal companion gains
+an advantage against your
+quarry. Your Deadly Traps
+increase to 2d8 damage and
+3 rounds duration.
+
+{REAKT} Pack Hunting
+Prerequisite: Perception 3+
+Spend 1 focus to add your
+ranks in Survival to your ally’s
+attack or damage roll against
+your quarry.
+
+{PASSIV} Surefooted
+Your movement increases
+by 10. Reduce damage from
+falling and dangerous terrain
+by twice your tier.
+
+{PASSIV} Feral Connection
+Prerequisite: Survival 2+
+Gain Animal Care expertise.
+Increase your animal
+companion’s health, defenses,
+and test bonus.
+
+=== S. 98 (PDF 101) ===
+Hazekiller Specialty
+
+The following talents, presented here in alphabetical
+order, appear in the Hazekiller specialty on the Hunter
+talent tree.
+
+Collected
+Prerequisite: Seek Allomancer talent
+Activation: {PASSIV}
+
+You’ve learned to be mindful of your immediate goals without
+
+losing sight of your deeper value, keeping you even-keeled
+amid chaos.
+
+When you acquire this talent, increase your Cognitive
+and Spiritual defenses by 2.
+
+Delicate Touch
+Prerequisite: Perception 2+; Hazekiller Weaponry
+
+talent
+Activation: {PASSIV}
+
+Eschewing durable weapons made of superior materials, you
+
+instead specialize in the unconventional. Your weapons and
+ammunition are fragile, yet deadly, even against Metalborn
+who are practiced in defying death.
+
+You ignore the effects of the Fragile trait. Additionally,
+when you make an attack test with a Fragile weapon,
+your Opportunity range expands by 2 for that attack.
+
+Extinguish
+Prerequisite: Insight 3+; Delicate Touch talent or Two
+
+Steps Ahead talent
+Activation: {REAKT}
+
+You know the odds were against you from the start, but the
+
+uneven playing field sparks a fighting spirit in you that
+refuses to go down easy.
+
+Before your quarry recovers Investiture while within
+your reach, you can use the Reactive Strike reaction
+against them as if they’d voluntarily left your reach. If
+you hit or graze them with that attack, they only recover
+half as much Investiture and are Stunned until the end
+of their next turn.
+
+Foresight
+Prerequisite: Perception 3+; Extinguish talent
+Activation: {PASSIV}
+
+Through hard personal experience, you’ve learned to remain
+
+alert and aware even when your surroundings appear safe.
+
+At the beginning of combat and at the start of each of
+your turns, gain an additional {REAKT}
+.
+
+Hazekiller Weaponry
+Prerequisite: Seek Quarry key talent
+Activation: {PASSIV}
+
+Bullets aren’t always what they seem. You’ve meticulously
+
+prepared knives and ammunition to trick brazen Allomancers
+who act on instinct.
+
+When you wield a weapon designed to counter Invested
+Arts (such as a glass dagger, obsidian axe, dueling cane,
+soundstick, or firearm loaded with a hazekiller round),
+it has the Quickdraw weapon trait. When you hit or
+graze with that weapon, you deal extra damage equal
+to your ranks in Insight.
+Additionally, when you acquire this talent, you either
+gain a utility expertise in Munitions Crafting, or you
+gain one weapon expertise of your choice.
+
+Reckless Ferocity
+Prerequisite: Two Steps Ahead talent
+Activation: {A2}
+
+After your attack lands, you unhesitatingly strike again.
+Against a wounded foe, even a sloppy attack is a worthy one.
+
+Make two melee weapon attacks against the Physical
+defense of a target. The second attack gains a
+disadvantage.
+
+=== S. 99 (PDF 102) ===
+Seek Allomancer
+Prerequisite: Perception 1+; Seek Quarry key talent
+Activation: {REAKT}
+
+When an Allomancer reveals themself, your adrenaline kicks
+
+in, heightening your senses as you study their movements
+and techniques.
+
+After a character who you can sense spends Investiture,
+if you’re aware they did so, you can use this reaction and
+spend 1 focus to make them your quarry.
+Additionally, after you acquire this talent, your senses
+range doubles while a quarry who is your enemy is
+within 200 feet of you.
+
+Two Steps Ahead
+Prerequisite: Perception 2+; Collected talent or
+
+Extinguish talent
+Activation: {PASSIV}
+
+You adeptly evade the harm sent your way by enemy Allo­
+
+mancers, escaping attacks that would wound a less practiced
+hazekiller.
+
+While your quarry who is your enemy is within your
+reach, you can’t be grazed by enemy attacks, and your
+quarry must spend an additional {A1} to Disengage.
+Sharpshooter Specialty
+
+The following talents, presented here in alphabetical
+order, appear in the Sharpshooter specialty on the
+Hunter talent tree.
+
+Composed
+Prerequisite: Steady Aim talent
+Activation: {PASSIV}
+
+Through practiced composure, you push your limits
+
+without becoming distracted or losing track of threats.
+
+When you acquire this talent, your maximum and
+current focus increase by a number equal to your tier.
+When your tier increases by 1, your maximum and
+current focus do as well.
+
+Crack Shot
+Prerequisite: Agility 3+; Deft Drop talent
+Activation: {SPEZ}
+
+As you aim, you tune out all distractions, control your breath
+
+to steady the shot, then fire with devastating accuracy.
+
+Before you make a test with a Two-Handed ranged
+weapon while Prone, you can spend 1 focus to expand
+that test’s Opportunity range by 2. If you have a
+disadvantage on that test, you can also choose one die;
+when you do, the GM can’t choose that die for your
+disadvantage, and must choose a different die instead.
+
+Deadly Aim
+Prerequisite: Perception 3+; Composed talent
+Activation: {PASSIV}
+
+Whether on the battlefield or off, you quickly discern weak
+
+spots in the foes and obstacles that stand before you.
+
+After you succeed on a Perception test to Gain
+Advantage, your Two-Handed ranged weapons gain
+the Deadly trait against that test’s target until the end
+of your turn.
+
+Deft Drop
+Prerequisite: Agility 1+; Fire Discipline talent
+Activation: {A1}
+
+You drop to the ground and prepare for the dangers ahead.
+
+Gain the Prone condition, safely dismounting from your
+mount if you’re riding one, then do one of the following:
+
+◆Use the Ready action, spending action points as usual
+
+for the action you’re readying.
+
+◆Reload a Loaded weapon to full ammunition.
+
+Fire Discipline
+Prerequisite: Seek Quarry key talent
+Activation: {SPEZ}
+
+You know how to wield and maintain projectile weapons
+
+safely and with precision.
+
+Once per round, when you miss on an attack with a
+Loaded weapon, you can graze one target of that attack
+without spending focus.
+Additionally, when you acquire this talent, gain a
+weapon expertise in one Loaded weapon, and gain a
+utility expertise in either Crossbow Maintenance or
+Gun Maintenance  Era 2 .
+
+Sharp Eye
+Prerequisite: Perception 1+; Seek Quarry key talent
+Activation: {SPEZ}
+
+Your practiced eye discerns the strengths and vulnerabilities
+
+of your foes—especially your chosen quarry.
+
+After you observe your quarry for {A1} , or after you
+observe another character for at least 1 minute, make
+a Perception test against their Cognitive defense. On a
+success, you learn one of the following of your choice:
+
+◆The target’s lowest attribute score.
+
+◆The target’s lowest defense.
+
+◆Whether the target has lost more than half of their
+
+maximum health, focus, or Investiture (choose one).
+
+=== S. 100 (PDF 103) ===
+Steady Aim
+Prerequisite: Agility 1+; Sharp Eye talent
+Activation: {A1}
+
+Your shot finds its mark even across dizzying distances.
+
+Until the end of your turn, both the short and long
+ranges of your ranged weapons increase by half, and
+when you hit with a ranged weapon attack, you deal
+extra damage equal to your ranks in Perception.
+
+Swift Targeting
+Prerequisite: Agility 2+; Steady Aim talent
+Activation: {FREI}
+
+You quickly focus on your target, filtering out all unnecessary
+
+detail in your environment to seek this new quarry.
+
+Spend 2 focus to use the Gain Advantage action as {FREI}
+against an enemy you can sense. If you’re Prone, using
+this talent instead costs no focus. After you successfully
+Gain Advantage in this way, that test’s target also
+becomes your quarry if you don’t already have one.
+
+Tracker Specialty
+
+The following talents, presented here in alphabetical
+order, appear in the Tracker specialty on the Hunter
+talent tree.
+
+Animal Bond
+Prerequisite: Have an animal companion; Seek
+
+Quarry key talent
+Activation: {SPEZ}
+
+Your animal companion is more than just a friend or working
+
+beast—they’re your partner. They warn you of danger,
+anticipate your needs, and follow your commands… most of
+the time, anyway.
+
+When you acquire this talent, it upgrades an
+animal companion you’ve gained as a reward (see
+“Companions” in chapter 8).
+You can communicate simple concepts with your
+animal companion, and they generally attempt to help
+you as requested. When a scene requires their stat block,
+see the “Animal Companions” appendix.
+Your animal companion alerts you of incoming
+danger. While you can sense them within 10 feet of
+you, each of your defenses increases by 1. When you
+move, your animal companion automatically moves
+alongside you.
+During combat, your animal companion follows
+the rules for allied NPCs (see “Rounds and Turns” in
+chapter 10). However, if your animal companion hasn’t
+yet acted this round, you can use {FREI} to call on them to act
+during your turn. When you do, they gain either {A1} or {A2}
+
+(your choice) to immediately use actions of your choice,
+then at the start of their next turn, they gain that many
+fewer {A1} than usual.
+In addition to the actions in chapter 10 and in your
+animal companion’s stat block, they can use the special
+Track action:
+
+{A2} Track. The animal companion helps their Hunter track one
+character of the Hunter’s choice who the animal companion
+can sense within their reach. The target becomes the
+Hunter’s quarry for their Seek Quarry talent.
+
+If your animal companion is reduced to 0 health,
+they don’t become Unconscious, but they stop fighting
+and retreat to safety. (However, your animal companion
+can still die from injuries or for narrative reasons.) If you
+ever lose your animal companion, you can bond with a
+new animal at a time the GM deems appropriate.
+
+Playing a Tracker With a Kandra Companion
+
+The Animal Bond talent only applies to animals, not
+sapient companions. However, if you have a kandra
+companion who wishes to take on animal form, your GM
+might allow them to count as an animal companion for
+your Animal Bond. In this case, your kandra companion
+still retains their autonomy and won’t necessarily obey
+your orders—but when they’re willing, you can fight
+alongside each other as Hunter and companion.
+
+Deadly Trap
+Prerequisite: Survival 1+; Seek Quarry key talent
+Activation: {A2}
+
+You know how to build traps and snares to catch wildlife—
+
+or even deadlier game!
+
+Using foraged supplies or specialized equipment, you
+create and conceal a trap within your reach. Choose an
+entangling trap or an impaling trap:
+
+Entangling Trap (Survival vs. Cognitive defense).
+
+You create a trap with rope, debris, or other
+ensnaring objects. On a hit, the target takes 2d4
+impact damage and becomes Immobilized for 1
+round, then the trap’s area becomes difficult terrain
+until the end of the scene.
+Impaling Trap (Survival vs. Physical defense).
+
+You create a trap with caltrops, spikes, or other sharp
+objects. On a hit, the target takes 2d4 keen damage
+and becomes Afflicted [vital damage equal to 3 +
+your ranks in Survival] for 1 round, and you can
+spend {OPP}
+to inflict an injury on the target.
+
+=== S. 101 (PDF 104) ===
+This trap covers a 5-foot-diameter circle on the ground
+or other surface concealing it; the trap remains until
+triggered, then it’s expended. When a character touches
+this surface, the trap triggers. Make an attack using your
+Survival against the defense listed for that trap, gaining
+an advantage if the target is your quarry. On a hit, the
+target suffers the trap’s effects. This attack can’t graze.
+You can have a maximum number of active traps
+equal to your ranks in Survival. You can’t overlap the
+areas of active traps. If another character makes a test
+to search for or disarm a trap, the DC equals your
+Spiritual defense.
+
+Experienced Trapper
+Prerequisite: Perception 2+; Deadly Trap talent
+Activation: {SPEZ}
+
+You’re adept at living off the land, confidently hunting with
+
+your traps and foraging for resources.
+
+When you forage as part of a short rest, it doesn’t
+take your full attention, so you can roll your recovery
+die or engage in other activities as usual. When you
+make a Survival test to forage for food and water, you
+automatically succeed as long as they exist in your
+environment and nothing prevents you from foraging.
+Your foraging can sustain a number of characters equal
+to your ranks in Survival.
+Additionally, after a long rest in the wilderness, you
+can fashion a tool from natural materials using your
+Survival modifier instead of Crafting (see “Crafting”
+in chapter 7). This foraged tool could be a spear, sling,
+tent, or another survival tool that can be made from
+materials found in the area, as determined by the GM.
+Finally, when you acquire this talent, the damage
+from your Deadly Traps talent increases from 2d4
+to 2d6, and when that talent applies a condition, its
+duration increases from 1 round to 2 rounds.
+
+Feral Connection
+Prerequisite: Survival 2+; Protective Bond talent
+Activation: {PASSIV}
+
+Your animal companion has grown strong under your care
+
+and has learned to trust your instincts as much as their own.
+
+When you acquire this talent, your animal companion’s
+maximum and current health increase by 5 × your tier;
+when your tier increases, your animal companion’s
+health does as well.
+They also increase their Physical, Cognitive, and
+Spiritual defenses by 2 each. When your animal
+companion makes a test, they add a bonus equal to your
+ranks in Survival.
+Additionally, when you acquire this talent, gain a
+utility expertise in Animal Care.
+
+Hunter’s Edge
+Prerequisite: Survival 3+; Experienced Trapper talent
+Activation: {PASSIV}
+
+You put your traps and animal companion to best use, inflict­
+
+ing devastating wounds with all the tools in your arsenal.
+
+Your animal companion gains an advantage on tests
+against your quarry.
+Additionally, when you acquire this talent, the
+damage from your Deadly Traps talent increases from
+2d6 to 2d8, and when that talent applies a condition, its
+duration increases from 2 rounds to 3 rounds.
+
+Pack Hunting
+Prerequisite: Perception 3+; Protective Bond talent
+Activation: {REAKT}
+
+Like a predator who hunts in groups, you expose your
+
+quarry’s weaknesses, enabling your allies to fight alongside
+you with terrifying coordination.
+
+When an ally in your line of effect attacks your quarry,
+you can use this reaction and spend 1 focus to add your
+ranks in Survival to either the result of their attack test
+or their damage roll (your choice).
+
+Protective Bond
+Prerequisite: Animal Bond talent
+Activation: {A1}
+
+With a word or gesture, you command your animal compan­
+
+ion to defend others.
+
+You assign your animal companion to protect an ally
+within 30 feet of you, and your animal companion
+moves to that ally’s side. While your animal companion
+remains within reach of the ally, you lose the bonus to
+your defenses from your Animal Bond, and the ally
+gains this bonus instead.
+You can end this effect as {A1} if you’re within 30 feet
+of your animal companion and can influence them, at
+which point the animal companion returns to your side.
+Otherwise, this effect ends at the end of the scene.
+
+Surefooted
+Prerequisite: Experienced Trapper talent
+Activation: {PASSIV}
+
+You move through treacherous terrain with confidence
+
+and speed.
+
+When you acquire this talent, increase your movement
+rate by 10.
+Additionally, before you take damage from dangerous
+terrain or falling, reduce that damage by 2 × your tier.
+
+=== S. 102 (PDF 105) ===
+Leader
+
+Heroic Path
+
+Leaders are not only decision-makers, but beacons of
+motivation and steadfast rocks upon which the waves
+of fear break. They take the mantle of responsibility,
+guidance, and mentoring on themselves—some with
+dogged perseverance, others with the inexhaustible
+surety of success. With a skilled Leader bolstering a
+team, even disastrous situations can transform into
+victory, as the Leader boldly grasps the reins of fate and
+confidently places them in the hands of their allies.
+
+Leader Specialties
+
+The Leader path presents talents within three
+specialties:
+
+Mastermind. The best plans aren’t always the first
+
+ones, but the ones that end up working. Masterminds
+use their knack for strategy and planning to enable
+their team to accomplish great things. Trust the
+plan—trust the Mastermind.
+Officer. Officers maintain order in the utter chaos of
+
+combat and strife. They allocate commands and
+resources on the battlefield while orchestrating the
+march to victory.
+Politico. Politicos specialize in theatrics, manipulation,
+
+and subtly undermining their enemies in situations
+that require a quick thought or word.
+
+Building a Leader
+
+The following “Leaders of Scadrial” section suggests
+example builds for iconic characters. If you have a
+different idea in mind, consider these general tips for
+building an effective Leader:
+
+Attributes. For a combat-oriented leader, prioritize
+
+Presence, Strength, and Willpower. For leaders of
+social or business groups, prioritize Intellect and
+Awareness.
+Skills. Useful skills include Athletics, Deception,
+
+Deduction, Heavy Weaponry or Light Weaponry,
+Intimidation, Leadership, and Persuasion.
+Other Heroic Paths. The Agent, Envoy, and
+
+Warrior paths all make excellent multi-path choices,
+depending on your goals.
+Rewards. When choosing rewards, you could benefit
+
+from a fancy carriage, influential connections, or
+resources to hire skilled fighters.
+
+Leaders of Scadrial
+
+If you’d like to draw on the Mistborn novels for
+inspiration, consider these builds for iconic Leader
+characters.
+
+Head of House
+Each noble house’s appointed head not only guides
+house members amid internal house struggles, but they
+bear responsibility for the continued survival of their
+house’s members. From creating financial opportunities
+to fending off political rivals, a strong house head
+must carefully navigate the treacherous waters of city
+and world politics while keeping their vital Metalborn
+members supplied and safe.
+Building a House Head. Choose human ancestry,
+the High Society cultural expertise, and either the
+Luthadel cultural expertise (in Era 1) or the Elendel
+cultural expertise (in Era 2). Start with high Awareness
+and Presence. In addition to the Leadership skill rank
+you gain from Leader, put 1 rank into Deception,
+Deduction, Insight, and Persuasion.
+In addition to the Decisive Command (Leader Key)
+talent, use your human ancestry to choose the Cutthroat
+Tactics talent from the Politico specialty. Finally, choose
+the Noble starting kit.
+As you level up, consider the Baleful and Set at
+Odds talents.
+
+Roughs Lawkeeper  Era 2
+
+Though life in the Roughs is beyond the reach of
+Elendel’s law, the people of the Roughs shouldn’t be
+left to the mercy of murder and mayhem. Lawkeepers
+in the Roughs might have many different motivations,
+but without the resources of a central constabulary, they
+must rely on each other. Growing into a coherent unit
+is important for survival, and newcomers require the
+guidance of a strong, experienced hand.
+Building a Roughs Lawkeeper. Choose human
+or koloss-blooded ancestry and the Roughs and
+Underworld cultural expertises. Start with high
+Presence and Speed. In addition to the Leadership skill
+rank you gain from Leader, put 1 rank into Deception,
+Light Weaponry, Perception, and Persuasion.
+In addition to the Decisive Command (Leader Key)
+talent, if you’re human, use your bonus talent to choose
+the Through the Fray talent from the Officer specialty;
+if you’re koloss-blooded, acquire that talent at a later
+level. Finally, choose the Mercenary starting kit.
+As you level up, consider the Synchronized
+Assault talent.
+
+=== S. 103 (PDF 106) ===
+Thieving Crew Operator  Era 1
+
+Behind all great heists in Luthadel stands a great
+organizer—someone who oversees the behind-the-
+scenes logistics to ensure the crew can get in, get the
+job done, get out, and get paid. Crew operators manage
+supplies, connections, and unexpected obstacles that
+could stop a job in its tracks. They’re masters of turning
+the impossible into the possible.
+Building a Crew Operator. Choose human
+ancestry and the Luthadel and Underworld cultural
+expertises. Start with high Intellect and Willpower.
+In addition to the Leadership skill rank you gain from
+Leader, put 1 rank into Discipline, Insight, Perception,
+and Persuasion.
+In addition to the Decisive Command (Leader
+Key) talent, use your human ancestry to choose the
+Composed talent from the Officer specialty. Finally,
+choose the Researcher starting kit.
+As you level up, consider the Well Supplied talent,
+and work toward the Smooth Execution talent in the
+Mastermind specialty.
+
+Leader Key Talent
+
+The Leader key talent, Decisive Command, unlocks
+access to the Leader specialties.
+Starting Skill: Leadership. If you choose Leader
+as your starting path, gain a free skill rank in Leadership.
+
+Decisive Command (Leader Key)
+Prerequisite: none
+Activation: {A1}
+
+Your voice carries the certainty of steel, and your tactical
+
+acumen is renowned. This battle-won wisdom benefits those
+who listen.
+
+When you acquire this talent, gain a command
+die, which begins as a d4 and can increase to a
+maximum of d12.
+Spend 1 focus to choose an ally you can influence
+within 20 feet of you. The next time they make a test
+before the end of their next turn, they can roll your
+command die along with the other dice for that test.
+After rolling, they can choose one roll from that test,
+other than the plot die, and add the command die to it.
+Some Leader talents allow you to use your command
+die in other ways; you can do so even if an ally currently
+has a command die from you.
+
+Dockson is an organizational
+
+genius and natural leader.
+
+=== S. 104 (PDF 107) ===
+Mastermind
+
+{A1} Decisive Command (Leader Key)
+
+Spend 1 focus to give an ally within 20 feet a d4
+command die. They can add it to one die roll on their
+next test.
+
+icon meaning
+{A1}
+1 action
+{A2}
+2 actions
+{A3}
+3 actions
+{FREI}
+Free action
+{REAKT}
+Reaction
+{SPEZ}
+Special activation
+{PASSIV}
+Always active
+
+2 Master Plan
+Prerequisite: Deduction 1+
+Work with the GM to create
+an event with 3+ Opportunity
+slots. If triggered, your party
+gains a significant benefit.
+
+{PASSIV} Composed
+Increase your max and current
+focus by your tier.
+
+{REAKT} Stick to the Plan
+When you or an ally rolls a
+blank on a plot die, spend
+2 focus to fill a slot in your
+Master Plan event.
+
+{REAKT} Behind You!
+Prerequisite: Leadership 2+
+You can Avoid Danger or
+Dodge on behalf of an ally,
+and each round, you gain a {REAKT}
+to do so.
+
+★ On My Signal
+
+Prerequisite: Deduction 2+
+When your Master Plan event
+would be triggered, you can
+delay those effects until later
+in the scene.
+
+★ Precise Command
+
+Prerequisite: Leadership 2+
+Increase the size of your
+command die. Spend 1 focus
+to add your command die to
+your Deduction, Leadership,
+or Lore d20 roll.
+
+★ Smooth Execution
+
+Prerequisite: Leadership 3+
+When your Master Plan event
+triggers, you and your allies
+become Focused.
+
+{A1} I’ve Got Just
+
+the Thing
+Prerequisite: Deduction 3+
+Spend 1 focus to produce an
+item as if you’d previously purchased it, such as equipment,
+building blueprints, or a letter.
+
+=== S. 105 (PDF 108) ===
+Leader
+
+Heroic Path
+
+Officer
+
+{PASSIV} Composed
+Increase your max and current
+focus by your tier.
+
+{A1} Through the Fray
+Prerequisite: Persuasion 1+
+An ally within 20 feet can
+Disengage or Gain Advantage
+as {REAKT}
+.
+
+★ Well Supplied
+
+Prerequisite: Persuasion 2+
+Gain Military Logistics expertise. Spend 2 focus to add
+
+{OPP} to your test to requisition
+resources.
+
+{PASSIV} Customary Garb
+While wearing Presentable
+armor or appropriate clothing,
+increase your Physical and
+Spiritual defenses by 2.
+
+{PASSIV} Relentless March
+Prerequisite: Persuasion 3+
+Decisive Command increases
+your target’s movement
+by 10 feet, and they ignore
+Exhausted, Slowed, and
+Surprised.
+
+{SPEZ} Confident Command
+Prerequisite: Leadership 2+
+Increase the size of your
+command die. Spend 1 focus
+to add your command die to
+your Intimidation, Leadership,
+or Persuasion d20 roll.
+
+Synchronized Assault
+Prerequisite: Leadership 3+
+Spend 2 focus to test Leadership vs. enemy’s Cognitive. On
+success, allies up to your ranks
+in Leadership gain {A1} for an
+additional Strike against the
+target. On failure, only one ally
+gains {A1} .
+
+{PASSIV} Authority
+Prerequisite: Hold position
+of authority in organization or
+from patron
+Double the range of Leader
+talents that affect allies, and
+double the number of allies
+affected.
+
+Politico
+
+★ Cutthroat Tactics
+
+Prerequisite: Deception 1+
+Your ally can raise the stakes
+instead of rolling your command die; on {KOMP}
+, you recover
+1 focus.
+
+{A1} Tactical Ploy
+Test Deception vs. Cognitive
+to make your target lose one
+
+{REAKT} and gain a disadvantage
+on their next cognitive or
+spiritual test.
+
+★ Rumormonger
+
+Prerequisite: A patron
+Gain Scandal expertise. Spend
+2 focus to add Opportunity
+when you make a test to
+spread misinformation or
+gather rumors.
+
+★ Well Dressed
+
+Gain Fashion expertise. While
+wearing Presentable armor
+or fashionable clothing, gain
+an advantage on your first
+Deception, Leadership, or
+Persuasion test.
+
+★ Shrewd Command
+
+Prerequisite: Leadership 2+
+Increase the size of your
+command die. Spend 1 focus
+to add your command die to
+your Deception, Insight, or
+Leadership d20 roll.
+
+Grand Deception
+Prerequisite: Deception 3+
+Spend 3 focus to test
+Deception (DC 15) to reveal a
+ruse that changes a detail.
+
+2 Set at Odds
+Prerequisite: Leadership 3+
+Spend focus equal to the targets you want to divide. Test
+Leadership vs. their highest
+Spiritual to make them hostile
+to each other.
+
+{PASSIV} Baleful
+To resist your influence, a character must spend additional
+focus equal to your tier.
+
+=== S. 106 (PDF 109) ===
+Mastermind Specialty
+
+The following talents, presented here in alphabetical
+order, appear in the Mastermind specialty on the Leader
+talent tree.
+
+Behind You!
+Prerequisite: Leadership 2+; Composed talent
+Activation: {REAKT}
+
+Honing your keen eye for danger and constant awareness of
+
+your surroundings, you skillfully anticipate threats and direct
+your allies out of harm’s way.
+
+When a willing ally you can sense and influence meets
+the conditions for the Avoid Danger or Dodge reaction,
+you can use that reaction as if you were in their space,
+spending the reaction and any focus costs on their
+behalf, and otherwise granting them the benefits of that
+action instead of you.
+Additionally, at the beginning of combat and at the
+start of each of your turns, you gain an additional {REAKT}
+,
+which you can use only for this talent’s effect.
+
+Composed
+Prerequisite: Decisive Command key talent
+Activation: {PASSIV}
+
+Through practiced composure, you push your limits
+
+without becoming distracted or losing track of threats.
+
+When you acquire this talent, your maximum and
+current focus increase by a number equal to your tier.
+When your tier increases by 1, your maximum and
+current focus do as well.
+
+I’ve Got Just the Thing
+Prerequisite: Deduction 3+; On My Signal talent
+Activation: {A1}
+
+You’ve been known to overpack, but you always have the
+
+right tool for the job—even when the job isn’t quite right.
+
+Once per scene, spend 1 focus to choose an item
+you don’t currently possess but reasonably could’ve
+obtained in the past, such as a piece of equipment,
+building blueprints, a letter, or something similar you
+can store on your person. You then produce that item
+from your belongings, as if you’d previously purchased
+or otherwise obtained it off-screen. If the item usually
+has a cost (as listed in chapter 7), you must also pay that
+cost when you use this talent to obtain that item. The
+GM is the final arbiter of what item you can produce.
+
+Master Plan
+Prerequisite: Deduction +1; Decisive Command key
+
+talent
+Activation: {A2}
+
+With a lot of forethought and a little luck, your master plan
+
+comes together like clockwork.
+
+Once per scene, you can reveal a master plan. Work with
+the GM to create an event (see “Events” in chapter 9)
+with a positive outcome for you and your allies. This
+Master Plan event represents your off-screen efforts to
+plan and bring a significant narrative boon to fruition.
+You can only have one such event active at a time.
+By default, your Master Plan has an event track with
+three Opportunity slots, which you and your allies can
+contribute to. When you create this event, you can
+choose to increase the event track by a number of slots
+up to your ranks in Deduction; this makes the event
+harder to trigger but more impactful. You and your allies
+can trigger it by filling the track before your next long
+rest. If not triggered by then, the event fails.
+For example, an event with three Opportunity slots
+might represent your efforts to ensnare your political
+rival in a social trap, depriving them of a key ally. An
+event with five Opportunity slots might represent your
+efforts to bribe an entire shift of guards to conveniently
+take a break at a specific time.
+
+On My Signal
+Prerequisite: Deduction 2+; Stick to the Plan talent
+Activation: {SPEZ}
+
+You and your crew are careful and efficient, preparing in
+
+advance so you can strike at the perfect moment.
+
+When you and your allies fill all Opportunity slots in
+your Master Plan event, you can choose not to trigger it
+immediately. Instead, during the current scene, you can
+decide to trigger it (no action required) after any test is
+resolved, or at the end of any character’s turn.
+
+Precise Command
+Prerequisite: Leadership 2+; Behind You! talent
+Activation: {SPEZ}
+
+You’ve already devised the means to your desired end and
+
+calculated every step along the way. Now you attentively
+guide your allies and follow through on your careful plan.
+
+When you make a Deduction, Leadership, or Lore test,
+you can spend 1 focus to roll your command die and add
+the result to your d20 roll.
+Additionally, when you acquire this talent, increase
+the size of your command die by one size (such as from
+a d4 to a d6).
+
+=== S. 107 (PDF 110) ===
+Smooth Execution
+Prerequisite: Leadership 3+; On My Signal talent
+Activation: {SPEZ}
+
+Few things are as satisfying as a well-executed plan. You and
+your allies bask in the thrill of triumph—it’ll be smooth
+sailing from here.
+
+When your Master Plan event triggers, you and each
+ally you can influence become Focused until the end
+of each target’s next turn.
+
+Stick to the Plan
+Prerequisite: Master Plan talent
+Activation: {REAKT}
+
+Malfunctions and missteps needn’t end in disaster if you think
+
+on your feet. With a little improvisation, you course-correct
+before a situation goes south.
+
+When you or an ally you can sense rolls a blank on a plot
+die, you can use this reaction and spend 2 focus to fill
+a slot in your Master Plan event, as if the roll were an
+Opportunity.
+
+Officer Specialty
+
+The following talents, presented here in alphabetical
+order, appear in the Officer specialty on the Leader
+talent tree.
+
+Authority
+Prerequisite: Lead an organization or have a patron
+
+who grants you authority over others; Confident
+Command talent
+Activation: {PASSIV}
+
+Your command experience helps you coordinate larger groups
+
+across greater distances.
+
+Your Leader talents that affect allies now have double
+the range (if they had one) and can affect up to twice as
+many allies as usual.
+
+Composed
+Prerequisite: Decisive Command key talent
+Activation: {PASSIV}
+
+Through practiced composure, you push your limits
+
+without becoming distracted or losing track of threats.
+
+When you acquire this talent, your maximum and
+current focus increase by a number equal to your tier.
+When your tier increases by 1, your maximum and
+current focus do as well.
+
+Confident Command
+Prerequisite: Leadership 2+; Customary Garb talent
+Activation: {SPEZ}
+
+You deliver your words with care and conviction, letting them
+
+resound in the hearts of those under your command.
+
+Before you make an Intimidation, Leadership, or
+Persuasion test, you can spend 1 focus to roll your
+command die and add the result to your d20 roll.
+Additionally, when you acquire this talent, increase
+the size of your command die by one size (such as from
+a d4 to a d6).
+
+Customary Garb
+Prerequisite: Through the Fray talent
+Activation: {PASSIV}
+
+You’ve worn your uniform or traditional clothing for so long
+
+that it feels like a second skin, freeing your movements and
+granting you a deep well of confidence.
+
+While you’re visibly wearing Presentable armor or
+clothing appropriate for your station, your Physical
+and Spiritual defenses increase by 2.
+
+General Demoux leads
+
+a training drill.
+
+=== S. 108 (PDF 111) ===
+Relentless March
+Prerequisite: Persuasion 3+; Confident Command
+
+talent
+Activation: {PASSIV}
+
+You invigorate your troops, helping them push through fear,
+
+pain, and exhaustion under the worst of conditions.
+
+After you use your Decisive Command on an ally, until
+the end of their next turn, their movement rate increases
+by 10 feet and they ignore the effects of the Exhausted,
+Slowed, and Surprised conditions.
+
+Synchronized Assault
+Prerequisite: Leadership 3+; Authority talent
+Activation: {A3}
+
+You observe a weakness in your enemy’s position, then direct
+
+your squad to focus their full power on a single crucial foe.
+
+Spend 2 focus to make a Leadership test against
+the Cognitive defense of an enemy you can sense.
+On a success, choose a number of allies up to your
+ranks in Leadership. On a failure, choose one ally
+you can influence. On the next turn of each of your
+chosen allies, they gain {A1} that can be spent only to
+Strike against that enemy. This Strike doesn’t count
+against their allowed number of Strike actions for
+the hands holding that weapon.
+
+Through the Fray
+Prerequisite: Persuasion 1+; Decisive Command key
+
+talent
+Activation: {A1}
+
+You skillfully spot opportunities to gain the upper hand,
+
+coordinating with your allies as they spring into action.
+
+Choose an ally you can influence within 20 feet of you.
+Before the end of your turn, they can use the Disengage
+or Gain Advantage action as {REAKT}
+.
+
+Well Supplied
+Prerequisite: Persuasion 2+; Composed talent
+Activation: {SPEZ}
+
+You adeptly move the wheels of the military machine,
+
+acquiring the supplies needed to keep your unit in
+fighting shape.
+
+When you make a test to requisition or allocate
+resources, you can spend 2 focus to add an
+Opportunity to the result.
+Additionally, when you acquire this talent,
+gain a utility expertise in Military Logistics.
+
+Politico Specialty
+
+The following talents, presented here in alphabetical
+order, appear in the Politico specialty on the Leader
+talent tree.
+
+Baleful
+Prerequisite: Rumormonger talent
+Activation: {PASSIV}
+
+With a severe stare, you crack the resolve of all but the
+
+most composed adversaries.
+
+To resist your influence, a character must spend
+additional focus equal to your tier.
+
+Cutthroat Tactics
+Prerequisite: Deception 1+; Decisive Command key
+
+talent
+Activation: {SPEZ}
+
+You’ve learned to take risks if you want to get results.
+When briefing your allies, sometimes you downplay the
+
+danger to increase their confidence—and to increase the
+chances they’ll prevail.
+
+Before an ally rolls your command die on a test,
+they can choose to instead raise the stakes on that
+test. If they do so and roll a Complication, you
+recover 1 focus.
+
+Grand Deception
+Prerequisite: Deception 3+; Shrewd Command talent
+Activation: {A3}
+
+With great forethought and misdirection, you spread a rumor
+
+that even your allies assume to be true. When you later
+reveal the truth behind your ruse, your enemies are thrown
+into disarray.
+
+Spend 3 focus to make a DC 15 Deception test.
+On a success, choose a detail you established
+since the start of the last scene and reveal that it
+was actually a ruse. This ruse must be plausible.
+For example, it’s reasonable to reveal you hid a
+powerful artifact in a different place than you
+previously said, or to reveal you moved your army
+east instead of west. It’s not reasonable to reveal that
+a mundane item is actually a priceless artifact, nor
+to suddenly declare you recruited an army when
+you previously said you had no allies in the region.
+The GM is the final arbiter of what sort of ruse
+you can reveal.
+
+=== S. 109 (PDF 112) ===
+Rumormonger
+Prerequisite: Have a patron; Cutthroat Tactics talent
+Activation: {SPEZ}
+
+In social circles where rumors swirl and eddy, your patron’s
+
+name creates vast ripples.
+
+When you make a test to spread misinformation
+or gather rumors, you can spend 2 focus to add an
+Opportunity to the result.
+Additionally, when you acquire this talent, gain a
+utility expertise in Scandal.
+
+Set at Odds
+Prerequisite: Leadership 3+; Baleful talent
+Activation: {A2}
+
+Envy, greed, suspicion—to you, these are mere tools, useful
+
+for igniting rivalries between rival factions or dividing your
+foes in the heat of battle.
+
+Choose two or more characters you can influence and
+spend that much focus to seed division among them.
+Describe a potential source of conflict (such as suspicion
+or jealousy), then make a Leadership test (DC equals
+highest Spiritual defense among those targets). On a
+success, you influence each target to become hostile
+toward the other targets, which sparks an argument,
+combat, or other conflict until they find a way to
+resolve it.
+A target can resist this influence, but after they
+do, they lose additional focus equal to your ranks in
+Leadership. If only some of the targets resist influence,
+the others remain hostile, but their conflict might
+become easier to resolve.
+
+Shrewd Command
+Prerequisite: Leadership 2+; Rumormonger talent
+Activation: {SPEZ}
+
+With a biting word or strategic glance, you cut to the heart
+
+of a conversation.
+
+Before you make a Deception, Insight, or Leadership
+test, you can spend 1 focus to roll your command die
+and add the result to your d20 roll.
+Additionally, when you acquire this talent, increase
+the size of your command die by one size (such as from
+a d4 to a d6).
+
+Tactical Ploy
+Prerequisite: Decisive Command key talent
+Activation: {A1}
+
+Through clever omissions and false implications, you under­
+
+mine your enemy’s confidence and force them to question their
+own defenses.
+
+Make a Deception test against the Cognitive defense of
+an enemy you can influence. On a success, your target
+loses one {REAKT}
+and gains a disadvantage on their next
+cognitive or spiritual test.
+A target can resist this influence, but after they do,
+you gain an advantage on your next test targeting them
+before the end of your next turn.
+
+Well Dressed
+Prerequisite: Rumormonger talent
+Activation: {SPEZ}
+
+You cleverly match your outfits to the occasion, always
+
+making the perfect statement.
+
+While visibly wearing Presentable armor or fashionable
+clothing, you gain an advantage on the first Deception,
+Leadership, or Persuasion test you make during
+each scene.
+Additionally, when you acquire this talent, gain
+a cultural expertise in Fashion.
+
+Edgard “Breeze” Ladrian,
+Brass Misting and Politico.
+
+=== S. 110 (PDF 113) ===
+Scholar
+
+Heroic Path
+
+Ever chasing the next discovery, Scholars balance the
+confidence to pursue their ideas alongside the humility
+to pivot when needed. Their passion for their craft fuels
+long hours in ash-laden fields or in workshops that smell
+of gunpowder and half-eaten sandwiches. Never content
+with a basic understanding of the world, Scholars
+constantly explore, learn, and build. No curiosity is
+meritless; unexpected topics yield great breakthroughs.
+The double-edged sword of scientific advancement
+both propels civilizations forward and threatens to
+bring them crashing down. Prestigious Scholars align
+themselves with entities who provide ample resources
+for conducting research—and some of these Scholars do
+so with little concern for their patron’s motives. Others
+feel protective of their work and prefer to save their best
+inventions for those they deem worthy.
+
+Scholar Specialty
+
+The Scholar path presents talents in three specialties:
+
+Strategist. Wielding cleverness like a blade, Strategists
+
+plan ahead and take their enemies by surprise.
+Surgeon. Making split-second life or death decisions,
+
+Surgeons rely on their extensive training and steady
+hands to save lives.
+Inventor  Era 2 . Always tinkering with new parts,
+
+Inventors take pride in optimizing and embellishing
+their creations. (Only available in Era 2.)
+
+Building a Scholar
+
+The following “Scholars of Scadrial” section suggests
+example builds for iconic characters. If you have a
+different idea in mind, consider these general tips
+for building an effective Scholar:
+
+Attributes. It’s usually a good idea to prioritize
+
+Intellect, then Presence plus either Speed or Strength
+(depending on your desired combat functionality).
+Skills. Useful skills include Crafting, Deduction, Lore,
+
+and Medicine.
+Other Heroic Paths. The Hunter and Leader paths
+
+make excellent multi-path choices.
+Rewards. When choosing rewards, you can’t go
+
+wrong with a wealthy patron to fund your research,
+a companion to test your inventions, or an
+Allomantic grenade.
+
+Scholars of Scadrial
+
+If you’d like to draw on the Mistborn novels for
+inspiration, consider these builds for iconic Scholar
+characters.
+
+Elendel Inventor  Era 2
+
+New possibilities lie around every corner in Elendel
+City. Due to rapid industrialization and major leaps
+in technology, such as the introduction of electricity,
+inventors are fueled to challenge the status quo in every
+sector. Whether specialty gunsmiths or innovators of
+nifty gadgets designed to assist Allomancers, Elendel
+City inventors leave no stone unturned in their
+pursuit of advancement and optimization. Some chase
+fleeting notoriety, others chase an elusive feeling of
+self-satisfaction, but every innovator has an insatiable
+appetite for the next big breakthrough.
+Building an Elendel Inventor. Choose human
+ancestry, the Elendel cultural expertise, and one
+other cultural expertise. Start with high Intellect and
+Presence. In addition to the Lore skill rank you gain
+from Scholar, put 2 ranks into Crafting, and put 1 rank
+into Deduction and Persuasion.
+For your Erudition (Scholar Key) talent, choose
+a field of specialty (such as Electricity, Machinery,
+or Structural Engineering) as your bonus expertise,
+and put your bonus skill ranks into Crafting and Lore.
+Use your human ancestry to choose the Proficient
+Operator talent from the Inventor specialty. Finally,
+choose the Artisan starting kit.
+As you level up, choose the Hasty Adjustment talent,
+and work toward It’s in Here Somewhere.
+
+Terris Historian  Era 1
+
+In the Terris tradition, archivists work to preserve
+history, religions, and other precious cultural
+information, despite the Lord Ruler actively opposing
+the conservation and distribution of such knowledge.
+These historians strive to share what they know about
+the world as it was before the Final Empire, hoping such
+a world can someday be restored. Their curiosity and
+intelligence drive their quest to learn. Some serve the
+Synod, but every Terris historian serves the future they
+wish to see for all Scadrial.
+Building a Terris Historian. Choose human
+ancestry, the Terris Dominance cultural expertise, and
+one other cultural expertise. Start with a high Intellect
+and Willpower. In addition to the Lore skill rank you
+gain from Scholar, put 2 ranks into Discipline, and put
+1 rank into Deduction and Insight.
+For your Erudition (Scholar Key) talent, choose
+a historical topic (such as Folklore, Ancient Religions,
+
+=== S. 111 (PDF 114) ===
+or Pre-Ascension Kingdoms) as your bonus expertise,
+and put your bonus skill ranks into Discipline and Lore.
+Use your human ancestry to choose the Strategize
+talent from the Strategist specialty. Finally, choose the
+Researcher starting kit.
+As you level up, choose the Composed and Deep
+Contemplation talents from the Strategist specialty.
+If you want to become a Keeper, consider taking talents
+from the Feruchemist path in chapter 5, starting with
+the Feruchemist Heritage key talent.
+
+Kandra Surgeon  Era 2
+
+Doctors consider various systems in a body and how
+they interconnect. Many study charts and cadavers to
+understand how these systems work, but in rare cases,
+some doctors prefer to digest their knowledge more
+literally. Kandra surgeons learn their trade by reverse-
+engineering bodies from bones. Using their experience
+creating organs, veins, muscles, and more, they innovate
+ways to repair injuries and fortify their mortal patients.
+
+Building a Kandra Surgeon. Choose kandra
+ancestry, the Kandra Homeland cultural expertise,
+and one other cultural expertise. Start with high
+Intellect and Presence. In addition to the Lore skill
+rank you gain from Scholar, put 2 ranks into Medicine,
+and put 1 rank into Deception and Deduction.
+For your Erudition (Scholar Key) talent, choose
+an aspect of the human anatomy (such as Skeletal
+System, Muscular System, or Digestive System) as
+your bonus expertise, and put your bonus skill ranks
+into Deduction and Medicine. Finally, choose the
+Artisan starting kit.
+As you level up, choose the Field Medicine and
+Emotional Intelligence talents from the Surgeon
+specialty (putting Emotional Intelligence’s bonus skill
+rank into Persuasion), and work toward Anatomical
+Insight and Resuscitation.
+
+Wax and Steris experiment with Harmonium.
+
+=== S. 112 (PDF 115) ===
+{SPEZ} 
+Erudition (Scholar Key)
+
+Temporarily gain a cultural or utility expertise and a
+rank in two non-Invested cognitive skills. Reassign
+these after a long rest with library access.
+
+Inventor  Era 2
+
+{PASSIV} Proficient Operator
+When you’re under pressure
+but doing something you’re
+practiced at, you can use the
+Interact action instead of Use
+a Skill.
+
+{A1} Hasty Adjustment
+Prerequisite: Crafting 1+
+Test Crafting to create a
+trap or to improve a tool or
+machine, and combine components to gain an advantage.
+You can use Survival to forage
+for scrap.
+
+{REAKT} Acute Scrutiny
+Prerequisite: Lore 2+
+When a character uses an
+object, spend 1 focus and test
+Crafting vs. Cognitive. On
+success, it doesn’t function.
+
+{PASSIV} Gunsmith
+Prerequisite: Crafting 2+
+Gain Munitions Crafting
+expertise. When crafting, your
+Opportunity range expands
+by 2 and your material cost is
+halved.
+
+It’s in Here Somewhere
+Prerequisite: Crafting 2+
+Test Crafting to assemble a
+needed item from spare parts.
+
+{REAKT} Out of a Jam
+Prerequisite: Lore 2+
+Spend 1 focus to reload a
+weapon or to test Crafting
+to repair it.
+
+{PASSIV} Modern Marveller
+Prerequisite: Crafting 3+
+Gain Automobile Mechanic
+expertise, and gain a car with
+a hidden compartment.
+
+★ Detonation Expert
+
+Prerequisite: Lore 3+
+Gain Dynamite expertise. You
+can test Lore to attack with
+dynamite. Gain {A1} to Interact
+with, Disengage from, or Move
+away from an explosive.
+
+=== S. 113 (PDF 116) ===
+Scholar
+
+Heroic Path
+
+Strategist
+
+★ Strategize
+
+Prerequisite: Deduction 1+
+After you Gain Advantage
+using an Erudition skill,
+grant that advantage to an
+ally. Spend 2 focus to also
+prevent the target from using
+reactions against that ally.
+
+{PASSIV} Mind and Body
+Gain a weapon expertise.
+Gain an additional skill from
+Erudition. You can now choose
+physical skills with Erudition.
+
+{PASSIV} Composed
+Increase your max and current
+focus by your tier.
+
+{PASSIV} Know Your Moment
+Prerequisite: Deduction 2+
+Your defenses increase by 2
+from the start of each round
+until you take your turn.
+
+2 Deep Contemplation
+Prerequisite: Lore 2+
+Reassign up to 2 skills and
+expertises from Erudition.
+
+{PASSIV} Keen Insight
+After you Gain Advantage, the
+target must resist your influence or gain a disadvantage
+on their next test.
+
+{REAKT} Contingency
+Prerequisite: Lore 3+
+Spend 2 focus to remove {KOMP}
+from the test of an ally within
+20 feet.
+
+2 Turning Point
+Prerequisite: Deduction 3+
+Spend 2 focus to test
+Deduction vs. Cognitive of
+the enemy leader, gaining an
+advantage on a slow turn. On
+success, you and your allies
+gain {A1} on your next turns.
+
+surgeon
+
+{A1} Field Medicine
+Prerequisite: Medicine 1+
+Spend 1 focus and test
+Medicine (DC 15) to heal
+a conscious character. On
+success, add your ranks in
+Medicine to their recovery die.
+
+{PASSIV} Emotional
+
+Intelligence
+Gain Diagnosis expertise.
+Gain an additional skill from
+Erudition. You can now choose
+spiritual skills with Erudition.
+
+★ Anatomical Insight
+
+When you hit with an unarmed
+attack, spend 1 focus or {OPP}
+to
+make the target Exhausted
+[− half your ranks in Medicine].
+
+{PASSIV} Collected
+Increase your Cognitive and
+Spiritual defenses by 2.
+
+{FREI} Swift Healer
+Prerequisite: Medicine 2+
+Use Field Medicine as {FREI} .
+Your healing abilities restore
+additional health equal to your
+ranks in Medicine.
+
+{PASSIV} Applied Medicine
+Prerequisite: Lore 2+
+Your healing abilities restore
+additional health equal to your
+ranks in Lore.
+
+★ Ongoing Care
+
+Prerequisite: Lore 3+
+Gain Mental Health Care
+expertise. During a rest, test
+Medicine (DC 10) to remove
+one condition from an injured
+ally.
+
+★ Resuscitation
+
+Prerequisite: Medicine 3+
+Spend 3 focus when using
+Field Medicine to revive an
+Unconscious character or one
+who died recently.
+
+icon meaning
+{A1}
+1 action
+{A2}
+2 actions
+{A3}
+3 actions
+{FREI}
+Free action
+{REAKT}
+Reaction
+{SPEZ}
+Special activation
+{PASSIV}
+Always active
+
+=== S. 114 (PDF 117) ===
+Scholar Key Talent
+
+The Scholar key talent, Erudition, unlocks access to the
+Scholar specialties.
+Starting Skill: Lore. If you choose Scholar as your
+starting path, gain a free skill rank in Lore.
+
+Erudition (Scholar Key)
+Prerequisite: none
+Activation: {SPEZ}
+
+You’ve conditioned your mind to quickly assimilate,
+
+archive, and recall information. After a brief but intensive
+study, you can navigate your newest areas of focus with
+impressive proficiency.
+
+When you acquire this talent, you become adroit at
+mental organization. Choose one cultural or utility
+expertise you don’t already have, and choose two different cognitive skills that aren’t Invested skills.
+When you make a test, you count as having the
+chosen expertise, and you count as having one
+additional rank of each of the chosen skills.
+You can use this talent to gain skill ranks even if they
+exceed your usual maximum for skill ranks. This talent’s
+expertise and skill ranks are temporary and don’t count
+toward prerequisites.
+After a long rest during which you had access to a
+library, you can reassign any expertises and skill ranks
+granted by this talent. Follow the same rules to choose
+them as you did when you gained this talent.
+
+Inventor Specialty  Era 2
+
+The following talents, presented here in alphabetical
+order, appear in the Inventor specialty on the Scholar
+talent tree. (This specialty is only available in Era 2.)
+
+Acute Scrutiny
+Prerequisite: Lore 2+; Proficient Operator talent or
+
+Hasty Adjustment talent
+Activation: {REAKT}
+
+Your expert eye quickly spots shoddy construction and mal­
+
+functions waiting to happen. Through misdirection or outright
+sabotage, you ensure misfortune strikes at the perfect moment.
+
+When a character you can sense attempts to use a
+non-Invested object that either belongs to them or that
+was present at the start of the scene, you can use this
+reaction and spend 1 focus to make a Crafting test
+against that character’s Cognitive defense. On a success,
+the item is no longer functional; the GM determines
+what happens when it malfunctions.
+
+Detonation Expert
+Prerequisite: Lore 3+; Out of a Jam talent
+Activation: {SPEZ}
+
+Danger doesn’t dampen your flair for dramatics, but it
+
+certainly keeps you quick on your feet. Nothing lights a fire
+under you like a fire under you.
+
+When you start your turn within 30 feet of an undetonated explosive you can sense, you gain {A1} , which you can
+use only to Interact with the explosive or to Disengage
+or Move away from it.
+Additionally, when you make an attack test with
+dynamite, you can use Lore instead of Heavy Weaponry.
+Finally, when you acquire this talent, gain the
+Dynamite weapon expertise.
+
+Gunsmith
+Prerequisite: Crafting 2+; Proficient Operator talent
+
+or Hasty Adjustment talent
+Activation: {PASSIV}
+
+Crafting firearms with bells and whistles is a fickle art but
+one you have an affinity for.
+
+When you make a test to craft an item, your Opportunity range on that test expands by 2, and any cost to
+acquire raw materials is reduced by half.
+Additionally, when you acquire this talent, gain the
+Munitions Crafting utility expertise, which you can
+use to invent firearms using prototype designs (see
+“Inventing Firearms” in chapter 7).
+
+Hasty Adjustment
+Prerequisite: Crafting 1+; Erudition key talent
+Activation: {A1}
+
+You’re a master of improvisational mechanics, even when
+
+time is tight. Where others see rubbish, you see a treasure
+trove of possibilities.
+
+Make a Crafting test either to improvise a trap or similar
+device, or to alter or improve a tool or machine’s utility
+beyond what’s typically possible. You can combine
+components of another tool or machine you have to gain
+an advantage on this test. On a success, work with the
+GM to determine the new item’s effect.
+Additionally, when you acquire this talent, you learn
+to use the Survival skill to forage for scrap materials and
+spare parts while in an industrial area such as a city.
+
+=== S. 115 (PDF 118) ===
+For example, you might Interact to accomplish one
+of the following tasks in a stressful situation:
+
+◆Tie a complex knot.
+
+◆Write and pass a note.
+
+◆Operate a vehicle.
+
+◆Engage multiple buttons or levers.
+
+◆Look something up in a book.
+
+◆Count currency.
+
+◆Load delicate cargo.
+
+The GM decides whether you can use this talent to
+meaningfully contribute to an endeavor.
+Strategist Specialty
+
+The following talents, presented here in alphabetical
+order, appear in the Strategist specialty on the Scholar
+talent tree.
+
+Composed
+Prerequisite: Strategize talent
+Activation: {PASSIV}
+
+Through practiced composure, you push your limits without
+
+becoming distracted or losing track of threats.
+
+When you acquire this talent, your maximum and
+current focus increase by a number equal to your tier.
+When your tier increases by 1, your maximum and
+current focus do as well.
+
+Contingency
+Prerequisite: Lore 3+; Composed talent
+Activation: {REAKT}
+
+History is strewn with the debris of those who failed to learn
+
+from the past. You’re determined not to join them, so you
+prepare for anything that might derail your plans.
+
+After an ally you can influence within 20 feet of you
+rolls a Complication, you can use this reaction and
+spend 2 focus to remove a Complication from their test.
+
+Deep Contemplation
+Prerequisite: Lore 2+; Composed talent
+Activation: {A2}
+
+You methodically search your mental archives for facts and
+
+information to help resolve your current situation.
+
+Reassign up to 2 of the skills and expertises gained
+from your Erudition.
+
+It’s in Here Somewhere
+Prerequisite: Crafting 2+; Acute Scrutiny talent
+Activation: {A3}
+
+Your bag is full of random creations, but moments like this
+
+demonstrate exactly why you haul everything around.
+
+You attempt to create an item that would be useful in
+this scene, either using materials you have on hand or
+common materials you have enough boxings to purchase
+(as if you’d purchased them in an earlier scene). Make
+a Crafting test to determine whether you succeed; for
+most items, the DC for this test is 15, but if you’re using
+nonstandard materials, the DC is 20 (see “Crafting Items
+with Nonstandard Materials” in chapter 7).
+
+Modern Marveller
+Prerequisite: Crafting 3+; It’s in Here Somewhere
+
+talent
+Activation: {PASSIV}
+
+You’re a connoisseur of modern conveniences. From the
+
+workshop to the road, there’s no stopping you.
+
+When you acquire this talent, gain the Automobile
+Mechanic utility expertise and a car (see “Vehicles”
+in chapter 7) with a hidden compartment. This secret
+storage compartment can hide an object that’s up to
+one-quarter of the car’s volume.
+
+Out of a Jam
+Prerequisite: Lore 2+; Gunsmith talent
+Activation: {REAKT}
+
+Tending to firearms has become second nature. You coolly
+
+attend to weapon malfunctions without missing a beat.
+
+After a weapon within your reach runs out of loaded
+ammunition or breaks, you can use this reaction and
+spend 1 focus to reload the weapon or make a Crafting
+test to repair it.
+
+Proficient Operator
+Prerequisite: Erudition key talent
+Activation: {PASSIV}
+
+You easily complete tasks that would frazzle others while
+
+under pressure.
+
+When you attempt a complex task under pressure,
+you don’t have to Use a Skill and succeed on a test if
+it’s a task you could reliably and quickly complete in
+a more relaxing situation. Instead, you can use the
+Interact action as if you weren’t acting under pressure.
+
+=== S. 116 (PDF 119) ===
+Turning Point
+Prerequisite: Deduction 3+; Contingency talent
+Activation: {A2}
+
+Battles often pivot on a single crucial moment. Through
+
+studying the history of warfare, you learn to identify such
+opportunities and gain the upper hand.
+
+Once per scene, you can spend 2 focus to find a weakness in an opposing group’s strategy. Make a Deduction
+test against the Cognitive defense of the top-ranking
+enemy leader in this scene; to target this leader, you
+must be able to sense them. If you took a slow turn,
+you gain an advantage on this test. On a success, you
+and your allies you can influence gain an additional {A1}
+on your next turns.
+Surgeon Specialty
+
+The following talents, presented here in alphabetical
+order, appear in the Surgeon specialty on the Scholar
+talent tree.
+
+Keen Insight
+Prerequisite: Deep Contemplation talent
+Activation: {PASSIV}
+
+Everyone has weaknesses—and you have a knack for
+
+uncovering and exploiting them.
+
+After you succeed on a test to Gain Advantage, you
+exploit one of your target’s crucial traits, strengths, or
+flaws. Unless the target resists your influence, they gain
+a disadvantage on their next test during this encounter.
+
+Know Your Moment
+Prerequisite: Deduction 2+; Mind and Body talent
+Activation: {PASSIV}
+
+Conflict follows its own beat, rising and falling as powers
+struggle for dominance. Your knowledge of strategy, rhetoric,
+and history guides you on when to act for greatest effect.
+
+After the beginning of each round, each of your
+defenses increases by 2 until the start of your turn.
+
+Mind and Body
+Prerequisite: Erudition key talent
+Activation: {PASSIV}
+
+You expand your intensive studies to include martial arts
+
+and fitness in addition to the cerebral arts.
+
+When you acquire this talent, your Erudition
+talent grants you an additional skill, and you can
+use Erudition to choose physical skills that aren’t
+Invested skills.
+Additionally, gain one weapon expertise of
+your choice.
+
+Strategize
+Prerequisite: Deduction 1+; Erudition key talent
+Activation: {SPEZ}
+
+You carefully observe and assess your problem from novel
+
+angles, creating a cunning plan to remove an obstacle, gain
+the edge, or counter a foe’s next move.
+
+After you succeed on a test to Gain Advantage using
+a skill gained from your Erudition, you can choose an
+ally you can influence (no action required). That ally
+gains the benefits of your Gain Advantage action
+instead of you. When you use this talent, you can
+also spend 2 focus to prevent the target of your Gain
+Advantage from using reactions against the ally you
+chose until the end of your next turn.
+
+Ashweather Cett, Strategist.
+
+=== S. 117 (PDF 120) ===
+Anatomical Insight
+Prerequisite: Field Medicine talent
+Activation: {SPEZ}
+
+Your anatomical knowledge aids you in striking vital points
+
+to incapacitate enemies while minimizing permanent harm.
+
+When you hit a target of your size or smaller with an
+unarmed attack, you can spend 1 focus or {OPP}
+to apply
+the Exhausted condition to your target. The penalty
+applied by this condition equals half your ranks in
+Medicine, rounded up.
+
+Applied Medicine
+Prerequisite: Lore 2+; Collected talent
+Activation: {PASSIV}
+
+You’ve studied chemistry, anatomy, social behavior, and
+
+much more. Thanks to this broad foundation, you practice
+the complex art of healing with flexibility and confidence.
+
+When you cause a character to recover health, they
+recover additional health equal to your ranks in Lore.
+
+Collected
+Prerequisite: Emotional Intelligence talent
+Activation: {PASSIV}
+
+You remain mindful of your immediate goals without losing
+
+sight of your deeper value, staying even-keeled amid chaos.
+
+When you acquire this talent, increase your Cognitive
+and Spiritual defenses by 2.
+
+Emotional Intelligence
+Prerequisite: Erudition key talent
+Activation: {PASSIV}
+
+You hone your intuition and understanding of others,
+
+enabling you to spot easy-to-miss signs of hidden symptoms
+and complicated feelings.
+
+When you acquire this talent, your Erudition talent
+grants you an additional skill, and you can use Erudition
+to choose spiritual skills that aren’t Invested skills.
+Additionally, you gain a utility expertise in Diagnosis.
+
+Field Medicine
+Prerequisite: Medicine 1+; Erudition key talent
+Activation: {A1}
+
+You treat a comrade’s minor wound by bandaging their
+
+wound, applying salves, or resetting a dislocated joint.
+
+Spend 1 focus to make a DC 15 Medicine test to treat a
+conscious willing character within your reach, and roll
+the target’s recovery die as part of this test. You gain a
+disadvantage if you’re treating yourself. On a success,
+your target recovers health equal to the result of their
+recovery die + your ranks in Medicine. On a failure,
+your target only recovers health equal to the result of
+their recovery die.
+
+Ongoing Care
+Prerequisite: Lore 3+; Swift Healer talent
+Activation: {SPEZ}
+
+Medical care can be an arduous process that requires patience
+
+and periodic reassessment. You’ve studied the connection
+between physical and mental health, learning to support both
+on the long road to recovery.
+
+You can forgo the usual benefits of a short or long rest
+to instead spend that time treating an ally within your
+reach. After that rest, make a DC 10 Medicine test,
+increasing the difficulty by 5 for each injury the target
+has beyond the first. On a success, you remove a single
+condition or similar effect caused by one of the target’s
+injuries (but the injury itself remains until healed).
+A target can’t benefit from this talent more than once
+every 24 hours (or 1 day).
+Additionally, when you acquire this talent, gain a
+utility expertise in Mental Health Care.
+
+Resuscitation
+Prerequisite: Medicine 3+; Swift Healer talent
+Activation: {SPEZ}
+
+You efficiently treat a mortally wounded creature, seeking
+
+to pull them back from the brink by applying a tourniquet,
+administering an antidote, or even restarting failed organs.
+
+You can use your Field Medicine talent to attempt to
+resuscitate a fallen character. When you do, spend 3
+focus (instead of 1) to target a character within your
+reach who is Unconscious or who died within a number
+of rounds equal to your ranks in Medicine.
+That talent’s test DC increases by 5 for each injury
+the target has beyond the first. On a failure, the target
+doesn’t recover health. On a success, the target recovers
+health as usual for that talent, and if they were dead,
+they return to life. If they were Unconscious, they can
+choose to remove that condition.
+
+Swift Healer
+Prerequisite: Medicine 2+; Field Medicine talent
+Activation: {FREI}
+
+Your practiced hands quickly dress wounds, even as the tides
+
+of battle ebb and flow around you.
+
+You can use your Field Medicine as {FREI} .
+Additionally, when you acquire this talent, you
+become more skilled in healing. When you use an ability
+that restores health to another character, they recover
+additional health equal to your ranks in Medicine.
+
+=== S. 118 (PDF 121) ===
+Warrior
+
+Heroic Path
+
+Scadrial is an ever-evolving battlefield where Warriors
+display legendary prowess under the shadow of ashfall
+or skyscraper. Though combat requires much action,
+success starts in the mind. Victory requires not only
+aggression, but endurance and adaptability; a Warrior
+trains in all three until their instincts are sharper than
+their opponent’s blade.
+A good Warrior knows what they’re fighting for.
+Where others fuss over grand declarations or elaborate
+schemes, Warriors affirm their beliefs with physical
+force. Staring down death only makes them mightier,
+and when they meet their end, they do so in a blaze
+of glory.
+
+Warrior Specialty
+
+The Warrior path presents talents within three
+specialties:
+
+Brawler. With quick reflexes and a hands-on approach,
+
+Brawlers relish the challenge of being outnumbered.
+Gunslinger  Era 2 . A firefight can easily devolve into a
+
+numbers game, and Gunslingers figure that two guns
+are better than one. (Only available in Era 2.)
+Soldier. Refusing to abandon hope, Soldiers trust the
+
+direction of their leaders and bravely fight alongside
+their peers.
+
+Building a Warrior
+
+The following “Warriors of Scadrial” section suggests
+example builds for iconic characters. If you have a
+different idea in mind, consider these general tips for
+building an effective Warrior:
+
+Attributes. It’s usually a good idea to prioritize
+
+Speed and Strength, then consider Awareness and
+Willpower.
+Skills. Useful skills for warriors include Agility,
+
+Athletics, Discipline, Light Weaponry, Heavy
+Weaponry, Intimidation, Leadership, and Persuasion.
+Other Heroic Paths. The Leader and Hunter paths
+
+make excellent multi-path choices.
+Rewards. When choosing rewards, you can’t go wrong
+
+with a koloss blade, an iron Hemalurgic spike, or a
+companion to fight alongside you.
+
+Warriors of Scadrial
+
+If you’d like to draw on the Mistborn novels for
+inspiration, consider these builds for iconic Warrior
+characters.
+
+Skaa Mercenary  Era 1
+
+Not all soldiers fight for what they believe in. Some
+skaa recruits join the Suppression Campaigns of
+the Lord Ruler—usually not out of loyalty, but out
+of a simple need to survive. Seen as traitors by their
+people, these mercenaries receive combat training
+otherwise inaccessible to them. They fight under the
+banner of the Final Empire, but in some cases, they
+secretly work against it, biting the cruel hand that feeds
+them. Knowing your enemy is important, and skaa
+mercenaries try to make the best of the bad hand they
+were dealt.
+Building a Skaa Mercenary. Choose human
+ancestry, the Skaa cultural expertise, and one other
+cultural expertise. Start with high Speed and Strength.
+In addition to the Athletics skill rank you gain from
+Warrior, put 2 ranks into Discipline, and put 1 rank
+into Heavy Weaponry and Light Weaponry.
+In addition to the Vigilant Stance (Warrior Key)
+talent, use your human ancestry to choose the Combat
+Training talent from the Soldier specialty. Finally,
+choose the Mercenary starting kit.
+As you level up, consider the Formation Drills talent.
+
+Gang Muscle  Era 2
+
+In criminal enterprises, fear is a currency that buys
+loyalty from colleagues and submission from enemies.
+Gangs rely on their muscle to effectively convey and
+enforce their expectations, and when warring factions
+call each other’s bluffs, their gang muscle settles the
+score. A skirmish isn’t just a form of conflict resolution;
+it’s a standing message.
+Building a Gang Muscle. Choose human or
+koloss-blooded ancestry, the Underworld cultural
+expertise, and one other cultural expertise. Start
+with high Strength and Willpower. In addition to
+the Athletics skill rank you gain from Warrior, put
+2 ranks into Intimidation, and put 1 rank into Athletics
+and Thievery.
+In addition to the Vigilant Stance (Warrior Key)
+talent, if you’re human, use your bonus talent to choose
+the Grappler’s Stance talent from the Brawler specialty;
+if you’re koloss-blooded, acquire that talent at a later
+level. Finally, choose the Underworld starting kit.
+As you level up, consider the Baleful talent.
+
+=== S. 119 (PDF 122) ===
+Roughs Enforcer  Era 2
+
+Life as a bounty hunter in the Roughs is charged with
+excitement and danger. Sometimes, a sense of moral
+superiority is the only thing setting these enforcers apart
+from the outlaws they hunt. Every Roughs enforcer has
+a reputation to uphold, so some add a little panache to
+boot. In the Roughs, justice is as wild as the land, and
+every day is an adventure.
+Building a Roughs Enforcer. Choose human
+or koloss-blooded ancestry, the Roughs cultural expertise, and one other cultural expertise. Start with high
+Awareness and Speed. In addition to the Athletics skill
+rank you gain from Warrior, put 2 ranks into Light
+Weaponry, and put 1 rank into Deduction and Insight.
+In addition to the Vigilant Stance (Warrior Key)
+talent, if you’re human, use your ancestry to choose
+the Fire Discipline talent from the Gunslinger specialty;
+if you’re koloss-blooded, acquire that talent at a later
+level. Finally, choose the Mercenary starting kit.
+As you level up, work toward the Twin Weapon
+Stance talent.
+
+Garrison soldiers charge into the fray.
+
+Warrior Key Talent
+
+The Warrior key talent, Vigilant Stance, unlocks access
+to the Warrior specialties.
+Starting Skill: Athletics. If you choose Warrior
+as your starting path, gain a free skill rank in Athletics.
+
+Vigilant Stance (Warrior Key)
+Prerequisite: none
+Activation: {A1}
+
+You study special fighting styles to face various foes and
+
+strategies. The most basic of these postures emphasizes
+alertness and quick responses to oncoming threats.
+
+When you acquire this talent, you learn to use stances.
+You begin with Vigilant Stance, which you can
+enter as {A1} :
+
+Vigilant Stance. While in this stance, reduce the focus
+
+cost of your Dodge and Reactive Strike reactions
+by 1. Additionally, you can enter another stance
+you know as ▷.
+
+You can enter a stance you know by using that talent’s
+stated number of actions. Your stance ends if you
+
+=== S. 120 (PDF 123) ===
+{A1} Vigilant Stance (Warrior Key)
+
+Enter Vigilant Stance: Reduce the focus cost of Dodge
+and Reactive Strike by 1, and you can enter other
+stances as ▷.
+
+brawler
+
+{A1} Grappler’s Stance
+Prerequisite: Intimidation 1+
+Enter Grappler’s Stance: Gain
+an advantage on Athletics
+tests. Grapple or Shove as {A1}
+. Enemies within reach must
+spend an additional {A1} to draw
+a weapon or attack with a
+ranged weapon.
+
+{PASSIV} Surefooted
+Your movement increases
+by 10. Reduce damage from
+falling and dangerous terrain
+by twice your tier.
+
+{PASSIV} Baleful
+To resist your influence, a character must spend additional
+focus equal to your tier.
+
+{REAKT} Roll With the
+Punches
+Prerequisite: Athletics 2+
+After you’re hit or grazed,
+move up to half your
+movement without triggering
+Reactive Strikes.
+
+{A1} Bruiser’s Stance
+Prerequisite: Intimidation 2+
+Enter Bruiser’s Stance: Your
+Physical defense increases
+by 1 per enemy within reach,
+and Reactive Strikes with an
+unarmed strike or improvised
+weapon don’t cost {REAKT}
+.
+
+★ Pulse of Battle
+
+Before being grazed, choose one:
+
+◆Increase your deflect by 1
+
+and recover 1 focus.
+
+◆Spend 2 focus to gain an
+
+additional ↻.
+
+★ Battle-Hardened
+
+Prerequisite: Athletics 3+
+When its result is lower than
+your ranks in Athletics, you can
+reroll a recovery die, a damage
+die for an unarmed attack
+or improvised weapon, or an
+injury roll’s d20.
+
+{REAKT} Wallop
+Prerequisite: Intimidation 3+
+After an enemy misses or
+grazes you, spend 2 focus
+to move up to half your
+movement, then make an
+unarmed attack vs. Spiritual,
+dealing extra damage and
+ignoring deflect.
+
+=== S. 121 (PDF 124) ===
+Warrior
+
+Heroic Path
+
+Soldier
+
+2 Cautious Advance
+Prerequisite: Discipline 1+
+Move up to half your movement, ignoring difficult terrain,
+then gain 2 to Brace or Gain
+Advantage.
+
+{SPEZ} Combat Training
+Gain expertise in a weapon,
+armor, and Military Life. Once
+per round, graze without
+spending focus.
+
+{PASSIV} Defensive Position
+Prerequisite: Athletics 2+
+The Brace action adds two
+disadvantages to attacks
+against you, instead of one,
+and allies can Brace behind
+your shield.
+
+2 Devastating Blow
+Prerequisite: Athletics 3+
+Make a melee weapon attack
+vs. Physical, rolling an extra
+2d8 damage.
+
+{PASSIV} Formation Drills
+Prerequisite: Discipline 2+
+Allies within 10 feet who Brace
+gain the benefits of your
+Defensive Position.
+
+{PASSIV} Hardy
+Gain +1 max health per level
+(including previous levels).
+
+{PASSIV} Wary
+Prerequisite: Discipline 3+
+You can’t be Surprised while
+you have focus. When you lose
+focus involuntarily, reduce the
+amount lost by your ranks in
+Discipline.
+
+{A1} Swift Strikes
+Spend 1 focus to make a
+second Strike with the same
+weapon.
+
+Gunslinger  Era 2
+
+{PASSIV} Trick Shooting
+Prerequisite: Agility 1+
+After you Gain Advantage
+using Agility or Perception,
+your one-handed ranged
+weapons gain the Indirect
+trait.
+
+★ Fire Discipline
+
+Gain expertise in a Loaded
+weapon, and in Crossbow
+Maintenance or Gun Maintenance. When your Loaded
+weapon misses, graze without
+spending focus.
+
+{A1} Twin Weapon Stance
+Prerequisite: Agility 2+
+Enter Twin Weapon Stance:
+Gain an advantage on
+Agility tests. Your Opportunity
+range increases by 2 with
+one-handed ranged weapons.
+Choose a one-handed weapon
+to gain the Offhand trait.
+
+{PASSIV} Terrifying Jolt
+Prerequisite: Athletics 2+
+After you graze with keen
+damage, the target loses 1
+focus. If their focus drops to 0,
+they become Surprised.
+
+{FREI} Fast Hands
+Prerequisite: Agility 3+
+Spend 2 focus to gain 2
+for drawing or reloading a
+weapon. That weapon gains
+an advantage against targets
+who haven’t taken their turn.
+
+{PASSIV} Mighty
+When you hit with a weapon
+or unarmed attack, for each
+
+{A1} spent, deal extra damage
+equal to 1 + your tier.
+
+{FREI} Collateral Damage
+Prerequisite: Athletics 3+
+When you make a ranged
+attack that deals keen
+damage, also graze another
+target within 5 feet.
+
+Fanning
+Prerequisite: Agility 3+
+Use a Loaded [2+] weapon to
+attack targets within 15 feet
+of each other. On success, hit
+one target and graze the rest.
+
+icon meaning
+{A1}
+1 action
+{A2}
+2 actions
+{A3}
+3 actions
+{FREI}
+Free action
+{REAKT}
+Reaction
+{SPEZ}
+Special activation
+{PASSIV}
+Always active
+
+=== S. 122 (PDF 125) ===
+Grappler’s Stance
+Prerequisite: Intimidation 1+; Vigilant Stance key
+
+talent
+Activation: {A1}
+
+You position yourself to seize and toss your foes, ready to
+
+spring in close or push aside the barrel of a gun as fast as your
+enemy can draw it.
+
+When you acquire this talent, you learn a new stance,
+which you can enter as {A1} :
+
+Grappler’s Stance. While in this stance, you gain an
+
+advantage on non-attack Athletics tests, and you can
+Grapple or Shove as {A1} (instead of {A2}
+). Additionally,
+an enemy within your reach must spend an additional
+
+{A1} when they draw a weapon or use an action to attack
+with a ranged weapon. (If multiple characters in
+Grappler’s Stance can reach that enemy, this effect
+doesn’t stack.)
+
+either end it as {FREI} , enter another stance, or end the
+scene. While in a stance, you temporarily gain any
+actions, bonuses, and other effects it grants; these
+effects end when the stance does.
+By default, you can only use stances during combat,
+not during other scenes.
+Brawler Specialty
+
+The following talents, presented here in alphabetical
+order, appear in the Brawler specialty on the Warrior
+talent tree.
+
+Baleful
+Prerequisite: Grappler’s Stance talent
+Activation: {PASSIV}
+
+With a severe stare, you crack the resolve of all but the most
+
+composed adversaries.
+
+To resist your influence, a character must spend
+additional focus equal to your tier.
+
+Battle-Hardened
+Prerequisite: Athletics 3+; Bruiser’s Stance talent
+Activation: {SPEZ}
+
+You’ve spilled blood—both yours and your foes—across many
+
+arenas, and you’ve survived through ferocity, grit, and
+hard-earned instincts.
+
+Once per round, you can reroll one of the following dice
+when its result is lower than your ranks in Athletics: a
+recovery die, a damage die for an unarmed attack or
+improvised weapon, or an injury roll’s d20.
+
+Bruiser’s Stance
+Prerequisite: Intimidation 2+; Baleful talent
+Activation: {A1}
+
+You shift your weight and position to fend off multiple foes,
+
+staying alert to threats from all directions.
+
+When you acquire this talent, you learn a new stance,
+which you can enter as {A1} :
+
+Bruiser’s Stance. While in this stance, increase your
+
+Physical defense by 1 for each enemy within your
+reach (maximum of +5). Additionally, when an
+enemy triggers a Reactive Strike, you can make that
+Reactive Strike without spending ↻. When you do,
+you must spend focus as usual, and you must attack
+them with an unarmed strike or improvised weapon.
+You can only attack each enemy in this way once
+per round.
+
+Hammond, Pewter
+Misting and Brawler.
+
+=== S. 123 (PDF 126) ===
+Pulse of Battle
+Prerequisite: Baleful talent
+Activation: {SPEZ}
+
+When you get into the flow of the fight, time seems to slow.
+You instinctively deflect glancing blows and sense when to
+
+lean in for a counterattack.
+
+Before you’re grazed by an attack, you can choose one of
+the following effects (no action needed):
+
+◆Increase your deflect value against that attack by 1,
+
+and recover 1 focus.
+
+◆Spend 2 focus to gain an additional ↻.
+
+Roll With the Punches
+Prerequisite: Athletics 2+; Surefooted talent
+Activation: {REAKT}
+
+You use your enemy’s ferocity to your advantage, moving
+
+nimbly through the gaps created by their strikes.
+
+After you’re hit or grazed by an attack, you can use this
+reaction to move up to half your movement rate without
+triggering Reactive Strikes.
+
+Surefooted
+Prerequisite: Vigilant Stance key talent
+Activation: {PASSIV}
+
+You move through treacherous terrain with confidence
+
+and speed.
+
+When you acquire this talent, increase your movement
+rate by 10.
+Additionally, before you take damage from dangerous
+terrain or falling, reduce that damage by 2 × your tier.
+
+Wallop
+Prerequisite: Intimidation 3+; Pulse of Battle talent
+Activation: {REAKT}
+
+You slide past an attack to deliver a devastating counter­
+
+punch that disorients your foe, disarms them, or even knocks
+them off their feet.
+
+After an enemy within 10 feet of you misses or grazes
+you with an attack, you can use this reaction and spend
+2 focus to move up to half your movement rate, then
+make an unarmed attack against the Spiritual defense
+of your attacker. When you roll damage for this attack,
+add an extra 2d6 damage. This attack ignores your
+target’s deflect value.
+You can spend {OPP}
+from this attack to apply one
+of the following effects:
+
+Bellringer. The target becomes Disoriented until
+
+the end of your next turn.
+
+Disarm. The target must succeed on an Agility
+
+test (DC equals your attack test result) or drop
+one weapon they’re holding. You can either pick
+up that weapon or push it up to 10 feet away (no
+action needed).
+Knockdown. The target is knocked Prone.
+
+Your Wallop becomes more powerful as your tier
+increases: at tier 3, you can target an enemy within
+15 feet and you roll an extra 4d6 damage (instead of
+2d6); at tier 4, you can target an enemy within 20 feet
+and you roll an extra 6d6 damage; and at tier 5, you
+can target an enemy within 25 feet and you roll an extra
+8d6 damage.
+
+Gunslinger Specialty  Era 2
+
+The following talents, presented here in alphabetical
+order, appear in the Gunslinger specialty on the Warrior
+talent tree. (This specialty is only available in Era 2.)
+
+Collateral Damage
+Prerequisite: Athletics 3+; Terrifying Jolt talent
+Activation: {FREI}
+
+You skillfully aim your shots to eviscerate cover, tossing
+
+splinters or chips of stone to even hit entrenched foes.
+
+When you make a ranged attack that deals keen damage,
+choose another target within 5 feet of your target. Your
+attack also grazes that target.
+
+Fast Hands
+Prerequisite: Agility 3+; Twin Weapon Stance talent
+Activation: {FREI}
+
+You’re faster on the draw than most—and thus far, that skill
+
+has kept you among the living.
+
+Spend 2 focus to gain {A2}
+, which you can use only for
+drawing or reloading a weapon using the Interact action.
+Until the end of your turn, you gain an advantage on
+tests using that weapon to attack targets who haven’t
+yet taken a turn this round.
+
+Fanning
+Prerequisite: Agility 3+; Terrifying Jolt talent
+Activation: {A3}
+
+You rapidly depress the hammer of your gun multiple times,
+
+discharging a volley into foes around you.
+
+While you have a hand free, make a ranged attack test
+using a weapon with a Loaded [2+] trait, and choose
+a point within that weapon’s range. Within a 15-foot
+radius of that point, you can target a number of enemies
+up to the amount of ammunition loaded in your weapon
+(to a maximum of 6). You expend ammunition equal to
+the number of targets.
+
+=== S. 124 (PDF 127) ===
+The DC for this test equals the highest Physical
+defense among your targets. If you target more enemies
+than your ranks in Agility, you gain a disadvantage
+on this test for each enemy beyond that number. On a
+success, you hit one target of your choice and graze each
+other target. You can spend {OPP}
+to inflict a critical hit on
+a target you hit, or to inflict a hit on a target you grazed.
+
+Fire Discipline
+Prerequisite: Vigilant Stance key talent
+Activation: {SPEZ}
+
+You know how to wield and maintain projectile weapons
+
+safely and with precision.
+
+Once per round, when you miss on an attack with a
+Loaded weapon, you can graze one target of that attack
+without spending focus.
+Additionally, when you acquire this talent, gain a
+weapon expertise in one Loaded weapon, and gain a
+utility expertise in either Crossbow Maintenance or
+Gun Maintenance  Era 2 .
+
+Mighty
+Prerequisite: Terrifying Jolt talent
+Activation: {PASSIV}
+
+You’re adept at placing shots for heavy impact.
+
+When you hit with a weapon or unarmed attack, for
+each {A1} you used on that attack’s action, increase the
+damage you deal by 1 + your tier. For example, if you’re
+level 6 and you make an attack that costs {A2}
+, each {A1}
+deals an extra 1 + 2 damage, for a total of 6 damage.
+
+Twin Weapon Stance
+Prerequisite: Agility 2+; Trick Shooting talent
+Activation: {A1}
+
+You adopt a balanced stance with a weapon in each hand,
+
+presenting multiple threats to keep your enemies guessing.
+
+When you acquire this talent, you learn a new stance,
+which you can enter as {A1} :
+
+Twin Weapon Stance. While in this stance, you gain
+
+an advantage on Agility tests, and your Opportunity
+range expands by 2 for attack tests with one-handed
+ranged weapons. Additionally, choose a one-handed
+weapon you’re wielding to temporarily gain the
+Offhand trait.
+
+Terrifying Jolt
+Prerequisite: Athletics 2+; Fire Discipline talent
+Activation: {PASSIV}
+
+You place your shots for maximum psychological effect, keep­
+
+ing your enemies’ heads down even when you can’t hit them.
+
+After you graze a target with an attack that deals keen
+damage, they lose 1 focus. If this reduces their focus
+to 0, they become Surprised until the end of their
+next turn.
+
+Trick Shooting
+Prerequisite: Agility 1+; Vigilant Stance key talent
+Activation: {PASSIV}
+
+Ricocheting a bullet to hit a target behind cover is no easy
+
+trick, but you’re no common gunslinger.
+
+After you successfully Gain Advantage using Agility or
+Perception, your one-handed ranged weapons gain the
+Indirect trait until the end of your turn.
+
+Soldier Specialty
+
+The following talents, presented here in alphabetical
+order, appear in the Soldier specialty on the Warrior
+talent tree.
+
+Cautious Advance
+Prerequisite: Discipline 1+; Vigilant Stance key talent
+Activation: {A2}
+
+You understand the hazards in your environment and the
+
+flow of battle, helping you find the safest path across the
+battlefield.
+
+Move up to half your movement rate, ignoring difficult
+terrain, then gain {A2}
+that can be spent only on the Brace
+or Gain Advantage actions.
+
+Combat Training
+Prerequisite: Vigilant Stance key talent
+Activation: {SPEZ}
+
+You’ve been trained in the basics of weaponry and elementary
+
+battle tactics.
+
+Once per round, when you miss on a weapon attack, you
+can graze one target without spending focus.
+Additionally, when you acquire this talent, gain a
+weapon expertise and an armor expertise of your choice,
+and gain a cultural expertise in Military Life.
+
+=== S. 125 (PDF 128) ===
+Defensive Position
+Prerequisite: Athletics 2+; Cautious Advance talent
+Activation: {PASSIV}
+
+You’ve learned when to withdraw and when to commit to a
+
+position, holding it unflinchingly.
+
+The Brace action adds two disadvantages to attacks
+against you, instead of one.
+Additionally, while you’re using a shield to Brace,
+allies within 5 feet of you can Brace as if they had cover
+or a shield.
+
+Devastating Blow
+Prerequisite: Athletics 3+; Combat Training talent
+Activation: {A2}
+
+Delivering a fatal strike requires not only skill, but resolve.
+You’ve learned to set aside any natural aversion to harming
+
+others, and when you strike to kill, you do so without mercy
+or hesitation.
+
+Make a melee weapon attack against the Physical
+defense of a target. When you roll damage for this
+attack, add an extra 2d8 damage.
+This talent becomes more powerful as your tier
+increases: at tier 3, you roll an extra 3d8 damage
+(instead of 2d8); at tier 4, you roll an extra 4d8 damage;
+and at tier 5, you roll an extra 5d8 damage.
+
+Formation Drills
+Prerequisite: Discipline 2+; Defensive Position talent
+Activation: {PASSIV}
+
+You coordinate your allies to march in a defensive forma­
+
+tion with you.
+
+While an ally within 10 feet of you benefits from the
+Brace action, they also benefit from your Defensive
+Position as if they had that talent themself.
+
+Hardy
+Prerequisite: Combat Training talent
+Activation: {PASSIV}
+
+You’ve trained your body to endure pain and fatigue, keeping
+
+you in the fight until the bitter end.
+
+When you acquire this talent, your maximum and
+current health increase by 1 per level. This applies
+to all previous and future levels; for example, if you
+choose this talent at level 6, retroactively increase your
+health by 6.
+
+Swift Strikes
+Prerequisite: Hardy talent
+Activation: {A1}
+
+You instinctively follow the tempo of battle, keeping the
+
+pressure on your foes at critical moments.
+
+Spend 1 focus to make a second Strike action with a
+hand you already used for a Strike this turn.
+
+Wary
+Prerequisite: Discipline 3+; Defensive Position talent
+Activation: {PASSIV}
+
+Through your experience living in dangerous locations,
+
+you’ve learned to stay focused and respond quickly to
+unexpected hazards.
+
+While you have 1 focus or more, you can’t be Surprised.
+Additionally, when you resist influence or lose focus
+involuntarily, reduce the amount of focus lost by your
+ranks in Discipline (to a minimum of 1 focus lost).
+
+As tensions rise with the Malwish,
+
+the Basin’s military grows.
+
+=== S. 126 (PDF 129) ===
+

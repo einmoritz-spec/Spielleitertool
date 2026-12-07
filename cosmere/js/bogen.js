@@ -427,14 +427,28 @@ function cosBogen(S){
   function anh(c, k, v){ var a = String(c[k] || "").replace(/\s+$/, ""); c[k] = a ? a + "\n" + v : v; }
   function effekt(M, art){ var A = M[art]; if(!A) return ""; var kk = art === "a" ? M.ka : M.kf; return (kk ? kk[0] + ". " : "") + A.kr.map(function(k){ return k.t + " (" + (AKT[k.akt] || k.akt) + (k.d ? "; " + rein(k.d) : "") + ")"; }).join(" · "); }
   function gruppen(items){ var G = [], m = {}; items.forEach(function(it){ var g = it.g || ""; if(!m[g]){ m[g] = {g:g, x:[]}; G.push(m[g]); } m[g].x.push(it); }); return G; }
+  function pfadWerte(c, P){
+    var d = D(); if(!P) return;
+    var sk = P.sk;
+    if(sk){
+      if(SK.some(function(z){ return z[0] === sk; })){ if(rang(c, sk) < 1) c.rang[sk] = 1; }
+      else if(/^(Allomancy|Feruchemy)$/.test(sk)){
+        var j = -1; c.extra.forEach(function(z, q){ if(z.n === sk) j = q; });
+        if(j < 0){ c.extra.some(function(z, q){ if(!z.n){ j = q; return true; } }); if(j >= 0){ c.extra[j].n = sk; c.extra[j].a = sk === "Allomancy" ? "WIL" : "INT"; } }
+        if(j >= 0 && n(c.extra[j].r) < 1) c.extra[j].r = 1;
+      }
+    }
+    var kt = d.tal.filter(function(t){ return t.g.indexOf(P.t) === 0 && /Key\)/.test(t.t); })[0];
+    if(kt && String(c.tal || "").indexOf(kt.t) < 0) anh(c, "tal", kt.t + " (" + (AKT[kt.akt] || kt.akt) + "): " + kt.kurz);
+  }
   function auswahl(c, kind, arg){
     var d = D();
     switch(kind){
       case "abst": return {G:gruppen(d.abst.map(function(a){ return {t:a.t + (a.era ? " (Ära " + a.era + ")" : ""), i:a.i, v:a.t}; })), set:function(it){ c.abst = it.v; }};
-      case "pfade": if(S === "sl") return {G:[{g:"Heroische Pfade", x:d.pfade.map(function(p){ return {t:p.t, i:p.i, v:p.t}; })}, {g:"Radiante Orden", x:d.orden.map(function(o){ return {t:o.t, i:o.i, v:o.t}; })}].concat(gruppen(d.spez.map(function(s){ return {g:"Spezialisierungen: " + s.g, t:s.t, i:s.i, v:s.t}; }))),
-        set:function(it){ var a = String(c.pfade || "").trim(); c.pfade = a ? a + ", " + it.v : it.v; }};
-        return {G:[{g:"Heroische Pfade", x:d.pfade.map(function(p){ return {t:p.t, i:p.i, v:p.t}; })}, {g:"Metallgeborenen-Pfade", x:d.mpfade.map(function(p){ return {t:p.t + (p.era ? " (Ära " + p.era + ")" : ""), i:p.i, v:p.t}; })}].concat(gruppen(d.spez.map(function(s){ return {g:"Spezialisierungen: " + s.g, t:s.t, i:s.i, v:s.t}; }))),
-        set:function(it){ var a = String(c.pfade || "").trim(); c.pfade = a ? a + ", " + it.v : it.v; }};
+      case "pfade": if(S === "sl") return {G:[{g:"Heroische Pfade", x:d.pfade.map(function(p){ return {t:p.t, i:p.i, v:p.t, P:p}; })}, {g:"Radiante Orden", x:d.orden.map(function(o){ return {t:o.t, i:o.i, v:o.t}; })}].concat(gruppen(d.spez.map(function(s){ return {g:"Spezialisierungen: " + s.g, t:s.t, i:s.i, v:s.t}; }))),
+        set:function(it){ var a = String(c.pfade || "").trim(); c.pfade = a ? a + ", " + it.v : it.v; pfadWerte(c, it.P); }};
+        return {G:[{g:"Heroische Pfade", x:d.pfade.map(function(p){ return {t:p.t, i:p.i, v:p.t, P:p}; })}, {g:"Metallgeborenen-Pfade", x:d.mpfade.map(function(p){ return {t:p.t + (p.era ? " (Ära " + p.era + ")" : ""), i:p.i, v:p.t, P:p}; })}].concat(gruppen(d.spez.map(function(s){ return {g:"Spezialisierungen: " + s.g, t:s.t, i:s.i, v:s.t}; }))),
+        set:function(it){ var a = String(c.pfade || "").trim(); c.pfade = a ? a + ", " + it.v : it.v; pfadWerte(c, it.P); }};
       case "tal": case "tal2": return {G:gruppen(d.tal.map(function(t){ return {g:t.g, t:t.t, i:t.i, v:t.t + " (" + (AKT[t.akt] || t.akt) + "): " + t.kurz}; })), set:function(it){ anh(c, kind, it.v); }};
       case "exp": var util = d.util;
         return {G:[{g:"Kultur (Cultural)", x:d.kult.map(function(k){ return {t:k.t + (k.era ? " (Ära " + k.era + ")" : ""), i:k.i, v:k.t}; })}, {g:"Nutzen (Utility)", x:util.map(function(u){ return {t:u, v:u}; })},

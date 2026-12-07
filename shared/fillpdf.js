@@ -102,10 +102,14 @@ var FillPDF = (function(){
         var form = doc.getForm(), n = 0;
         return S.reduce(function(p, sv){ return p.then(function(){
           return fetch(sv.url).then(function(r){ return r.arrayBuffer(); }).then(function(buf){ return doc.embedJpg(buf); }).then(function(img){
-            var W = sv.W, H = sv.H, F = sv.F, pw = W * pt, ph = H * pt, page = doc.addPage([pw, ph]);
-            page.drawImage(img, {x:0, y:0, width:pw, height:ph});
+            var W = sv.W, H = sv.H, F = sv.F, pw = W * pt, ph = H * pt;
+            /* o.seite = [Breite, Höhe] in pt (z. B. A4): Bogen mittig einpassen, Felder mitskalieren */
+            var sc = 1, ox = 0, oy = 0, page;
+            if(o.seite){ sc = Math.min(o.seite[0] / pw, o.seite[1] / ph); ox = (o.seite[0] - pw * sc) / 2; oy = (o.seite[1] - ph * sc) / 2; page = doc.addPage([o.seite[0], o.seite[1]]); }
+            else page = doc.addPage([pw, ph]);
+            page.drawImage(img, {x:ox, y:oy, width:pw * sc, height:ph * sc});
             F.forEach(function(f){
-              var r = {x:f.r.x * pt, y:ph - (f.r.y + f.r.h) * pt, width:Math.max(4, f.r.w * pt), height:Math.max(4, f.r.h * pt), borderWidth:0, backgroundColor:undefined, borderColor:undefined};
+              var r = {x:ox + f.r.x * pt * sc, y:oy + (ph - (f.r.y + f.r.h) * pt) * sc, width:Math.max(4, f.r.w * pt * sc), height:Math.max(4, f.r.h * pt * sc), borderWidth:0, backgroundColor:undefined, borderColor:undefined};
               n++;
               if(f.t === "cb"){
                 var c = form.createCheckBox("k" + n); c.addToPage(page, r);
@@ -123,7 +127,7 @@ var FillPDF = (function(){
               if(f.al === "center") t.setAlignment(L.TextAlignment.Center); else if(f.al === "right" || f.al === "end") t.setAlignment(L.TextAlignment.Right);
               t.setText(sauber(font, f.v));
               t.addToPage(page, Object.assign(r, {font:font, textColor:L.rgb(.07, .07, .07)}));
-              t.setFontSize(Math.max(6, Math.min(f.multi ? 14 : 18, (f.fs || 12) * pt)));
+              t.setFontSize(Math.max(o.seite ? 5 : 6, Math.min(f.multi ? 14 : 18, (f.fs || 12) * pt * sc)));
             });
           });
         }); }, Promise.resolve()).then(function(){ form.updateFieldAppearances(font); return doc.save(); });

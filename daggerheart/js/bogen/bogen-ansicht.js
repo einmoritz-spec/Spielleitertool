@@ -15,13 +15,14 @@
   function labels(arr, dx){
     dx = dx || 0;
     return arr.map(function(l){
-      var cls = l[5], p = / p/.test(" " + cls), st = "left:" + q(l[0] + dx) + ";top:" + q(l[1]) + ";width:" + q(l[2] - l[0]) + ";font-size:" + q(l[4]) + (p ? ";height:" + q(l[3] - l[1]) : "");
-      return '<span class="dl ' + cls + (/ c( |$)/.test(" " + cls) ? "" : "") + '" style="' + st + '"' + ' data-fit="1"' + ">" + (p ? l[6] : e(l[6])) + "</span>";
+      var cls = l[5], p = / p/.test(" " + cls), kap = /(^| )e( |$)/.test(cls) && /(^| )w( |$)/.test(cls) && l[4] < 9 && /[äöüÄÖÜ]/.test(l[6]), fz = kap ? l[4] * .84 : l[4], st = "left:" + q(l[0] + dx) + ";top:" + q(l[1] + (kap ? l[4] * .2 : 0)) + ";width:" + q(l[2] - l[0]) + ";font-size:" + q(fz) + (p ? ";height:" + q(l[3] - l[1]) : "");
+      return '<span class="dl ' + cls + "" + '" style="' + st + '"' + ' data-fit="1"' + ">" + (p ? l[6] : e(l[6])) + "</span>";
     }).join("");
   }
-  function inp(c, k, x, y, w, h, cls, ph){ return '<input class="di ' + (cls || "") + '" data-k="' + k + '" value="' + e(hol(c, k)) + '" style="' + pos(x, y, w, h) + '"' + (ph ? ' placeholder="' + e(ph) + '"' : "") + ">"; }
+  function inp(c, k, x, y, w, h, cls, ph, pick){ return '<input class="di ' + (cls || "") + (pick ? " pk" : "") + '" data-k="' + k + '" value="' + e(hol(c, k)) + '" style="' + pos(x, y, w, h) + '"' + (ph ? ' placeholder="' + e(ph) + '"' : "") + (pick ? ' data-pick="' + pick + '" autocomplete="off"' : "") + ">"; }
+  function sel(kind, x, y){ return '<button class="dii dsel noprint" style="left:' + q(x) + ";top:" + q(y) + '" data-sel="' + kind + '" title="Zum gewählten Eintrag">i</button>'; }
   function ta(c, k, x, y, w, h, cls){ return '<textarea class="dt ' + (cls || "") + '" data-k="' + k + '" style="' + pos(x, y, w, h) + '">' + e(hol(c, k)) + "</textarea>"; }
-  function der(c, k, x, y, w, h, cls){ return '<input class="di ber ' + (cls || "") + '" data-d="' + k + '" value="' + e(B.dv(c, k)) + '" style="' + pos(x, y, w, h) + '" title="Wird berechnet – überschreiben möglich, leeren stellt die Berechnung wieder her">'; }
+  function der(c, k, x, y, w, h, cls, pick){ return '<input class="di ber ' + (cls || "") + (pick ? " pk" : "") + '" data-d="' + k + '" value="' + e(B.dv(c, k)) + '" style="' + pos(x, y, w, h) + '"' + (pick ? ' data-pick="' + pick + '" autocomplete="off"' : ' title="Wird berechnet – überschreiben möglich, leeren stellt die Berechnung wieder her"') + ">"; }
   function dd(kind, x, y, arg, hint){ return '<button class="ddd noprint" style="left:' + q(x) + ";top:" + q(y) + '" data-p="' + kind + '"' + (arg != null ? ' data-a="' + arg + '"' : "") + ' title="' + e(hint || "Aus dem Buch wählen") + '">▾</button>'; }
   function ii(key, x, y){ return '<button class="dii noprint" style="left:' + q(x) + ";top:" + q(y) + '" data-info="' + key + '" title="Erklärung">i</button>'; }
   /* Markierfeld: Zähler k, Index i (1-basiert) */
@@ -32,9 +33,8 @@
   function seite1(c){
     var h = labels(L.haupt), i;
     h += inp(c, "name", 206, 15.6, 186, 9.4) + inp(c, "pron", 401, 15.6, 128, 9.4);
-    h += der(c, "herk", 196, 35.4, 156, 9.4) + dd("abst", 339, 35, null, "Abstammung wählen") + ii("kopf", 533.5, 9);
-    h += der(c, "kuk", 370, 35.4, 150, 9.4) + dd("klasse", 507, 27.5, null, "Klasse wählen") + dd("unter", 520, 27.5, null, "Unterklasse wählen") + ii("klasse", 533.5, 29);
-    h += dd("gem", 351.5, 35, null, "Gemeinschaft wählen");
+    h += der(c, "herk", 196, 35.4, 152, 9.4, "", "herk") + sel("herk", 352, 35) + ii("kopf", 533.5, 9);
+    h += der(c, "kuk", 370, 35.4, 146, 9.4, "", "kuk") + sel("kuk", 518.5, 35) + ii("klasse", 533.5, 29);
     h += inp(c, "stufe", 551, 15, 38, 28, "gross");
     h += der(c, "ausw", 17, 84, 44, 26, "gross") + der(c, "rw", 84, 82, 40, 28, "gross") + ii("ausweich", 3, 72);
     var rw = B.rwN(c);
@@ -60,20 +60,18 @@
     h += ii("waffen", 494, 157);
     [["wp", 199], ["ws", 292]].forEach(function(w, j){
       var o = w[0], y0 = w[1];
-      h += inp(c, o + ".n", 291, y0, 121, 11) + inp(c, o + ".tr", 416, y0, 91, 11) + inp(c, o + ".dm", 511, y0, 80, 11) +
+      h += inp(c, o + ".n", 291, y0, 110, 11, "", "", o) + sel(o, 401.5, y0 + .3) + inp(c, o + ".tr", 416, y0, 91, 11) + inp(c, o + ".dm", 511, y0, 80, 11) +
         inp(c, o + ".f1", 291, y0 + 25, 300, 11) + inp(c, o + ".f2", 326, y0 + 48, 265, 11);
-      h += dd(j ? "ws" : "wp", j ? 384 : 368, y0 - 15.5, null, j ? "Sekundärwaffe wählen" : "Primärwaffe wählen");
     });
-    h += inp(c, "ru.n", 291, 397.5, 155, 11) + inp(c, "ru.sw", 450, 397.5, 79, 11, "c") + inp(c, "ru.w", 533, 397.5, 57, 11, "c") +
-      inp(c, "ru.f1", 291, 423.5, 300, 11) + inp(c, "ru.f2", 326, 446.5, 265, 11) + dd("ru", 491, 370.5, null, "Rüstung wählen") + ii("ruestung", 504, 370.5);
+    h += inp(c, "ru.n", 291, 397.5, 143, 11, "", "", "ru") + sel("ru", 435, 397.8) + inp(c, "ru.sw", 450, 397.5, 79, 11, "c") + inp(c, "ru.w", 533, 397.5, 57, 11, "c") +
+      inp(c, "ru.f1", 291, 423.5, 300, 11) + inp(c, "ru.f2", 326, 446.5, 265, 11) + ii("ruestung", 491, 370.5);
     for(i = 0; i < 5; i++) h += inp(c, "inv." + i, 291, 492.6 + i * 20.2, 300, 11);
     h += dd("inv", 475, 479.5, null, "Gegenstand oder Verbrauchsgut eintragen") + ii("inventar", 488, 479.5);
     [[619.6, 605.9], [710, 696.3]].forEach(function(w, j){
       var o = "wi." + j, y0 = w[0];
-      h += inp(c, o + ".n", 291, y0, 121, 11) + inp(c, o + ".tr", 416, y0, 91, 11) + inp(c, o + ".dm", 511, y0, 80, 11) +
+      h += inp(c, o + ".n", 291, y0, 110, 11, "", "", "wi" + j) + sel("wi" + j, 401.5, y0 + .3) + inp(c, o + ".tr", 416, y0, 91, 11) + inp(c, o + ".dm", 511, y0, 80, 11) +
         inp(c, o + ".f1", 291, y0 + 25.4, 300, 11) + inp(c, o + ".f2", 326, y0 + 47.6, 265, 11) +
-        mk("wt." + j, "p", 497.4, w[1], 7, 7, "", c.wi[j].t === "p") + mk("wt." + j, "s", 547.3, w[1], 7, 7, "", c.wi[j].t === "s") +
-        dd("wi", 400, y0 - 16, j, "Waffe fürs Inventar wählen");
+        mk("wt." + j, "p", 497.4, w[1], 7, 7, "", c.wi[j].t === "p") + mk("wt." + j, "s", 547.3, w[1], 7, 7, "", c.wi[j].t === "s");
     });
     h += ii("inventarwaffe", 412, 603.5);
     return '<div class="dbp" data-s="1" style="background-image:url(img/bogen/haupt.webp)">' + h + "</div>";
@@ -100,7 +98,7 @@
     h += '<section class="dks" style="flex:1;display:flex;flex-direction:column"><h5>Hintergrund & Verbindungen</h5><div class="dkh" style="flex:1"><textarea class="dt" data-k="hg" style="height:100%">' + e(c.hg || "") + "</textarea></div></section>";
     h += "</div>";
     h += '<div style="position:absolute;left:50%;top:0;width:50%;height:100%;background:url(img/bogen/multi.webp) 0 0/100% 100% no-repeat"></div>' + labels(L.multi);
-    h += inp(c, "mc.domN", 369, 117, 183, 11) + dd("mcdom", 555, 117) + dd("mckl", 512, 206, null, "Klasse für Multiklasse wählen") + ii("multi", 586, 30);
+    h += inp(c, "mc.klN", 355, 107, 140, 9, "", "Klasse wählen", "mckl") + sel("mckl", 497, 107) + inp(c, "mc.domN", 369, 117, 180, 11, "", "", "mcdom") + sel("mcdom", 551, 117) + ii("multi", 586, 30);
     h += ta(c, "mc.txt", 347, 222.5, 230, 268, "lin") + ta(c, "mc.not", 347, 524, 230, 245, "lin");
     return '<div class="dbp" data-s="2">' + h + "</div>";
   }
@@ -121,7 +119,18 @@
     h += mk("ghl", 1, 458, 582, 13, 15, "hoff", !!g.hl);
     return '<div class="dbp" data-s="3" style="background-image:url(img/bogen/gefaehrte.webp)">' + h + "</div>";
   }
-  function seiten(c){ var gef = c.kl === "waldlaeufer" && c.uk === "tiergebundener"; return '<div class="dbseiten">' + seite1(c) + seite2(c) + (gef ? seite3(c) : "") + "</div>"; }
+  /* ---------- Seite 4: Tierformen (nur Druide) – alle Formen nach Rang, Klick wählt die aktive Form ---------- */
+  function seite4(c){
+    var F = B.tierformen(), h = '<div class="dkk"><b>Druide</b><i>Tierformen</i></div><div class="dtf">', r0 = 0;
+    F.forEach(function(f){
+      if(f.rang !== r0){ r0 = f.rang; h += '<h5 class="dtr">Rang ' + f.rang + "</h5>"; }
+      h += '<div class="dtk' + (c.tf === f.id ? " an" : "") + '" data-tf="' + f.id + '"><b>' + e(f.n) + "</b> <small>(" + e(f.b) + ")</small><br>" +
+        "<u>" + e(f.a) + " · Ausweichwert " + e(f.e) + "</u> · " + e(f.w) + "<br><i>Vorteil auf:</i> " + e(f.v) +
+        (f.m || []).map(function(m){ return "<br><b><i>" + e(m[0]) + ":</i></b> " + md(m[1]); }).join("") + "</div>";
+    });
+    return '<div class="dbp" data-s="4">' + h + "</div></div>";
+  }
+  function seiten(c){ var gef = c.kl === "waldlaeufer" && c.uk === "tiergebundener"; return '<div class="dbseiten">' + seite1(c) + seite2(c) + (gef ? seite3(c) : "") + (c.kl === "druide" ? seite4(c) : "") + "</div>"; }
 
   /* ---------- Leiste ---------- */
   var IC = {
@@ -187,7 +196,13 @@
     var zu = el.tagName === "TEXTAREA" ? function(){ return el.scrollHeight > el.clientHeight + 1; } : function(){ return el.scrollWidth > el.clientWidth + 1; };
     while(zu() && f > min){ f -= 0.4; el.style.fontSize = (f / W * 100).toFixed(3) + "cqw"; }
   }
-  function nach(){ document.querySelectorAll(".dbp [data-fit],.dbp .di,.dbp .dt").forEach(passen); }
+  function nach(){
+    document.querySelectorAll(".dbp [data-fit],.dbp .di,.dbp .dt").forEach(passen);
+    document.querySelectorAll(".dbp .dtf").forEach(function(el){
+      var W = el.closest(".dbp").offsetWidth, f = 1.05; el.style.fontSize = f + "cqw";
+      while(el.scrollHeight > el.clientHeight + 1 && f > .55){ f -= .03; el.style.fontSize = f.toFixed(3) + "cqw"; }
+    });
+  }
   window.addEventListener("resize", function(){ if(document.querySelector(".dbw")) nach(); });
 
   function sync(c){
@@ -225,6 +240,12 @@
       case "klasse": return {G: [{g: "Klassen", x: B.klassen().map(function(k){ var KD = B.KL(k[0]); return {t: k[1], i: KD ? B.rein(KD.ein) + "\n\nDomänen: " + KD.dom.map(function(d){ return B.domKey(d)[1]; }).join(" und ") + " · Ausweichwert " + KD.ausweich + " · TP " + KD.tp : "", v: k[0]}; })}], set: function(it){ B.setzeKlasse(c, it.v); }};
       case "unter": K = B.KL(c.kl); if(!K) return {G: [], leer: "Wähle zuerst eine Klasse."};
         return {G: [{g: "Unterklassen: " + K.name, x: K.unter.map(function(u){ return {t: u.name, i: B.rein(u.wozu || u.ein || "") + (u.attr ? "\n\nZauberattribut: " + u.attr : ""), v: u.id}; })}], set: function(it){ B.setzeUnter(c, it.v); }};
+      case "herk": var Aa = auswahl(c, "abst"), Ag = auswahl(c, "gem");
+        return {G: Aa.G.concat(Ag.G), set: function(it){ (it.gemw ? Ag : Aa).set(it); }, fix: function(){ Ag.G.forEach(function(g){ g.x.forEach(function(x){ x.gemw = 1; }); }); }};
+      case "kuk": var Ak = auswahl(c, "klasse"), Au = B.KL(c.kl) ? auswahl(c, "unter") : null;
+        if(Au) Au.G.forEach(function(g){ g.x.forEach(function(x){ x.uk = 1; }); });
+        return {G: (Au ? Au.G : []).concat(Ak.G), set: function(it){ (it.uk ? Au : Ak).set(it); }, eins: !!Au};
+      case "wi0": return auswahl(c, "wi", 0); case "wi1": return auswahl(c, "wi", 1);
       case "abst": var ab = Object.keys(DHA.ab).filter(function(i){ return i !== "mischung"; });
         return {G: [{g: "Abstammungen", x: ab.map(function(id){ var A = DHA.ab[id]; return {t: A.name, i: B.rein(A.ein || A.t || "") + "\n\n" + (Array.isArray(A.merk) ? A.merk : [A.merk]).filter(Boolean).map(function(m){ return m.n + ": " + B.rein(m.t); }).join("\n"), v: id}; })},
           {g: "Mischabstammung", x: ab.map(function(id){ return {t: "+ " + DHA.ab[id].name + " (zweite Abstammung)", v: id, mix: 1}; })}],
@@ -253,7 +274,7 @@
         off.forEach(function(o){ var D = dom(o.d); (DH_KARTEN[o.d] || []).filter(function(k){ return k.st <= o.max && c.dk.a.indexOf(k.id) < 0 && c.dk.t.indexOf(k.id) < 0; }).forEach(function(k){
           G3.push({g: D[1] + (o.multi ? " (Multiklasse)" : "") + " · Stufe " + k.st, t: k.n + "  " + k.rk + "⚡", i: kartenText(k), k: k}); }); });
         return {G: gruppen(G3), leer: "Keine weiteren Karten bis Stufe " + B.L(c) + ".", set: function(it){ c.dk[arg].push(it.k.id); }};
-      case "mckl": return {G: [{g: "Klassen", x: B.klassen().filter(function(k){ return k[0] !== c.kl; }).map(function(k){ return {t: k[1], v: k[0]}; })}], set: function(it){ c.mc.kl = it.v; var KD = B.KL(it.v); if(KD){ var t = KD.name + " – " + KD.merkmale.map(function(m){ return m.n + ": " + B.rein(m.t); }).join("\n"); if(!c.mc.txt) c.mc.txt = t; } }};
+      case "mckl": return {G: [{g: "Klassen", x: B.klassen().filter(function(k){ return k[0] !== c.kl; }).map(function(k){ var KD = B.KL(k[0]); return {t: k[1], i: KD ? B.rein(KD.ein) : "", v: k[0]}; })}], set: function(it){ c.mc.kl = it.v; c.mc.klN = B.KL(it.v) ? B.KL(it.v).name : ""; var KD = B.KL(it.v); if(KD){ var t = KD.name + " – " + KD.merkmale.map(function(m){ return m.n + ": " + B.rein(m.t); }).join("\n"); if(!c.mc.txt) c.mc.txt = t; } }};
       case "mcdom": var KM = B.KL(c.mc.kl); if(!KM) return {G: [], leer: "Wähle zuerst eine Klasse für die Multiklasse."};
         return {G: [{g: "Domänen von " + KM.name, x: KM.dom.map(function(d){ var D = B.domKey(d); return {t: D[1], v: D[0]}; })}], set: function(it){ c.mc.dom = it.v; c.mc.domN = B.dom(it.v)[1]; }};
       case "vorlage": return {G: gruppen(B.vorlagen()), neu: 1, set: function(it){ anlegen(B.vorlage(it.v)); }};
@@ -272,11 +293,11 @@
   }
   function oeffne(btn, kind, arg){
     var alt = document.querySelector(".dbpop"), gleich = alt && alt.dataset.k === kind + arg; popWeg(); if(gleich) return;
-    var c = cur(); if(!c) return; var A = auswahl(c, kind, arg); if(!A) return;
+    var c = cur(); if(!c) return; var A = auswahl(c, kind, arg); if(!A) return; if(A.fix) A.fix();
     var pop = document.createElement("div"); pop.className = "dbpop"; pop.dataset.k = kind + arg;
     var viele = A.G.length > 1;
     pop.innerHTML = '<input class="su" placeholder="Suchen …"><div class="li">' + (A.G.length && A.G.some(function(g){ return g.x.length; }) ? A.G.map(function(g, gi){
-      return '<div class="g' + (viele ? "" : " auf") + '"><button class="gh">' + e(g.g) + '</button><div class="gx">' + g.x.map(function(it, ix){
+      return '<div class="g' + (!viele || (A.eins && gi === 0) ? " auf" : "") + '"><button class="gh">' + e(g.g) + '</button><div class="gx">' + g.x.map(function(it, ix){
         return '<div class="z" data-s="' + e((it.t + " " + g.g).toLowerCase()) + '"><button class="n" data-g="' + gi + '" data-i="' + ix + '">' + e(it.t) + "</button>" + (it.i ? '<button class="ii" data-g="' + gi + '" data-j="' + ix + '" aria-label="Info">i</button>' : "") + "</div>";
       }).join("") + "</div></div>";
     }).join("") : '<div class="leer">' + e(A.leer || "–") + "</div>") + "</div>";
@@ -303,6 +324,35 @@
     var r = btn.getBoundingClientRect(); d.style.left = Math.max(8, Math.min(r.right + 6, innerWidth - 370)) + "px"; d.style.top = Math.max(8, Math.min(r.top, innerHeight - 260)) + "px";
     document.body.appendChild(d);
   }
+  function merkm(l){ return (l || []).map(function(m){ return m.n + ": " + B.rein(m.t) + (m.l ? "\n" + m.l.map(function(x){ return "• " + B.rein(x); }).join("\n") : ""); }).join("\n"); }
+  function waffeInfo(w){ return w ? [w.n, "Rang " + w.rang + " · " + (w.a === "s" ? "Sekundärwaffe" : "Primärwaffe") + "\n" + w.at + " · " + w.rw + " · " + w.sc + (w.mg ? " mag." : " phys.") + " · " + (w.ha === 2 ? "zweihändig" : "einhändig") + (w.mk ? "\n\n" + w.mk : "") + (w.p ? "\n\nS. " + w.p : "")] : null; }
+  function selInfo(c, kind){
+    var K, U, o = [];
+    switch(kind){
+      case "herk":
+        (c.abst || []).forEach(function(id){ var A = DHA.ab[id]; if(A) o.push("**" + A.name + "**\n" + B.rein(A.ein || A.t || "") + "\n" + merkm(Array.isArray(A.merk) ? A.merk : [A.merk].filter(Boolean))); });
+        var G = DHA.ge[c.gem]; if(G) o.push("**" + G.name + "**\n" + B.rein(G.ein || G.t || "") + (G.merk ? "\n" + merkm([G.merk]) : ""));
+        return o.length ? ["Herkunft", o.join("\n\n")] : null;
+      case "kuk": case "mckl":
+        K = B.KL(kind === "kuk" ? c.kl : c.mc.kl); if(!K) return null;
+        o.push(B.rein(K.ein), "Domänen: " + K.dom.map(function(d){ return B.domKey(d)[1]; }).join(" und ") + " · Start-Ausweichwert " + K.ausweich + " · Start-TP " + K.tp, "Klassengegenstände: " + K.items, "Hoffnungsmerkmal – " + K.hoffnung.n + ": " + B.rein(K.hoffnung.t), merkm(K.merkmale));
+        U = kind === "kuk" ? B.unter(c) : null;
+        if(U) o.push("**Unterklasse " + U.name + "**" + (U.attr ? " (Zauberattribut " + U.attr + ")" : ""), "Grundlage\n" + merkm(U.g), "Spezialisierung\n" + merkm(U.s), "Meisterschaft\n" + merkm(U.m));
+        return [K.name + (U ? " · " + U.name : ""), o.join("\n\n")];
+      case "wp": return waffeInfo(B.waffe(c.wp.id));
+      case "ws": return waffeInfo(B.waffe(c.ws.id));
+      case "wi0": case "wi1": return waffeInfo(B.waffe(c.wi[+kind[2]].id));
+      case "ru": var r = B.ruestung(c.ru.id); return r ? [r.n, "Rang " + r.rang + " · Grundschwellen " + B.rSw(r) + " · Grundwert " + r.w + (r.mk ? "\n\n" + r.mk : "") + (r.p ? "\n\nS. " + r.p : "")] : null;
+      case "mcdom": var D = window.DH_DOM_INFO && DH_DOM_INFO.domaenen[c.mc.dom]; return D ? [B.dom(c.mc.dom)[1], D.x] : null;
+    }
+    return null;
+  }
+  function zeigeSel(btn, kind){
+    popWeg(); var I = selInfo(cur(), kind);
+    var d = document.createElement("div"); d.className = "dbinfo"; d.innerHTML = I ? "<h4>" + e(I[0]) + "</h4><p>" + md(I[1]) + "</p>" : "<p>Noch nichts gewählt – Feld anklicken.</p>";
+    var r = btn.getBoundingClientRect(); d.style.left = Math.max(8, Math.min(r.right + 6, innerWidth - 370)) + "px"; d.style.top = "8px"; d.style.maxHeight = (innerHeight - 16) + "px";
+    document.body.appendChild(d); var h = d.getBoundingClientRect().height; d.style.top = Math.max(8, Math.min(r.top, innerHeight - h - 8)) + "px";
+  }
   function karteZeigen(el){
     popWeg(); var c = cur(), K = B.karten()[el.dataset.karte]; if(!K) return;
     var D = dom(K.d), wo = el.dataset.wo, j = +el.dataset.j;
@@ -320,12 +370,16 @@
   /* ---------- Ereignisse ---------- */
   document.addEventListener("click", function(ev){
     if(!document.querySelector(".dbw")) return;
-    var t = ev.target;
+    var t = ev.target, pk0 = t.closest("[data-pick]"), offen = document.querySelector(".dbpop");
+    if(pk0 && offen && offen.dataset.k === pk0.dataset.pick + "undefined"){ popWeg(); pk0.focus(); return; }
     if(!t.closest(".dbpop,.dbinfo,.dbkarte")) popWeg();
     var m = t.closest(".dbp .dm"); if(m){ markiere(m); return; }
+    var pk = t.closest("[data-pick]"); if(pk){ ev.stopPropagation(); oeffne(pk, pk.dataset.pick); return; }
+    var sl = t.closest("[data-sel]"); if(sl){ ev.stopPropagation(); zeigeSel(sl, sl.dataset.sel); return; }
     var p = t.closest("[data-p]"); if(p && p.closest(".dbw")){ ev.stopPropagation(); oeffne(p, p.dataset.p, p.dataset.a != null ? p.dataset.a : undefined); return; }
     var inf = t.closest("[data-info]"); if(inf){ ev.stopPropagation(); erklaerung(inf, inf.dataset.info); return; }
     var w = t.closest("[data-weg]"); if(w){ var c = cur(); c.dk[w.dataset.weg].splice(+w.dataset.j, 1); sichern(); neuZeichnen(); return; }
+    var tf = t.closest("[data-tf]"); if(tf){ var c1 = cur(), T = B.tierformen().filter(function(f){ return f.id === tf.dataset.tf; })[0]; if(c1.tf === T.id){ c1.tf = ""; c1.tfText = ""; } else { c1.tf = T.id; c1.tfText = tierText(T); } sichern(); neuZeichnen(); return; }
     var k = t.closest("[data-karte]"); if(k){ ev.stopPropagation(); karteZeigen(k); return; }
     var a = t.closest("[data-act]"); if(a){ ev.preventDefault(); AKT[a.dataset.act](a); }
   });
@@ -383,7 +437,7 @@
     pdf: function(btn){
       var c = cur(); if(!c || !window.FillPDF) return; var w = document.querySelector(".dbw");
       btn.style.opacity = ".4";
-      FillPDF.makeSeiten(document.querySelectorAll(".dbw .dbp"), {name: "Daggerheart – " + (c.name || "Charakterbogen"), bg: "#ffffff", marks: [[".dm", "an", "punkt"]], json: JSON.stringify(c),
+      FillPDF.makeSeiten(document.querySelectorAll(".dbw .dbp"), {name: "Daggerheart – " + (c.name || "Charakterbogen"), bg: "#ffffff", seite: [595.28, 841.89], marks: [[".dm", "an", "punkt"]], json: JSON.stringify(c),
         before: function(){ w.classList.add("pdfm"); nach(); }, after: function(){ w.classList.remove("pdfm"); btn.style.opacity = ""; nach(); }});
     },
     ansicht: function(){

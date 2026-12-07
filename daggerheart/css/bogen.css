@@ -31,6 +31,7 @@
 .dbp .dl.o{font-family:"Overpass","Figtree",sans-serif;text-transform:none}
 .dbp .dl.ob{font-family:"Overpass","Figtree",sans-serif;font-weight:900}
 .dbp .dl.w{color:#fff}.dbp .dl.g{color:#6d6e71}.dbp .dl.g2{color:#808285}.dbp .dl.k{color:#231f20}
+.dbp .dl.kap{text-transform:none}
 .dbp .dl.c{text-align:center}.dbp .dl.r{text-align:right}
 .dbp .dl.p{white-space:normal;text-transform:none;line-height:1.2;overflow:hidden}
 .dbp .dl.p b{font-weight:900}.dbp .dl.p i{font-style:italic}
@@ -39,6 +40,9 @@
 .dbp .dt{resize:none;overflow:hidden;white-space:pre-wrap}
 .dbp .di:focus,.dbp .dt:focus{background:rgba(201,162,74,.12)}
 .dbp .di.c{text-align:center}
+.dbp .di.pk{cursor:pointer}
+.dbp .di.pk:hover{background:rgba(201,162,74,.10)}
+.dbp .dsel{color:#6b5222;border-color:#c9a24a;background:rgba(255,255,255,.7)}
 .dbp .di.gross{font:700 4.6cqw/1 "Overpass","Figtree",sans-serif;text-align:center}
 .dbp .di.att{font:700 4.2cqw/1 "Overpass","Figtree",sans-serif;text-align:center}
 .dbp .di.mit{font:700 2.4cqw/1 "Overpass","Figtree",sans-serif;text-align:center}
@@ -92,6 +96,14 @@
 .dbp .dkt span b{font-weight:400;color:#8a8580}
 .dbp .dkh{position:relative;min-height:12cqw}
 .dbp .dkh .dt{position:relative;width:100%;min-height:12cqw;font-size:1.3cqw;display:block}
+
+/* Seite 4: Tierformen */
+.dbp .dtf{position:absolute;left:3.5%;right:3.5%;top:9.5%;bottom:2.5%;display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:row dense;align-content:start;gap:.5cqw 1.6cqw;overflow:hidden;font:400 1.05cqw/1.25 "Overpass","Figtree",sans-serif;color:#231f20}
+.dbp .dtr{grid-column:1/-1;margin:.4cqw 0 0;padding:.4cqw 0;text-align:center;font:400 1.6cqw/1 "DH Eveleth",sans-serif;text-transform:uppercase;color:#404041;border:.2cqw solid #6d6e71;border-radius:.4cqw;clip-path:polygon(3% 0,97% 0,100% 50%,97% 100%,3% 100%,0 50%)}
+.dbp .dtk{border-bottom:.12cqw solid #d6d3cf;padding:.3cqw .5cqw .5cqw;cursor:pointer;border-radius:.3cqw}
+.dbp .dtk:hover{background:#faf6ec}
+.dbp .dtk.an{background:#f6eccf;box-shadow:0 0 0 .2cqw #c9a24a inset}
+.dbp .dtk b{font-weight:900}.dbp .dtk small{color:#6d6e71;font-size:.95cqw}.dbp .dtk u{text-decoration:none;font-weight:700}
 
 /* ---- Karten-Infofenster ---- */
 .dbkarte{position:fixed;z-index:200;width:300px;background:#fff;border-radius:10px;box-shadow:0 10px 40px rgba(0,0,0,.35);overflow:hidden;font-family:"Overpass","Figtree",sans-serif}

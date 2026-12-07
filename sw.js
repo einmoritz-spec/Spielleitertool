@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1635sq";
+const VERSION = "v1636sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -362,6 +362,25 @@ const FILES = [
   "cosmere/js/data/mb/mb-legacy-k5.js",
   "cosmere/js/data/mb/mb-legacy-k6.js",
   "cosmere/js/data/mb/mb-legacy-k7.js",
+  "cosmere/js/data/mb/mb-legacy-k8.js",
+  "cosmere/img/gal/mb-legacy/ico-l-k8-augen.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k8-auktion.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k8-ermittlung.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k8-hintergrund.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k8-infiltration.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k8-smaragd.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k8-sterben.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k8-wilko.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k8-zug.webp",
+  "cosmere/img/gal/mb-legacy/full/s164-fatal-fashion-ironspine-building-left-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s160-fatal-fashion-rielle-her-interpreter-uvina-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s163-fatal-fashion-teddy-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s161-fitting-orlens-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s162-fatal-fashion-brush-death-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s168-fatal-fashion-auction-flow-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s170-hold-your-breath-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s172-map-8-1-tekiel-tower-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s174-wilkos-apartment-is-01.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k7-feltrel.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k7-hintergrund.webp",
   "cosmere/img/gal/mb-legacy/ico-l-k7-merid.webp",

@@ -21,7 +21,7 @@ COS.abs("mb", "metallkuenste", [
         "Du speicherst die Fähigkeit selbst, eine Invested-Kraft zu führen. Angezapft wird sie stärker, und anders als bei Duralumin oder Nicrosil-Allomantie bleibt das sicher und kontrolliert. Verstanden wird die Kraft kaum, selbst nach 1.500 Jahren Terris-Forschung.",
         {t:"mkraft", n:"Store Investiture", akt:"A1", d:"1 Ladung pro Szene", b:["Wähle eine eigene Kraft (auch z. B. eine Surge): Für sie zählst du 1 Rang weniger im Invested Skill (nicht für Metalmind-Maximum oder Voraussetzungen). Notiere, zu welcher Kraft die Ladung gehört. Beenden als {FREI}."]},
         {t:"mkraft", n:"Tap Investiture", akt:"A1", d:"Runden = Feruchemy-Ränge · 1 Ladung", b:["Für die zugehörige Kraft zählst du 2 Ränge mehr im Invested Skill (wieder ohne Metalmind-Maximum und Voraussetzungen).","**Aufrechterhalten:** 1 Ladung als {FREI}, auch von einer anderen Kraft."]},
-        {t:"box", h:"Wann wählen?", b:["Nur mit einer weiteren Invested-Fähigkeit sinnvoll: in Weltenspringer-Kampagnen oder wenn Hämalurgische Dornen zu erwarten sind."]},
+        {t:"box", h:"Wann wählen?", b:["Nur mit einer weiteren Invested-Fähigkeit sinnvoll: in Weltenspringer-Kampagnen oder wenn Hämalurgische Stacheln zu erwarten sind."]},
         "**Kreativ:** durch schnelles Speichern für Seeker oder den Lebenssinn eines Awakeners unsichtbar werden; mit 6 oder mehr Rängen die Grenzen einer Kraft sprengen."
       ]}
     ]]}

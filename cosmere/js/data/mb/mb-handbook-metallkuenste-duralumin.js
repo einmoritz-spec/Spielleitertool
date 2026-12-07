@@ -10,7 +10,7 @@ COS.abs("mb", "metallkuenste", [
           "Auch Fähigkeiten ohne Investiture-Kosten lassen sich so entladen; die Wirkung legt ihr gemeinsam fest."
         ]},
         {t:"box", h:"Ausbrüche bemessen", b:["Die Wirkung wächst grob mit dem Mehreinsatz: Hauptzweck der Fähigkeit (Schaden, Heilung, Focus) entsprechend steigern. Beispiele: Regenerate mit je einem weiteren d6, Bubble Shield mit 5 Fuß mehr Radius pro zusätzlicher Investiture. Gleiches gilt für Nicrosil."]},
-        {t:"box", h:"Wann wählen?", b:["Nur sinnvoll mit einer weiteren Kraft: in Weltenspringer-Kampagnen oder wenn Hämalurgische Dornen zu erwarten sind."]},
+        {t:"box", h:"Wann wählen?", b:["Nur sinnvoll mit einer weiteren Kraft: in Weltenspringer-Kampagnen oder wenn Hämalurgische Stacheln zu erwarten sind."]},
         {t:"mtal", h:"Talente", x:[
           {n:"Controlled Burst", akt:"PASSIV", vor:"Allomancy 4+, eine weitere Kraft", b:"Kein Plot Die nötig, keine Pflicht zum Maximum, und du bestimmst die außergewöhnlichen Effekte mit."},
           {n:"Selective Burst", akt:"SPEZ", vor:"zwei weitere Kräfte", b:"Statt die Investiture auszugeben, wirst du nur für die entladene Kraft Depleted; der Ausbruch wirkt trotzdem voll."}

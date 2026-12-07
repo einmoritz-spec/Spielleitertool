@@ -1570,3 +1570,30 @@ body.mt .bilderzeile h2{color:rgba(223,229,234,.7)}
   body.mt .mvh,body.mt .kmkt{grid-column:1;grid-row:auto;padding-right:0;margin-top:0;justify-self:stretch}
   body.mt .mvh b{font-size:44px}
 }
+body.mt .kbox{background:rgba(var(--mcr),.08);border:1px solid rgba(var(--mcr),.25);border-left:3px solid var(--mc);color:#dfe5ea}
+body.mt .kbox h4{color:var(--mc)}
+body.mt .kfig figcaption{color:rgba(223,229,234,.6)}
+body.mt .kfig img{box-shadow:0 20px 50px -20px #000,0 0 0 1px rgba(var(--mcr),.3)}
+body.mt #kab-haemalurgie .kmk>i{background-position:center 20%}
+/* Hämalurgie: Übersicht der bekannten Stacheln */
+.kst{margin:36px 0 10px;padding:26px 28px 24px;border:1px solid rgba(var(--mcr,200,60,70),.28);border-radius:10px;background:linear-gradient(rgba(var(--mcr,200,60,70),.07),rgba(0,0,0,.25));color:#dfe5ea}
+.ksth h3{margin:0;font:400 30px/1.1 var(--titel);letter-spacing:.16em;text-transform:uppercase;color:#fff;text-shadow:0 0 24px rgba(var(--mcr,200,60,70),.6)}
+.ksth p{margin:6px 0 8px;color:rgba(223,229,234,.6);font-size:15px}
+.kstr{display:grid;grid-template-columns:170px minmax(0,1fr);gap:26px;align-items:center;padding:22px 0;border-top:1px solid rgba(255,255,255,.08)}
+.kstt b{display:block;font:400 34px/1 var(--titel);letter-spacing:.12em;text-transform:uppercase;color:rgb(var(--mcr,200,60,70))}
+.kstt span{display:block;margin-top:6px;font-size:14px;line-height:1.35;color:rgba(223,229,234,.7)}
+.kstg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.kstk{position:relative;display:grid;justify-items:center;align-content:start;text-align:center;gap:3px;padding:20px 10px 14px;border-radius:8px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);color:inherit;text-decoration:none;cursor:pointer;transition:background .25s,border-color .25s,box-shadow .25s,transform .25s}
+.kstk:hover{border-color:rgba(var(--sc),.6);background:rgba(var(--sc),.08);box-shadow:0 0 34px -8px rgba(var(--sc),.7);transform:translateY(-2px)}
+.kstm{position:relative;width:84px;height:84px;margin-bottom:10px}
+.kstm i{position:absolute;inset:0;border-radius:50%;background-size:cover;background-position:center;box-shadow:0 0 0 2px rgba(var(--sc),.75),0 0 0 6px rgba(7,9,13,.9),0 0 22px rgba(var(--sc),.4)}
+.ksts{position:absolute;left:50%;top:-34px;width:22px;height:156px;margin-left:-11px;transform:rotate(38deg);z-index:2;filter:drop-shadow(0 0 1px rgba(0,0,0,.9)) drop-shadow(0 6px 8px rgba(0,0,0,.7));transition:transform .3s}
+.kstk:hover .ksts{transform:rotate(38deg) translateY(6px)}
+.kstk b{font:400 17px var(--titel);letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.kstk em{font:600 12px var(--titel);font-style:normal;letter-spacing:.08em;color:rgb(var(--sc))}
+.kstk small{font-size:12.5px;line-height:1.3;color:rgba(223,229,234,.6)}
+.kstx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-top:20px;border-top:1px solid rgba(255,255,255,.08)}
+.kstx div{padding:12px 16px;border-left:3px solid rgb(var(--mcr,200,60,70));background:rgba(var(--mcr,200,60,70),.07);border-radius:0 6px 6px 0}
+.kstx b{display:block;font:400 22px var(--titel);letter-spacing:.06em;color:#fff}
+.kstx span{font-size:13.5px;line-height:1.35;color:rgba(223,229,234,.72)}
+@media(max-width:900px){.kstr{grid-template-columns:1fr;gap:12px}.kstg{grid-template-columns:repeat(2,minmax(0,1fr))}.kstx{grid-template-columns:1fr}}

@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1612sq";
+const VERSION = "v1613sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -330,6 +330,29 @@ const FILES = [
   "cosmere/js/data/mb/mb-wg-welt-a.js",
   "cosmere/js/data/mb/mb-wg-welt-b.js",
   "cosmere/js/data/mb/mb-wg-welt-c.js",
+  "cosmere/js/data/mb/mb-wg-regionen-a.js",
+  "cosmere/js/data/mb/mb-wg-regionen-b.js",
+  "cosmere/img/gal/mb-world-guide/full/s038-regions-cultures-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s038-regions-cultures-human-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s038-regions-cultures-kandra-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s038-regions-cultures-koloss-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s039-regions-cultures-other-lands-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s041-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s043-regions-cultures-central-dominance-era-1-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s046-through-central-dominance-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s049-resources-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s051-regions-cultures-urteau-after-fall-citizen-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s054-two-nobles-skaa-porter-01.webp",
+  "cosmere/img/gal/mb-world-guide/full/s059-after-fall-final-empire-keeper-01.webp",
+  "cosmere/img/gal/mb-world-guide/ico-voelker.webp",
+  "cosmere/img/gal/mb-world-guide/ico-karte1.webp",
+  "cosmere/img/gal/mb-world-guide/ico-zentral.webp",
+  "cosmere/img/gal/mb-world-guide/ico-ost.webp",
+  "cosmere/img/gal/mb-world-guide/ico-nord.webp",
+  "cosmere/img/gal/mb-world-guide/ico-sued.webp",
+  "cosmere/img/gal/mb-world-guide/ico-aussen.webp",
+  "cosmere/img/gal/mb-world-guide/ico-west.webp",
+  "cosmere/img/gal/mb-world-guide/ico-terris.webp",
   "cosmere/img/gal/mb-world-guide/ico-kredik.webp",
   "cosmere/img/gal/mb-world-guide/ico-elendel.webp",
   "cosmere/img/gal/mb-world-guide/ico-kelsier.webp",

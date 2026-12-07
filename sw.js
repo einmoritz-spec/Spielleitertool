@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1654sq";
+const VERSION = "v1655sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -291,6 +291,7 @@ const FILES = [
   "cosmere/img/gal/sl-stonewalkers/full/s157-adversaries-skyeel-tactics-01.webp",
   "cosmere/img/gal/sl-stonewalkers/full/s158-adversaries-never-attack-humans-01.webp",
   "cosmere/js/data/sl/sl-stonewalkers-k8b.js",
+  "cosmere/js/data/sl/sl-stonewalkers-k9.js",
   "cosmere/img/gal/sl-stonewalkers/ico-s-k8-speermeister.webp",
   "cosmere/img/gal/sl-stonewalkers/ico-s-k8-speerinfanterie.webp",
   "cosmere/img/gal/sl-stonewalkers/ico-s-k8-stormform.webp",

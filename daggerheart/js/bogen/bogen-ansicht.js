@@ -15,7 +15,7 @@
   function labels(arr, dx){
     dx = dx || 0;
     return arr.map(function(l){
-      var cls = l[5], p = / p/.test(" " + cls), kap = /(^| )e( |$)/.test(cls) && /(^| )w( |$)/.test(cls) && l[4] < 9 && /[äöüÄÖÜ]/.test(l[6]), fz = kap ? l[4] * .84 : l[4], st = "left:" + q(l[0] + dx) + ";top:" + q(l[1] + (kap ? l[4] * .2 : 0)) + ";width:" + q(l[2] - l[0]) + ";font-size:" + q(fz) + (p ? ";height:" + q(l[3] - l[1]) : "");
+      var cls = l[5], p = / p/.test(" " + cls), kap = /(^| )e( |$)/.test(cls) && /(^| )w( |$)/.test(cls) && l[4] < 9 && /[äöüÄÖÜ]/.test(l[6]), fz = kap ? l[4] * .84 : l[4], st = "left:" + q(l[0] + dx) + ";top:" + q(l[1] + (kap ? l[4] * .2 : p ? 0 : l[4] * .2)) + ";width:" + q(l[2] - l[0]) + ";font-size:" + q(fz) + (p ? ";height:" + q(l[3] - l[1]) : "");
       return '<span class="dl ' + cls + "" + '" style="' + st + '"' + ' data-fit="1"' + ">" + (p ? l[6] : e(l[6])) + "</span>";
     }).join("");
   }

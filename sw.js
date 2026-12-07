@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1645sq";
+const VERSION = "v1646sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -237,6 +237,21 @@ const FILES = [
   "cosmere/img/start/sl-welt.webp",
   "cosmere/img/start/sl-windlaeufer-ideal.webp",
   "cosmere/js/app.js",
+  "cosmere/js/data/sl/sl-stonewalkers-einf.js",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-ablauf.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-aussprache.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-axies.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-gegenwart.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-geschichte.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-kaiana.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-nebenfiguren.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-poahu.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-radianten.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-roshar.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-singer.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-ueber.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-verbindungen.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-ylt.webp",
   "cosmere/bogen.css",
   "cosmere/js/bogen.js",
   "cosmere/img/bogen/sl-seite-1.webp",

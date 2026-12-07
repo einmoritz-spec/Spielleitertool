@@ -1511,3 +1511,9 @@ body.mrvoll{overflow:hidden}
 .kbr.akt{background:rgba(255,252,244,.8);border-color:rgba(120,90,40,.25);box-shadow:none;margin:0 0 16px}
 .kbr.akt .kbrt{font-style:normal}
 .kbr.akt h4{color:var(--gold)}
+.lga.eins{grid-template-columns:1fr}
+.lga.eins .lgas{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.lga.eins .lgae{grid-column:1/-1}
+.lga.eins .lgac{border-top-color:#3a6aa8}
+.lga.eins .lgac b{color:#24406b}
+.lga.eins .lgas>.lgac:last-child:nth-child(3n+2){grid-column:1/-1}

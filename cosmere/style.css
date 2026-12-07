@@ -1491,3 +1491,20 @@ body.mrvoll{overflow:hidden}
 .ksp .kdl{display:block}.ksp .kdl dt{margin:10px 0 2px}.ksp .kdl dd{margin:0}
 .kvl .vlp{display:block;height:.7em}
 .lgkarte img{max-height:860px;width:auto;max-width:100%;margin:0 auto}
+
+.kbr{margin:14px 0;padding:18px 24px;background:linear-gradient(180deg,#f4ead2,#eadfc4);border:1px solid rgba(120,90,40,.28);border-radius:3px;box-shadow:0 2px 10px rgba(60,40,10,.14);color:#2c2418;position:relative}
+.kbr .kbrk{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#8a6a2c;margin-bottom:6px}
+.kbr h4{margin:0 0 4px;font-size:1.05rem;color:#2c2418}
+.kbr .kbru{font-size:.85rem;color:#6a5a3c;margin-bottom:8px}
+.kbr .kbrt{font-style:italic;line-height:1.6}
+.kbr .kbrs{margin-top:10px;text-align:right;font-style:italic;color:#4a3a1c}
+.kbr.zeitung{background:#efe9db;border-color:rgba(0,0,0,.3);font-family:Georgia,serif}
+.kbr.zeitung h4{font-size:1.2rem;border-bottom:2px solid #2c2418;padding-bottom:3px}
+.kbr.zeitung .kbrt{font-style:normal}
+.kbr.anz{text-align:center;background:#f3ecd9}
+.kbr.anz .kbrt{font-style:normal}
+.kbr.form .kbrt{font-style:normal}
+.kbr .vlp{display:block;height:.7em}
+.kras.spalt{display:block;column-count:2;column-gap:16px}
+.kras.spalt>.kbr{break-inside:avoid;margin:0 0 16px}
+@media(max-width:800px){.kras.spalt{column-count:1}}

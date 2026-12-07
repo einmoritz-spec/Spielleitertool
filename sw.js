@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1640sq";
+const VERSION = "v1641sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -370,6 +370,24 @@ const FILES = [
   "cosmere/js/data/mb/mb-legacy-anh-a4.js",
   "cosmere/js/data/mb/mb-legacy-anh-b.js",
   "cosmere/js/data/mb/mb-legacy-anh-c.js",
+  "cosmere/js/data/mb/mb-legacy-anh-d1.js",
+  "cosmere/js/data/mb/mb-legacy-anh-d2.js",
+  "cosmere/img/mb/legacy-d-abzeichen.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-d-abzeichen.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-d-archiv.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-d-briefe.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-d-campus.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-d-einladung.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-d-fallen.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-d-gewoelbe.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-d-nebaal.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-d-pruefung.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-d-tagebuch.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-d-vermaechtnis.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-d-wilko.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-d-zeitung.webp",
+  "cosmere/img/mb/legacy-karte-d-campus.webp",
+  "cosmere/img/mb/legacy-karte-d-gewoelbe.webp",
   "cosmere/img/gal/mb-legacy/ico-l-c-stachel.webp",
   "cosmere/img/gegenstaende/legacy-einheitsmedaille.webp",
   "cosmere/img/gegenstaende/legacy-nebelmantel.webp",

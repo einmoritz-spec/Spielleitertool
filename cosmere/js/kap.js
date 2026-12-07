@@ -189,7 +189,9 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   /* Darstellung eines Kapitels: Seitenleiste (Abschnitte) + alle Abschnitte flach untereinander */
   window.kapHtml = function(K, buch){
     window.__kapBuch = buch;
-    var A = K.abschnitte;
+    var V = K.abschnitte.filter(function(a){ return a.voll; });
+    var A = K.abschnitte.filter(function(a){ return !a.voll; });
+    var vorn = V.map(function(a){ return '<section class="kab kvoll" id="kab-' + a.id + '">' + bl(a.b) + "</section>"; }).join("");
     var side = '<nav class="skap" id="skap"><button class="fold" title="Einklappen" onclick="kapFold()">‹</button>' +
       A.map(function(a){ return '<a data-id="' + a.id + '" onclick="kapZu(\'' + a.id + '\')">' + (a.ico ? '<img class="sico" src="img/' + a.ico + '.webp" alt="">' : "") + esc(a.t.replace(/ ?\{ERA\d\}/g, "")) + "</a>"; }).join("") + "</nav>";
     var eins = A.length < 2;
@@ -197,8 +199,8 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       if (eins) return '<section class="kab" id="kab-' + a.id + '">' + bl(a.b) + "</section>";
       return '<section class="kab" id="kab-' + a.id + '"><h2>' + (a.ico ? '<img class="hico" src="img/' + a.ico + '.webp" alt="">' : "") + inl(a.t) + (a.p ? pgl(buch, a.p) : "") + "</h2>" + bl(a.b) + "</section>";
     }).join("");
-    if (eins) return '<div class="kap ohne"><div class="ktext">' + txt + "</div></div>";
-    return '<div class="kap' + (window.__kapZu ? " zu" : "") + '">' + side + '<div class="ktext">' + txt + "</div></div>";
+    if (eins) return vorn + '<div class="kap ohne"><div class="ktext">' + txt + "</div></div>";
+    return vorn + '<div class="kap' + (window.__kapZu ? " zu" : "") + '">' + side + '<div class="ktext">' + txt + "</div></div>";
   };
   function mrPos(){ var r = document.getElementById("kmb"); if(!r) return; var art = r.classList.contains("f") ? "f" : "a";
     __MR.m.forEach(function(m){ var p = m[art], e = r.querySelector('.kmbc[data-id="' + m.id + '"]'); if(!p){ e.style.left = "50%"; e.style.top = "50%"; return; } var a = (p[0] - 90) * Math.PI / 180; e.style.left = (50 + p[1] * Math.cos(a)).toFixed(2) + "%"; e.style.top = (50 + p[1] * Math.sin(a)).toFixed(2) + "%"; });

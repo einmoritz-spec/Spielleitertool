@@ -1072,3 +1072,23 @@ body.mb .kab h2 .hico,body.mb .skap .sico{border-radius:50%;object-fit:cover}
 .rkp.unten.on{grid-template-columns:1fr}
 .rkp.unten .rkl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 10px}
 .rkp.unten .rkl h4{grid-column:1/-1}
+/* Vollbreite Übersicht ohne Seitenleiste */
+.kvoll{margin:6px 0 34px;padding-bottom:30px;border-bottom:1px solid rgba(160,130,80,.35)}
+.kvoll .rkseg{margin-bottom:18px}
+.kvoll .rkseg button{font-size:13.5px;padding:10px 22px}
+.kvoll .rkp{grid-template-columns:minmax(0,1fr) 330px;gap:26px}
+.kvoll .rkp.hoch{grid-template-columns:minmax(0,640px) minmax(0,1fr)}
+.kvoll .rkp.hoch .rkli i{width:64px;height:64px}
+.kvoll .rkp.unten.on{grid-template-columns:1fr}
+.kvoll .rkpin{transform:translate(-22px,-50%)}
+.kvoll .rkpin.li{transform:translate(calc(-100% + 22px),-50%)}
+.kvoll .rkpin i{width:44px;height:44px}
+.kvoll .rkpin>b{font-size:15.5px;padding:6px 11px;border-radius:14px}
+.kvoll .rkpop{width:330px}
+.kvoll .rkpi{height:150px}
+.kvoll .rkpt em{font-size:21px}
+.kvoll .rkpt>span{font-size:15px}
+.kvoll .rkli{padding:9px 12px;margin-bottom:8px}
+.kvoll .rkli i{width:54px;height:54px}
+.kvoll .rkli b{font-size:17px}
+.kvoll .rkli small{font-size:14px}

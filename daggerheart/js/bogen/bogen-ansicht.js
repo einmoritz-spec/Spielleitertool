@@ -35,13 +35,13 @@
     h += inp(c, "name", 206, 15.6, 186, 9.4) + inp(c, "pron", 401, 15.6, 128, 9.4);
     h += der(c, "herk", 196, 35.4, 152, 9.4, "", "herk") + sel("herk", 352, 35) + ii("kopf", 533.5, 9);
     h += der(c, "kuk", 370, 35.4, 146, 9.4, "", "kuk") + sel("kuk", 518.5, 35) + ii("klasse", 533.5, 29);
-    h += inp(c, "stufe", 551, 15, 38, 28, "gross");
-    h += der(c, "ausw", 17, 84, 44, 26, "gross") + der(c, "rw", 84, 82, 40, 28, "gross") + ii("ausweich", 3, 72);
+    h += inp(c, "stufe", 551, 16.4, 38, 28, "gross");
+    h += der(c, "ausw", 17, 87.4, 44, 26, "gross") + der(c, "rw", 84, 87.7, 40, 28, "gross") + ii("ausweich", 3, 72);
     var rw = B.rwN(c);
     for(i = 0; i < 12; i++){ var cx = 134.7 + (i % 3) * 13.05, cy = 78.9 + Math.floor(i / 3) * 14.35; h += mk("rm", i + 1, cx, cy, 10, 12, "schild", i < c.rm, i >= rw); }
-    L.att.forEach(function(a, j){ var k = ATTK[j]; h += inp(c, "att." + k, a[1] + 11, 80, 37, 26, "att", ""); h += mk("am." + k, 1, a[1] + 50.4, 66.9, 13, 13, "att rund", !!c.am[k]); });
+    L.att.forEach(function(a, j){ var k = ATTK[j]; h += inp(c, "att." + k, a[1] + 11, 80.5, 37, 26, "att", ""); h += mk("am." + k, 1, a[1] + 50.4, 66.9, 13, 13, "att rund", !!c.am[k]); });
     h += ii("attribute", 588, 82);
-    h += der(c, "s1", 80, 191.5, 24, 14, "mit") + der(c, "s2", 168.5, 191.5, 24, 14, "mit") + ii("schaden", 234, 158);
+    h += der(c, "s1", 80, 193, 24, 14, "mit") + der(c, "s2", 168.5, 193, 24, 14, "mit") + ii("schaden", 234, 158);
     var tpm = B.tpMax(c), sxm = B.sxMax(c);
     for(i = 0; i < 12; i++) h += mk("tp", i + 1, 35.8 + i * 18.75, 230.3, 15, 8, "hp", i < c.tp, i >= tpm);
         for(i = 0; i < 12; i++) h += mk("sx", i + 1, 61.7 + i * 16.5, 252.4, 13, 8, "stress", i < c.sx, i >= sxm);
@@ -107,7 +107,7 @@
   /* ---------- Seite 3: Waldläufer-Gefährte (nur Tiergebundener) ---------- */
   function seite3(c){
     var g = c.gf, h = labels(L.gef), i;
-    h += inp(c, "gf.n", 177, 68.5, 296, 11.5) + inp(c, "gf.ev", 500, 22, 45, 28, "gross");
+    h += inp(c, "gf.n", 177, 68.5, 296, 11.5) + inp(c, "gf.ev", 500, 25.6, 45, 28, "gross");
     h += '<label class="dfoto" style="' + pos(182, 106, 366, 140) + '">' + (g.img ? '<img src="' + e(g.img) + '" alt="">' : '<span class="noprint">Bild hinzufügen</span>') + '<input type="file" accept="image/*" hidden data-foto="1"></label>';
     for(i = 0; i < 5; i++){ var y = 355.5 + i * 19.6; h += inp(c, "gf.erf." + i + ".t", 172, y, 196, 10.5) + inp(c, "gf.erf." + i + ".w", 374, y, 40, 10.5, "c"); }
     h += inp(c, "gf.atk", 160, 528.5, 77, 11) + inp(c, "gf.rw", 240, 528.5, 90, 11);

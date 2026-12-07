@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1646sq";
+const VERSION = "v1647sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -238,6 +238,30 @@ const FILES = [
   "cosmere/img/start/sl-windlaeufer-ideal.webp",
   "cosmere/js/app.js",
   "cosmere/js/data/sl/sl-stonewalkers-einf.js",
+  "cosmere/js/data/sl/sl-stonewalkers-k1.js",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k1-hintergrund.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k1-hinterhalt.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k1-karawane.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k1-karten.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k1-kreuzung.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k1-legende.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k1-nachspiel.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k1-nass.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k1-start.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k1-stein.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k1-sturm.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k1-taszo.webp",
+  "cosmere/img/gal/sl-stonewalkers/ico-s-k1-versprechen.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s033-honor-beyond-following-taszo-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s030-covenant-stone-crossroads-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s025-taln-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s025-bordin-guarded-wagon-02.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s021-taszo-son-clutio-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s028-honor-beyond-crossroads-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s031-ganzseitig-map-1-2-caravan-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s034-map-1-3-battle-veth-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s023-honor-beyond-merchant-caravan-01.webp",
+  "cosmere/img/gal/sl-stonewalkers/full/s036-honor-beyond-glyph-inscribed-01.webp",
   "cosmere/img/gal/sl-stonewalkers/ico-s-ablauf.webp",
   "cosmere/img/gal/sl-stonewalkers/ico-s-aussprache.webp",
   "cosmere/img/gal/sl-stonewalkers/ico-s-axies.webp",

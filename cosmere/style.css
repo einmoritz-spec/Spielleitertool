@@ -1466,3 +1466,25 @@ body.mrvoll{overflow:hidden}
 .fgh.p .fghi img{box-shadow:none;border-radius:0;width:170px;filter:drop-shadow(0 10px 14px rgba(29,28,31,.28))}
 .fgh.p .fghi{position:sticky;top:120px}
 .fgh.q .fght:not(:has(.fghf,.fghx)){display:block}
+.lgu{margin:18px 0 24px;background:#fffdf8;border:1px solid rgba(143,113,54,.3);border-radius:4px;box-shadow:0 8px 22px -16px rgba(29,28,31,.5);overflow:hidden}
+.lguh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;padding:12px 18px;background:#2a2c3a;color:#f3ead8}
+.lgu.g .lguh{background:#3a2a2c}
+.lguh span{font:600 10.5px/1 Laski,Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#d9b46a}
+.lguh b{font:400 21px/1.1 var(--titel);text-transform:uppercase;letter-spacing:.03em}
+.lguh em{margin-left:auto;font:italic 14px/1.2 var(--text,serif);color:#d8cdb6}
+.lgub{padding:10px 18px 0}.lgub p{font-size:15px;line-height:1.5;margin:0 0 8px}
+.lgux{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border-top:1px solid rgba(143,113,54,.18)}
+.lgux>div{padding:10px 18px;border-right:1px solid rgba(143,113,54,.15);border-bottom:1px solid rgba(143,113,54,.15)}
+.lgux b{display:block;font:600 11px/1.2 Laski,Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mb-rot);margin-bottom:4px}
+.lgux p{margin:0;font-size:14.5px;line-height:1.45}
+.lguo,.lgk{padding:8px 18px 4px;background:rgba(197,158,87,.08)}
+.lguo p,.lgk p{display:grid;grid-template-columns:24px 1fr;margin:0 0 6px;font-size:14.5px;line-height:1.45}
+.lgk{margin:12px 0 20px;border-left:3px solid var(--gold);border-radius:3px}
+.lgk h5{margin:4px 0 6px;font:600 10.5px/1.2 Laski,Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--tinte2)}
+.lgue{display:grid;grid-template-columns:1fr 1fr}
+.lgue>div{padding:10px 18px 4px}.lgue .e{background:rgba(70,120,80,.08)}.lgue .m{background:rgba(150,50,40,.08)}
+.lgue h5{margin:0 0 4px;font:600 10.5px/1.2 Laski,Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.lgue .e h5{color:#3d6b47}.lgue .m h5{color:#8c2f24}
+.lgue p{margin:0 0 6px;font-size:14.5px;line-height:1.45}
+.lgkarte{margin:6px 0 24px}.lgkarte img{display:block;width:100%;height:auto;border-radius:4px;cursor:zoom-in;box-shadow:0 14px 30px -16px rgba(0,0,0,.6)}
+@media(max-width:820px){.lgue{grid-template-columns:1fr}}

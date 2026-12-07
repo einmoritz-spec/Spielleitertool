@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1628sq";
+const VERSION = "v1629sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -355,6 +355,29 @@ const FILES = [
   "cosmere/js/data/mb/mb-wg-gegner-f.js",
   "cosmere/js/data/mb/mb-legacy-einf.js",
   "cosmere/js/data/mb/mb-legacy-chars.js",
+  "cosmere/js/data/mb/mb-legacy-k1.js",
+  "cosmere/img/gal/mb-legacy/ico-l-k1-abend.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k1-auftrag.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k1-bestie.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k1-cynwise.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k1-enge.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k1-hintergrund.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k1-kontrolle.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k1-labor.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k1-velstane.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k1-versammlung.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k1-wachraum.webp",
+  "cosmere/img/gal/mb-legacy/ico-l-k1-zeremonie.webp",
+  "cosmere/img/mb/legacy-karte-1-1.webp",
+  "cosmere/img/mb/legacy-karte-1-2.webp",
+  "cosmere/img/mb/legacy-karte-1-3.webp",
+  "cosmere/img/gal/mb-legacy/full/s030-echoes-lost-special-rule-you-just-mist-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s044-canal-boat-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s034-echoes-lost-guard-room-opportunities-complications-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s036-echoes-lost-murns-mistake-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s038-heart-crucible-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s040-cynwise-01.webp",
+  "cosmere/img/gal/mb-legacy/full/s042-enge-leads-crew-their-canal-01.webp",
   "cosmere/img/gal/mb-legacy/ico-l-ablauf.webp",
   "cosmere/img/gal/mb-legacy/ico-l-aera1.webp",
   "cosmere/img/gal/mb-legacy/ico-l-aera2.webp",

@@ -1,0 +1,141 @@
+/* Daggerheart – Charakterbogen im Original-Look (Hochformat, Druck A4 hoch) */
+@page{size:A4 portrait;margin:0}
+
+.dbw{--ink:#13233f;padding:0 0 60px;background:#e9e5de;min-height:calc(100vh - 106px)}
+.dbw *{box-sizing:border-box}
+
+/* ---- Leiste ---- */
+.dbleiste{position:sticky;top:106px;z-index:30;display:flex;align-items:center;gap:14px;max-width:1580px;margin:0 auto 18px;padding:10px 24px 8px;background:#e9e5de}
+.dbch{display:flex;flex-wrap:wrap;gap:6px;flex:1;min-width:0}
+.dbch a{font:600 12.5px/1 var(--s);padding:6px 11px;border-radius:13px;background:rgba(23,21,43,.08);color:#333;cursor:pointer;white-space:nowrap}
+.dbch a.on{background:var(--nacht);color:var(--gold2)}
+.dbch a.neu{padding:6px 10px;font-size:14px}
+.dba{display:flex;gap:2px}
+.dba .ib{width:34px;height:34px;display:grid;place-items:center;border:0;background:none;color:#2a2a35;cursor:pointer;border-radius:8px;position:relative}
+.dba .ib:hover{background:rgba(0,0,0,.06)}
+.dba .ib svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dba [data-hint]:hover::after,.dbch [data-hint]:hover::after{content:attr(data-hint);position:absolute;top:100%;right:0;margin-top:4px;white-space:nowrap;font:500 11px/1.2 var(--s);color:#666;background:rgba(255,255,255,.88);padding:3px 7px;border-radius:4px;pointer-events:none;z-index:5}
+.dbans span{display:none;place-items:center}
+.v-unter .dbans .ib-n{display:grid}.v-neben .dbans .ib-u{display:grid}
+@media(min-width:1400px){.v-auto .dbans .ib-u{display:grid}}
+@media(max-width:1399px){.v-auto .dbans .ib-n{display:grid}}
+
+/* ---- Seiten ---- */
+.dbseiten{display:grid;grid-template-columns:1fr;gap:26px;max-width:860px;margin:0 auto;padding:0 20px}
+.v-neben .dbseiten{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1580px}
+@media(min-width:1400px){.v-auto .dbseiten{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1580px}}
+.dbp{position:relative;width:100%;aspect-ratio:612/792;container-type:inline-size;background:#fff center/100% 100% no-repeat;box-shadow:0 4px 22px rgba(10,15,30,.22);overflow:hidden;color:var(--ink)}
+.dbp .dl{position:absolute;white-space:nowrap;pointer-events:none;line-height:1;text-transform:uppercase;color:#404041}
+.dbp .dl.e{font-family:"DH Eveleth","Figtree",sans-serif}
+.dbp .dl.et{font-family:"DH Eveleth Thin","DH Eveleth","Figtree",sans-serif}
+.dbp .dl.o{font-family:"Overpass","Figtree",sans-serif;text-transform:none}
+.dbp .dl.ob{font-family:"Overpass","Figtree",sans-serif;font-weight:900}
+.dbp .dl.w{color:#fff}.dbp .dl.g{color:#6d6e71}.dbp .dl.g2{color:#808285}.dbp .dl.k{color:#231f20}
+.dbp .dl.c{text-align:center}.dbp .dl.r{text-align:right}
+.dbp .dl.p{white-space:normal;text-transform:none;line-height:1.2;overflow:hidden}
+.dbp .dl.p b{font-weight:900}.dbp .dl.p i{font-style:italic}
+
+.dbp .di,.dbp .dt{position:absolute;border:0;background:transparent;color:var(--ink);font:400 1.45cqw/1.25 "Overpass","Figtree",sans-serif;padding:0 .25cqw;outline:none;margin:0}
+.dbp .dt{resize:none;overflow:hidden;white-space:pre-wrap}
+.dbp .di:focus,.dbp .dt:focus{background:rgba(201,162,74,.12)}
+.dbp .di.c{text-align:center}
+.dbp .di.gross{font:700 4.6cqw/1 "Overpass","Figtree",sans-serif;text-align:center}
+.dbp .di.att{font:700 4.2cqw/1 "Overpass","Figtree",sans-serif;text-align:center}
+.dbp .di.mit{font:700 2.4cqw/1 "Overpass","Figtree",sans-serif;text-align:center}
+.dbp .di.ber{color:#2c4a7c}
+.dbp .dt.lin{line-height:3.21cqw}
+.dbp .dt.lin2{line-height:3.70cqw}
+
+/* Markierungen: leuchtendes Symbol, kein Rahmen */
+.dbp .dm{position:absolute;border:0;background:transparent;padding:0;cursor:pointer}
+.dbp .dm.an::before{content:"";position:absolute;inset:16%;border-radius:2px;background:#2b2f6a;box-shadow:0 0 .6cqw rgba(60,70,170,.55)}
+.dbp .dm.rund.an::before{border-radius:50%}
+.dbp .dm.stress.an::before{background:#7a2d8f;box-shadow:0 0 .6cqw rgba(140,60,170,.6)}
+.dbp .dm.hp.an::before{background:#b3202a;box-shadow:0 0 .6cqw rgba(200,40,40,.55)}
+.dbp .dm.hoff.an::before{inset:22%;transform:rotate(45deg);border-radius:1px;background:#c9a24a;box-shadow:0 0 .8cqw rgba(220,170,60,.85)}
+.dbp .dm.schild.an::before{inset:12% 14% 22%;border-radius:0 0 50% 50%;background:#3d4d6e;box-shadow:0 0 .6cqw rgba(60,90,150,.6)}
+.dbp .dm.gold.an::before{border-radius:50%;background:#d4a52b;box-shadow:0 0 .7cqw rgba(220,170,40,.85)}
+.dbp .dm.aus{cursor:default;opacity:.0}
+.dbp .dm.att.an::before{inset:18%;border-radius:50%;background:#2d7a4a;box-shadow:0 0 .6cqw rgba(40,140,80,.6)}
+.dbp .dm.wahl.an::before{inset:-12%;border-radius:50%;background:none;border:.3cqw solid #2b2f6a;box-shadow:0 0 .5cqw rgba(60,70,170,.45)}
+
+/* Auswahl-Knöpfe und i */
+.dbp .ddd,.dbp .dii{position:absolute;width:2.1cqw;height:2.1cqw;padding:0;border:0;border-radius:.4cqw;background:rgba(201,162,74,.2);color:#6b5222;font:700 1.35cqw/1 var(--s);cursor:pointer;display:grid;place-items:center;z-index:3}
+.dbp .dii{background:transparent;color:#9a8f80;font-style:italic;font-family:Georgia,serif;font-size:1.4cqw;border-radius:50%;border:.12cqw solid #c9c0b0}
+.dbp .ddd:hover{background:rgba(201,162,74,.42)}.dbp .dii:hover{color:#6b5222;border-color:#6b5222}
+.dbp .dfoto{position:absolute;display:grid;place-items:center;cursor:pointer;overflow:hidden}
+.dbp .dfoto img{width:100%;height:100%;object-fit:contain}
+.dbp .dfoto span{font:500 1.3cqw var(--s);color:#b0a897}
+
+/* Seite 2 links: Domänenkarten, Herkunft, Tierform (eigener Satz im Bogenstil) */
+.dbp .dk{position:absolute;left:3.5%;top:9.5%;width:43%;bottom:3%;display:flex;flex-direction:column;gap:1.4cqw}
+.dbp .dkk{position:absolute;left:0;top:0;width:50%;height:7.3%;background:#414042;clip-path:polygon(0 0,100% 0,88% 100%,0 100%)}
+.dbp .dkk b{position:absolute;left:3%;top:18%;font:400 3.1cqw/1 "DH Eveleth",sans-serif;color:#fff;text-transform:uppercase}
+.dbp .dkk i{position:absolute;left:3.2%;top:58%;font:400 1.8cqw/1 "DH Eveleth Thin","DH Eveleth",sans-serif;color:#fff;font-style:normal;text-transform:uppercase}
+.dbp .dks h5{position:relative;margin:0 0 .8cqw;padding:.55cqw 0;text-align:center;font:400 1.7cqw/1 "DH Eveleth",sans-serif;text-transform:uppercase;color:#404041;border:.22cqw solid #6d6e71;border-radius:.4cqw;clip-path:polygon(4% 0,96% 0,100% 50%,96% 100%,4% 100%,0 50%)}
+.dbp .dks h5 small{font:400 1.1cqw/1 var(--s);text-transform:none;color:#8a8580;margin-left:.6cqw}
+.dbp .dks .ddd,.dbp .dks .dii{position:static;display:inline-grid;vertical-align:middle;margin-left:.6cqw}
+.dbp .dkl{display:flex;flex-direction:column;gap:.5cqw}
+.dbp .dkc{display:grid;grid-template-columns:3.6cqw 1fr auto auto;align-items:center;gap:.8cqw;border-bottom:.15cqw solid #d6d3cf;padding:.35cqw 0;cursor:pointer;min-height:4.4cqw}
+.dbp .dkc .wi{width:3cqw;height:4.6cqw;background-size:100% 100%;display:flex;flex-direction:column;align-items:center;padding-top:.3cqw;font:900 1.4cqw/1 "Overpass",sans-serif;color:#fff}
+.dbp .dkc .wi img{width:1.6cqw;height:1.6cqw;object-fit:contain;filter:brightness(0) invert(1);margin-top:.2cqw}
+.dbp .dkc .wi.d{color:#231f20}.dbp .dkc .wi.d img{filter:brightness(0)}
+.dbp .dkc .nm{font:900 1.45cqw/1.15 "Overpass",sans-serif;text-transform:uppercase}
+.dbp .dkc .nm small{display:block;font:400 1.15cqw/1.2 "Overpass",sans-serif;text-transform:none;color:#6d6e71}
+.dbp .dkc .rk{font:900 1.3cqw "Overpass",sans-serif;color:#231f20;white-space:nowrap}
+.dbp .dkc .x{border:0;background:none;color:#b0a897;font-size:1.6cqw;cursor:pointer;padding:0 .3cqw}
+.dbp .dkc .x:hover{color:#b3202a}
+.dbp .dkc.leer{cursor:default;border-bottom-style:dashed;color:#b8b2a8;font:400 1.25cqw var(--s);grid-template-columns:1fr}
+.dbp .dkt{display:flex;flex-wrap:wrap;gap:.5cqw}
+.dbp .dkt span{font:700 1.15cqw/1 "Overpass",sans-serif;background:#efede9;border-radius:.4cqw;padding:.5cqw .7cqw;cursor:pointer;display:inline-flex;gap:.5cqw;align-items:center}
+.dbp .dkt span i{width:1cqw;height:1.4cqw;background-size:100% 100%;display:inline-block}
+.dbp .dkt span b{font-weight:400;color:#8a8580}
+.dbp .dkh{position:relative;min-height:12cqw}
+.dbp .dkh .dt{position:relative;width:100%;min-height:12cqw;font-size:1.3cqw;display:block}
+
+/* ---- Karten-Infofenster ---- */
+.dbkarte{position:fixed;z-index:200;width:300px;background:#fff;border-radius:10px;box-shadow:0 10px 40px rgba(0,0,0,.35);overflow:hidden;font-family:"Overpass","Figtree",sans-serif}
+.dbkarte .bi{height:150px;background:center/cover}
+.dbkarte h4{margin:12px 14px 2px;font:900 15px/1.1 "Overpass",sans-serif;text-transform:uppercase}
+.dbkarte small{display:block;margin:0 14px 8px;color:#777;font-size:11.5px}
+.dbkarte p{margin:0 14px 12px;font-size:13px;line-height:1.42;white-space:pre-wrap}
+.dbkarte .knoepfe2{display:flex;gap:6px;margin:0 14px 14px}
+.dbkarte .knoepfe2 button{flex:1;border:1px solid #d8d0c0;background:#faf7f1;border-radius:6px;padding:6px;font:600 12px var(--s);cursor:pointer}
+.dbkarte .knoepfe2 button:hover{background:#f1e8d4}
+
+/* ---- Auswahllisten (Kategorien zu, Suche, angedocktes i) ---- */
+.dbpop{position:fixed;z-index:210;width:340px;max-height:min(70vh,520px);display:flex;flex-direction:column;background:#fff;border-radius:8px;box-shadow:0 10px 40px rgba(0,0,0,.3);font-family:var(--s);overflow:hidden}
+.dbpop .su{border:0;border-bottom:1px solid #eee;padding:10px 12px;font:500 14px var(--s);outline:none}
+.dbpop .li{overflow-y:scroll;flex:1;padding:4px 0 8px}
+.dbpop .li::-webkit-scrollbar{width:8px}.dbpop .li::-webkit-scrollbar-thumb{background:#cfc7b8;border-radius:4px}
+.dbpop .gh{display:flex;width:100%;justify-content:space-between;border:0;background:none;padding:7px 12px;font:700 12px var(--s);text-transform:uppercase;letter-spacing:.04em;color:#8a7a5a;cursor:pointer;text-align:left}
+.dbpop .gh::after{content:"›";transition:transform .15s}
+.dbpop .g.auf .gh::after,.dbpop .g.such .gh::after{transform:rotate(90deg)}
+.dbpop .gx{display:none}.dbpop .g.auf .gx,.dbpop .g.such .gx{display:block}
+.dbpop .z{display:flex;align-items:center}
+.dbpop .n{flex:1;border:0;background:none;text-align:left;padding:6px 12px 6px 20px;font:500 14px var(--s);cursor:pointer;color:#222}
+.dbpop .n:hover,.dbpop .n.sel{background:#f6f0e2}
+.dbpop .ii{width:22px;height:22px;margin-right:10px;border:1px solid #d8d0c0;border-radius:50%;background:#fff;color:#8a7a5a;font:italic 13px Georgia,serif;cursor:pointer;flex:none}
+.dbpop .ii.sel{background:#8a7a5a;color:#fff}
+.dbpop .leer{padding:12px;color:#888;font-size:13px}
+.dbinfo{position:fixed;z-index:211;width:360px;overflow-y:auto;background:#fffdf8;border-radius:8px;box-shadow:0 10px 40px rgba(0,0,0,.28);padding:14px 16px;font:400 13.5px/1.45 var(--s);color:#222}
+.dbinfo h4{margin:0 0 6px;font:700 14px var(--s);color:#6b5222}
+.dbinfo p{margin:0;white-space:pre-wrap}
+.dbtoast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);background:var(--nacht);color:#fff;padding:9px 16px;border-radius:20px;font:500 13px var(--s);z-index:300}
+
+/* Geteilter Link: nur Logo, Werkzeuge und Bogen */
+html.lk .dbleiste{top:62px}
+html.lk .kopf .reiter,html.lk .kopf .knoepfe,html.lk #unter{display:none!important}
+
+/* ---- Druck ---- */
+@media print{
+  html,body{background:#fff!important}
+  body>*:not(#app),.kopf,.unter,.dbleiste,.noprint,#app>*:not(.dbw){display:none!important}
+  #app{padding:0!important;margin:0!important}
+  .dbw{background:none;padding:0;min-height:0}
+  .dbseiten,.v-neben .dbseiten,.v-auto .dbseiten{display:block;max-width:none;padding:0;margin:0}
+  .dbp{width:210mm;height:271.76mm;margin:12.6mm 0 0;aspect-ratio:auto;box-shadow:none;page-break-after:always;break-after:page;background-size:100% 100%}
+  .dbp:last-child{page-break-after:auto;break-after:auto}
+  .dbp .di:focus,.dbp .dt:focus{background:none}
+}
+.dbw.pdfm .noprint{display:none!important}

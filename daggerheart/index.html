@@ -168,6 +168,16 @@
 <script src="js/e/modul.js"></script>
 <script src="js/etappe-e.js"></script>
 <!-- /ETAPPE E -->
+<!-- BOGEN: Charakterbogen -->
+<link rel="stylesheet" href="css/bogen.css">
+<script src="../shared/linkansicht.js"></script>
+<script src="../shared/fillpdf.js"></script>
+<script src="js/data/bogen-daten.js"></script>
+<script src="js/bogen/bogen-kern.js"></script>
+<script src="js/bogen/bogen-layout.js"></script>
+<script src="js/bogen/bogen-ansicht.js"></script>
+<!-- /BOGEN -->
+
 <!-- -->
 <script>BV.init({ libBase:"../bookviewer/lib/", defaultBook:"dh_core", books:DH_BUECHER.map(function(b){ return {key:b.id, name:b.name+" ("+b.lang+")", off:b.off||0}; }), openSettings:function(){ openMenu(true); } });
 render();</script>

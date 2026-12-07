@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1652sq";
+const VERSION = "v1653sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -8884,6 +8884,14 @@ const FILES = [
   "daggerheart/js/data/e/motherboard.js",
   "daggerheart/js/data/e/umbra.js",
   "daggerheart/js/data/e/welkwald.js",
+  "daggerheart/css/bogen.css",
+  "daggerheart/js/data/bogen-daten.js",
+  "daggerheart/js/bogen/bogen-kern.js",
+  "daggerheart/js/bogen/bogen-layout.js",
+  "daggerheart/js/bogen/bogen-ansicht.js",
+  "daggerheart/img/bogen/haupt.webp",
+  "daggerheart/img/bogen/multi.webp",
+  "daggerheart/img/bogen/gefaehrte.webp",
   "daggerheart/fonts/dh-ellis.woff2",
   "daggerheart/fonts/dh-eveleth-thin.woff2",
   "daggerheart/fonts/dh-eveleth.woff2",

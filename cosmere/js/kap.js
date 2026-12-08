@@ -64,6 +64,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
           b.x.map(function(o, i){ return '<button type="button" class="' + (i ? "" : "on") + '" onmouseenter="hrSel(this)" onclick="hrSel(this)" onfocus="hrSel(this)" data-n="' + esc(o.n) + '" data-hl="' + esc(o.hl) + '" data-tg="' + esc(o.tg.join("|")) + '" data-img="' + o.img + '"><img loading="lazy" src="img/' + o.img + '.webp" alt=""><span>' + esc(o.n) + "</span></button>"; }).join("") + "</div></div>";
       case "zeitstrahl": return zeitstrahl(b);
       case "bestiarium": return bestiarium(b);
+      case "buehne": return buehne(b);
       case "orden": return '<div class="kord">' + b.x.map(function(o){ return '<a class="ko' + (o.np ? " np" : "") + '" style="--c:' + o.c + '" onclick="kapZu(\'' + o.id + '\')"><span class="kob" style="background-image:url(img/orden/' + o.id + '-bild.webp)"></span><span class="koz" style="background-image:url(img/orden/' + o.id + '-zeichen.webp)"></span>' + (o.np ? "" : '<span class="kos" style="background-image:url(img/orden/' + o.id + '-spren.webp)"></span>') + (o.np ? '<span class="konp">' + esc(o.np) + "</span>" : "") + '<span class="kot"><b>' + esc(o.n) + "</b><span>" + esc(o.sp) + "</span><small>" + o.su.split(" · ").map(function(x){ return '<span class="nw">' + inl(x) + "</span>"; }).join(" · ") + "</small><i>" + inl(o.mo) + "</i></span></a>"; }).join("") + "</div>";
       case "wogen": if(b.verborgen) return ""; return '<div class="kwog">' + b.x.map(function(o){ return '<a class="kw" onclick="kapZu(\'' + o.id + '\')"><span class="kwb" style="background-image:url(img/wogen/' + o.id + '-bild.webp)"></span><img class="kwg" src="img/wogen/' + o.id + '.webp" alt=""><span class="kwt"><b>' + esc(o.n) + "</b><small>" + esc(o.att) + "</small><i>" + inl(o.kurz) + "</i><span>" + inl(o.or) + "</span></span></a>"; }).join("") + "</div>";
       case "dinge": return '<div class="kdg' + (b.art ? " " + b.art : "") + '" style="--sp:' + (b.sp || 3) + '">' + b.x.map(function(o){
@@ -599,6 +600,42 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var b = document.body, mb = location.hash.indexOf("#mb/") === 0; b.classList.add("th", "bs");
     b.style.setProperty("--mcr", mb ? "214,120,82" : "226,197,138"); b.style.setProperty("--mcr2", "200,70,60");
     var i = r.querySelector(".bxk img"); if(i) b.style.setProperty("--mta", "url(" + i.getAttribute("src") + ")");
+  };
+  /* Figuren: große Porträt-Bühne mit Leiste, Daten aus den Abschnitten (leute / figur) */
+  function fgDaten(a){
+    var d = null, era = (a.t.match(/\{ERA\d\}/g) || []).map(function(e){ return e.replace(/\D/g, ""); });
+    (a.b || []).some(function(x){
+      if(x && x.t === "leute" && x.x && x.x[0] && x.x[0].img){ var o = x.x[0]; d = {img:o.img, n:o.n, k:o.hl || "", tg:o.tg || [], txt:[].concat(o.b || [])[0] || ""}; return true; }
+      if(x && x.t === "figur" && x.img){ d = {img:x.img, n:a.t.replace(/ ?\{ERA\d\}/g, ""), k:x.k || "", tg:(x.f || []).map(function(f){ return f[1]; }).filter(function(t){ return t.length < 34; }).slice(0, 3), txt:x.auf || ""}; return true; }
+    });
+    if(!d) return null;
+    var s = String(d.txt).replace(/\*\*/g, "").match(/^.*?[.!?](?=\s|$)(.*?[.!?](?=\s|$))?/);
+    d.txt = s ? s[0] : d.txt; d.kurz = d.n.length > 13 && a.t.replace(/ ?\{ERA\d\}/g, "").length < d.n.length ? a.t.replace(/ ?\{ERA\d\}/g, "") : d.n; d.id = a.id; d.ico = a.ico || ""; d.era = era; return d;
+  }
+  function buehne(b){
+    var K = window.__kapK, L = [], R = [];
+    K.abschnitte.forEach(function(a){ if(a.voll) return; var d = fgDaten(a); if(d) L.push(d); else R.push(a); });
+    window.__fgL = L;
+    return '<div class="fzb"><div class="fzk"><div><em>' + esc(b.en) + '</em><h1>' + esc(b.h) + '</h1></div><div class="bxtr">' + R.map(function(a){ return '<a onclick="kapZu(\'' + a.id + '\')">' + inl(a.t.replace(/ ?\{ERA\d\}/g, "")) + "</a>"; }).join("") + '</div></div>' +
+      '<div class="fzs"><div class="fzsb"><img src="" alt=""></div><div class="fzsi"><em></em><h2></h2><b></b><p></p><div class="fzst"></div><a class="fzsz">Zur Figur ›</a></div></div>' +
+      '<div class="fzl">' + L.map(function(d, i){ return '<button type="button" class="' + (i ? "" : "on") + '" data-i="' + i + '" onmouseenter="fgSel(' + i + ')" onfocus="fgSel(' + i + ')" onclick="kapZu(\'' + d.id + '\')"><img loading="lazy" src="img/' + (d.ico || d.img) + '.webp" alt=""><span>' + inl(d.kurz) + "</span></button>"; }).join("") + "</div></div>";
+  }
+  window.fgSel = function(i){
+    var d = (window.__fgL || [])[i], r = document.querySelector(".fzb"); if(!d || !r) return;
+    [].forEach.call(r.querySelectorAll(".fzl button"), function(x){ x.classList.toggle("on", +x.dataset.i === i); });
+    var s = r.querySelector(".fzs"); s.classList.remove("wechsel"); void s.offsetWidth; s.classList.add("wechsel");
+    s.querySelector(".fzsb img").src = "img/" + d.img + ".webp";
+    s.querySelector(".fzsi em").innerHTML = d.era.length ? d.era.map(function(e){ return '<span class="era e' + e + '">Ära ' + e + "</span>"; }).join(" ") : "Verbündete";
+    s.querySelector("h2").innerHTML = inl(d.n); s.querySelector(".fzsi b").innerHTML = inl(d.k); s.querySelector(".fzsi p").innerHTML = inl(d.txt);
+    s.querySelector(".fzst").innerHTML = d.tg.map(function(t){ return "<span>" + inl(t) + "</span>"; }).join("");
+    s.querySelector(".fzsz").onclick = function(){ kapZu(d.id); };
+    document.body.style.setProperty("--mta", "url(img/" + d.img + ".webp)");
+  };
+  window.buehneThema = function(){
+    var r = document.querySelector(".fzb"); if(!r) return;
+    var b = document.body, mb = location.hash.indexOf("#mb/") === 0; b.classList.add("th", "fz");
+    b.style.setProperty("--mcr", mb ? "214,120,82" : "226,197,138"); b.style.setProperty("--mcr2", mb ? "190,190,200" : "150,190,255");
+    fgSel(0);
   };
   window.rsOn = function(e){ [].forEach.call(e.parentNode.children, function(c){ c.classList.toggle("on", c === e); }); };
   window.rsBlitz = function(){ var h = document.querySelector(".rsh"); if(!h) return; h.classList.remove("blitz"); void h.offsetWidth; h.classList.add("blitz"); };

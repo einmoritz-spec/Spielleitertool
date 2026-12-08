@@ -1,7 +1,8 @@
 (function(){
 var I = "gal/mb-world-guide/full/", A = "mb/figuren/aera1/", B = "mb/figuren/aera2/";
 COS.kap("mb", { id: "aera2", buch: "mb-world-guide", en: "Allies and Organizations · Era 2", de: "Figuren der Ära 2", p: 136, abschnitte: [
-  { id: "konstablerei", t: "Konstablerei von Elendel {ERA2}", p: 136, ico: "gal/mb-world-guide/ico-g-konstablerei", b: [
+  { id: "uebersicht", t: "Übersicht", voll:1, b: [{t:"buehne", h:"Figuren der Ära 2", en:"Allies and Organizations · Era 2"}]},
+    { id: "konstablerei", t: "Konstablerei von Elendel {ERA2}", p: 136, ico: "gal/mb-world-guide/ico-g-konstablerei", b: [
     {t:"figur", k:"Gesetzesvollzug im Elendel-Becken", auf:"Die bedeutendste und größte Polizeibehörde Nordscadrials. Sie untersteht dem Gouverneur von Elendel und arbeitet, zumindest in der Theorie, nach den Gesetzen des Senats. Ihre Zuständigkeit reicht durch das ganze Becken und selten sogar bis in die gesetzlosen Roughs – Quelle von Groll bei den anderen Städten und deren Konstablereien. Alle Mitglieder heißen im Volksmund **Konner**.",
       f:[["Gliederung","8 Reviere, eines je Oktant"],["Stärke","Rund 600 Konstabler je Revier für etwa 600.000 Einwohner"],["Leitung","Je ein Generalkonstabler, traditionell adlig"]],
       v:[[B+"marasi","Marasi Colms"],[B+"set","Das Set"],[B+"waxillium","Waxillium Ladrian"]]},

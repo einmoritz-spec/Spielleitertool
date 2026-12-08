@@ -1,7 +1,8 @@
 (function(){
 var I = "gal/mb-world-guide/full/", A = "mb/figuren/aera1/", B = "mb/figuren/aera2/";
 COS.kap("mb", { id: "aera1", buch: "mb-world-guide", en: "Allies and Organizations · Era 1", de: "Figuren der Ära 1", p: 115, abschnitte: [
-  { id: "einfuehrung", t: "Dieses Kapitel nutzen", p: 115, ico: "gal/mb-world-guide/ico-f-einf", b: [
+  { id: "uebersicht", t: "Übersicht", voll:1, b: [{t:"buehne", h:"Figuren der Ära 1", en:"Allies and Organizations · Era 1"}]},
+    { id: "einfuehrung", t: "Dieses Kapitel nutzen", p: 115, ico: "gal/mb-world-guide/ico-f-einf", b: [
     {t:"figur", k:"Verbündete und Organisationen", auf:"Die gegensätzlichen Absichten von Preservation und Ruin prägen die Geschichten Scadrials und ergeben wiederkehrende Themen: Unterdrückung und Kontrolle, Revolution und Wandel. Scadrials Helden – und eure Spielerfiguren – müssen ihren Platz in dieser Welt finden, während sie in ihre Kräfte hineinwachsen, und das gelingt nur zwischen dem Druck mächtiger Persönlichkeiten und dem Sog einflussreicher Institutionen. Dieses Kapitel stellt die wichtigsten Akteure vor, zuerst die der Ära 1, dann die der Ära 2: Geschichte, Leistungen, Spezialgebiete und Zuständigkeiten, dazu Anknüpfungspunkte für deine Kampagne. Viele unterstützen die Spielerfiguren (SC), andere stellen sich ihnen entgegen."},
     {t:"leute", x:[
       {n:"Patrone und Mentoren", r:"Jede Figur als NSC oder Patron", b:"Die SL kann jede Figur als Nichtspielerfigur (NSC) einsetzen, freundlich oder feindlich, aber auch als Patron einer SC. Eine SC kann gefördert oder betreut werden, Verbündete gegen eine Bedrohung suchen, im Unglück Freundschaften schließen oder die Figuren in Vorgeschichte und Zukunftspläne einbauen. Wer die Romane wenig kennt, bindet sich vielleicht nur an einen Patron; sichere Spielende knüpfen ein dichtes Netz."},

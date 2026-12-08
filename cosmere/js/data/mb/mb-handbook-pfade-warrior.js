@@ -92,7 +92,7 @@ COS.abs("mb", "pfade", [
       {t:"talent", id:"wa-battle-hardened", n:"Battle-Hardened", akt:"SPEZ", vor:"Voraussetzung: Athletics 3+; Talent Bruiser’s Stance", fl:"Du hast in vielen Arenen Blut vergossen – deines und das deiner Feinde – und durch Wildheit, Zähigkeit und hart erworbene Instinkte überlebt.", b:[
         "Einmal pro Round kannst du einen der folgenden Würfel neu würfeln, wenn sein Ergebnis niedriger ist als deine Ränge in Athletics: einen Recovery Die, einen Schadenswürfel für einen unbewaffneten Angriff oder eine Improvisierte Waffe oder den d20 eines Injury-Wurfs."
       ]},
-      {t:"bild", src:"gal/mb-handbook/full/s125-heroic-paths-hammond-pewter-01", r:"v", x:"Hammond, Pewter-Misting und Brawler."}
+      {t:"bild", src:"gal/mb-handbook/full/s125-heroic-paths-hammond-pewter-01", r:"v", x:"Hammond, Pewter-Nebeling und Brawler."}
     ],[
       {t:"talent", id:"wa-wallop", n:"Wallop", akt:"REAKT", vor:"Voraussetzung: Intimidation 3+; Talent Pulse of Battle", fl:"Du gleitest an einem Angriff vorbei und landest einen verheerenden Gegenschlag, der deinen Feind desorientiert, entwaffnet oder sogar zu Boden wirft.", b:[
         "Nachdem ein Feind innerhalb von 10 Fuß dich mit einem Angriff verfehlt oder gestreift hat, kannst du diese Reaction nutzen und 2 Focus ausgeben, um dich bis zur Hälfte deiner Bewegungsrate zu bewegen und dann einen unbewaffneten Angriff gegen die Spiritual Defense deines Angreifers auszuführen. Würfelst du den Schaden für diesen Angriff, addiere zusätzliche 2d6 Schaden. Dieser Angriff ignoriert den Deflect-Wert deines Ziels.",

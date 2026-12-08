@@ -39,7 +39,7 @@ COS.kap("mb", {
       "Spielercharaktere erhalten die meisten ihrer Fähigkeiten durch Pfade, die ihre Spezialisierung, Ausbildung und Erfahrung widerspiegeln. Die gewählten Pfade deines Charakters beeinflussen stark, welche Rolle du im Spiel einnimmst. Hast du schon andere Rollenspiele gespielt, kennst du vermutlich „Klassen“; Pfade sind ähnlich, aber sehr viel flexibler.",
       "Du beginnst entweder mit einem Heroic Path, der dir weltliche (aber flexible) Fähigkeiten verleiht, oder mit einem Metalborn Path, der dir allomantische oder ferochemische Kräfte gewährt (beschrieben in den Kapiteln 5 und 6).",
       {t:"h", x:"Wähle deinen Startpfad"},
-      "In diesem Schritt der Charaktererschaffung wählst du deinen ersten Pfad – deinen Startpfad. Dieses Buch stellt in Kapitel 4 sechs Heroic Paths vor: Agent, Envoy, Hunter, Leader, Scholar und Warrior. Kapitel 5 stellt fünf Metalborn Paths vor: Ferring, Feruchemist, Mistborn, Misting und Twinborn. Die Tabellen „Heroic Paths im Überblick“ und „Metalborn Paths im Überblick“ fassen sie zusammen.",
+      "In diesem Schritt der Charaktererschaffung wählst du deinen ersten Pfad – deinen Startpfad. Dieses Buch stellt in Kapitel 4 sechs Heroic Paths vor: Agent, Envoy, Hunter, Leader, Scholar und Warrior. Kapitel 5 stellt fünf Metalborn Paths vor: Ferring, Feruchemist, Mistborn, Nebeling und Twinborn. Die Tabellen „Heroic Paths im Überblick“ und „Metalborn Paths im Überblick“ fassen sie zusammen.",
       "Wenn dein Charakter später Stufen (und Talente) gewinnt, kannst du diesem Pfad so lange folgen, wie du möchtest, und neue Talente aus demselben Talentbaum wählen. Oder du verzweigst dich in mehrere Pfade – manchmal „Multi-Pathing“ genannt – und wirst so vielseitig, wie es zu deiner Geschichte passt.",
       "**Auf deinem Charakterbogen.** Wähle einen Heroic Path aus Kapitel 4 oder einen Metalborn Path aus Kapitel 5 und trage diesen Startpfad auf die Vorderseite deines Bogens ein. (Vorerst schreibst du nur den Pfadnamen auf; in Schritt 4 erhältst du wahrscheinlich einen Skill dieses Pfads und in Schritt 5 mindestens ein Talent daraus.)",
       "Beachte: Hast du die Abstammung Kandra gewählt, kannst du keine Talente aus einem Metalborn Path wählen.",
@@ -52,10 +52,10 @@ COS.kap("mb", {
         ["Warrior","Ein Kämpfer, der sich auf sein Können, rohe Kraft oder unbeugsamen Willen verlässt.","Brawler, Gunslinger {ERA2}, Soldier","Athletics","Vigilant Stance: Erhalte eine Kampfhaltung, die deine Widerstandskraft steigert."]
       ]},
       {t:"tbl", h:"Metalborn Paths im Überblick", head:["Pfad","Thema","Start-Skill","Metallkünste"], rows:[
-        ["Misting","Ein spezialisierter Allomant aus einer der beiden Ären, der in einer einzigen Kraft zum unübertroffenen Experten werden kann.","Allomancy","Eine allomantische Kraft."],
+        ["Nebeling","Ein spezialisierter Allomant aus einer der beiden Ären, der in einer einzigen Kraft zum unübertroffenen Experten werden kann.","Allomantie","Eine allomantische Kraft."],
         ["Feruchemist* {ERA1}","Ein legendärer Metallgeborener, der in jeder Art von Metallgeist Eigenschaften speichern und anzapfen kann.","Keiner","Alle ferochemischen Kräfte."],
         ["Mistborn* {ERA1}","Ein gefürchteter und mächtiger Metallgeborener, der alle allomantischen Kräfte im Zusammenspiel nutzen kann.","Keiner","Alle allomantischen Kräfte."],
-        ["Ferring {ERA2}","Ein ferochemischer Meister einer Art von Metallgeist, der eine seiner Eigenschaften nach Belieben speichern und anzapfen kann.","Feruchemy","Eine ferochemische Kraft."],
+        ["Ferring {ERA2}","Ein ferochemischer Meister einer Art von Metallgeist, der eine seiner Eigenschaften nach Belieben speichern und anzapfen kann.","Ferrochemie","Eine ferochemische Kraft."],
         ["Twinborn {ERA2}","Der einzige Metallgeborene, der Allomantie und Ferochemie flexibel kombinieren kann.","Discipline","Eine allomantische und eine ferochemische Kraft."]
       ]},
       "*Für erfahrene Spielende empfohlen.",
@@ -78,7 +78,7 @@ COS.kap("mb", {
       {t:"h", x:"Wähle deine Attribute"},
       "Überlege, welche Attribute deine Stärken am besten widerspiegeln. Die meisten Menschen, Kandra und Koloss-Blütigen haben Attributwerte von 0 bis 5 – je höher dein Wert, desto außergewöhnlicher bist du auf diesem Gebiet. Wenn du Stufen gewinnst, kannst du deine Attributwerte noch weiter steigern.",
       "**Auf deinem Charakterbogen.** Verteile 12 Punkte in beliebiger Reihenfolge auf die sechs Attribute. Du musst nicht in jedes Attribut Punkte stecken – 0 ist ein gültiger Attributwert –, und in dieser Phase der Charaktererschaffung darfst du höchstens 3 Punkte in ein Attribut setzen. Du könntest zum Beispiel die Verteilung 0, 3, 2, 3, 3 und 1 wählen.",
-      "Trage jeden gewählten Attributwert auf die Vorderseite deines Charakterbogens ein. Die Kästchen daneben für Defenses, Health, Focus und Investiture ignorierst du vorerst; diese Werte berechnest du in Schritt 8."
+      "Trage jeden gewählten Attributwert auf die Vorderseite deines Charakterbogens ein. Die Kästchen daneben für Defenses, Health, Focus und Investitur ignorierst du vorerst; diese Werte berechnest du in Schritt 8."
     ]},
     { id: "schritt-4", t: "Schritt 4: Skills und Expertises", p: 21, b: [
       "Der nächste Schritt: Überlege, welche Skills und Expertises dein Charakter geschult hat, unabhängig von seinen angeborenen Attributen.",
@@ -150,7 +150,7 @@ COS.kap("mb", {
     { id: "schritt-8", t: "Schritt 8: Endgültige Werte", p: 26, b: [
       "Glückwunsch, du hast alle großen Entscheidungen getroffen! Im letzten Schritt der Charaktererschaffung berechnest und notierst du mit den Anleitungen dieses Abschnitts deine übrigen Werte. Kapitel 3 beschreibt, wie deine Attribute diese und andere Aspekte des Spiels beeinflussen. Wende dabei alle Boni aus deinen Talenten, deiner Ausrüstung und anderen Effekten an. Das Talent Collected erhöht zum Beispiel sowohl deine Cognitive Defense als auch deine Spiritual Defense um 2.",
       {t:"h", x:"Berechne deine Ressourcenpools"},
-      "Während deiner Abenteuer schöpfst du aus drei Ressourcenpools, deren Höchstwert du im Spiel regelmäßig aufbrauchst und wiederherstellst (siehe „Health, Focus, and Investiture“ in Kapitel 3).",
+      "Während deiner Abenteuer schöpfst du aus drei Ressourcenpools, deren Höchstwert du im Spiel regelmäßig aufbrauchst und wiederherstellst (siehe „Health, Focus, and Investitur“ in Kapitel 3).",
       {t:"h4", x:"Health"},
       "Diese körperliche Ressource steht für deine Ausdauer und Widerstandskraft gegen kleinere Verletzungen und wächst mit deinen Stufen. Auf Stufe 1 beträgt deine maximale Health:",
       {t:"vl", x:"10 + dein Strength-Attribut + alle Boni oder Mali"},
@@ -159,11 +159,11 @@ COS.kap("mb", {
       "Diese kognitive Ressource steht für geistige Entschlossenheit und die Fähigkeit, Ablenkung und emotionaler Belastung zu widerstehen. Dein maximaler Focus beträgt:",
       {t:"vl", x:"2 + dein Willpower-Attribut + alle Boni oder Mali"},
       "Trage deinen maximalen Focus auf die Vorderseite deines Bogens ein und notiere dieselbe Zahl als aktuellen Focus. Ist deine Willpower zum Beispiel 2 und du hast keine relevanten Talente oder anderen Effekte, sind dein maximaler und aktueller Focus 4.",
-      {t:"h4", x:"Investiture"},
-      "Hast du Mistborn, Misting oder Twinborn als Startpfad gewählt, steht diese spirituelle Ressource für deine Fähigkeit, Metalle zu verbrennen. Hast du einen anderen Pfad gewählt, kannst du keine Investiture nutzen und lässt dieses Feld leer.",
-      "Für die Pfade Mistborn, Misting und Twinborn beträgt deine maximale Investiture:",
+      {t:"h4", x:"Investitur"},
+      "Hast du Mistborn, Nebeling oder Twinborn als Startpfad gewählt, steht diese spirituelle Ressource für deine Fähigkeit, Metalle zu verbrennen. Hast du einen anderen Pfad gewählt, kannst du keine Investitur nutzen und lässt dieses Feld leer.",
+      "Für die Pfade Mistborn, Nebeling und Twinborn beträgt deine maximale Investitur:",
       {t:"vl", x:"2 + deine Awareness oder Presence (je nachdem, was höher ist) + alle Boni oder Mali"},
-      "Trage deine maximale Investiture auf die Vorderseite deines Bogens ein. Notiere dann, dass deine aktuelle Investiture 0 beträgt – du musst erst Metalle verbrennen, um deine erste Investiture zu erhalten. Ist deine Presence zum Beispiel 2 und du hast keine relevanten Talente oder anderen Effekte, beträgt deine maximale Investiture 4 und deine aktuelle Investiture 0.",
+      "Trage deine maximale Investitur auf die Vorderseite deines Bogens ein. Notiere dann, dass deine aktuelle Investitur 0 beträgt – du musst erst Metalle verbrennen, um deine erste Investitur zu erhalten. Ist deine Presence zum Beispiel 2 und du hast keine relevanten Talente oder anderen Effekte, beträgt deine maximale Investitur 4 und deine aktuelle Investitur 0.",
       {t:"h", x:"Berechne deine Defenses"},
       "Deine drei Defenses stehen für deine Widerstandskraft gegen Angriffe, Zwang und andere unerwünschte Effekte. Je höher deine Defenses, desto schwerer fällt es Gegnern, bei Skill-Tests gegen dich Erfolg zu haben (siehe den Abschnitt „Defenses“ in Kapitel 3). Trage deine drei Defenses auf die Vorderseite deines Bogens ein:",
       {t:"dl", x:[

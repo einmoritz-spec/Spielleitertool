@@ -38,7 +38,7 @@ COS.kap("mb", {
     {t:"dl", x:[
       ["Einheitsmedaille","Ob Erfolg oder nicht: Die Medaille ging nach der Catacendre verloren und ist kürzlich in Weathering aufgetaucht. Bei Erfolg zudem über Bayron: Ein seltener Flugblattausschnitt berichtet, dass Bayrons geniale Erfindungen in den nördlichen Roughs begannen, mit einer Pumpe für Conrad Oil, die Firma seines Vaters. Sie wurde als revolutionär gefeiert – und danach seltsamerweise nie wieder erwähnt."],
       ["Alt-Luthadel","Bei Erfolg: die Lage von Alt-Luthadel, der verschütteten Hauptstadt des Letzten Imperiums. Zudem über Lysarra: Sie soll eine geheime Bahnlinie ohne bekanntes Ziel bauen; in den Roughs herrscht Getreidemangel, Lieferungen werden umgeleitet. Zusammen deutet das darauf hin, dass Lysarra die Lage schon kennt und große Mengen Material dorthin schafft."],
-      ["Gescheitert","NeBaal findet Alt-Luthadel trotzdem, und Wilko weiß immer, dass die Medaille in Weathering ist. Recherchiert niemand, bemerken die SC einen Conrad-Spitzel (**Conrad-Tineye-Informant**), der ihnen folgt; im Zug hat er dann Leibwächter."]
+      ["Gescheitert","NeBaal findet Alt-Luthadel trotzdem, und Wilko weiß immer, dass die Medaille in Weathering ist. Recherchiert niemand, bemerken die SC einen Conrad-Spitzel (**Conrad-Zinnauge-Informant**), der ihnen folgt; im Zug hat er dann Leibwächter."]
     ]},
     {t:"box", h:"Verborgene Geschichte", b:["Vor einem Monat erbeutete der Amboss die Einheitsmedaille bei einem Überfall auf einen Tekiel-Zug, in einer Kiste mit anderer Beute. Sie hält sie für wertvoll, kennt aber ihre Geschichte nicht und hat nie von der Vergoldeten Karte gehört."]},
     {t:"h4", x:"Treffen mit Wilko"},
@@ -74,7 +74,7 @@ COS.kap("mb", {
       ["7","Der Geist von Bloody Tan, einem berüchtigten Roughs-Mörder, spukt in den Kirchen des Überlebenden. (Falsch)"],
       ["8","Mit Perception SG 10 hört der SC ein seltsames Geräusch aus dem Nachbarabteil („Bayrons Agentin“). Bei Misserfolg ein anderes Gerücht würfeln."]]},
     {t:"h4", x:"Bayrons Agentin"},
-    "Im Abteil neben den SC lauscht Helina Dobs (**Conrad-Tineye-Informant**, sie). Haben die SC in der Downtime nicht recherchiert, überwacht sie sie schon länger und hat zwei **Leibwächter**, die Eindringlinge fernhalten; ein Kampf macht die Tekiel-Beamten misstrauisch. Allein gestellt, ergibt sie sich sofort. Mit Persuasion oder Intimidation SG 14 gibt sie ihr Notizbuch heraus und gesteht, für Conrad Industries zu arbeiten; überwachte sie die SC in der Downtime, stehen darin auch deren Tätigkeiten."
+    "Im Abteil neben den SC lauscht Helina Dobs (**Conrad-Zinnauge-Informant**, sie). Haben die SC in der Downtime nicht recherchiert, überwacht sie sie schon länger und hat zwei **Leibwächter**, die Eindringlinge fernhalten; ein Kampf macht die Tekiel-Beamten misstrauisch. Allein gestellt, ergibt sie sich sofort. Mit Persuasion oder Intimidation SG 14 gibt sie ihr Notizbuch heraus und gesteht, für Conrad Industries zu arbeiten; überwachte sie die SC in der Downtime, stehen darin auch deren Tätigkeiten."
   ]},
   { id: "ueberfall", t: "Überfall im Zug", p: 138, ico: G + "ueberfall", b: [
     "Nach dem Erkunden gibt es im Speisewagen ein feines Abendessen, im Fahrpreis inbegriffen. Frag, wer zum Essen geht und wo die anderen SC sind (Karte 7.1). Während des Essens überfallen die Ironbrands den Güterwagen (T1), um Lebensmittel und Vorräte zu holen. Wer im Speisewagen ist, sieht es; in allen anderen Wagen hört man den Lärm.",

@@ -1,13 +1,13 @@
 COS.abs("sl", "endeavors", [
   { id: "erkundung", t: "Exploration", p: 329, b: [
-    "In Exploration-Endeavors durchqueren Charaktere unberechenbare oder gefährliche Umgebungen – mit unwirtlichem Klima, versteckten Fallen oder ähnlichen Gefahren. Manche Explorations zeigen eine tückische Reise zu einem bekannten Ort, andere die Suche nach etwas Wichtigem an einem unbekannten. Die Gruppe könnte etwa auf einem Handelsschiff von Thaylen City nach Kharbranth fahren, auf den Shattered Plains beim Chasm-Dienst Ausrüstung von Gefallenen bergen oder ein Stockwerk der wiederentdeckten Stadt Urithiru kartieren.",
+    "In Exploration-Endeavors durchqueren Charaktere unberechenbare oder gefährliche Umgebungen – mit unwirtlichem Klima, versteckten Fallen oder ähnlichen Gefahren. Manche Explorations zeigen eine tückische Reise zu einem bekannten Ort, andere die Suche nach etwas Wichtigem an einem unbekannten. Die Gruppe könnte etwa auf einem Handelsschiff von Thaylen City nach Kharbranth fahren, auf den Zerbrochene Ebene beim Chasm-Dienst Ausrüstung von Gefallenen bergen oder ein Stockwerk der wiederentdeckten Stadt Urithiru kartieren.",
     {t:"bild", src:"regeln/endeavors-erkundung", r:"r k"},
     {t:"h4", x:"Eine Exploration leiten"},
-    "Das Setting einer Exploration verleiht den Herausforderungen, denen die Spielenden unterwegs begegnen, Textur und Würze. In diesen Endeavors lauert überall Gefahr. Manchmal scheint es, als wirke Roshar selbst gegen jene, die darauf leben. In der unerforschten Wildnis wartet der Tod auf alle, die eine essbare Pflanze nicht erkennen, keine sichere Wasserquelle finden, Raubtiere nicht abwehren oder vor einem nahenden Highstorm keinen Unterschlupf suchen können.",
+    "Das Setting einer Exploration verleiht den Herausforderungen, denen die Spielenden unterwegs begegnen, Textur und Würze. In diesen Endeavors lauert überall Gefahr. Manchmal scheint es, als wirke Roschar selbst gegen jene, die darauf leben. In der unerforschten Wildnis wartet der Tod auf alle, die eine essbare Pflanze nicht erkennen, keine sichere Wasserquelle finden, Raubtiere nicht abwehren oder vor einem nahenden Großsturm keinen Unterschlupf suchen können.",
     "Unabhängig vom Ziel der Gruppe bei einer Exploration ist es unerlässlich, dass sie wachsam bleibt, wenn sie Umweltgefahren einschätzt und Ressourcen verwaltet. Das zeigt sich in der gemeinsamen Against-the-Odds-Probe, die sie bei gefährlichen Umständen ablegt (siehe „Sonderregel: Against the Odds“).",
     "Obwohl die meisten Explorations Zeit auf Reisen darstellen, bieten sie bei bewusster Gestaltung mehr als bloß ein Mittel zum Zweck. Unterwegs finden die Charaktere womöglich nützliche Informationen, unerwartete Verbündete und atemberaubende Aussichten.",
     {t:"h4", x:"Das Ziel bestimmen"},
-    "Jede Exploration hat ein Ziel. Meist ist das die Reise zu einem bestimmten Ziel oder das Beschaffen von Dingen in einem festgelegten Gebiet, doch jedes Endeavor, in dem die Umgebung im Mittelpunkt steht, ist eine Exploration. Reisen die Charaktere, sollten sie einen Plan entwickeln, wie sie ihr Reiseziel erreichen. Die SL kann mehrere Methoden oder Routen zur Wahl stellen sowie eine geschätzte Entfernung oder Reisedauer nennen. Hat die Exploration ein anderes Ziel als eine Reise – etwa eine Straße nach einem Everstorm von großen Trümmern zu räumen –, beziffert die SL, wie viel Fortschritt für ein erfolgreiches Endeavor nötig ist.",
+    "Jede Exploration hat ein Ziel. Meist ist das die Reise zu einem bestimmten Ziel oder das Beschaffen von Dingen in einem festgelegten Gebiet, doch jedes Endeavor, in dem die Umgebung im Mittelpunkt steht, ist eine Exploration. Reisen die Charaktere, sollten sie einen Plan entwickeln, wie sie ihr Reiseziel erreichen. Die SL kann mehrere Methoden oder Routen zur Wahl stellen sowie eine geschätzte Entfernung oder Reisedauer nennen. Hat die Exploration ein anderes Ziel als eine Reise – etwa eine Straße nach einem Ewigsturm von großen Trümmern zu räumen –, beziffert die SL, wie viel Fortschritt für ein erfolgreiches Endeavor nötig ist.",
     {t:"h4", x:"Das Setting beschreiben"},
     "Die SL kann sinnliche Details nutzen, um einem neuen Schauplatz Würze und Tiefe zu verleihen, Gefahr anzukündigen und auf hilfreiche Ressourcen hinzuweisen. Diese Details sind am interessantesten, wenn sie verschiedene Sinne ansprechen und eine Vielfalt an Emotionen wecken wollen. Manchmal erzeugt gerade das Fehlen von etwas, das die Charaktere erwarten würden wahrzunehmen, ein Gefühl des Unbehagens. Manche Beschreibungen eines Schauplatzes dienen als Warnung, andere geben findigen Spielenden nützliche Informationen, um Umweltlösungen für ihre Probleme zu erwägen.",
     {t:"h4", x:"Eine Exploration vorantreiben"},
@@ -20,7 +20,7 @@ COS.abs("sl", "endeavors", [
     ]},
     {t:"dinge", sp:3, x:[
       {n:"Dehydration", hl:"DC 14", b:"Verliere alles bis auf 1 Focus."},
-      {n:"Drained Spheres", hl:"DC 10", b:"Die Hälfte deiner Spheres wird dun."},
+      {n:"Drained Kugeln", hl:"DC 10", b:"Die Hälfte deiner Kugeln wird dun."},
       {n:"Lost Energy", hl:"DC 14", b:"Werde Exhausted [−1]."},
       {n:"Obscured Senses", hl:"DC 18", b:"Werde für den Rest der Szene Disoriented."},
       {n:"Ruined Clothing", hl:"DC 15", b:"Disadvantage auf Persuasion- und Leadership-Proben, bis du badest. Rüstung verliert den Trait Presentable, bis sie repariert ist."},
@@ -44,7 +44,7 @@ COS.abs("sl", "endeavors", [
     ]}
   ]},
   { id: "mission", t: "Mission", p: 330, b: [
-    {t:"zitat", x:"Sie glaubte wirklich, sie könne eine Gruppe von Attentätern infiltrieren? Ihre eigenen Spren ließen sie oft zusammenzucken."},
+    {t:"zitat", x:"Sie glaubte wirklich, sie könne eine Gruppe von Attentätern infiltrieren? Ihre eigenen Sprengsel ließen sie oft zusammenzucken."},
     "Mission-Endeavors sind dringliche und taktisch komplexe Szenen, etwa das Infiltrieren eines feindlichen Ortes, ein Raubzug oder die Rettung einer Geisel. Ob die Charaktere zu Dalinars bestens ausgebildeten Einsatzteams gehören oder nur ein zusammengewürfelter Haufen gutmeinender Bürger sind – sie müssen die Grenzen ihrer körperlichen, kognitiven und spirituellen Fähigkeiten ausreizen, um ihre Mission erfolgreich abzuschließen.",
     {t:"h4", x:"Eine Mission leiten"},
     "Plant die SL eine Mission, legt sie ein Hauptziel und alle Nebenziele fest, an denen Gruppenmitglieder interessiert sein könnten. Sie überlegt, welche Hindernisse die Gruppe überwinden muss, um ihre Ziele zu erreichen. Schließlich bestimmt die SL, wie viel Zeit im Spiel die Gruppe für die Mission hat (siehe „Sonderregel: Ticking Clock“); das richtet sich meist nach der Geschichte rund um die Mission und danach, welche Faktoren sie zu stören drohen.",
@@ -72,14 +72,14 @@ COS.abs("sl", "endeavors", [
       ["Thievery","Ein Schloss öffnen, mit Fingerfertigkeit einen Schlüssel stehlen oder stibitzen oder eine Falle entschärfen."]
     ]},
     {t:"tbl", h:"Plot Die: Beispielergebnisse", head:["{OPP} Opportunity","{KOMP} Complication"], rows:[
-      ["Du findest einen unerwarteten Vorrat an Stormlight, oder eine Wache, die dich hätte sehen sollen, schläft auf ihrem Posten.","Du löst eine Falle aus, oder eine Wache kreuzt zufällig deinen Weg."]
+      ["Du findest einen unerwarteten Vorrat an Sturmlicht, oder eine Wache, die dich hätte sehen sollen, schläft auf ihrem Posten.","Du löst eine Falle aus, oder eine Wache kreuzt zufällig deinen Weg."]
     ]}
   ]},
   { id: "verfolgung", t: "Pursuit", p: 332, b: [
     {t:"bild", src:"regeln/endeavors-verfolgung", r:"v"},
-    "Verfolgungsjagden drehen sich darum, im Moment zu bleiben und als Verfolger auf Klugheit und Antrieb des Ziels zu reagieren. Scheitern die Charaktere, bekommen sie vielleicht nie wieder die Chance, ihr Ziel zu fassen – oder, wenn sie selbst die Gejagten sind, könnte der Ausgang noch schlimmer sein. In Roshar finden Pursuit-Endeavors zu Land, in der Luft oder auf See statt.",
+    "Verfolgungsjagden drehen sich darum, im Moment zu bleiben und als Verfolger auf Klugheit und Antrieb des Ziels zu reagieren. Scheitern die Charaktere, bekommen sie vielleicht nie wieder die Chance, ihr Ziel zu fassen – oder, wenn sie selbst die Gejagten sind, könnte der Ausgang noch schlimmer sein. In Roschar finden Pursuit-Endeavors zu Land, in der Luft oder auf See statt.",
     {t:"h4", x:"Einen Pursuit leiten"},
-    "In ihrer Vorbereitung sollte die SL eine Karte skizzieren – für den eigenen Gebrauch, nicht für die Spielenden – mit einer groben Route vom Anfang des Pursuit bis dorthin, wohin das Ziel unterwegs ist. Das kann ein Stadtplan sein, eine Karte quer über die Shattered Plains, durch das Valley oder von überall sonst, wo ein Pursuit stattfinden könnte. Schon eine grob gezeichnete Karte mit allgemeinen Formen und Linien gibt der SL Ideen, wohin das Ziel ausweichen kann, wenn die Verfolger aufschließen.",
+    "In ihrer Vorbereitung sollte die SL eine Karte skizzieren – für den eigenen Gebrauch, nicht für die Spielenden – mit einer groben Route vom Anfang des Pursuit bis dorthin, wohin das Ziel unterwegs ist. Das kann ein Stadtplan sein, eine Karte quer über die Zerbrochene Ebene, durch das Valley oder von überall sonst, wo ein Pursuit stattfinden könnte. Schon eine grob gezeichnete Karte mit allgemeinen Formen und Linien gibt der SL Ideen, wohin das Ziel ausweichen kann, wenn die Verfolger aufschließen.",
     {t:"box", h:"Mit Karte oder ohne?", b:[
       "Gitterkarten können bei Pursuits genutzt werden, doch Theater of the Mind kann weniger einschränkend sein und erlaubt einen größeren Maßstab und flexiblere Anpassungen der SL. Pursuits können weniger Spaß machen, wenn sich die Spielenden aufs Zählen von Feldern konzentrieren, statt in den Geist der Jagd einzutauchen. Um fehlende visuelle Informationen auszugleichen, kann die SL die Verfolgungsjagd wie eine Montage behandeln und Bereiche beschreiben, sobald sie für die Charaktere sichtbar werden. Fällt es deiner Gruppe jedoch schwer, sich verbale Beschreibungen vorzustellen, oder hat sie einfach gern eine visuelle Referenz, gib ihr ruhig eine gitterlose Karte, die nicht auf exakte Entfernungen und die Platzierung der Charaktere abzielt."
     ]},
@@ -102,7 +102,7 @@ COS.abs("sl", "endeavors", [
     "Der Pursuit endet, wenn die aktuelle Distanz entweder 0 erreicht (das Ziel wird gefasst) oder die Fluchtdistanz erreicht (das Ziel entkommt). Die Tabelle „Closing the Distance“ nennt einige vorgeschlagene Distanzen.",
     {t:"tbl", h:"Closing the Distance", head:["Beispiel","Startdistanz","Fluchtdistanz"], rows:[
       ["Durch die Gänge einer Festung rennen.","2","4"],
-      ["Vor einem Chasmfiend in den Chasms der Shattered Plains fliehen.","3","6"],
+      ["Vor einem Kluftteufel in den Chasms der Zerbrochene Ebene fliehen.","3","6"],
       ["Einem schwer fassbaren feindlichen Agenten durch die Stadtlandschaft von Rall Elorim nachjagen.","4","8"]
     ]},
     {t:"h4", x:"Beispiele für Pursuit"},

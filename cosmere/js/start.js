@@ -41,7 +41,7 @@ function viewSlStart(){
   function st(a, cls, pos){
     return '<div class="st' + (cls ? " " + cls : "") + '" data-g="' + (a.teile && a.id !== "firststep" ? "k" : a.id === "firststep" ? "k" : "s") + '" style="background-image:url(' + IM(a.bild) + ");background-position:" + (pos || "50% 30%") + '" onclick="go(\'sl/a/' + a.id + '\')"><div class="art">' + esc(a.art) + '</div><div class="t">' + esc(a.en) + "<small>" + esc(a.de) + "</small></div></div>";
   }
-  return '<div class="held sl"><div class="marke"><img class="em" src="img/logo/stormlight-emblem.webp" alt=""><div><img class="wm" src="img/logo/stormlight-wort.webp" alt="Stormlight"><div class="uz">Roshar</div></div></div></div>' +
+  return '<div class="held sl"><div class="marke"><img class="em" src="img/logo/stormlight-emblem.webp" alt=""><div><img class="wm" src="img/logo/stormlight-wort.webp" alt="Stormlight"><div class="uz">Roschar</div></div></div></div>' +
     '<section class="ss"><div class="kz">Bereiche</div><div class="bereiche sl">' + ber + "</div>" +
     '<div class="kz" style="margin-top:58px">Abenteuer</div>' +
     '<div class="gruppen"><div style="width:44%">Kampagne</div><div style="width:2%;border:0"></div><div style="width:54%">Szenarien</div></div>' +

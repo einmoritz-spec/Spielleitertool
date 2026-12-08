@@ -74,7 +74,7 @@ COS.kap("mb", {
       {t:"glos", sp:3, x:[
         ["Hired Muscle", "Die Werkzeuge der Macht ändern sich, ihre Währung nicht: Wer zahlen kann, lässt andere die Drecksarbeit machen. In Ära 1 waren das Hazekiller mit Holzschilden und Knüppeln, in Ära 2 verwegene Desperados mit tödlichen Gewehren. Profil: Auf Tier 1 der Garrisoner- oder Outlaw-Block. Ära 1 mit Holzschild und Knüppel, Ära 2 oft mit Revolver, Jagdgewehr und Messer."],
         ["Guide", "Jemand mit Spezialwissen über eine Region oder obskures Thema, in den Roughs und weit von der Infrastruktur oft überlebenswichtig. Er reist nicht immer mit, sondern tritt auf, wenn du ein passendes Problem hast. Profil: Auf Tier 1 der Commoner-Block mit zusätzlich 3 Skill-Rängen in Perception und Survival."],
-        ["Specialist", "Jeder Job hat besondere Anforderungen: Beim Raub gefährlicher Chemikalien aus einem von Seekern bewachten Tresor helfen Chemiker, Schlossknacker und Smoker. Profil: Auf Tier 1 der Commoner-, Outlaw- oder Rebel-Block mit 2 zusätzlichen Skill-Rängen in einem passenden Skill, eventuell mit einem Allomancy- oder Feruchemy-Modul (siehe „Adversary Modules“, Kapitel 8 des Mistborn World Guide)."]
+        ["Specialist", "Jeder Job hat besondere Anforderungen: Beim Raub gefährlicher Chemikalien aus einem von Seekern bewachten Tresor helfen Chemiker, Schlossknacker und Smoker. Profil: Auf Tier 1 der Commoner-, Outlaw- oder Rebel-Block mit 2 zusätzlichen Skill-Rängen in einem passenden Skill, eventuell mit einem Allomantie- oder Ferrochemie-Modul (siehe „Adversary Modules“, Kapitel 8 des Mistborn World Guide)."]
       ]}
     ]}
   ]

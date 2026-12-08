@@ -18,8 +18,8 @@ FS.EQ = {
 FS.reg("teil3", {
   head: [
     {t:"h4", x:"Teil 3 leiten"},
-    "Nachdem sie die Vorräte aufgeteilt haben, überlassen die Charaktere die Überlebenden einem kräftigen Veteranen namens Velin. Sie brechen auf, um Hilfe zu suchen, und stoßen nach kurzer Reise auf einen einsamen Shin-Reisenden, der von wilden Axthunden bedrängt wird – wilden Raubtieren mit Panzerhaut. Damit beginnt ein Kampf, in dem die Charaktere die Bestien bekämpfen oder verscheuchen müssen.",
-    "Nach dem Kampf stellst du ihnen Taszo vor, den Shin-Reisenden. Taszo ist eine Schlüsselfigur im Abenteuer Stonewalkers. Der erste Schritt bietet Wege, die Geschichte mit Stonewalkers oder mit einem eigenen Abenteuer fortzusetzen.",
+    "Nachdem sie die Vorräte aufgeteilt haben, überlassen die Charaktere die Überlebenden einem kräftigen Veteranen namens Velin. Sie brechen auf, um Hilfe zu suchen, und stoßen nach kurzer Reise auf einen einsamen Schin-Reisenden, der von wilden Axthunden bedrängt wird – wilden Raubtieren mit Panzerhaut. Damit beginnt ein Kampf, in dem die Charaktere die Bestien bekämpfen oder verscheuchen müssen.",
+    "Nach dem Kampf stellst du ihnen Taszo vor, den Schin-Reisenden. Taszo ist eine Schlüsselfigur im Abenteuer Stonewalkers. Der erste Schritt bietet Wege, die Geschichte mit Stonewalkers oder mit einem eigenen Abenteuer fortzusetzen.",
     "Dieses Kapitel hat zwei Mechanik-Haltepunkte. Der erste folgt gleich und bereitet jeden Charakter auf den Kampf vor. Der zweite am Ende des Abenteuers rundet jeden Charakter ab.",
     {t:"h4", x:"Charakterwerte"},
     "Je nach der endgültigen Verteilung der Attributpunkte hat ein Charakter unterschiedliche abgeleitete Werte. Für den bevorstehenden Kampf sind diese wichtig:",
@@ -29,7 +29,7 @@ FS.reg("teil3", {
       ["Focus","ist eine Ressource für geistige Entschlossenheit und die Fähigkeit zu komplexen Manövern. Focus wird ausgegeben, um Fähigkeiten zu speisen und Beeinflussung zu widerstehen."],
       ["Movement rate","bestimmt, wie schnell sich dein Charakter in angespannten Situationen wie Kämpfen bewegen kann."]
     ]},
-    "Ausführliche Beschreibungen dieser Werte stehen in Kapitel 3 des Stormlight Handbook.",
+    "Ausführliche Beschreibungen dieser Werte stehen in Kapitel 3 des Sturmlicht-Handbuch.",
     {t:"box", h:"Mechanik-Haltepunkt 3", b:[
       "Kein Attribut darf bei der Charaktererschaffung über 3 liegen. Liegt eines darüber, senken die Spieler es auf 3.",
       "Alle fügen Attributpunkte hinzu oder streichen welche, bis die Summe genau 12 beträgt, die Gesamtzahl für einen Charakter der Stufe 1.",
@@ -41,7 +41,7 @@ FS.reg("teil3", {
   ],
   tree: [
     {k:"h", x:"Ein neuer Tag beginnt"},
-    vl("Im Morgengrauen tritt Velin, der Hauptmann der verbliebenen Kholin-Karawanensoldaten, an euch heran und überblickt die zerrupften Reste der Karawane. Staubbraune Exhaustionspren winden sich in Spiralen um ihn.\n\n„Die meisten sind in schlechter Verfassung“, knurrt er und deutet auf die Überlebenden. „Und es wird eine Woche dauern, die Felsbrocken wegzuschaffen. Wir brauchen Hilfe.“ Er mustert euch abschätzend.\n\n„Andere Kholin-Truppen sind auf dem Weg zu den Zerbrochenen Ebenen. Würdet ihr sie finden und Hilfe zu uns zurückschicken?“"),
+    vl("Im Morgengrauen tritt Velin, der Hauptmann der verbliebenen Kholin-Karawanensoldaten, an euch heran und überblickt die zerrupften Reste der Karawane. Staubbraune Exhaustionsprengsel winden sich in Spiralen um ihn.\n\n„Die meisten sind in schlechter Verfassung“, knurrt er und deutet auf die Überlebenden. „Und es wird eine Woche dauern, die Felsbrocken wegzuschaffen. Wir brauchen Hilfe.“ Er mustert euch abschätzend.\n\n„Andere Kholin-Truppen sind auf dem Weg zu den Zerbrochenen Ebenen. Würdet ihr sie finden und Hilfe zu uns zurückschicken?“"),
     {k:"npc", id:"velin"},
     q("v1", "Nehmt ihr Velins Auftrag an?", [
       o("Ja, wir nehmen den Auftrag an.", [{g:"Hilfe zur Karawane schicken"}], [
@@ -65,7 +65,7 @@ FS.reg("teil3", {
     b([
       "Haben die Charaktere entschieden, ob und was sie für die anderen Überlebenden zurücklassen, können sie sich ausrüsten. Mit der Tabelle „Verfügbare Ressourcen“ ermittelst du, wie viele gewöhnliche, ungewöhnliche und seltene Gegenstände verfügbar sind. Die geborgenen Gegenstände erzeugst du mit den Gegenstandstabellen.",
       "Hat die Gruppe an diesem Punkt zum Beispiel 9 Ressourcen angesammelt, würfelst du zehnmal auf der Tabelle „Gewöhnliche Gegenstände“, sechsmal auf „Ungewöhnliche Gegenstände“ und zweimal auf „Seltene Gegenstände“.",
-      "Steht die Liste der geborgenen Gegenstände, besprechen die Spieler am besten, wer welches Stück bekommt. Es ist nicht beabsichtigt, dass jeder Charakter gleich viel Ausrüstung hat. Die Werte der Gegenstände stehen in Anhang A. (Die Kapitel 3 und 7 des Stormlight Handbook regeln Waffen- und Rüstungsexpertises; ignoriere diese Expertises, bis Der erste Schritt abgeschlossen ist.)",
+      "Steht die Liste der geborgenen Gegenstände, besprechen die Spieler am besten, wer welches Stück bekommt. Es ist nicht beabsichtigt, dass jeder Charakter gleich viel Ausrüstung hat. Die Werte der Gegenstände stehen in Anhang A. (Die Kapitel 3 und 7 des Sturmlicht-Handbuch regeln Waffen- und Rüstungsexpertises; ignoriere diese Expertises, bis Der erste Schritt abgeschlossen ist.)",
       FS.EQ.res,
       {t:"h4", x:"Gewöhnliche Gegenstände"}, FS.EQ.gew,
       {t:"h4", x:"Ungewöhnliche Gegenstände"}, FS.EQ.unge,
@@ -76,8 +76,8 @@ FS.reg("teil3", {
       {t:"h4", x:"Marks"},
       "Zum Abschluss ihres Inventars würfelt jeder Spieler auf der Tabelle „Marks“, wie viele Marks er einzeln aus den Trümmern birgt.",
       {t:"tbl", head:["2W6","Anzahl Marks"], rows:[["2","0"],["3–5","2W6"],["6–8","4W8"],["9–11","3W12"],["12","4W20"]]},
-      {t:"h4", x:"Währung auf Roshar"},
-      "Die meisten Nationen Roshars nutzen Spheres als Hauptwährung. Jede Sphere ist ein Edelstein in einer Glasperle, an einer Seite leicht abgeflacht, damit sie nicht davonrollt. Die Glasperlen sind stets gleich groß, doch Größe und Art des Edelsteins darin bestimmen den Wert. Die drei Edelsteingrößen heißen Chips, Marks und Broams. Der Einfachheit halber nutzt das Cosmere RPG Diamond Marks als Standardwährung bei Abenteuern auf Roshar. Mehr zu Spheres steht in Kapitel 7 des Stormlight Handbook."
+      {t:"h4", x:"Währung auf Roschar"},
+      "Die meisten Nationen Roschars nutzen Kugeln als Hauptwährung. Jede Kugel ist ein Edelstein in einer Glasperle, an einer Seite leicht abgeflacht, damit sie nicht davonrollt. Die Glasperlen sind stets gleich groß, doch Größe und Art des Edelsteins darin bestimmen den Wert. Die drei Edelsteingrößen heißen Chips, Marks und Brom. Der Einfachheit halber nutzt das Cosmere RPG Diamond Marks als Standardwährung bei Abenteuern auf Roschar. Mehr zu Kugeln steht in Kapitel 7 des Sturmlicht-Handbuch."
     ]),
     q("mk", "Marks (2W6 gewürfelt)", [
       o("2 · 0 Marks", []),
@@ -88,11 +88,11 @@ FS.reg("teil3", {
     ]),
 
     {k:"h", x:"Ein Fremder am Weg"},
-    vl("Ihr schultert eure Rucksäcke und klettert über Felsbrocken, während sich die rosa und violetten Ranken des Fingermoos in ihre Gehäuse zurückziehen, wenn ihr nach Halt sucht. Velin winkt euch aus der Schlucht zum Abschied. Gegen Mittag habt ihr die Karawane weit hinter euch gelassen.\n\nDer Tag zieht sich lang hin, während ihr durch die karge Landschaft wandert. Kleine Rockbuds – hartschalige Pflanzen – säumen die Wagenspur, und spielerische, durchscheinende Windspren huschen zwischen wogenden Gräsern. Als am ersten Reisetag die Nacht hereinbricht, hört ihr einen Warnschrei, gefolgt von einem unheilvollen Trumpen.\n\nEin lockiger Mann in grauer Robe stolpert ins Blickfeld. Orangefarbene Painspren wie langfingrige Hände kriechen an ihm hinauf zu seinem Arm, den er an die Brust drückt. Als er eure Gruppe sieht, erhellt Hoffnung sein Gesicht. „Hilfe!“, ruft er und taumelt.\n\nHinter ihm preschen mehrere wilde Axthunde – sechsbeinige Kreaturen – mit erschreckender Geschwindigkeit heran."),
+    vl("Ihr schultert eure Rucksäcke und klettert über Felsbrocken, während sich die rosa und violetten Ranken des Fingermoos in ihre Gehäuse zurückziehen, wenn ihr nach Halt sucht. Velin winkt euch aus der Schlucht zum Abschied. Gegen Mittag habt ihr die Karawane weit hinter euch gelassen.\n\nDer Tag zieht sich lang hin, während ihr durch die karge Landschaft wandert. Kleine Steinknospen – hartschalige Pflanzen – säumen die Wagenspur, und spielerische, durchscheinende Windsprengsel huschen zwischen wogenden Gräsern. Als am ersten Reisetag die Nacht hereinbricht, hört ihr einen Warnschrei, gefolgt von einem unheilvollen Trumpen.\n\nEin lockiger Mann in grauer Robe stolpert ins Blickfeld. Orangefarbene Painsprengsel wie langfingrige Hände kriechen an ihm hinauf zu seinem Arm, den er an die Brust drückt. Als er eure Gruppe sieht, erhellt Hoffnung sein Gesicht. „Hilfe!“, ruft er und taumelt.\n\nHinter ihm preschen mehrere wilde Axthunde – sechsbeinige Kreaturen – mit erschreckender Geschwindigkeit heran."),
     {k:"npc", id:"taszo"},
     {k:"h", x:"Einen Kampf leiten"},
     b([
-      "Diese Szene ist als einfache Einführung in den Kampf im Cosmere RPG angelegt. Es folgt eine zusammengefasste Erklärung. Die vollständige Beschreibung steht in Kapitel 10 des Stormlight Handbook. Der Abschnitt „Die Axthunde bekämpfen“ beschreibt den Aufbau dieses Kampfes.",
+      "Diese Szene ist als einfache Einführung in den Kampf im Cosmere RPG angelegt. Es folgt eine zusammengefasste Erklärung. Die vollständige Beschreibung steht in Kapitel 10 des Sturmlicht-Handbuch. Der Abschnitt „Die Axthunde bekämpfen“ beschreibt den Aufbau dieses Kampfes.",
       {t:"band", h:200, x:["gal/sl-first-step/full/s032-stranger-running-combat-01"]},
       {t:"h4", x:"Kampfablauf"},
       "Das Cosmere RPG teilt die Kampfzeit in Runden. In jeder Runde hat jeder SC, Gegner und sonstige Teilnehmer einen Zug. Jede Runde erhalten alle Charaktere eine Reaktion und wählen einen schnellen oder langsamen Zug. Das bestimmt die Zahl ihrer Aktionen.",
@@ -121,7 +121,7 @@ FS.reg("teil3", {
       ]},
       {t:"h4", x:"Freie Aktionen"},
       "Freie Aktionen folgen denselben Regeln wie andere Aktionen, verbrauchen aber keine deiner verfügbaren Aktionen. Solange keine Bedingung oder kein Effekt dich am Handeln hindert, kannst du in deinem Zug beliebig viele verschiedene freie Aktionen nutzen.",
-      "Die vollständige Liste der gängigen Aktionen und Reaktionen umfasst außerdem Aid, Avoid Danger, Banter, Brace, Drop, Grapple, Interact, Ready, Recover und Shove. Für fortgeschrittenes Spiel siehe den Abschnitt „Aktionen und Reaktionen“ in Kapitel 10 des Stormlight Handbook.",
+      "Die vollständige Liste der gängigen Aktionen und Reaktionen umfasst außerdem Aid, Avoid Danger, Banter, Brace, Drop, Grapple, Interact, Ready, Recover und Shove. Für fortgeschrittenes Spiel siehe den Abschnitt „Aktionen und Reaktionen“ in Kapitel 10 des Sturmlicht-Handbuch.",
       {t:"h4", x:"Advantage und Disadvantage"},
       "Manchmal werden Proben durch positive oder negative Umstände verändert, etwa durch die Aktion Gain Advantage.",
       {t:"ul", x:[
@@ -144,11 +144,11 @@ FS.reg("teil3", {
         "**Critical Hit.** Triffst du mit einem Angriff, kannst du eine Schwachstelle finden, indem du eine Opportunity ausgibst und den Treffer zum kritischen Treffer machst. Das maximiert das Ergebnis deiner Schadenswürfel gegen alle Ziele des Angriffs: Behandle alle Schadenswürfel, als hätten sie ihre höchste Zahl gewürfelt."
       ]},
       {t:"h4", x:"Deflect-Wert"},
-      "Beachte: Deflect gilt nur für die Schadensarten Energie, Wucht und Schneiden (siehe „Deflect“ in Kapitel 3 des Stormlight Handbook). Für Der erste Schritt gilt: Charaktere und NSC, deren Health auf 0 fällt, werden bewusstlos.",
+      "Beachte: Deflect gilt nur für die Schadensarten Energie, Wucht und Schneiden (siehe „Deflect“ in Kapitel 3 des Sturmlicht-Handbuch). Für Der erste Schritt gilt: Charaktere und NSC, deren Health auf 0 fällt, werden bewusstlos.",
       {t:"h4", x:"Opportunities und Complications"},
       "Denk daran: Opportunities und Complications treten auf, wenn sie auf dem Plot-Würfel erscheinen oder Charaktere mit dem W20 eine natürliche 20 oder 1 würfeln.",
       {t:"h4", x:"Gegner"},
-      "Werteblöcke von Gegnern enthalten Fähigkeiten und Werte. Eine vollständige Beschreibung jedes Teils steht im Abschnitt „Gegner verwenden“ in Kapitel 13 des Stormlight Handbook.",
+      "Werteblöcke von Gegnern enthalten Fähigkeiten und Werte. Eine vollständige Beschreibung jedes Teils steht im Abschnitt „Gegner verwenden“ in Kapitel 13 des Sturmlicht-Handbuch.",
       {t:"gegner", id:"axehound", n:"Axthund", tier:1, rolle:"Minion", typ:"Kleines Tier",
         att:{str:2,spd:2,int:0,wil:0,awa:3,pre:0}, def:{phy:14,cog:10,spi:13},
         hp:"12 (9–15)", focus:2, inv:0, move:"40 Fuß", senses:"40 Fuß (Geruch)",
@@ -181,56 +181,56 @@ FS.reg("teil3", {
     q("kampf", "Wie endet der Kampf?", [
       o("Sieg: Die Axthunde fliehen.", [], [], "Lies danach den Text „Nach beiden Ausgängen“."),
       o("Niederlage: Taszo vertreibt die Axthunde.", [], [
-        vl("Trotz eurer Bemühungen werdet ihr von den Axthunden zurückgeschlagen. Die Kreaturen wenden sich ihrer ursprünglichen Beute zu und umzingeln den Shin. Mit einem Ausbruch panischer Energie springt der Mann auf, schreit und wedelt wild mit seinem unverletzten Arm. Die Axthunde stocken, und dann – wachsam wegen der neuen Energie ihrer Beute – ziehen sie sich in die Dunkelheit zurück, um eine leichtere Mahlzeit zu suchen. Nach einem Augenblick sinkt der Mann schwer atmend auf die Knie.\n\n„Mir ist klar, dass das eine große, große Zumutung ist“, sagt er ernsthaft, „aber diese Lande bergen solche Gefahren.“ Seine Augen treffen eure, und seine Stimme wird leiser. „Meine gefallenen Brüder und ich waren auf einer Reise von größter Bedeutung zu den Zerbrochenen Ebenen. Ich bin verpflichtet, diese Aufgabe zu vollenden, was ich nicht kann, wenn mich Axthunde fressen. Ich habe Marks. Ich würde euch gern als Leibwächter anheuern.“")
+        vl("Trotz eurer Bemühungen werdet ihr von den Axthunden zurückgeschlagen. Die Kreaturen wenden sich ihrer ursprünglichen Beute zu und umzingeln den Schin. Mit einem Ausbruch panischer Energie springt der Mann auf, schreit und wedelt wild mit seinem unverletzten Arm. Die Axthunde stocken, und dann – wachsam wegen der neuen Energie ihrer Beute – ziehen sie sich in die Dunkelheit zurück, um eine leichtere Mahlzeit zu suchen. Nach einem Augenblick sinkt der Mann schwer atmend auf die Knie.\n\n„Mir ist klar, dass das eine große, große Zumutung ist“, sagt er ernsthaft, „aber diese Lande bergen solche Gefahren.“ Seine Augen treffen eure, und seine Stimme wird leiser. „Meine gefallenen Brüder und ich waren auf einer Reise von größter Bedeutung zu den Zerbrochenen Ebenen. Ich bin verpflichtet, diese Aufgabe zu vollenden, was ich nicht kann, wenn mich Axthunde fressen. Ich habe Marks. Ich würde euch gern als Leibwächter anheuern.“")
       ])
     ]),
     p("Nach beiden Ausgängen lies weiter: Willst du die Geschichte mit dem Abenteuer Stonewalkers verbinden, geh weiter zum Abschnitt „Das Abenteuer Stonewalkers“. Sonst siehe „Abenteueraufhänger“."),
     vl("Nach einigen Augenblicken sieht der lockige Mann zu euch und hält seinen Arm behutsam.\n\n„Ich bin euch für euer Eingreifen dankbar“, sagt er in stark akzentuiertem Alethi. „Ihr habt meinen Dank. Bitte nennt mich Taszo.“"),
-    b([{t:"box", h:"Shin Stone Shamans", b:["In Shinovar, einer weit westlich gelegenen, isolationistischen Nation, überwacht eine Gruppe namens Stone Shamans (oder Shamanate) Gesetze, Kultur und Religion."]}]),
+    b([{t:"box", h:"Schin Stone Shamans", b:["In Schinovar, einer weit westlich gelegenen, isolationistischen Nation, überwacht eine Gruppe namens Stone Shamans (oder Shamanate) Gesetze, Kultur und Religion."]}]),
     q("nach", "Wie geht es weiter?", [
       o("Das Abenteuer Stonewalkers", [{g:"Mit Taszo reisen oder ihm helfen"}], [
-        p("Taszo erzählt den Charakteren, dass er und seine Gefährten, eine Gruppe Stone Shamans aus Shinovar, vor einigen Tagen auf der Straße von Assassinen angegriffen wurden. Nun ist er allein. Er schließt mit den Worten:"),
+        p("Taszo erzählt den Charakteren, dass er und seine Gefährten, eine Gruppe Stone Shamans aus Schinovar, vor einigen Tagen auf der Straße von Assassinen angegriffen wurden. Nun ist er allein. Er schließt mit den Worten:"),
         vl("„Ich bitte euch, mich auf dem Weg zu begleiten.“"),
-        p("Nehmen die Charaktere Taszos Angebot an, reisen sie mit ihm im Abenteuer Stonewalkers auf der Suche nach Talns Honorblade. Jeder Charakter muss ein Ziel haben, das mit der Reise mit Taszo oder der Hilfe für ihn zusammenhängt und seine Verbindung zu Taszos Geschichte darstellt. Siehe „Abenteuerziele“ in der Einführung zu Stonewalkers. Passe Ziele nach Bedarf an deine Geschichte in Der erste Schritt an. Danach geht es mit dem Abschnitt „Abschluss“ weiter.")
+        p("Nehmen die Charaktere Taszos Angebot an, reisen sie mit ihm im Abenteuer Stonewalkers auf der Suche nach Talns Ehrenklinge. Jeder Charakter muss ein Ziel haben, das mit der Reise mit Taszo oder der Hilfe für ihn zusammenhängt und seine Verbindung zu Taszos Geschichte darstellt. Siehe „Abenteuerziele“ in der Einführung zu Stonewalkers. Passe Ziele nach Bedarf an deine Geschichte in Der erste Schritt an. Danach geht es mit dem Abschnitt „Abschluss“ weiter.")
       ]),
       o("Ein eigenes Abenteuer", [], [
         p("Wollen deine Spieler Stonewalkers nicht spielen und haben die Charaktere den Kampf gewonnen, dankt Taszo ihnen für die Hilfe und gibt der Gruppe alle Marks, die er entbehren kann."),
         q("nach2", "Haben die Charaktere den Kampf gewonnen?", [o("Ja", [{m:"10 Marks"}]), o("Nein", [])]),
         p("Taszo lässt sich als Auftraggeber für eigene Abenteuer oder schlicht als freundlicher NSC nutzen. Für weitere Abenteueraufhänger:"),
-        {k:"b", b:[{t:"ul", x:["Den Kholins von Brightlady Ralanats Verrat berichten.","Den mörderischen Shardbearer vor Gericht bringen.","Herausfinden, warum die Thanadal-Truppen angriffen."]}]},
+        {k:"b", b:[{t:"ul", x:["Den Kholins von Hellherrin Ralanats Verrat berichten.","Den mörderischen Splitterträger vor Gericht bringen.","Herausfinden, warum die Thanadal-Truppen angriffen."]}]},
         p("Die Spieler können ein passendes Ziel für ihre Charaktere wählen, möglicherweise aus den obigen Punkten.")
       ])
     ]),
 
     {k:"h", x:"Abschluss"},
-    p("Das Abenteuer ist vorbei! Nachdem sie den Hinterhalt überlebt, die Überlebenden gesammelt und Kontakt zu Taszo-son-Clutio aufgenommen haben, haben die Charaktere Der erste Schritt abgeschlossen. Zähle die Ergebnisse aus den Entscheidungen jedes Spielers zusammen und enthülle dann reihum, welchem heroischen Pfad und welchem Radiant-Pfad die Handlungen des Charakters entsprechen. Die Spieler können Anhang B lesen, um die Grundlagen ihres Pfades kennenzulernen. Die Auswertung findest du im Reiter „Tracking-Bogen“."),
+    p("Das Abenteuer ist vorbei! Nachdem sie den Hinterhalt überlebt, die Überlebenden gesammelt und Kontakt zu Taszo-son-Clutio aufgenommen haben, haben die Charaktere Der erste Schritt abgeschlossen. Zähle die Ergebnisse aus den Entscheidungen jedes Spielers zusammen und enthülle dann reihum, welchem heroischen Pfad und welchem Strahlenden-Pfad die Handlungen des Charakters entsprechen. Die Spieler können Anhang B lesen, um die Grundlagen ihres Pfades kennenzulernen. Die Auswertung findest du im Reiter „Tracking-Bogen“."),
     b([{t:"h4", x:"Pfade und Talente"},
-      "Zum Abschluss dieses Schritts nutze Kapitel 4 im Stormlight Handbook, das alle heroischen Pfade vollständig beschreibt. Jeder Pfad besteht aus einem Talentbaum und einer Startfertigkeit. Talente verleihen einen Vorteil oder eine neue Fähigkeit.",
+      "Zum Abschluss dieses Schritts nutze Kapitel 4 im Sturmlicht-Handbuch, das alle heroischen Pfade vollständig beschreibt. Jeder Pfad besteht aus einem Talentbaum und einer Startfertigkeit. Talente verleihen einen Vorteil oder eine neue Fähigkeit.",
       "Jeder Spieler wählt einen heroischen Pfad als Startpfad (den empfohlenen oder einen anderen). Der gewählte Pfad hat ein Schlüsseltalent, das der Spieler auf seinen Charakterbogen setzt. Der Charakter erhält außerdem 1 Rang in der Startfertigkeit des Pfades. Mehr zu Pfaden und Schlüsseltalenten steht in Anhang B."]),
     q("pfad", "Startpfad", FS.PATHS.map(function(P){ return o(P[0] + " · " + P[2], ["S:" + P[2] + ":1", {z:"Startpfad " + P[0] + " (Schlüsseltalent: " + P[3].split(":")[0] + ")"}]); })),
     b([{t:"h4", x:"Talente der Abstammung"},
-      "Hat der Charakter den Startpfad gewählt, hängt der nächste Schritt von seiner Abstammung ab. Bei menschlicher Abstammung wählen die Spieler ein weiteres Talent. Es kann aus demselben heroischen Pfad stammen, oder sie beginnen einen zweiten heroischen Pfad aus Kapitel 4 des Stormlight Handbook. (Charaktere, die einen zweiten Pfad beginnen, erhalten keine zusätzliche Startfertigkeit aus diesem Pfad.)",
-      "Spielt jemand einen Singer, erhält er stattdessen das Talent Change Form (Singer-Schlüssel) samt einem damit verbundenen Bonustalent. Siehe Kapitel 2 des Stormlight Handbook.",
-      {t:"h4", x:"Radiant-Pfade"},
-      "Radiant-Pfade werden auf Stufe 2 freigeschaltet. Zu wissen, mit welchem Radiant-Orden sich ein Charakter identifiziert, kann dem Spieler im Rollenspiel helfen, eine Bindung zu einem passenden Spren aufzubauen. Siehe „Ein Spren anziehen“ in Kapitel 5 des Stormlight Handbook.",
+      "Hat der Charakter den Startpfad gewählt, hängt der nächste Schritt von seiner Abstammung ab. Bei menschlicher Abstammung wählen die Spieler ein weiteres Talent. Es kann aus demselben heroischen Pfad stammen, oder sie beginnen einen zweiten heroischen Pfad aus Kapitel 4 des Sturmlicht-Handbuch. (Charaktere, die einen zweiten Pfad beginnen, erhalten keine zusätzliche Startfertigkeit aus diesem Pfad.)",
+      "Spielt jemand einen Sänger, erhält er stattdessen das Talent Change Form (Sänger-Schlüssel) samt einem damit verbundenen Bonustalent. Siehe Kapitel 2 des Sturmlicht-Handbuch.",
+      {t:"h4", x:"Strahlenden-Pfade"},
+      "Strahlenden-Pfade werden auf Stufe 2 freigeschaltet. Zu wissen, mit welchem Strahlenden-Orden sich ein Charakter identifiziert, kann dem Spieler im Rollenspiel helfen, eine Bindung zu einem passenden Sprengsel aufzubauen. Siehe „Ein Sprengsel anziehen“ in Kapitel 5 des Sturmlicht-Handbuch.",
       {t:"box", h:"Mechanik-Haltepunkt 4", b:[
         "Kein Attribut darf bei der Charaktererschaffung über 3 liegen. Liegt eines darüber, senken die Spieler es auf 3.",
         "Jeder SC soll genau 12 Attributpunkte haben.",
         "Jeder SC soll zwei kulturelle Expertises plus eine zusätzliche Expertise pro Punkt Intellect haben (Beispiele in Anhang C).",
         "Jeder SC soll 5 Fertigkeitsränge haben, keine Fertigkeit mehr als 2 Ränge, und ein Rang muss in der Startfertigkeit seines heroischen Pfades liegen.",
-        "Mehrere Charakterwerte eintragen (siehe Kapitel 3 des Stormlight Handbook): Recovery die 1W4 (Willpower 0), 1W6 (Willpower 1–2), 1W8 (Willpower 3) · Reichweite der Sinne 5 Fuß (Awareness 0), 10 Fuß (Awareness 1–2), 20 Fuß (Awareness 3) · Tragkraft 100 lb. (Strength 0), 200 lb. (Strength 1–2), 500 lb. (Strength 3). Ausführliche Erklärungen zu Recovery die, Sinnen und Tragkraft stehen in Kapitel 3 des Stormlight Handbook."
+        "Mehrere Charakterwerte eintragen (siehe Kapitel 3 des Sturmlicht-Handbuch): Recovery die 1W4 (Willpower 0), 1W6 (Willpower 1–2), 1W8 (Willpower 3) · Reichweite der Sinne 5 Fuß (Awareness 0), 10 Fuß (Awareness 1–2), 20 Fuß (Awareness 3) · Tragkraft 100 lb. (Strength 0), 200 lb. (Strength 1–2), 500 lb. (Strength 3). Ausführliche Erklärungen zu Recovery die, Sinnen und Tragkraft stehen in Kapitel 3 des Sturmlicht-Handbuch."
       ]},
       {t:"h4", x:"Ziel und Hindernis"},
-      "Zum Schluss legen die Spieler im Rückblick auf die Ereignisse von Der erste Schritt Ziel (purpose) und Hindernis (obstacle) ihres Charakters fest. Das Ziel eines Charakters ist, was ihn antreibt, was ihn ausmacht und was ihn zu den hohen Zielen der kommenden Abenteuer inspiriert. Sein Hindernis ist dagegen ein Makel, der seinem Ziel im Weg steht. Das kann Stolz, Impulsivität, Habgier oder alles andere sein, was ihn daran hindert, sein volles Potenzial zu entfalten. Mehr Hilfe zu beidem steht in Kapitel 8 des Stormlight Handbook.",
+      "Zum Schluss legen die Spieler im Rückblick auf die Ereignisse von Der erste Schritt Ziel (purpose) und Hindernis (obstacle) ihres Charakters fest. Das Ziel eines Charakters ist, was ihn antreibt, was ihn ausmacht und was ihn zu den hohen Zielen der kommenden Abenteuer inspiriert. Sein Hindernis ist dagegen ein Makel, der seinem Ziel im Weg steht. Das kann Stolz, Impulsivität, Habgier oder alles andere sein, was ihn daran hindert, sein volles Potenzial zu entfalten. Mehr Hilfe zu beidem steht in Kapitel 8 des Sturmlicht-Handbuch.",
       {t:"h4", x:"Nächste Schritte"},
-      "Jeder Spieler sollte nun einen vollständigen Cosmere-RPG-Charakter der Stufe 1 haben. Ist ein Spieler mit seinem Charakter unzufrieden, lass ihn ihn ändern. Oder lass ihn mit seinem besseren Spielverständnis den regulären Erschaffungsprozess durchlaufen. Wie es auch ausgeht: Wir hoffen, deine Spieler hatten Freude an Der erste Schritt und sind bereit für epische Abenteuer in der Welt von Roshar.",
+      "Jeder Spieler sollte nun einen vollständigen Cosmere-RPG-Charakter der Stufe 1 haben. Ist ein Spieler mit seinem Charakter unzufrieden, lass ihn ihn ändern. Oder lass ihn mit seinem besseren Spielverständnis den regulären Erschaffungsprozess durchlaufen. Wie es auch ausgeht: Wir hoffen, deine Spieler hatten Freude an Der erste Schritt und sind bereit für epische Abenteuer in der Welt von Roschar.",
       "Denk daran: Die Reise zählt mehr als das Ziel."
     ])
   ],
   npcs: {
     velin: {n:"Velin", img:"", merk:"Weise, nüchtern, großzügig.", ziel:"Die Überlebenden der Karawane in Sicherheit bringen und berichten, was geschah.", aus:"Velin (VEH-lin; er/ihm) ist ein Alethi-Mensch mit wettergegerbter Haut, ergrauendem Haar und stechend grünen Augen. Als altgedienter Veteran vieler Reisen über die Zerbrochenen Ebenen trägt er den knielangen Mantel, den er als Soldat im Kholin-Heer erhielt.",
-      b:["Velin ist ein Lighteyes des achten Dahn im Ruhestand des Militärdienstes. Er ist ein überzeugter Verteidiger der Chulls, Wagen und Reisenden, denen er dient. Trotz seines rauen Äußeren ist er in der Karawane sehr beliebt."]},
-    taszo: {n:"Taszo-son-Clutio", img:"fs/taszo", merk:"Pflichtbewusst, einfühlsam, wissbegierig.", ziel:"Roshar schützen, indem er Talns Honorblade nach Shinovar bringt.", aus:"Taszo („TAH-zo“; er/ihm) ist ein Shin-Mensch Anfang dreißig. Er ist klein – selbst für Shin-Verhältnisse –, mit blassrosa Haut, runden dunkelblauen Augen und einem Schopf lockigen, staubblonden Haars. Derzeit hat er einen gebrochenen Arm.",
+      b:["Velin ist ein Hellaugen des achten Dahn im Ruhestand des Militärdienstes. Er ist ein überzeugter Verteidiger der Chulle, Wagen und Reisenden, denen er dient. Trotz seines rauen Äußeren ist er in der Karawane sehr beliebt."]},
+    taszo: {n:"Taszo-son-Clutio", img:"fs/taszo", merk:"Pflichtbewusst, einfühlsam, wissbegierig.", ziel:"Roschar schützen, indem er Talns Ehrenklinge nach Schinovar bringt.", aus:"Taszo („TAH-zo“; er/ihm) ist ein Schin-Mensch Anfang dreißig. Er ist klein – selbst für Schin-Verhältnisse –, mit blassrosa Haut, runden dunkelblauen Augen und einem Schopf lockigen, staubblonden Haars. Derzeit hat er einen gebrochenen Arm.",
       b:["Taszo ist mitfühlend, manchmal zu seinem eigenen Nachteil. Er will den SC – und jedem anderen – nützlich sein, auch wenn ihn sein gebrochener Arm behindert. Taszo ist außerdem neugierig, besonders auf Menschen und ihr Leben."]}
   }
 });

@@ -2200,3 +2200,4 @@ body.dosb main.inhalt:before{filter:blur(40px) saturate(.9);opacity:.3}
 .boben{background-position:center 12%!important}
 .rfp:hover .rfb.bfit{transform:none}
 .kstatg:has(.gw){grid-template-columns:1fr}
+.okc b{overflow-wrap:anywhere;hyphens:auto}

@@ -1,6 +1,6 @@
 COS.abs("sl", "gegenstaende", [
   { id: "waffen", t: "Waffen", p: 243, b: [
-    "Seit der Ankunft des Everstorm ist es gefährlich, unbewaffnet zu reisen, und selbst die friedlichsten Charaktere greifen oft zur Selbstverteidigung zu Waffen. Dieser Abschnitt stellt die gängigsten Waffen Roshars vor. Jede Waffenkarte nennt:",
+    "Seit der Ankunft des Ewigsturm ist es gefährlich, unbewaffnet zu reisen, und selbst die friedlichsten Charaktere greifen oft zur Selbstverteidigung zu Waffen. Dieser Abschnitt stellt die gängigsten Waffen Roschars vor. Jede Waffenkarte nennt:",
     {t:"dl", x:[
       ["Name.","Die allgemeine Art der Waffe – du kannst deine eigene aber gern kreativ beschreiben, solange sie dieselben Werte nutzt."],
       ["Skill.","Der Skill, den du beim Angriff mit dieser Waffe testest."],
@@ -39,13 +39,13 @@ COS.abs("sl", "gegenstaende", [
     {t:"dinge", art:"waffen", sp:3, x:[
         {n:"Improvised Weapon", hl:"wie ähnliche Waffe", k:"wie ähnliche Waffe", w:[["Reichweite","Melee"],["Traits","Fragile, Unique"],["Expert Traits","—"],["Gewicht · Preis","— · —"]]},
         {n:"Unarmed Attack", hl:"Unique", k:"Athletics", w:[["Reichweite","Melee"],["Traits","Unique"],["Expert Traits","Momentum, Offhand"],["Gewicht · Preis","weightless · —"]]},
-        {n:"Half-Shard", hl:"2W4 impact", k:"Heavy Weaponry", w:[["Reichweite","Melee"],["Traits","Defensive, Two-Handed, Unique"],["Expert Traits","Momentum"],["Gewicht · Preis","10 lb. · 2.000 mk"]]},
-        {n:"Shardblade", bild:"w-shardblade", hl:"2W8 spirit", k:"Heavy Weaponry", w:[["Reichweite","Melee"],["Traits","Dangerous, Deadly, Unique"],["Expert Traits","Unique: verliert Dangerous"],["Gewicht · Preis","4 lb. · nur als Belohnung"]]},
-        {n:"Shardblade (Radiant)", hl:"2W* spirit", k:"*", w:[["Reichweite","Melee"],["Traits","Deadly, Unique"],["Expert Traits","—"],["Gewicht · Preis","weightless · nur durch Talent"]]},
+        {n:"Half-Splitter", hl:"2W4 impact", k:"Heavy Weaponry", w:[["Reichweite","Melee"],["Traits","Defensive, Two-Handed, Unique"],["Expert Traits","Momentum"],["Gewicht · Preis","10 lb. · 2.000 mk"]]},
+        {n:"Splitterklinge", bild:"w-shardblade", hl:"2W8 spirit", k:"Heavy Weaponry", w:[["Reichweite","Melee"],["Traits","Dangerous, Deadly, Unique"],["Expert Traits","Unique: verliert Dangerous"],["Gewicht · Preis","4 lb. · nur als Belohnung"]]},
+        {n:"Splitterklinge (Strahlender)", hl:"2W* spirit", k:"*", w:[["Reichweite","Melee"],["Traits","Deadly, Unique"],["Expert Traits","—"],["Gewicht · Preis","weightless · nur durch Talent"]]},
         {n:"Warhammer", hl:"2W10 impact", k:"Heavy Weaponry", w:[["Reichweite","Melee"],["Traits","Cumbersome [5], Two-Handed"],["Expert Traits","Unique"],["Gewicht · Preis","150 lb. · 400 mk"]]},
         {n:"Grandbow", hl:"2W6 keen", k:"Heavy Weaponry", w:[["Reichweite","Ranged [200/800]"],["Traits","Cumbersome [5], Two-Handed"],["Expert Traits","Pierce"],["Gewicht · Preis","20 lb. · 1.000 mk"]]}
       ]},
-    "*Siehe „Shardblades und Radiante Shardblades“.",
+    "*Siehe „Splitterklingen und Strahlende Splitterklingen“.",
     {t:"h", x:"Waffen führen"},
     "Jede Waffe braucht eine Hand zum Führen, sofern ihre Traits nichts anderes sagen. Während du eine Waffe führst, kannst du mit ihr angreifen oder andere Fähigkeiten nutzen. Regeln für „deine Waffe“ gelten nur, wenn du diese Waffe führst.",
     "Führst du in einer Hand keine Waffe (und hältst kein Objekt), ist diese Hand für andere Fähigkeiten frei, die eine freie Hand verlangen. Sind beide Hände voll, verlangt eine Fähigkeit aber keine freie Hand, entscheidet die SL, ob du sie in der Erzählung sinnvoll nutzen kannst.",
@@ -55,7 +55,7 @@ COS.abs("sl", "gegenstaende", [
     "**Munition.** Hat deine Waffe den Trait Loaded oder Ranged, musst du ihre Munition weder kaufen noch auf dem Charakterbogen verfolgen (außer bei besonderer Munition). Der Trait Loaded begrenzt aber, wie viele Schüsse du vor dem Nachladen abgeben kannst. Man geht davon aus, dass du dir Standardmunition immer beschaffen oder improvisieren kannst, außer die SL entscheidet, dass du in einer ungewöhnlichen Lage ohne Munition bist.",
     {t:"bild", src:"gegenstaende/w-pfeil", r:"r", x:"Die meisten rosharischen Pfeile sind mit Grashalmen oder Scragglebark befiedert."},
     {t:"box", h:"Waffen in feiner Gesellschaft", b:[
-      "Trotz des allgegenwärtigen Krieges auf Roshar – oder vielleicht gerade deswegen – sind Waffen in den meisten „feinen“ Teilen der Gesellschaft unerwünscht. Wer auf einem Markt oder einem Fest offen eine Waffe trägt, zieht oft Aufmerksamkeit, Feindseligkeit oder die Obrigkeit auf sich. Willst du dort eine Waffe tragen, musst du sie meist verbergen (etwa mit einem Stealth-Test).",
+      "Trotz des allgegenwärtigen Krieges auf Roschar – oder vielleicht gerade deswegen – sind Waffen in den meisten „feinen“ Teilen der Gesellschaft unerwünscht. Wer auf einem Markt oder einem Fest offen eine Waffe trägt, zieht oft Aufmerksamkeit, Feindseligkeit oder die Obrigkeit auf sich. Willst du dort eine Waffe tragen, musst du sie meist verbergen (etwa mit einem Stealth-Test).",
       "Leichte Waffen sind abseits des Schlachtfelds weit verbreiteter als schwere. Auch sie sind mitunter unwillkommen, lassen freundliche Gespräche unter Fremden aber nicht so erstarren und werden von Menschen aller Schichten getragen. Waffen mit dem Trait Discreet sind in den meisten Lagen noch akzeptabler (oder leichter zu verstecken)."
     ]},
     {t:"h", x:"Waffenreichweite"},
@@ -95,7 +95,7 @@ COS.abs("sl", "gegenstaende", [
     "**Expertise.** Anders als die übrigen besonderen Waffen kannst du Improvised Weapons als Waffen-Expertise wählen. Dann profitieren deine Angriffe mit improvisierten Waffen von den Expert Traits der ähnlichsten Waffe, auch ohne Expertise in dieser Waffe.",
     "**Eine improvisierte Waffe nutzen.** Greifst du mit einer improvisierten Waffe an, entscheidet die SL, welcher nicht besonderen leichten oder schweren Waffe sie am ähnlichsten ist. Greife an wie mit dieser Waffe, füge aber den Trait Fragile hinzu.",
     {t:"box", h:"Spezial-Expertisen", b:[
-      "Die Expert Traits jeder Waffe und Rüstung verlangen eine bestimmte Expertise (siehe „Expertises“ in Kapitel 3). Für die meisten Waffen und Rüstungen kannst du diese Expertise bei der Erschaffung oder beim Stufenaufstieg wählen. Manche Gegenstände dieses Kapitels verlangen jedoch Spezial-Expertisen, die nur über Talente, Belohnungen oder Ausbildung (siehe „Downtime“ in Kapitel 9) zu erhalten sind: **Grandbow, Half-Shard, Shardblade, Shardplate** und **Warhammer**."
+      "Die Expert Traits jeder Waffe und Rüstung verlangen eine bestimmte Expertise (siehe „Expertises“ in Kapitel 3). Für die meisten Waffen und Rüstungen kannst du diese Expertise bei der Erschaffung oder beim Stufenaufstieg wählen. Manche Gegenstände dieses Kapitels verlangen jedoch Spezial-Expertisen, die nur über Talente, Belohnungen oder Ausbildung (siehe „Downtime“ in Kapitel 9) zu erhalten sind: **Grandbow, Half-Splitter, Splitterklinge, Splitterrüstung** und **Warhammer**."
     ]}
   ]}
 ]);

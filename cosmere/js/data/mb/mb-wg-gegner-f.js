@@ -6,7 +6,7 @@ var SP = function(art, mods){ return "Füge eines dieser " + art + "-Module hinz
 COS.abs("mb", "gegner", [
   { id: "feruchemie", t: "Feruchemie-Module", p: 272, ico: G + "ico-g8-feruchemie", b: [
     {t:"figur", lage:"f", kl:1, img:I + "s279-adversaries-malwish-adventurer-01", k:"Ferrings als Gegner", auf:"Mit Feruchemie „speichert“ eine Figur einen Teil ihrer selbst in einem Metalmind, den nur sie nutzen kann, und „zapft“ ihn später an, um diesen Teil kurz zu steigern. Ein Modul für Atium-Feruchemie fehlt, da es in einzelnen Szenen kaum Wirkung hat.",
-      f:[["Feruchemy","Ränge 1 + Tier, Modifikator 1 + Tier + Intellect"],["Medaillon","Prüfen, ob der Gegner ein ferochemisches Medaillon trägt"]]},
+      f:[["Ferrochemie","Ränge 1 + Tier, Modifikator 1 + Tier + Intellect"],["Medaillon","Prüfen, ob der Gegner ein ferochemisches Medaillon trägt"]]},
     {t:"modul", id:"medaillon", n:"Ferochemische Medaillons", b:"Die rätselhaften Medaillons vom Südkontinent lassen ihren Träger eine begrenzte Form der darin enthaltenen Kräfte nutzen, die seltensten bis zu drei. Für Gegner fügst du einfach so viele Feruchemie-Module hinzu – bedenke aber, dass Medaillons sich beim Speichern meist nicht wieder aufladen.",
       r:["Weil Medaillons für SC sehr vielseitig sind, am besten erst ab Tier 2."],
       merk:[["Erbeutbares Medaillon","Der Gegner trägt ein Medaillon mit den ferochemischen Kräften von [Metall, Metall und Metall]. Wird er besiegt, würfle einen Plot Die: Bei {OPP} bleibt es intakt und kann von einem SC getragen werden, sonst wird es zerstört."]]},
@@ -19,7 +19,7 @@ COS.abs("mb", "gegner", [
     {t:"modul", id:"f-messing", m:"brass", c:"#d6a648", n:"Messing", k:"Firesoul", b:"Firesouls speichern ihre Körperwärme in ihrem Messingmind.", emp:"Leibwächter, Schläger, Gesetzeshüter",
       merk:[MM("Messingmind", "Wärme", "Firesoul")],
       akt:[["Store Warmth","A1","Bis Szenenende oder bis Tap Warmth senkt er erlittenen Energie-Schaden um sein Tier."],
-        ["Tap Warmth (Kostet 1 Ladung)","A1","Bis Szenenende oder bis Store Warmth erhöht sich erlittener Energie-Schaden um sein Tier. Berührt er am Ende seines Zuges seit mehr als ein paar Sekunden eine andere Figur, kann er ihr mit {FREI} Energie-Schaden in Höhe seines Feruchemy-Modifikators zufügen."],
+        ["Tap Warmth (Kostet 1 Ladung)","A1","Bis Szenenende oder bis Store Warmth erhöht sich erlittener Energie-Schaden um sein Tier. Berührt er am Ende seines Zuges seit mehr als ein paar Sekunden eine andere Figur, kann er ihr mit {FREI} Energie-Schaden in Höhe seines Ferrochemie-Modifikators zufügen."],
         ["Glühende Hand","A2","Während er Wärme zapft: Grapple, Shove oder ein Nahkampfangriff, der sonst {A1} kostet. Bei Erfolg, Treffer oder Graze zusätzlich Energie-Schaden in Höhe des Metallkunst-Würfels."]]},
     {t:"modul", id:"f-bronze", m:"bronze", c:"#b0672e", n:"Bronze", k:"Sentry", b:"Sentries speichern Wachheit in ihrem Bronzemind.", emp:"Hochstapler, Gesetzeshüter",
       merk:[MM("Bronzemind", "Wachheit", "Sentry")],
@@ -51,7 +51,7 @@ COS.abs("mb", "gegner", [
         ["Tap Weight (Kostet 1 Ladung)","A1","Bis Store Weight oder Szenenende:\n◆ Er zählt als eine Größe größer (außer für eingenommenen und kontrollierten Raum).\n◆ Seine Nahkampfangriffe erhalten Vorteil.\n◆ Bevor ihn ein Effekt gegen seinen Willen bewegt, kann er die Strecke beliebig verringern."]]},
     {t:"modul", id:"f-nicrosil", m:"nicrosil", c:"#8f7cc0", n:"Nicrosil", k:"Soulbearer", tag:"{ERA2}", b:"Soulbearer speichern das Potenzial investierter Künste in ihrem Nicrosilmind. Ohne weitere Kraft ist das wirkungslos.", emp:"Gegner mit Allomantie oder Feruchemie",
       merk:[MM("Nicrosilmind", "investiertes Potenzial", "Soulbearer")],
-      akt:[["Tap Investiture (Kostet 1 Ladung)","A1","Er wählt eines seiner investierten Module. Bis Szenenende oder zum nächsten Einsatz zählt er für dessen Wirkungen ein Tier höher."]]},
+      akt:[["Tap Investitur (Kostet 1 Ladung)","A1","Er wählt eines seiner investierten Module. Bis Szenenende oder zum nächsten Einsatz zählt er für dessen Wirkungen ein Tier höher."]]},
     {t:"modul", id:"f-weissblech", m:"pewter", c:"#8a95a3", n:"Weißblech", k:"Brute", b:"Brutes speichern Muskelmasse und Kraft in ihrem Weißblechmind.", emp:"Leibwächter, Schläger, Gesetzeshüter",
       merk:[MM("Weißblechmind", "Kraft", "Brute")],
       akt:[["Tap Strength (Kostet 1 Ladung)","A1","Bis Szenenende Enhanced [Strength +2] und Vorteil auf Nicht-Angriffs-Proben mit Strength; bei Nahkampf-Waffenangriffen darf er den Metallkunst-Würfel statt seines Schadenswürfels nutzen."]]},
@@ -71,20 +71,20 @@ COS.abs("mb", "gegner", [
       f:[["Werte","Ändert ein Stachel Attribute, passt du abgeleitete Werte nur an, wenn das Modul es sagt"],["Höchstzahl","Meist profitiert eine Figur von höchstens drei Stacheln zugleich"],["Seelennetz","Jedes Stachel-Modul senkt die Spiritual-Verteidigung um 2"],["Tier","Am besten nur Stachel bis zum Tier des Gegners, vor allem mit Erbeutbar"]]},
     {t:"modul", id:"erbeutbar", n:"Erbeutbarer Stachel",
       merk:[["Erbeutbarer Stachel","Die Figur trägt einen hämalurgischen Stachel aus [Metall]. Wird sie besiegt, würfle einen Plot Die: Bei {OPP} wird ein Stachel gefunden, den ein SC mit der Expertise Hämalurgist einsetzen kann. Wussten die SC schon davon, finden sie ihn ohne Wurf."]],
-      r:["Gewährt ein Stachel eine Kraft, die der Gegner schon hat, zählt er dafür ein Tier höher. Das betrifft Allomancy- bzw. Feruchemy-Modifikator und Ränge, die höchste Investiture je Kraft, die Zahl der Metalmind-Ladungen, Metallkunst-Würfel und Reichweite sowie alle tierabhängigen Fähigkeiten und Berechnungen des Moduls."]},
+      r:["Gewährt ein Stachel eine Kraft, die der Gegner schon hat, zählt er dafür ein Tier höher. Das betrifft Allomantie- bzw. Ferrochemie-Modifikator und Ränge, die höchste Investitur je Kraft, die Zahl der Metalmind-Ladungen, Metallkunst-Würfel und Reichweite sowie alle tierabhängigen Fähigkeiten und Berechnungen des Moduls."]},
     {t:"modgrid", x:[
     {id:"s-bendalloy", m:"bendalloy", c:"#c9d6dc", n:"Bendalloy-Stachel", tag:"Tier 3+", b:"Raubt eine spirituelle ferochemische Kraft.", merk:[["Bendalloy-Stachel", SP("Feruchemie", "Aluminium, Chrom, Duralumin oder Nicrosil")]]},
     {id:"s-messing", m:"brass", c:"#d6a648", n:"Messing-Stachel", tag:"Tier 3+", b:"Raubt eine kognitive ferochemische Kraft.", merk:[["Messing-Stachel", SP("Feruchemie", "Messing, Bronze, Kupfer oder Zink")]]},
     {id:"s-bronze", m:"bronze", c:"#b0672e", n:"Bronze-Stachel", tag:"Tier 3+", b:"Raubt eine kognitive allomantische Kraft.", merk:[["Bronze-Stachel", SP("Allomantie", "Messing, Bronze, Kupfer oder Zink")]]},
     {id:"s-cadmium", m:"cadmium", c:"#4f86a6", n:"Cadmium-Stachel", tag:"Tier 3+", b:"Raubt eine zeitliche allomantische Kraft.", merk:[["Cadmium-Stachel", SP("Allomantie", "Bendalloy, Cadmium oder Elektrum")]]},
-    {id:"s-kupfer", m:"copper", c:"#d8743c", n:"Kupfer-Stachel", tag:"Tier 2+", b:"Raubt Wissen und Intelligenz.", merk:[["Kupfer-Stachel","◆ Intellect und Cognitive-Verteidigung +1 (samt abgeleiteter Werte).\n◆ +1 auf Crafting, Deduction, Lore, Medicine und Feruchemy.\n◆ Optional: bestimmtes Wissen des Opfers, etwa eine Kernerinnerung oder Expertise."]]},
+    {id:"s-kupfer", m:"copper", c:"#d8743c", n:"Kupfer-Stachel", tag:"Tier 2+", b:"Raubt Wissen und Intelligenz.", merk:[["Kupfer-Stachel","◆ Intellect und Cognitive-Verteidigung +1 (samt abgeleiteter Werte).\n◆ +1 auf Crafting, Deduction, Lore, Medicine und Ferrochemie.\n◆ Optional: bestimmtes Wissen des Opfers, etwa eine Kernerinnerung oder Expertise."]]},
     {id:"s-elektrum", m:"electrum", c:"#f6dc7a", n:"Elektrum-Stachel", tag:"Tier 3+", b:"Raubt eine verstärkende allomantische Kraft.", merk:[["Elektrum-Stachel", SP("Allomantie", "Chrom, Duralumin oder Nicrosil")]]},
     {id:"s-gold", m:"gold", c:"#f2c443", n:"Gold-Stachel", tag:"Tier 3+", b:"Raubt eine hybride ferochemische Kraft.", merk:[["Gold-Stachel", SP("Feruchemie", "Bendalloy, Cadmium, Elektrum oder Gold")]]},
     {id:"s-eisen", m:"iron", c:"#6f8fb8", n:"Eisen-Stachel", tag:"Tier 2+", b:"Raubt körperliche Kraft. Vier oder mehr davon verwandeln eine Figur in einen Koloss.", merk:[["Eisen-Stachel","◆ Strength und Physical-Verteidigung +1 (samt abgeleiteter Werte).\n◆ Gesundheit + Tier.\n◆ +1 auf Athletics.\n◆ Strike-Aktionen +1 auf den Angriffswurf und bei Treffer auf den Schaden."]]},
     {id:"s-weissblech", m:"pewter", c:"#8a95a3", n:"Weißblech-Stachel", tag:"Tier 3+", b:"Raubt eine körperliche ferochemische Kraft.", merk:[["Weißblech-Stachel", SP("Feruchemie", "Eisen, Weißblech, Stahl oder Zinn")]]},
     {id:"s-stahl", m:"steel", c:"#9cc3ea", n:"Stahl-Stachel", tag:"Tier 3+", b:"Raubt eine körperliche allomantische Kraft.", merk:[["Stahl-Stachel", SP("Allomantie", "Eisen, Weißblech, Stahl oder Zinn")]]},
     {id:"s-zinn", m:"tin", c:"#cfd8dc", n:"Zinn-Stachel", tag:"Tier 2+", b:"Raubt einen Sinn, etwa Sehen oder Tasten.", merk:[["Zinn-Stachel","◆ Awareness und Spiritual-Verteidigung +1 (samt abgeleiteter Werte).\n◆ +1 auf Insight, Perception und Survival."]]},
-    {id:"s-zink", m:"zinc", c:"#b9ae98", n:"Zink-Stachel", tag:"Tier 2+", b:"Raubt emotionale Widerstandskraft.", merk:[["Zink-Stachel","◆ Willpower und Cognitive-Verteidigung +1 (samt abgeleiteter Werte).\n◆ Focus +1.\n◆ +1 auf Discipline, Intimidation und Allomancy."]]}
+    {id:"s-zink", m:"zinc", c:"#b9ae98", n:"Zink-Stachel", tag:"Tier 2+", b:"Raubt emotionale Widerstandskraft.", merk:[["Zink-Stachel","◆ Willpower und Cognitive-Verteidigung +1 (samt abgeleiteter Werte).\n◆ Focus +1.\n◆ +1 auf Discipline, Intimidation und Allomantie."]]}
     ]}
   ]}
 ]);

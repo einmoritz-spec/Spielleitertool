@@ -3,7 +3,7 @@ COS.kap("sl", {
   abschnitte: [
   { id: "szene", t: "Die Szene aufbauen", p: 315, b: [
     {t:"bild", src:"regeln/gespr-opener", r:"r"},
-    "Roshar ist zwar eine Welt, die vom Krieg geprägt ist, doch Politik und Intrigen haben ihre Geschichte ebenso stark geformt. Um deine Ziele zu verfolgen, musst du nicht nur Schwerter kreuzen, sondern auch Worte wechseln.",
+    "Roschar ist zwar eine Welt, die vom Krieg geprägt ist, doch Politik und Intrigen haben ihre Geschichte ebenso stark geformt. Um deine Ziele zu verfolgen, musst du nicht nur Schwerter kreuzen, sondern auch Worte wechseln.",
     "**Conversations** sind soziale Szenen, in denen mindestens zwei Charaktere miteinander sprechen und versuchen, ihre Ziele durch Dialog zu erreichen – etwa durch Verhandeln, Täuschen, Verhören oder den Aufbau persönlicher Beziehungen.",
     "Viele Conversations können feindselig werden. Versuchst du, jemanden zu überzeugen, einzuschüchtern, anzulügen oder anderweitig zu beeinflussen, brauchst du vielleicht eine Fertigkeitsprobe, um Erfolg zu haben. Selbst dann können besonders selbstsichere oder sture Charaktere deinen Versuchen widerstehen, und du musst sie geschickt zermürben, um aus dem Gespräch zu bekommen, was du willst.",
     "Jede Art von Szene – auch ein Kampf oder ein Endeavor – kann in eine Conversation übergehen, wenn es zur Geschichte passt. Dazu muss die SL nicht eigens verkünden: „Ihr seid jetzt in einer Conversation.“ Doch wer die Szene aufbaut, sorgt dafür, dass du weißt, mit wem du es zu tun hast und was dich erwartet.",
@@ -57,11 +57,11 @@ COS.kap("sl", {
     {t:"tbl", h:"Opportunities und Complications in Conversations", head:["{OPP} Opportunity","{KOMP} Complication"], rows:[
       ["Du erinnerst dich an eine hilfreiche, relevante Tatsache.","Etwas, das du zu wissen glaubtest, erweist sich als Lüge."],
       ["Ein Beobachter ist von dir beeindruckt.","Ein Beobachter verachtet dich."],
-      ["Dein Radiant-Spren macht eine hilfreiche Beobachtung.","Dein Radiant-Spren wird von etwas abgelenkt."],
+      ["Dein Strahlenden-Sprengsel macht eine hilfreiche Beobachtung.","Dein Strahlenden-Sprengsel wird von etwas abgelenkt."],
       ["Du lenkst andere davon ab, die Absichten hinter deinen Handlungen zu bemerken.","Du ziehst in der Conversation unerwünschte Aufmerksamkeit auf dich."]
     ]},
     {t:"h4", x:"Fähigkeiten in Conversations nutzen"},
-    "Manche Talente, Aktionen und anderen Fähigkeiten zielen auf den Kampf, doch vielleicht findest du kreative Wege, sie für einen Beitrag zu nutzen. Einige Fähigkeiten geben Hinweise zur Nutzung außerhalb des Kampfes (siehe etwa „Surge Infusions and Durations“ in Kapitel 6), andere überlassen es deiner Kreativität. Ob du eine Fähigkeit für einen Beitrag nutzen kannst und wie, entscheidet immer die SL."
+    "Manche Talente, Aktionen und anderen Fähigkeiten zielen auf den Kampf, doch vielleicht findest du kreative Wege, sie für einen Beitrag zu nutzen. Einige Fähigkeiten geben Hinweise zur Nutzung außerhalb des Kampfes (siehe etwa „Woge Infusions and Durations“ in Kapitel 6), andere überlassen es deiner Kreativität. Ob du eine Fähigkeit für einen Beitrag nutzen kannst und wie, entscheidet immer die SL."
   ]},
   { id: "focus", t: "Focus in Gesprächen", p: 317, b: [
     "Dein Focus steht für deine geistige Verfassung, Konzentration und Geduld und ist daher in Conversations besonders wichtig. Solange du Focus hast, kannst du ihn nutzen, um dich nicht von anderen Charakteren beeinflussen zu lassen und um besondere Fähigkeiten aus deinen Talenten zu speisen.",

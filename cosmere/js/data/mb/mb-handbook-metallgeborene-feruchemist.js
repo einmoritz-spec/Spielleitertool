@@ -20,9 +20,9 @@ COS.abs("mb", "metallgeborene", [
       {t:"h", x:"Einen Feruchemisten bauen"},
       "Einen Feruchemisten zu spielen kann wegen der schieren Zahl der Feruchemischen Kräfte und der Notwendigkeit, jedes Metalmind einzeln zu verfolgen, einschüchternd sein. Wenn du dich der Herausforderung stellen willst, bietet der folgende Abschnitt „Ikonischer Feruchemist“ einen Beispiel-Build für von den Romanen inspirierte Charaktere. Beachte außerdem diese allgemeinen Tipps für einen wirksamen Feruchemisten:",
       {t:"glos", sp:1, x:[
-        ["Attribute","Um deinen Feruchemy-Wert zu erhöhen und die Zahl der Metalminds zu steigern, die du tragen kannst, priorisiere das Attribut Intellect. Deine übrigen Attribute hängen weitgehend von den ersten Feruchemischen Kräften ab, für die du Metalminds bauen willst. Kräfte, die ein bestimmtes Attribut speichern (wie Elektrum-Feruchemie), profitieren meist von Investitionen in dieses Attribut; eignen sich deine Kräfte für den Kampf (wie Stahl-Feruchemie), erwäge Strength oder Speed, um deine Waffenangriffe zu stärken."],
+        ["Attribute","Um deinen Ferrochemie-Wert zu erhöhen und die Zahl der Metalminds zu steigern, die du tragen kannst, priorisiere das Attribut Intellect. Deine übrigen Attribute hängen weitgehend von den ersten Feruchemischen Kräften ab, für die du Metalminds bauen willst. Kräfte, die ein bestimmtes Attribut speichern (wie Elektrum-Feruchemie), profitieren meist von Investitionen in dieses Attribut; eignen sich deine Kräfte für den Kampf (wie Stahl-Feruchemie), erwäge Strength oder Speed, um deine Waffenangriffe zu stärken."],
         ["Heroische Pfade","Viele Feruchemisten investieren nicht nur in ihren Metalborn-Pfad und dessen Kräfte, sondern ergänzen ihn mit Heroischen Talenten. Beachte die Build-Hinweise der Heroischen Pfade, die dich interessieren."],
-        ["Skills","Die meisten Feruchemisten priorisieren Ränge in Feruchemy. Erwäge auch, in profane Skills zu investieren, etwa solche, die Voraussetzungen für Metalborn-Talente oder Heroische Talente sind, die dich interessieren."]
+        ["Skills","Die meisten Feruchemisten priorisieren Ränge in Ferrochemie. Erwäge auch, in profane Skills zu investieren, etwa solche, die Voraussetzungen für Metalborn-Talente oder Heroische Talente sind, die dich interessieren."]
       ]}
     ],[
       {t:"box", h:"Tipp für die SL: Feruchemistische Charaktere", b:[
@@ -47,7 +47,7 @@ COS.abs("mb", "metallgeborene", [
     {t:"talent", id:"fe-feruchemist-heritage", n:"Feruchemist Heritage (Feruchemist Key)", akt:"SPEZ", vor:"Voraussetzung: menschliche Abstammung; du hast kein anderes Snap- oder Heritage-Talent", fl:"Du entdeckst dein Feruchemisches Erbe und erhältst alle Feruchemischen Kräfte. Anfangs kannst du deine Kräfte nur rudimentär mit den Metallen nutzen, die du zur Hand hast. Nachdem du richtige Metalminds gefertigt hast, kannst du deine volle Kraft freischalten.", b:[
       "Wenn du dieses Talent erwirbst, entdeckst du dein Erbe als Feruchemist und erhältst die folgenden Vorteile:",
       {t:"ul", x:[
-        "Du erhältst den Skill Feruchemy auf deinem Charakterbogen, beginnend mit 1 Rang darin. Er nutzt dein Attribut Intellect.",
+        "Du erhältst den Skill Ferrochemie auf deinem Charakterbogen, beginnend mit 1 Rang darin. Er nutzt dein Attribut Intellect.",
         "Du erhältst alle in deiner Ära verfügbaren Feruchemischen Kräfte (siehe „Metalle von Scadrial“ in Kapitel 6). Du kannst vorerst nur die nascenten Versionen dieser Kräfte nutzen.",
         "Nachdem du Metalminds für deine Kräfte erworben hast, kannst du gleichzeitig eine Anzahl Metalminds tragen, die höchstens deinem Intellect-Wert entspricht (mindestens 1)."
       ]},
@@ -55,33 +55,33 @@ COS.abs("mb", "metallgeborene", [
     ]},
     {t:"spezkopf", id:"fe-baum", n:"Feruchemist", k:"Metalborn-Pfad · eigene Talente"},
     {t:"ttree", n:"Feruchemist – Metalborn-Pfad", cols:2, rh:158, x:[
-      {id:"fe-feruchemist-heritage", n:"Feruchemist Heritage", key:true, akt:"SPEZ", vor:"Menschliche Abstammung; kein anderes Snap- oder Heritage-Talent", b:"Erhalte den Skill Feruchemy und alle nascenten Feruchemischen Kräfte. Du kannst Metalminds bis zu deinem Intellect-Wert tragen.", r:0, c:0.5},
+      {id:"fe-feruchemist-heritage", n:"Feruchemist Heritage", key:true, akt:"SPEZ", vor:"Menschliche Abstammung; kein anderes Snap- oder Heritage-Talent", b:"Erhalte den Skill Ferrochemie und alle nascenten Feruchemischen Kräfte. Du kannst Metalminds bis zu deinem Intellect-Wert tragen.", r:0, c:0.5},
       {id:"fe-expanded-metalminds", n:"Expanded Metalminds", akt:"PASSIV", b:"Deine maximale Metalmind-Ladung steigt um dein Tier.", r:1, c:0, von:["fe-feruchemist-heritage"]},
-      {id:"fe-fast-storing", n:"Fast Storing", akt:"PASSIV", vor:"Feruchemy 2+", b:"Nutze deine Feruchemischen Store-Actions als {FREI}.", r:1, c:1, von:["fe-feruchemist-heritage"]},
-      {id:"fe-mental-bandwidth", n:"Mental Bandwidth", akt:"PASSIV", vor:"Feruchemy 3+", b:"Du kannst gleichzeitig Metalminds bis zu deinem Feruchemy-Modifikator tragen (statt deines Intellect-Werts).", r:2, c:0, von:["fe-expanded-metalminds"]},
-      {id:"fe-instinctual-tap", n:"Instinctual Tap", akt:"SPEZ", vor:"Feruchemy 3+", b:"Wähle nach einer Long Rest eine deiner Feruchemischen Kräfte. Du kannst vor jeder Szene ihre Action Tap nutzen.", r:2, c:1, von:["fe-fast-storing"]},
-      {id:"fe-embedded-metalmind", n:"Embedded Metalmind", akt:"SPEZ", vor:"Feruchemy 4+", b:"Bette ein Metalmind in deine Haut ein. Die meisten Invested-Fähigkeiten können es nicht beeinflussen, und meist wird es übersehen.", r:3, c:0, von:["fe-mental-bandwidth"]},
-      {id:"fe-fast-tapping", n:"Fast Tapping", akt:"FREI", vor:"Feruchemy 4+", b:"Gib 2 Focus aus, um {A1} zum Anzapfen deiner Feruchemischen Kräfte zu erhalten.", r:3, c:1, von:["fe-instinctual-tap"]}
+      {id:"fe-fast-storing", n:"Fast Storing", akt:"PASSIV", vor:"Ferrochemie 2+", b:"Nutze deine Feruchemischen Store-Actions als {FREI}.", r:1, c:1, von:["fe-feruchemist-heritage"]},
+      {id:"fe-mental-bandwidth", n:"Mental Bandwidth", akt:"PASSIV", vor:"Ferrochemie 3+", b:"Du kannst gleichzeitig Metalminds bis zu deinem Ferrochemie-Modifikator tragen (statt deines Intellect-Werts).", r:2, c:0, von:["fe-expanded-metalminds"]},
+      {id:"fe-instinctual-tap", n:"Instinctual Tap", akt:"SPEZ", vor:"Ferrochemie 3+", b:"Wähle nach einer Long Rest eine deiner Feruchemischen Kräfte. Du kannst vor jeder Szene ihre Action Tap nutzen.", r:2, c:1, von:["fe-fast-storing"]},
+      {id:"fe-embedded-metalmind", n:"Embedded Metalmind", akt:"SPEZ", vor:"Ferrochemie 4+", b:"Bette ein Metalmind in deine Haut ein. Die meisten Invested-Fähigkeiten können es nicht beeinflussen, und meist wird es übersehen.", r:3, c:0, von:["fe-mental-bandwidth"]},
+      {id:"fe-fast-tapping", n:"Fast Tapping", akt:"FREI", vor:"Ferrochemie 4+", b:"Gib 2 Focus aus, um {A1} zum Anzapfen deiner Feruchemischen Kräfte zu erhalten.", r:3, c:1, von:["fe-instinctual-tap"]}
     ]},
     "Die folgenden Talente stehen hier in der Reihenfolge des Talentbaums und gehören zum Feruchemisten-Talentbaum.",
     {t:"raster", sp:2, x:[
       {t:"talent", id:"fe-expanded-metalminds", n:"Expanded Metalminds", akt:"PASSIV", vor:"Voraussetzung: Key Talent Feruchemist Heritage", fl:"Durch sorgfältiges Bauen und geschicktes Speichern kannst du mehr von deiner Feruchemischen Kraft in ein Metalmind speichern, bevor du an deine persönlichen Grenzen stößt.", b:[
         "Wenn du dieses Talent erwirbst, steigt die maximale Ladungszahl des Metalminds jeder Kraft um einen Wert in Höhe deines Tiers. Steigt dein Tier um 1, steigt auch dieses Maximum um 1."
       ]},
-      {t:"talent", id:"fe-fast-storing", n:"Fast Storing", akt:"PASSIV", vor:"Voraussetzung: Feruchemy 2+; Key Talent Feruchemist Heritage", fl:"Deine Feruchemische Kraft zu speichern ist dir fast zur zweiten Natur geworden und verlangt kaum Konzentration.", b:[
+      {t:"talent", id:"fe-fast-storing", n:"Fast Storing", akt:"PASSIV", vor:"Voraussetzung: Ferrochemie 2+; Key Talent Feruchemist Heritage", fl:"Deine Feruchemische Kraft zu speichern ist dir fast zur zweiten Natur geworden und verlangt kaum Konzentration.", b:[
         "Du kannst deine Feruchemischen Store-Actions als {FREI} nutzen."
       ]},
-      {t:"talent", id:"fe-mental-bandwidth", n:"Mental Bandwidth", akt:"PASSIV", vor:"Voraussetzung: Feruchemy 3+; Talent Expanded Metalminds", fl:"Du hast Übung darin, mehrere Metalminds zu verwalten und deine Fähigkeit zum Multitasking zu erweitern.", b:[
-        "Du kannst gleichzeitig eine Anzahl Metalminds bis zu deinem Feruchemy-Modifikator tragen (statt deines Intellect-Werts)."
+      {t:"talent", id:"fe-mental-bandwidth", n:"Mental Bandwidth", akt:"PASSIV", vor:"Voraussetzung: Ferrochemie 3+; Talent Expanded Metalminds", fl:"Du hast Übung darin, mehrere Metalminds zu verwalten und deine Fähigkeit zum Multitasking zu erweitern.", b:[
+        "Du kannst gleichzeitig eine Anzahl Metalminds bis zu deinem Ferrochemie-Modifikator tragen (statt deines Intellect-Werts)."
       ]},
-      {t:"talent", id:"fe-instinctual-tap", n:"Instinctual Tap", akt:"SPEZ", vor:"Voraussetzung: Feruchemy 3+; Talent Fast Storing", fl:"Es ist zum rohen Instinkt geworden, dein Lieblingsmetalmind beim ersten Anzeichen von Gefahr anzuzapfen.", b:[
+      {t:"talent", id:"fe-instinctual-tap", n:"Instinctual Tap", akt:"SPEZ", vor:"Voraussetzung: Ferrochemie 3+; Talent Fast Storing", fl:"Es ist zum rohen Instinkt geworden, dein Lieblingsmetalmind beim ersten Anzeichen von Gefahr anzuzapfen.", b:[
         "Nach einer Long Rest kannst du eine Feruchemische Kraft wählen, die du entweder durch deinen Metalborn-Pfad oder einen Hämalurgischen Dorn freigeschaltet hast. Beginnt eine Szene, kannst du vor dem Zug des ersten Charakters die Action Tap dieser Kraft nutzen (keine Action nötig) und dabei wie üblich Ladungen ausgeben. Dieser Vorteil endet, wenn du mit diesem Talent eine andere Kraft wählst."
       ]},
-      {t:"talent", id:"fe-embedded-metalmind", n:"Embedded Metalmind", akt:"SPEZ", vor:"Voraussetzung: Feruchemy 4+; Talent Expanded Metalminds", fl:"In deinen Körper eingebettetes Metall lässt sich mit Allomantie viel schwerer beeinflussen – so schützt du dein Metalmind vor anderen, lässt es aber für dich zugänglich.", b:[
+      {t:"talent", id:"fe-embedded-metalmind", n:"Embedded Metalmind", akt:"SPEZ", vor:"Voraussetzung: Ferrochemie 4+; Talent Expanded Metalminds", fl:"In deinen Körper eingebettetes Metall lässt sich mit Allomantie viel schwerer beeinflussen – so schützt du dein Metalmind vor anderen, lässt es aber für dich zugänglich.", b:[
         "Nach einer Long Rest kannst du eines deiner Metalminds als Ohrring oder anderen Schmuck in deine Haut einbetten. Solange es eingebettet ist, können nur Charaktere mit mindestens 6 Rängen in einem Invested Skill das Metalmind mit diesen Invested-Kräften beeinflussen. Je nachdem, wo du das Metalmind einbettest, wird es außerdem bei normalen Durchsuchungen wahrscheinlich übersehen (nach Ermessen der SL).",
         "Das Metalmind bleibt eingebettet, bis du dieses Talent erneut nutzt oder es anderweitig entfernt wird."
       ]},
-      {t:"talent", id:"fe-fast-tapping", n:"Fast Tapping", akt:"FREI", vor:"Voraussetzung: Feruchemy 4+; Talent Instinctual Tap", fl:"Du bist im Anzapfen deiner Metalminds so geübt, dass du es sogar tun kannst, während du andere Aufgaben erledigst.", b:[
+      {t:"talent", id:"fe-fast-tapping", n:"Fast Tapping", akt:"FREI", vor:"Voraussetzung: Ferrochemie 4+; Talent Instinctual Tap", fl:"Du bist im Anzapfen deiner Metalminds so geübt, dass du es sogar tun kannst, während du andere Aufgaben erledigst.", b:[
         "Gib 2 Focus aus, um {A1} zu erhalten, die du nur nutzen kannst, um deine Feruchemischen Kräfte zu aktivieren, die Ladungen ausgeben."
       ]}
     ]}

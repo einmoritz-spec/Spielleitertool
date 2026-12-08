@@ -334,7 +334,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     if(b.art === "metalle") K.abschnitte.forEach(function(a){ var T = (window.MTHEMA || {})[a.id], m = (a.b || [])[0]; if(!T || !m || m.t !== "mkopf" || (b.nur && b.nur.indexOf(a.id) < 0)) return;
       L.push({id:a.id, n:ohneEra(a.t), en:T.en, img:T.a, ico:m.ico || "start/metall-" + m.img, rund:1, c:T.c, c2:T.c2, l:[[m.k ? m.k[0] : "Allomantie", m.a[0]], [m.k ? m.k[1] : "Feruchemie", m.f[0]]]}); });
     if(b.art === "orden") b.x.forEach(function(o){ var T = (window.OTHEMA || {})[o.id] || {c:"226,197,138"};
-      L.push({id:o.id, n:o.n, en:T.de, img:"orden/" + o.id + "-bild", ico:"orden/" + o.id + "-glyphe", c:T.c, c2:T.c, np:o.np, l:[["Spren", o.sp], ["Wogen", o.su]], mo:o.mo}); });
+      L.push({id:o.id, n:T.de || o.n, en:T.en || "", img:"orden/" + o.id + "-bild", ico:"orden/" + o.id + "-glyphe", c:T.c, c2:T.c, np:o.np, l:[["Sprengsel", o.sp], ["Wogen", o.su]], mo:o.mo}); });
     if(b.art === "wogen"){ var w = finde(K, "wogen"); (w ? w.x : []).forEach(function(o){ var W = (window.WTHEMA || {})[o.id] || {o:[]}, O = window.OTHEMA || {};
       L.push({id:o.id, n:o.n, en:W.sub, img:"wogen/" + o.id + "-bild", frei:W.frei, ico:"wogen/" + o.id, c:(O[W.o[0]] || {c:"226,197,138"}).c, c2:(O[W.o[1]] || {c:"226,197,138"}).c, l:[["Attribut", o.att], ["Orden", o.or]], mo:o.kurz}); }); }
     if(b.art === "pfade"){ var HS = ((window.HTHEMA || {})[location.hash.slice(1).split("/")[0]]) || {};
@@ -420,9 +420,9 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var h2 = s.querySelector("h2"), pg = h2 && h2.querySelector(".pg-link, .pg");
     var k = document.createElement("div"); k.className = "okopf";
     k.innerHTML = '<i class="okb" style="background-image:url(img/orden/' + id + '-bild.webp)"></i>' +
-      '<div class="okt"><img class="okg" src="img/orden/' + id + '-glyphe.webp" alt=""><b>' + esc(d.n) + "</b><small>" + esc(O.de) + "</small>" +
+      '<div class="okt"><img class="okg" src="img/orden/' + id + '-glyphe.webp" alt=""><b>' + esc(O.de || d.n) + "</b><small>" + esc(O.en || "") + "</small>" +
       '<p class="okm">' + inl(d.mo) + "</p>" +
-      '<div class="okk"><div class="okc"><img src="img/orden/' + id + '-spren.webp" alt="" onerror="this.remove()"><em>Spren</em><b>' + esc(d.sp) + '</b></div><div class="okc w"><em>Wogen</em><b>' + inl(d.su) + "</b></div></div></div>" +
+      '<div class="okk"><div class="okc"><img src="img/orden/' + id + '-spren.webp" alt="" onerror="this.remove()"><em>Sprengsel</em><b>' + esc(d.sp) + '</b></div><div class="okc w"><em>Wogen</em><b>' + inl(d.su) + "</b></div></div></div>" +
       (O.banner ? '<img class="okf" src="img/start/' + O.banner + '.webp" alt="">' : "");
     if(pg){ var p = document.createElement("div"); p.className = "okp"; p.appendChild(pg); k.appendChild(p); }
     if(h2) h2.after(k); else s.prepend(k);
@@ -436,7 +436,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var att = ""; (A.b || []).forEach(function(b){ var m = b && b.t === "talent" && /Attribut: (\w+)/.exec(b.vor || ""); if(m && !att) att = m[1]; });
     var o1 = T[w.o[0]], o2 = T[w.o[1]], b = document.body; b.classList.add("th", "wt");
     b.style.setProperty("--mcr", o1.c); b.style.setProperty("--mcr2", o2.c); b.style.setProperty("--mta", "url(img/wogen/" + id + "-bild.webp)");
-    var on = function(oid, O){ var n = oid.charAt(0).toUpperCase() + oid.slice(1); return '<a class="wkc" style="--oc:' + O.c + '" onclick="go(\'sl/charaktere/radianten/' + oid + '\')"><img src="img/orden/' + oid + '-glyphe.webp" alt=""><em>Orden</em><b>' + esc(n) + "</b><small>" + esc(O.de) + "</small></a>"; };
+    var on = function(oid, O){ var n = O.de || oid; return '<a class="wkc" style="--oc:' + O.c + '" onclick="go(\'sl/charaktere/radianten/' + oid + '\')"><img src="img/orden/' + oid + '-glyphe.webp" alt=""><em>Orden</em><b>' + esc(n) + "</b><small>" + esc(O.de) + "</small></a>"; };
     var h2 = s.querySelector("h2"), pg = h2 && h2.querySelector(".pg");
     var k = document.createElement("div"); k.className = "wkopf";
     k.innerHTML = '<div class="wkb' + (w.frei ? " frei" : "") + '" style="background-image:url(img/wogen/' + id + '-bild.webp)"></div>' +
@@ -501,7 +501,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var A = K.abschnitte.filter(function(a){ return a.id === id; })[0] || {};
     var h2 = s.querySelector("h2"), pg = h2 && h2.querySelector(".pg");
     var k = document.createElement("div"); k.className = "shkopf";
-    k.innerHTML = '<div class="shb' + (T.frei ? " frei" : "") + '" style="background-image:url(img/' + T.img + '.webp)"></div><div class="sht"><em>Shadesmar</em><b>' + inl(A.t) + "</b><small>" + esc(T.en) + "</small></div>";
+    k.innerHTML = '<div class="shb' + (T.frei ? " frei" : "") + '" style="background-image:url(img/' + T.img + '.webp)"></div><div class="sht"><em>Schadesmar</em><b>' + inl(A.t) + "</b><small>" + esc(T.en) + "</small></div>";
     if(pg){ var p = document.createElement("div"); p.className = "okp"; p.appendChild(pg); k.appendChild(p); }
     if(h2) h2.after(k); else s.prepend(k);
     [].forEach.call(s.querySelectorAll(".kfig img"), function(im){ if(im.getAttribute("src").indexOf(T.img + ".webp") >= 0) im.closest(".kfig").remove(); });
@@ -721,7 +721,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     p.querySelector(".umx").innerHTML = (o ? [].concat(o.b || []) : window.__umA).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("");
   };
   /* Organisationen: Ermittlungswand mit roten Fäden und Aktenmappen */
-  var DOSA = {odium:"Odium|Fused|Voidbringer", diagramm:"Diagramm|Diagram|Taravangian", ghostbloods:"Ghostblood", himmelsbrecher:"Himmelsbrecher|Skybreaker", soehne:"Söhne der Ehre|Sons of Honor", weltensaenger:"Weltensänger|Worldsinger"};
+  var DOSA = {odium:"Odium|Verschmolzen|Bringer der Leere", diagramm:"Diagramm|Diagram|Taravangian", ghostbloods:"Ghostblood", himmelsbrecher:"Himmelsbrecher|Skybreaker", soehne:"Söhne der Ehre|Sons of Honor", weltensaenger:"Weltensänger|Worldsinger"};
   var DOSP = [[16,28,-5],[50,20,3],[84,30,-3],[22,74,4],[56,80,-4],[86,70,5],[50,50,0]];
   function dossier(b){
     var K = window.__kapK, A = K.abschnitte.filter(function(a){ return !a.voll; }), L = A.map(function(a){ return zsDaten(a); });

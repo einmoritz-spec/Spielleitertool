@@ -19,7 +19,7 @@ window.MTHEMA = (function(){
     weissblech:t("Pewter", "s206-metallic-arts-allomancy-01", "s244-metallic-arts-pewter-01", "226,78,86", "164,168,174"),
     stahl:     t("Steel", "s208-metallic-arts-allomancy-01", "s246-metallic-arts-steel-01", "112,172,242", "142,172,212"),
     zinn:      t("Tin", "s211-metallic-arts-allomancy-01", "s249-metallic-arts-tin-01", "232,84,114", "192,196,202"),
-    haemalurgie: t("Hemalurgy", "s292-kar-steel-01", "s254-hemalurgic-spike-01", "214,48,62", "150,62,74"),
+    haemalurgie: t("Hämalurgie", "s292-kar-steel-01", "s254-hemalurgic-spike-01", "214,48,62", "150,62,74"),
     zink:      t("Zinc", "s213-metallic-arts-allomancy-01", "s252-metallic-arts-zinc-01", "236,196,104", "176,162,140")
   };
 })();

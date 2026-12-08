@@ -62,7 +62,7 @@ COS.abs("sl", "gespraeche", [
     {t:"box", h:"Notiz der SL", b:["Die SL notiert sich, dass Jorni 2 Focus ausgibt, um dem Einfluss zu widerstehen."]},
     {t:"dl", x:[
       ["SL","Allerdings bedeutet diese Complication, dass du etwas mehr verrätst, als du wolltest. Mia, du hast die Wahl: Lisiril gibt 2 Focus aus, um beim Thema zu bleiben, oder Lisiril verrät etwas, das für Jorni in der Negotiation nützlich ist."],
-      ["Mia (spielt Lisiril)","Hmm. Vielleicht verplappert sich Lisiril, dass uns dieser Dustbringer durch die Ruine gejagt hat?"],
+      ["Mia (spielt Lisiril)","Hmm. Vielleicht verplappert sich Lisiril, dass uns dieser Staubbringer durch die Ruine gejagt hat?"],
       ["SL","Und dass der Gegenstand gefährlich sein könnte, zu besitzen oder zu verkaufen? Klar, das passt. Jorni blickt auf und sagt: „Kann ich das Ding überhaupt verkaufen, wenn gefährliche Leute dahinter her sind? Vielleicht solltet ihr mir hier eine Gefahrenprovision zahlen.“"]
     ]},
     {t:"box", h:"Wurf", b:["Die SL würfelt einen d20 für Jorni und legt Lisirils Spiritual Defense als DC fest, da Jorni versucht, Lisiril zu überzeugen. Jorni würfelt eine 7 auf dem d20, die SL addiert Jornis Persuasion-Modifikator von +4, insgesamt 11. Das ist niedriger als Lisirils Spiritual Defense (die die SL als DC festgelegt hat), also verlangt die SL nicht, dass Lisiril Focus ausgibt, um Einfluss zu widerstehen."]},

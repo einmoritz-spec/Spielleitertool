@@ -9,29 +9,29 @@ COS.abs("sl", "pfade", [
       ["Politico.","Mit einem Hang zur Theatralik jagen Politicos Gunst und Ansehen nach und untergraben dabei subtil ihre Feinde."]
     ]},
     {t:"h", x:"Einen Leader bauen"},
-    "Der folgende Abschnitt „Leader auf Roshar“ schlägt Beispiel-Builds für ikonische Charaktere vor. Hast du eine andere Idee im Kopf, helfen dir diese allgemeinen Tipps für einen wirksamen Leader:",
+    "Der folgende Abschnitt „Leader auf Roschar“ schlägt Beispiel-Builds für ikonische Charaktere vor. Hast du eine andere Idee im Kopf, helfen dir diese allgemeinen Tipps für einen wirksamen Leader:",
     {t:"dl", x:[
       ["Attribute.","Meist ist es sinnvoll, Presence, Strength und Willpower zu bevorzugen."],
       ["Skills.","Nützliche Skills sind Athletics, Deception, Heavy Weaponry, Intimidation, Leadership und Persuasion."],
       ["Andere Heroische Pfade.","Die Pfade Warrior und Envoy sind ausgezeichnete Multi-Pfad-Kombinationen."],
-      ["Belohnungen.","Bei der Wahl deiner Belohnungen kannst du mit einem Reittier als Companion, einem hohen Militärtitel und möglicherweise sogar Shardplate nichts falsch machen."]
+      ["Belohnungen.","Bei der Wahl deiner Belohnungen kannst du mit einem Reittier als Companion, einem hohen Militärtitel und möglicherweise sogar Splitterrüstung nichts falsch machen."]
     ]},
-    {t:"h", x:"Leader auf Roshar"},
-    "Wenn du dich von den Stormlight Archive inspirieren lassen möchtest, findest du hier Builds für ikonische Leader-Charaktere.",
+    {t:"h", x:"Leader auf Roschar"},
+    "Wenn du dich von den Sturmlicht-Chroniken inspirieren lassen möchtest, findest du hier Builds für ikonische Leader-Charaktere.",
     {t:"karte", n:"Azisher Wesir", k:"Leader-Build", b:[
-      "Gleich nach dem Prime Aqasix sind die Wesire das schlagende Herz der azishen Bürokratie. Neben der Auswahl und Beratung jedes Prime Aqasix verfassen diese verehrten Schreiber Gesetze, fordern Ressourcen wie Imperiale Shardblades im ganzen Reich an, bilden Konstabler aus und mehr. Unabhängig vom Stand bei der Geburt verleiht es einen Hauch von Würde und Leistung, Wesir zu werden. Die kunstvollen Roben und der schicke Hut sind ebenfalls nette Vergünstigungen.",
+      "Gleich nach dem Prime Aqasix sind die Wesire das schlagende Herz der azishen Bürokratie. Neben der Auswahl und Beratung jedes Prime Aqasix verfassen diese verehrten Schreiber Gesetze, fordern Ressourcen wie Imperiale Splitterklingen im ganzen Reich an, bilden Konstabler aus und mehr. Unabhängig vom Stand bei der Geburt verleiht es einen Hauch von Würde und Leistung, Wesir zu werden. Die kunstvollen Roben und der schicke Hut sind ebenfalls nette Vergünstigungen.",
       "**Einen Wesir bauen.** Wähle menschliche Abstammung und die Cultural-Expertises Azish und High Society. Beginne mit hohem Intellect und Willpower. Zusätzlich zum Leadership-Skill-Rang aus Leader steckst du je 1 Rang in Deduction, Leadership, Lore und Deception.",
       "Wähle zusätzlich zum Talent Decisive Command (Leader Key) dank deiner menschlichen Abstammung das Talent Cutthroat Tactics aus der Spezialisierung Politico. Wähle schließlich das Starter-Kit Courtier.",
       "Strebe beim Levelaufstieg die Talente Well Dressed und Shrewd Command an."
     ]},
-    {t:"karte", n:"Warform-Kommandant (Listener)", k:"Leader-Build", b:[
-      "Warform-Kommandanten springen mit unvergleichlicher Anmut und Kraft über Abgründe und strahlen Zähigkeit aus. Sie meiden Zusammenstöße mit menschlichen Armeen, wenn nichts zu gewinnen ist, da Listener meist in der Unterzahl und nicht besonders an Blutvergießen interessiert sind. Wenn sie kämpfen, begegnen Listener alethischer Bosheit mit grimmigem Wettbewerbsgeist und Taktiken, die enge Koordination unter Verbündeten betonen. Warform-Kommandanten lassen sich von schwärmenden Feinden nicht abschrecken und ergreifen jede Gelegenheit, ein Gemheart aus einer Chasmfiend-Chrysalis zu schneiden und ihren besiegten Rivalen Lebewohl zu sagen.",
-      "**Einen Warform-Kommandanten bauen.** Wähle Singer-Abstammung und die Cultural-Expertises Listener und Alethi. Beginne mit hoher Strength und Willpower. Zusätzlich zum Leadership-Skill-Rang aus Leader steckst du 2 Ränge in Athletics und je 1 Rang in Heavy Weaponry und Leadership.",
-      "Wähle zusätzlich zum Talent Decisive Command (Leader Key) und zum Talent Change Form (Singer Key) dank deiner Singer-Abstammung das Singer-Talent Forms of Resolve und beginne in Warform. Wähle schließlich das Starter-Kit Military.",
+    {t:"karte", n:"Warform-Kommandant (Lauscher)", k:"Leader-Build", b:[
+      "Warform-Kommandanten springen mit unvergleichlicher Anmut und Kraft über Abgründe und strahlen Zähigkeit aus. Sie meiden Zusammenstöße mit menschlichen Armeen, wenn nichts zu gewinnen ist, da Lauscher meist in der Unterzahl und nicht besonders an Blutvergießen interessiert sind. Wenn sie kämpfen, begegnen Lauscher alethischer Bosheit mit grimmigem Wettbewerbsgeist und Taktiken, die enge Koordination unter Verbündeten betonen. Warform-Kommandanten lassen sich von schwärmenden Feinden nicht abschrecken und ergreifen jede Gelegenheit, ein Gemheart aus einer Kluftteufel-Chrysalis zu schneiden und ihren besiegten Rivalen Lebewohl zu sagen.",
+      "**Einen Warform-Kommandanten bauen.** Wähle Sänger-Abstammung und die Cultural-Expertises Lauscher und Alethi. Beginne mit hoher Strength und Willpower. Zusätzlich zum Leadership-Skill-Rang aus Leader steckst du 2 Ränge in Athletics und je 1 Rang in Heavy Weaponry und Leadership.",
+      "Wähle zusätzlich zum Talent Decisive Command (Leader Key) und zum Talent Change Form (Sänger Key) dank deiner Sänger-Abstammung das Sänger-Talent Forms of Resolve und beginne in Warform. Wähle schließlich das Starter-Kit Military.",
       "Strebe beim Levelaufstieg die Talente Mighty und Resilient Hero aus der Spezialisierung Champion an. Erwäge außerdem Talente aus der Spezialisierung Strategist des Scholar und der Spezialisierung Soldier des Warrior."
     ]},
     {t:"karte", n:"Veden-Sergeant", k:"Leader-Build", b:[
-      "Vedensche Sergeants schätzen Synergie mehr als rohe Gewalt und setzen sie im Dienst ihrer Highprinces mit verheerender Wirkung ein. Sie sind berühmt für ihre meisterhaft koordinierten Armeen von Plünderern. Selbst in den grimmigsten Schlachten vertrauen vedensche Sergeants auf die Gefolgschaft ihrer Truppen, was ihnen erlaubt, schwierige Angriffe auszuführen und den Tag zu gewinnen.",
+      "Vedensche Sergeants schätzen Synergie mehr als rohe Gewalt und setzen sie im Dienst ihrer Großprinzen mit verheerender Wirkung ein. Sie sind berühmt für ihre meisterhaft koordinierten Armeen von Plünderern. Selbst in den grimmigsten Schlachten vertrauen vedensche Sergeants auf die Gefolgschaft ihrer Truppen, was ihnen erlaubt, schwierige Angriffe auszuführen und den Tag zu gewinnen.",
       "**Einen Veden-Sergeant bauen.** Wähle menschliche Abstammung und die Cultural-Expertises Veden und Military Life. Beginne mit hohem Willpower und Presence. Zusätzlich zum Leadership-Skill-Rang aus Leader steckst du 2 Ränge in Persuasion, 1 Rang in Leadership und 1 Rang entweder in Heavy Weaponry oder Light Weaponry.",
       "Wähle zusätzlich zum Talent Decisive Command (Leader Key) dank deiner menschlichen Abstammung das Talent Through the Fray aus der Spezialisierung Officer. Wähle schließlich das Starter-Kit Military.",
       "Strebe beim Levelaufstieg das Talent Synchronized Assault an und ergänze dann Composed für zusätzlichen Focus."

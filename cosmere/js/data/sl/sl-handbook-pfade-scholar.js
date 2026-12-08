@@ -1,6 +1,6 @@
 COS.abs("sl", "pfade", [
   { id: "scholar", t: "Scholar", p: 106, b: [
-    "Kreativität, Scharfsinn und Geduld sind die Kennzeichen legendärer Scholars. Jedes Mal, wenn eine Desolation jahrhundertelangen Fortschritt und wissenschaftliche Errungenschaften hinwegfegt, erheben sich Scholars, um Roshar neu aufzubauen.",
+    "Kreativität, Scharfsinn und Geduld sind die Kennzeichen legendärer Scholars. Jedes Mal, wenn eine Wüstwerdung jahrhundertelangen Fortschritt und wissenschaftliche Errungenschaften hinwegfegt, erheben sich Scholars, um Roschar neu aufzubauen.",
     "Für einen Scholar ist jedes Rätsel eine Herausforderung mit passendem Preis. Manche Scholars widmen ihre Forschung Hungersnöten, kargem Land und verwandten Nahrungskrisen. Andere studieren den Körper, seine Funktionsweise und wie man ihn nach Verletzung und Krankheit wiederherstellt. Doch nicht alle Scholars beschäftigen sich damit, die Gesellschaft zu verbessern – manche streben stattdessen nach Werkzeugen der Zerstörung. Militärische Scholars entwerfen oft neue Kriegsinstrumente und berechnen, wie man feindliche Kräfte am besten unter Druck setzt.",
     "Auf welchem Forschungsgebiet auch immer – Scholars nutzen ihren unstillbaren Wissenshunger, um die Welt zum Besseren oder Schlechteren zu verändern, eine brillante Entdeckung nach der anderen.",
     {t:"h", x:"Scholar-Spezialisierungen"},
@@ -11,15 +11,15 @@ COS.abs("sl", "pfade", [
       ["Surgeon.","Ausgebildete Surgeons wenden ihr Wissen und ihr Einfühlungsvermögen an, um die Kranken zu heilen und Leben zu retten."]
     ]},
     {t:"h", x:"Einen Scholar bauen"},
-    "Der folgende Abschnitt „Scholars auf Roshar“ schlägt Beispiel-Builds für ikonische Charaktere vor. Hast du eine andere Idee im Kopf, helfen dir diese allgemeinen Tipps für einen wirksamen Scholar:",
+    "Der folgende Abschnitt „Scholars auf Roschar“ schlägt Beispiel-Builds für ikonische Charaktere vor. Hast du eine andere Idee im Kopf, helfen dir diese allgemeinen Tipps für einen wirksamen Scholar:",
     {t:"dl", x:[
       ["Attribute.","Meist ist es sinnvoll, vor allem Intellect zu bevorzugen, dann Presence sowie entweder Speed oder Strength (je nach gewünschter Kampffunktion)."],
       ["Skills.","Nützliche Skills sind Crafting, Deduction, Lore und Medicine."],
       ["Andere Heroische Pfade.","Die Pfade Agent und Envoy sind ausgezeichnete Multi-Pfad-Kombinationen."],
-      ["Belohnungen.","Bei der Wahl deiner Belohnungen kannst du mit Fabrials, einem Companion, den du anleitest, und einem Soulcaster nichts falsch machen."]
+      ["Belohnungen.","Bei der Wahl deiner Belohnungen kannst du mit Fabrials, einem Companion, den du anleitest, und einem Seelengießer nichts falsch machen."]
     ]},
-    {t:"h", x:"Scholars auf Roshar"},
-    "Wenn du dich von den Stormlight Archive inspirieren lassen möchtest, findest du hier Builds für ikonische Scholar-Charaktere.",
+    {t:"h", x:"Scholars auf Roschar"},
+    "Wenn du dich von den Sturmlicht-Chroniken inspirieren lassen möchtest, findest du hier Builds für ikonische Scholar-Charaktere.",
     {t:"karte", n:"Kharbranthischer Surgeon", k:"Scholar-Build", b:[
       "Ausgebildet am Großen Concourse von Kharbranth, haben die Krankenhaus-Surgeons der Stadt der Glocken die besten Medikamente und Werkzeuge zur Verfügung. Sie teilen Forschung und Fortschritte freimütig mit Kollegen, und jeder leistet seinen Beitrag zum hochverehrten Ruf der Stadt. Vollständig vom Palanaeum der Stadt finanziert, wollen kharbranthische Surgeons jedem, der ihre Stationen betritt, vorbildliche Pflege bieten und behandeln körperliche Krankheiten ebenso wie seelische Leiden kostenlos. Medizinische Praxis beginnt oder endet nicht damit, zu erkennen, was fehlt; Menschen sind mehr als ihre Diagnosen, also konzentriert sich ein fähiger Surgeon darauf, Pfleger und Heiler des ganzen Menschen zu werden.",
       "**Einen kharbranthischen Surgeon bauen.** Wähle menschliche Abstammung, die Cultural-Expertise Kharbranthian und eine weitere Cultural-Expertise. Beginne mit hohem Intellect und Willpower. Zusätzlich zum Lore-Skill-Rang aus Scholar steckst du 2 Ränge in Medicine und je 1 Rang in Athletics und Lore.",
@@ -27,37 +27,37 @@ COS.abs("sl", "pfade", [
       "Nimm beim Levelaufstieg Emotional Intelligence (und stecke den Bonus-Skill-Rang in Insight) und strebe Ongoing Care an."
     ]},
     {t:"karte", n:"Stormwarden", k:"Scholar-Build", b:[
-      "In Roben mit aufgestickten Glyphs werden Stormwardens oft von Regierungen auf ganz Roshar beschäftigt. Ihre Fertigkeit, Highstorms vorherzusagen, ist eine rätselhafte und komplexe Kunst, die jeder außer den strengsten Vorins schätzt. Zu ihrem Reiz trägt bei, dass Stormwardens ihre Arbeit in einer geheimen, auf Glyphs beruhenden Schrift ausführen, die nur andere Stormwardens entziffern können. Leider verkaufen manche Scharlatane auf Stadtplätzen schlampig berechnete Tabellen und machen sich damit über die bemerkenswerten Entdeckungen in Mathematik, Ökologie und Geografie lustig, die formal ausgebildete Stormwardens nutzen.",
+      "In Roben mit aufgestickten Glyphs werden Stormwardens oft von Regierungen auf ganz Roschar beschäftigt. Ihre Fertigkeit, Großstürme vorherzusagen, ist eine rätselhafte und komplexe Kunst, die jeder außer den strengsten Vorins schätzt. Zu ihrem Reiz trägt bei, dass Stormwardens ihre Arbeit in einer geheimen, auf Glyphs beruhenden Schrift ausführen, die nur andere Stormwardens entziffern können. Leider verkaufen manche Scharlatane auf Stadtplätzen schlampig berechnete Tabellen und machen sich damit über die bemerkenswerten Entdeckungen in Mathematik, Ökologie und Geografie lustig, die formal ausgebildete Stormwardens nutzen.",
       "**Einen Stormwarden bauen.** Wähle menschliche Abstammung und die Cultural-Expertises Alethi und Wayfarer. Beginne mit hohem Speed und Intellect. Zusätzlich zum Lore-Skill-Rang aus Scholar steckst du je 2 Ränge in Deduction und Light Weaponry.",
       "Wähle für dein Talent Erudition (Scholar Key) Meteorology als Bonus-Expertise und stecke deine Bonus-Skill-Ränge in Deduction und Lore. Wähle dank deiner menschlichen Abstammung das Talent Strategize aus der Spezialisierung Strategist. Wähle schließlich das Starter-Kit Academic.",
       "Nimm beim Levelaufstieg das Talent Mind and Body (und stecke den Bonus-Skill-Rang in Light Weaponry) und strebe Know Your Moment, Deep Contemplation und Turning Point an."
     ]},
     {t:"karte", n:"Vriztl-Ingenieur", k:"Scholar-Build", b:[
-      "Die Ingenieure von Thaylenah zählen dank ihrer grenzenlosen Leidenschaft und Beharrlichkeit zu den fähigsten Artifabrians auf Roshar. Ihre verschwiegenen Gilden, etwa die Vriztl-Gilde, hüten modernste Innovationen im Fabrial-Bau. Vriztl-Ingenieure führen reichlich Aufzeichnungen über ihre Fehlschläge, denn sie glauben, dass solche Aufzeichnungen entscheidende Hinweise auf künftige Erfolge enthalten. Nach vielen Generationen dieser gewissenhaften Buchführung hat die Vriztl-Gilde einen erheblichen Vorsprung in der Fabrial-Entwicklung gewonnen, und Vriztl-Ingenieure mehren ihr Vermächtnis mit jedem Fabrial, das sie bauen.",
+      "Die Ingenieure von Thaylenah zählen dank ihrer grenzenlosen Leidenschaft und Beharrlichkeit zu den fähigsten Artifabrians auf Roschar. Ihre verschwiegenen Gilden, etwa die Vriztl-Gilde, hüten modernste Innovationen im Fabrial-Bau. Vriztl-Ingenieure führen reichlich Aufzeichnungen über ihre Fehlschläge, denn sie glauben, dass solche Aufzeichnungen entscheidende Hinweise auf künftige Erfolge enthalten. Nach vielen Generationen dieser gewissenhaften Buchführung hat die Vriztl-Gilde einen erheblichen Vorsprung in der Fabrial-Entwicklung gewonnen, und Vriztl-Ingenieure mehren ihr Vermächtnis mit jedem Fabrial, das sie bauen.",
       "**Einen Vriztl-Ingenieur bauen.** Wähle menschliche Abstammung, die Cultural-Expertise Thaylen und eine weitere Cultural-Expertise. Beginne mit hohem Speed und Intellect. Zusätzlich zum Lore-Skill-Rang aus Scholar steckst du 2 Ränge in Crafting, 1 Rang in Lore und 1 Rang entweder in Agility oder Light Weaponry (je nachdem, welches Fabrial du bauen willst; siehe „Einzigartige Fabrials erfinden“ in Kapitel 7).",
       "Wähle für dein Talent Erudition (Scholar Key) Equipment Crafting als Bonus-Expertise und stecke deine Bonus-Skill-Ränge in Crafting und Lore. Wähle dank deiner menschlichen Abstammung das Talent Prized Acquisition aus der Spezialisierung Artifabrian. Wähle schließlich das Starter-Kit Academic.",
       "Strebe beim Levelaufstieg die Talente Inventive Design, Overcharge und Experimental Tinkering an."
     ]},
     {t:"box", h:"Artifabrians", b:[
-      "Der Artifabrian ist einzigartig auf Roshar: Erschaffer, Gelehrter, Tüftler und Planer. Sie sind meist ebenso neugierig und abschweifend in ihrem Denken, wie sie strukturiert in ihren Abläufen und akribisch in ihrer Buchführung sind. Manche Artifabrians umgeben sich gern mit anderen Gleichgesinnten, andere ziehen Verschwiegenheit vor – besonders bei ihren Machenschaften.",
-      "Artifabrians stammen aus allen Lebenslagen und Ständen, doch viele sind entweder von einem wohlhabenden Patron abhängig oder dienen selbst als solcher. Manche Artifabrians sind Visionäre, die eine Gruppe von Ardents und Scholars anleiten, um die Zukunft zu erschaffen, während andere es genießen, bei ihrer Arbeit selbst Hand anzulegen.",
-      "Artifabrians gelten als unglaubliche Problemlöser und lieben es, ihren Verstand und ihre Kreativität an allem zu messen, was die Welt ihnen entgegenwirft. Indem sie sowohl Metall als auch Spren ihrem Willen unterwerfen, wollen Artifabrians die Welt auf gewöhnliche wie großartige Weise verändern. Die meisten Artifabrians konzentrieren ihr Handwerk auf bestimmte Arten von Fabrials und lernen allmählich, bestehende Fabrials auf neuartige Weise abzuwandeln; doch jeder Artifabrian träumt davon, Roshar seinen Stempel aufzudrücken, indem er ein völlig neues Fabrial erschafft, wie es noch nie zuvor gesehen wurde."
+      "Der Artifabrian ist einzigartig auf Roschar: Erschaffer, Gelehrter, Tüftler und Planer. Sie sind meist ebenso neugierig und abschweifend in ihrem Denken, wie sie strukturiert in ihren Abläufen und akribisch in ihrer Buchführung sind. Manche Artifabrians umgeben sich gern mit anderen Gleichgesinnten, andere ziehen Verschwiegenheit vor – besonders bei ihren Machenschaften.",
+      "Artifabrians stammen aus allen Lebenslagen und Ständen, doch viele sind entweder von einem wohlhabenden Patron abhängig oder dienen selbst als solcher. Manche Artifabrians sind Visionäre, die eine Gruppe von Feuerer und Scholars anleiten, um die Zukunft zu erschaffen, während andere es genießen, bei ihrer Arbeit selbst Hand anzulegen.",
+      "Artifabrians gelten als unglaubliche Problemlöser und lieben es, ihren Verstand und ihre Kreativität an allem zu messen, was die Welt ihnen entgegenwirft. Indem sie sowohl Metall als auch Sprengsel ihrem Willen unterwerfen, wollen Artifabrians die Welt auf gewöhnliche wie großartige Weise verändern. Die meisten Artifabrians konzentrieren ihr Handwerk auf bestimmte Arten von Fabrials und lernen allmählich, bestehende Fabrials auf neuartige Weise abzuwandeln; doch jeder Artifabrian träumt davon, Roschar seinen Stempel aufzudrücken, indem er ein völlig neues Fabrial erschafft, wie es noch nie zuvor gesehen wurde."
     ]},
     {t:"h", x:"Scholar-Key-Talent"},
     "Das Scholar-Key-Talent Erudition schaltet den Zugang zu den Scholar-Spezialisierungen frei.",
     "**Startskill: Lore.** Wählst du Scholar als Startpfad, erhältst du einen kostenlosen Skill-Rang in Lore.",
     {t:"talent", n:"Erudition (Scholar Key)", akt:"SPEZ", vor:"Voraussetzung: keine", fl:"Du hast deinen Geist darauf konditioniert, Informationen schnell aufzunehmen, zu archivieren und abzurufen. Nach kurzem, aber intensivem Studium kannst du dich mit beeindruckender Kompetenz in deinen neuesten Schwerpunktbereichen bewegen.", b:[
-      "Wenn du dieses Talent erwirbst, wirst du gewandt in mentaler Organisation. Wähle eine Cultural- oder Utility-Expertise, die du noch nicht hast, und wähle zwei verschiedene kognitive Skills, die keine Surge-Skills sind.",
+      "Wenn du dieses Talent erwirbst, wirst du gewandt in mentaler Organisation. Wähle eine Cultural- oder Utility-Expertise, die du noch nicht hast, und wähle zwei verschiedene kognitive Skills, die keine Woge-Skills sind.",
       "Wenn du einen Test ablegst, giltst du als Besitzer der gewählten Expertise und als Besitzer eines zusätzlichen Rangs in jedem der gewählten Skills.",
       "Du kannst dieses Talent nutzen, um Skill-Ränge zu erhalten, selbst wenn sie dein übliches Maximum an Skill-Rängen überschreiten. Die Expertise und die Skill-Ränge dieses Talents sind vorübergehend und zählen nicht für Voraussetzungen.",
       "Nach einer Long Rest, bei der du Zugang zu einer Bibliothek hattest, kannst du alle durch dieses Talent gewährten Expertises und Skill-Ränge neu zuweisen. Wähle sie nach denselben Regeln wie beim Erwerb dieses Talents."
     ]},
     {t:"h", x:"Talentbäume des Scholar"},
     {t:"baum", n:"Scholar – Artifabrian", x:[
-      ["SPEZ","Erudition (Scholar Key)","","Erhalte vorübergehend eine Cultural- oder Utility-Expertise und einen Rang in zwei kognitiven Nicht-Surge-Skills. Weise sie nach einer Long Rest mit Bibliothekszugang neu zu."],
+      ["SPEZ","Erudition (Scholar Key)","","Erhalte vorübergehend eine Cultural- oder Utility-Expertise und einen Rang in zwei kognitiven Nicht-Woge-Skills. Weise sie nach einer Long Rest mit Bibliothekszugang neu zu."],
       ["PASSIV","Efficient Engineer","Voraussetzung: Crafting 1+","Erhalte die Expertise Armor Crafting, Equipment Crafting oder Weapon Crafting und ein Fabrial. Beim Crafting steigt deine Opportunity-Spanne um 2, und deine Materialkosten werden halbiert."],
       ["SPEZ","Prized Acquisition","","Erhalte die Expertise Fabrial Crafting. Erhalte einen besonderen Edelstein, mit dem du sofort ein Fabrial deines Tiers bauen kannst. Du kannst diesen Edelstein für neue Fabrials wiederverwenden."],
-      ["PASSIV","Deep Study","","Erudition gewährt dir eine zusätzliche Cultural- oder Utility-Expertise und zwei zusätzliche kognitive Nicht-Surge-Skills."],
+      ["PASSIV","Deep Study","","Erudition gewährt dir eine zusätzliche Cultural- oder Utility-Expertise und zwei zusätzliche kognitive Nicht-Woge-Skills."],
       ["PASSIV","Inventive Design","Voraussetzung: Crafting 2+","Dein Prized-Acquisition-Fabrial kann einen Effekt haben, der 1 Tier höher ist als das Tier, das du gerade baust."],
       ["SPEZ","Fine Handiwork","","Beim Crafting kosten Advanced Features einen Upgrade statt zwei."],
       ["SPEZ","Overcharge","Voraussetzung: Crafting 3+","Einmal pro Zug kannst du bei einem Fabrial-Angriff den Einsatz erhöhen und dann {OPP} ausgeben, um mit diesem Fabrial als {FREI} einen Strike auszuführen."],
@@ -87,7 +87,7 @@ COS.abs("sl", "pfade", [
     {t:"h", x:"Artifabrian-Spezialisierung"},
     "Die folgenden Talente, hier in alphabetischer Reihenfolge, gehören im Scholar-Talentbaum zur Spezialisierung Artifabrian.",
     {t:"talent", n:"Deep Study", akt:"PASSIV", vor:"Voraussetzung: Talent Efficient Engineer", fl:"Von akademischem Forschungsdrang getrieben, liebst du nichts mehr, als dich in einem Archiv aus Büchern, Schriftrollen und verstaubten Geheimnissen zu verlieren.", b:[
-      "Wenn du dieses Talent erwirbst, gewährt dir dein Talent Erudition eine zusätzliche Cultural- oder Utility-Expertise und zwei zusätzliche kognitive Skills, die keine Surge-Skills sind. Du kannst diese auf dieselbe Weise neu zuweisen wie die übrigen, die du durch dieses Talent erhalten hast."
+      "Wenn du dieses Talent erwirbst, gewährt dir dein Talent Erudition eine zusätzliche Cultural- oder Utility-Expertise und zwei zusätzliche kognitive Skills, die keine Woge-Skills sind. Du kannst diese auf dieselbe Weise neu zuweisen wie die übrigen, die du durch dieses Talent erhalten hast."
     ]},
     {t:"talent", n:"Efficient Engineer", akt:"PASSIV", vor:"Voraussetzung: Crafting 1+; Key Talent Erudition", fl:"Solide Arbeit beginnt mit Übung und Grundlagen wie dem zweimaligen Messen vor jedem Schnitt. Du hast die Stunden, den Schweiß, die Tränen und gelegentlich das Blut investiert, um die grundlegenden Kniffe des Tüftlerhandwerks zu lernen.", b:[
       "Wenn du dieses Talent erwirbst, erhältst du eine Utility-Expertise in Armor Crafting, Equipment Crafting oder Weapon Crafting. Außerdem erhältst du eines der Folgenden aus Kapitel 7:",
@@ -100,7 +100,7 @@ COS.abs("sl", "pfade", [
     ]},
     {t:"talent", n:"Experimental Tinkering", akt:"SPEZ", vor:"Voraussetzung: Talent Fine Handiwork", fl:"Du hast deinen Instinkt dafür geschärft, wann man ein Merkmal opfern sollte, um ein anderes zu verbessern; schließlich beruht Erfindung nicht nur auf genialen Durchbrüchen, sondern auch auf sorgfältig abgewogenen Kompromissen.", b:[
       "Wenn du einen Gegenstand herstellst oder ein Fabrial erfindest, erweitert sich deine Opportunity-Spanne bei diesen Tests um 1, und deine Crafting-Zeit wird halbiert.",
-      "Außerdem kannst du auf die üblichen Vorteile einer Long Rest verzichten und diese Zeit stattdessen damit verbringen, an einem Fabrial zu tüfteln, das den Edelstein deines Prized Acquisition nutzt. Nach dieser Long Rest kannst du versuchen, dieses Fabrial zu einem anderen Fabrial desselben oder eines niedrigeren Tiers umzukonfigurieren; dabei gilt der normale Crafting-Ablauf, nur brauchst du keine neuen Materialien und ignorierst die übliche Zeitanforderung für das Anlocken eines Spren und das Herstellen des Fabrials. Misslingt dir dein Lore-Test, um ein Spren einzufangen, bleibt dein bisheriges Fabrial intakt, aber du kannst dieses Talent bis zur nächsten Long Rest nicht erneut zum Umkonfigurieren eines Fabrials nutzen. Nachdem du ein neues Fabrial mit diesem Talent fertiggestellt hast, ist das alte Fabrial verloren."
+      "Außerdem kannst du auf die üblichen Vorteile einer Long Rest verzichten und diese Zeit stattdessen damit verbringen, an einem Fabrial zu tüfteln, das den Edelstein deines Prized Acquisition nutzt. Nach dieser Long Rest kannst du versuchen, dieses Fabrial zu einem anderen Fabrial desselben oder eines niedrigeren Tiers umzukonfigurieren; dabei gilt der normale Crafting-Ablauf, nur brauchst du keine neuen Materialien und ignorierst die übliche Zeitanforderung für das Anlocken eines Sprengsels und das Herstellen des Fabrials. Misslingt dir dein Lore-Test, um ein Sprengsel einzufangen, bleibt dein bisheriges Fabrial intakt, aber du kannst dieses Talent bis zur nächsten Long Rest nicht erneut zum Umkonfigurieren eines Fabrials nutzen. Nachdem du ein neues Fabrial mit diesem Talent fertiggestellt hast, ist das alte Fabrial verloren."
     ]},
     {t:"talent", n:"Fine Handiwork", akt:"SPEZ", vor:"Voraussetzung: Talent Efficient Engineer", fl:"Deine Hingabe an Qualität und deine Liebe zur Innovation sorgen dafür, dass sich deine Entwürfe von der Masse abheben.", b:[
       "Wenn du einen Gegenstand herstellst oder ein Fabrial erfindest, kannst du einen Upgrade ausgeben, um ein Advanced Feature anzuwenden, statt zwei Upgrades auszugeben. Du kannst von diesem Talent nur einmal pro Gegenstand profitieren."
@@ -118,7 +118,7 @@ COS.abs("sl", "pfade", [
     ]},
     {t:"talent", n:"Prized Acquisition", akt:"SPEZ", vor:"Voraussetzung: Key Talent Erudition", fl:"Durch Glück oder harte Arbeit hast du einen Edelstein von ausreichender Qualität erworben, um Fabrial-Bau zu betreiben.", b:[
       "Wenn du dieses Talent erwirbst, erhältst du eine Specialist-Expertise in Fabrial Crafting.",
-      "Außerdem erhältst du einen speziell geschliffenen Edelstein, den du nutzen kannst, um ein Fabrial zu bauen (siehe „Crafting“ in Kapitel 7). Beim ersten Versuch, mit diesem Edelstein ein Fabrial zu bauen, ignorierst du dank früherer Studien und Tüfteleien die üblichen Zeitanforderungen für das Anlocken eines Spren und das Herstellen des Fabrials, brauchst aber weiterhin Rohmaterialien.",
+      "Außerdem erhältst du einen speziell geschliffenen Edelstein, den du nutzen kannst, um ein Fabrial zu bauen (siehe „Crafting“ in Kapitel 7). Beim ersten Versuch, mit diesem Edelstein ein Fabrial zu bauen, ignorierst du dank früherer Studien und Tüfteleien die üblichen Zeitanforderungen für das Anlocken eines Sprengsels und das Herstellen des Fabrials, brauchst aber weiterhin Rohmaterialien.",
       "Dieser Edelstein erfüllt die Edelsteinanforderung für ein einzigartiges Fabrial mit einem Tier, das deinem aktuellen Charakter-Tier entspricht.",
       "Du bringst es nicht übers Herz, diesen Edelstein zu verkaufen oder zu tauschen, denn er ist für deine Arbeit unverzichtbar! Verlierst du ihn aus irgendeinem Grund, findest du nach einer Long Rest meist einen passenden Ersatz, wobei die SL das letzte Wort darüber hat, wann du ihn ersetzen kannst. In der Downtime kannst du dein Fabrial zerlegen, um diesen Edelstein zurückzugewinnen, den du dann in einem neuen Fabrial nutzen kannst (unter Missachtung der Crafting-Regel, die die Wiederverwendung von Edelsteinen verhindert)."
     ]},
@@ -140,7 +140,7 @@ COS.abs("sl", "pfade", [
       "Nach Beginn jeder Round steigt jede deiner Defenses um 2, bis dein Zug beginnt."
     ]},
     {t:"talent", n:"Mind and Body", akt:"PASSIV", vor:"Voraussetzung: Key Talent Erudition", fl:"Du erweiterst dein intensives Studium um Kampfkunst und Fitness zusätzlich zu den geistigen Künsten.", b:[
-      "Wenn du dieses Talent erwirbst, gewährt dir dein Talent Erudition einen zusätzlichen Skill, und du kannst mit Erudition körperliche Skills wählen, die keine Surges sind.",
+      "Wenn du dieses Talent erwirbst, gewährt dir dein Talent Erudition einen zusätzlichen Skill, und du kannst mit Erudition körperliche Skills wählen, die keine Wogen sind.",
       "Außerdem erhältst du eine Weapon-Expertise deiner Wahl."
     ]},
     {t:"talent", n:"Strategize", akt:"SPEZ", vor:"Voraussetzung: Deduction 1+; Key Talent Erudition", fl:"Du beobachtest und bewertest dein Problem sorgfältig aus neuen Blickwinkeln und entwickelst einen listigen Plan, um ein Hindernis zu beseitigen, den Vorteil zu gewinnen oder den nächsten Zug eines Feindes zu kontern.", b:[
@@ -161,7 +161,7 @@ COS.abs("sl", "pfade", [
       "Wenn du dieses Talent erwirbst, erhöhe deine Cognitive und Spiritual Defense um 2."
     ]},
     {t:"talent", n:"Emotional Intelligence", akt:"PASSIV", vor:"Voraussetzung: Key Talent Erudition", fl:"Du schärfst deine Intuition und dein Verständnis für andere und erkennst leicht zu übersehende Anzeichen verborgener Symptome und komplizierter Gefühle.", b:[
-      "Wenn du dieses Talent erwirbst, gewährt dir dein Talent Erudition einen zusätzlichen Skill, und du kannst mit Erudition spirituelle Skills wählen, die keine Surges sind.",
+      "Wenn du dieses Talent erwirbst, gewährt dir dein Talent Erudition einen zusätzlichen Skill, und du kannst mit Erudition spirituelle Skills wählen, die keine Wogen sind.",
       "Außerdem erhältst du eine Utility-Expertise in Diagnosis."
     ]},
     {t:"talent", n:"Field Medicine", akt:"A1", vor:"Voraussetzung: Medicine 1+; Key Talent Erudition", fl:"Du behandelst eine kleine Wunde, indem du einen Riss verbindest, Salben aufträgst oder ein ausgekugeltes Gelenk wieder einrenkst.", b:[

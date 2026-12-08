@@ -2,12 +2,12 @@
    Seiten = gedruckte Buchseiten; off = Versatz zur PDF-Seite (PDF = Buchseite + off).
    Unterpunkt: [id, deutscher Titel, Originaltitel, Buch, Seite, Teile?]  ·  Teil: [Titel, Original, Seite, Bild?] */
 var COS_BUECHER = {
-  "sl-handbook":     {name:"Stormlight Handbook",  sub:"Regeln",       off:4, set:"sl"},
-  "sl-world-guide":  {name:"Stormlight World Guide", sub:"Setting",    off:4, set:"sl"},
-  "sl-welcome":      {name:"Welcome to Roshar",    sub:"Einstieg",     off:0, set:"sl"},
+  "sl-handbook":     {name:"Sturmlicht-Handbuch",  sub:"Regeln",       off:4, set:"sl"},
+  "sl-world-guide":  {name:"Sturmlicht-Weltenführer", sub:"Setting",    off:4, set:"sl"},
+  "sl-welcome":      {name:"Welcome to Roschar",    sub:"Einstieg",     off:0, set:"sl"},
   "sl-first-step":   {name:"The First Step",       sub:"Abenteuer",    off:0, set:"sl"},
   "sl-stonewalkers": {name:"Stonewalkers",         sub:"Kampagne",     off:3, set:"sl"},
-  "sl-scenarios":    {name:"Stormlight Scenarios", sub:"Szenarien",    off:0, set:"sl"},
+  "sl-scenarios":    {name:"Sturmlicht Scenarios", sub:"Szenarien",    off:0, set:"sl"},
   "mb-handbook":     {name:"Mistborn Handbook",    sub:"Regeln",       off:3, set:"mb"},
   "mb-world-guide":  {name:"Mistborn World Guide", sub:"Setting",      off:3, set:"mb"},
   "mb-legacy":       {name:"Mistborn: Legacy",     sub:"Kampagne",     off:3, set:"mb"}
@@ -15,38 +15,38 @@ var COS_BUECHER = {
 
 var COS_SET = {
   sl: {
-    name:"Stormlight", welt:"Roshar",
+    name:"Sturmlicht", welt:"Roschar",
     bereiche:[
       {id:"welt", t:"Welt", bild:"start/sl-welt", unter:[
-        ["einstieg","Einstieg","Welcome to Roshar","sl-welcome",3,[
-          ["Eine Welt aus Stürmen und Krieg","A World of Storms and War",4],["Ökologie","Ecology",6],["Spren","Spren",10],["Karte von Roshar","Map of Roshar",12],
+        ["einstieg","Einstieg","Welcome to Roschar","sl-welcome",3,[
+          ["Eine Welt aus Stürmen und Krieg","A World of Storms and War",4],["Ökologie","Ecology",6],["Sprengsel","Spren",10],["Karte von Roschar","Map of Roshar",12],
           ["Nationen und Kulturen","Nations and Cultures",14],["Die vorinische Kirche","The Vorin Church",16],["Herolde des Allmächtigen","Heralds of the Almighty",17],
-          ["Westliches Roshar","Western Roshar",18],["Östliches Roshar","Eastern Roshar",20],["Die Alethi","The Alethi",22],["Die Lauscher","The Listeners",24],
+          ["Westliches Roschar","Western Roshar",18],["Östliches Roschar","Eastern Roshar",20],["Die Alethi","The Alethi",22],["Die Lauscher","The Listeners",24],
           ["Eine Welt im Wandel","A Changing World",26],["Beginne deine Reise","Begin Your Journey",27]]],
-        ["roshar","Roshar","The World","sl-world-guide",5,[
-          ["Roshars Ökosystem","Roshar’s Ecosystem",5],["Kultur auf Roshar","Culture on Roshar",5],["Großstürme und Sturmlicht","Highstorms and Stormlight",7],
-          ["Flora","Flora",10],["Fauna","Fauna",13],["Spren","Spren",15],["Wogenbinden","Surgebinding",19],["Wissenschaft und Technik","Science and Technology",20]]],
+        ["roshar","Roschar","The World","sl-world-guide",5,[
+          ["Roschars Ökosystem","Roshar’s Ecosystem",5],["Kultur auf Roschar","Culture on Roshar",5],["Großstürme und Sturmlicht","Highstorms and Stormlight",7],
+          ["Flora","Flora",10],["Fauna","Fauna",13],["Sprengsel","Spren",15],["Wogenbinden","Surgebinding",19],["Wissenschaft und Technik","Science and Technology",20]]],
         ["nationen","Nationen und Kulturen","Nations and Cultures","sl-world-guide",27,[
-          ["Völker Roshars","People of Roshar",27],["Alethkar","Alethkar",28],["Azisches Reich","Azish Empire",36],["Herdaz","Herdaz",44],["Hornesser-Gipfel","Horneater Peaks",48],
+          ["Völker Roschars","People of Roshar",27],["Alethkar","Alethkar",28],["Azisches Reich","Azish Empire",36],["Herdaz","Herdaz",44],["Hornesser-Gipfel","Horneater Peaks",48],
           ["Iri und Rira","Iri and Rira",51],["Jah Keved","Jah Keved",54],["Kharbranth und die Frostlande","Kharbranth and the Frostlands",58],["Reinsee und Umgebung","Purelake and Environs",61],
-          ["Reshi-Inseln","Reshi Isles",64],["Shinovar","Shinovar",67],["Thaylenah","Thaylenah",70],["Sänger und Lauscher","Singers and Listeners",72]]],
+          ["Reschi-Inseln","Reshi Isles",64],["Schinovar","Shinovar",67],["Thaylenah","Thaylenah",70],["Sänger und Lauscher","Singers and Listeners",72]]],
         ["kosmologie","Kosmologie und Religion","Cosmology and Religion","sl-world-guide",81,[
-          ["Adonalsium","Adonalsium",81],["Das rosharische System","Rosharan System",82],["Andere Welten","Other Worlds",84],["Roshars drei Shards","Roshar’s Three Shards",86],
+          ["Adonalsium","Adonalsium",81],["Das rosharische System","Rosharan System",82],["Andere Welten","Other Worlds",84],["Roschars drei Splitter","Roshar’s Three Shards",86],
           ["Herolde","Heralds",90],["Die Ungemachten","The Unmade",95],["Große Religionen","Major Religions",98]]],
-        ["geschichte","Geschichte","History of Roshar","sl-world-guide",105,[
-          ["Umfang der Geschichte","Scope of History",105],["Vorgeschichte","Prehistory",106],["Heroldsepochen","Heraldic Epochs",108],["Falsche Verwüstung","False Desolation",110],
-          ["Zeitalter der Einsamkeit","Era of Solitude",112],["Wahre Verwüstung","True Desolation",116]]],
+        ["geschichte","Geschichte","History of Roschar","sl-world-guide",105,[
+          ["Umfang der Geschichte","Scope of History",105],["Vorgeschichte","Prehistory",106],["Heroldsepochen","Heraldic Epochs",108],["Falsche Wüstwerdung","False Desolation",110],
+          ["Ära der Einsamkeit","Era of Solitude",112],["Wahre Wüstwerdung","True Desolation",116]]],
         ["schauplaetze","Schauplätze","Points of Interest","sl-world-guide",149,[
           ["Besetztes Alethkar","Occupied Alethkar",150],["Rall Elorim","Rall Elorim",154],["Zerbrochene Ebenen","Shattered Plains",158],["Urithiru","Urithiru",161],["Kriegslager","Warcamps",164]]],
-        ["shadesmar","Shadesmar","Shadesmar","sl-world-guide",169,[
-          ["Geografie","Geography",169],["Spren in Shadesmar","Shadesmar Spren",173],["Reisen nach Shadesmar","Traveling to Shadesmar",175],
-          ["Abenteuer in Shadesmar","Adventuring in Shadesmar",177],["Szenen in Shadesmar","Shadesmar Scenes",179]]],
+        ["shadesmar","Schadesmar","Schadesmar","sl-world-guide",169,[
+          ["Geografie","Geography",169],["Sprengsel in Schadesmar","Shadesmar Spren",173],["Reisen nach Schadesmar","Traveling to Shadesmar",175],
+          ["Abenteuer in Schadesmar","Adventuring in Shadesmar",177],["Szenen in Schadesmar","Shadesmar Scenes",179]]],
         ["aussprache","Aussprache","Pronunciation Guide","sl-world-guide",268],
-        ["karte","Karte","Map of Roshar","sl-welcome",12]
+        ["karte","Karte","Map of Roschar","sl-welcome",12]
       ]},
       {id:"figuren", t:"Figuren", bild:"start/sl-figuren", unter:[
         ["verbuendete","Verbündete","Allies","sl-world-guide",123,[
-          ["Koalition der Monarchen","Coalition of Monarchs",124],["Jasnah","Jasnah",126],["Kaladin und Brücke Vier","Kaladin and Bridge Four",128],["Shallan","Shallan",130],
+          ["Koalition der Monarchen","Coalition of Monarchs",124],["Jasnah","Jasnah",126],["Kaladin und Brücke Vier","Kaladin and Bridge Four",128],["Schallan","Shallan",130],
           ["Szeth","Szeth",131],["Renarin","Renarin",132],["Lift","Lift",133],["Venli","Venli",134],["Navani","Navani",135]]],
         ["organisationen","Organisationen","Organizations","sl-world-guide",136,[
           ["Odiums Streitkräfte","Odium’s Forces",136],["Das Diagramm","The Diagram",139],["Ghostbloods","Ghostbloods",140],["Himmelsbrecher","Skybreakers",143],
@@ -59,16 +59,16 @@ var COS_SET = {
           ["Deine Herkunft","Considering Your Origins",29],["Abstammung","Ancestry",30],["Kultur","Culture",38]]],
         ["werte","Werte","Character Statistics","sl-handbook",47,[
           ["Über deine Werte","About Your Statistics",47],["Attribute","Attributes",48],["Defenses und Deflect","Defenses · Deflect",51],["Expertisen","Expertises",51],
-          ["Health, Focus und Investiture","Health, Focus, and Investiture",54],["Sinne","Senses",54],["Skills","Skills",55]]],
+          ["Health, Focus und Investitur","Health, Focus, and Investiture",54],["Sinne","Senses",54],["Skills","Skills",55]]],
         ["pfade","Heroische Pfade","Heroic Paths","sl-handbook",69,[
           ["Pfade und Talente","Using Paths and Talents",69],["Agent","Agent",74],["Envoy","Envoy",82],["Hunter","Hunter",90],["Leader","Leader",98],["Scholar","Scholar",106],["Warrior","Warrior",114]]],
-        ["radianten","Radiantenpfade","Radiant Paths","sl-handbook",123,[
-          ["Staubbringer","Dustbringer",132,"start/banner-staubbringer"],["Kantentänzer","Edgedancer",140,"start/banner-kantentaenzer"],["Elsrufer","Elsecaller",148,"start/banner-elsrufer"],
+        ["radianten","Pfade der Strahlenden","Strahlender Paths","sl-handbook",123,[
+          ["Staubbringer","Dustbringer",132,"start/banner-staubbringer"],["Grattänzer","Edgedancer",140,"start/banner-kantentaenzer"],["Aufscheiner","Elsecaller",148,"start/banner-elsrufer"],
           ["Lichtweber","Lightweaver",156,"start/banner-lichtweber"],["Himmelsbrecher","Skybreaker",164,"start/banner-himmelsbrecher"],["Steinwächter","Stoneward",172,"start/banner-steinwaechter"],
           ["Wahrheitswächter","Truthwatcher",180,"start/banner-wahrheitsbeobachter"],["Willensformer","Willshaper",190,"start/banner-willensformer"],["Windläufer","Windrunner",198,"start/banner-windlaeufer"],
           ["Bindeschmiede","Bondsmith",206,"start/banner-bindeschmiede"]], "banner"],
-        ["wogen","Wogen","Surges","sl-handbook",209,[
-          ["Abrasion","Abrasion",212],["Adhesion","Adhesion",215],["Cohesion","Cohesion",217],["Division","Division",220],["Gravitation","Gravitation",223],
+        ["wogen","Wogen","Wogen","sl-handbook",209,[
+          ["Abrasion","Abrasion",212],["Haftung","Adhesion",215],["Kohäsion","Cohesion",217],["Division","Division",220],["Gravitation","Gravitation",223],
           ["Illumination","Illumination",226],["Progression","Progression",229],["Tension","Tension",231],["Transformation","Transformation",234],["Transportation","Transportation",237]]],
         ["gegenstaende","Gegenstände und Fabriale","Items","sl-handbook",241,[
           ["Sphären","Spheres",242],["Startausrüstung","Starting Kits",243],["Waffen","Weapons",243],["Rüstungen","Armor",252],["Ausrüstung","Equipment",256],
@@ -101,8 +101,8 @@ var COS_SET = {
           ["Erzählerische Vor- und Nachteile","Narrative Advantages and Disadvantages",342],["Aufbau einer Spielsitzung","Structuring a Game Session",342],["Gegner einsetzen","Using Adversaries",342],
           ["Kampfszenen bauen","Building Combat Scenes",347],["Abenteuer","Adventures",350],["Kanon und Kontinuität","Canon and Continuity",358],["Der nächste Schritt","The Next Step",366]]],
         ["gegner","Gegner und Bestiarium","Adversaries and Bestiary","sl-world-guide",183,[
-          ["Gegner einsetzen","Using Adversaries",183],["Wo man Gegnern begegnet","Where to Encounter Adversaries",184],["Werteblöcke lesen","Reading Stat Blocks",185],["Ardent","Ardent",187],["Assassine","Assassin",188],["Axehound","Axehound",189],["Bandit","Bandit",190],["Brightlord","Brightlord",191],
-          ["Chasmfiend","Chasmfiend",192],["Chull","Chull",194],["Bürger","Citizen",195],["Cremlingschwarm","Cremling Swarm",197],["Kriminelle","Criminal",198],["Dustbringer","Dustbringer",200],["Die Fused","The Fused",204],["Altered One","Altered One",204],["Deepest One","Deepest One",206],["Devastating One","Devastating One",208],["Flowing One","Flowing One",210],["Focused One","Focused One",212],["Heavenly One","Heavenly One",214],["Husked One","Husked One",216],["Magnified One","Magnified One",218],["Masked One","Masked One",220],["Ghostblood","Ghostblood",222],["Wache","Guard",224],["Khornak","Khornak",225],["Larkin","Larkin",226],["Midnight Essence","Midnight Essence",228],["Regal","Regal",230],["Ryshadium","Ryshadium",234],["Diener von Yelig-Nar","Servant of Yelig-Nar",236],["Spren des Shadesmar","Shadesmar Spren",238],["Shardbearer","Shardbearer",240],["Shellmite","Shellmite",243],["Singer","Singer",244],["Skybreaker","Skybreaker",246],["Sleepless","Sleepless (Aimian)",250],["Soldat","Soldier",252],["Soulcaster-Gelehrter","Soulcaster Savant",256],["Squire","Squire",258],["Thunderclast","Thunderclast",260],["Whitespine","Whitespine",262],["Yu-nerig","Yu-nerig",264]]],
+          ["Gegner einsetzen","Using Adversaries",183],["Wo man Gegnern begegnet","Where to Encounter Adversaries",184],["Werteblöcke lesen","Reading Stat Blocks",185],["Feuerer","Ardent",187],["Assassine","Assassin",188],["Axthund","Axehound",189],["Bandit","Bandit",190],["Hellherr","Brightlord",191],
+          ["Kluftteufel","Chasmfiend",192],["Chull","Chull",194],["Bürger","Citizen",195],["Kremlingschwarm","Cremling Swarm",197],["Kriminelle","Criminal",198],["Staubbringer","Dustbringer",200],["Die Verschmolzenen","The Fused",204],["Altered One","Altered One",204],["Deepest One","Deepest One",206],["Devastating One","Devastating One",208],["Flowing One","Flowing One",210],["Focused One","Focused One",212],["Heavenly One","Heavenly One",214],["Husked One","Husked One",216],["Magnified One","Magnified One",218],["Masked One","Masked One",220],["Ghostblood","Ghostblood",222],["Wache","Guard",224],["Khornak","Khornak",225],["Larkin","Larkin",226],["Midnight Essence","Midnight Essence",228],["Regal","Regal",230],["Ryshadium","Ryshadium",234],["Diener von Yelig-Nar","Servant of Yelig-Nar",236],["Sprengsel des Schadesmar","Shadesmar Spren",238],["Splitterträger","Shardbearer",240],["Shellmite","Shellmite",243],["Sänger","Singer",244],["Himmelsbrecher","Skybreaker",246],["Sleepless","Sleepless (Aimian)",250],["Soldat","Soldier",252],["Seelengießer-Gelehrter","Soulcaster Savant",256],["Knappe","Squire",258],["Thunderclast","Thunderclast",260],["Whitespine","Whitespine",262],["Yu-nerig","Yu-nerig",264]]],
         ["massenkampf","Massenkämpfe","Mass Warfare","sl-handbook",351],
         ["kampagnen","Kampagnen","Structuring a Campaign","sl-handbook",355,[
           ["Eine Kampagne aufbauen","Structuring a Campaign",355],["Aufstieg vergeben","Awarding Advancement",355],["Start auf höherer Stufe","Starting at Higher Levels",357]]],
@@ -152,8 +152,8 @@ var COS_SET = {
       ]},
       {id:"figuren", t:"Figuren", bild:"start/mb-figuren", unter:[
         ["aera1","Ära 1","Allies and Organizations · Era 1","mb-world-guide",115,[
-          ["Elend Venture","Elend Venture",116],["Haus Cett","House Cett: Ashweather and Allrianne",118],["Haus Venture","House Venture: Straff and Zane",120],["Kelsier und seine Bande","Kelsier and His Crew",122],
-          ["Die Kandra","The Kandra",125],["Marsh","Marsh",126],["Quellion","Quellion",127],["Sazed","Sazed",128],["Stahlministerium","Steel Ministry",129],["Tindwyl","Tindwyl",132],["Vin","Vin",133],["Yomen","Yomen",135]]],
+          ["Elant Wager","Elend Venture",116],["Haus Cett","House Cett: Ashweather and Allrianne",118],["Haus Wager","House Venture: Straff and Zane",120],["Kelsier und seine Bande","Kelsier and His Crew",122],
+          ["Die Kandra","The Kandra",125],["Marsch","Marsh",126],["Quellion","Quellion",127],["Sazed","Sazed",128],["Stahlministerium","Steel Ministry",129],["Tindwyl","Tindwyl",132],["Vin","Vin",133],["Yomen","Yomen",135]]],
         ["aera2","Ära 2","Allies and Organizations · Era 2","mb-world-guide",136,[
           ["Elendel-Konstablerei","Elendel Constabulary",136],["Ghostbloods","Ghostbloods",138],["Die Malwish","The Malwish",140],["Marasi Colms","Marasi Colms",141],["MeLaan","MeLaan",143],
           ["Ranette","Ranette",144],["ReLuur","ReLuur",145],["Das Set","The Set",146],["Steris Ladrian","Steris Ladrian",149],["Waxillium Ladrian","Waxillium Ladrian",151],["Wayne","Wayne",152]]]
@@ -165,11 +165,11 @@ var COS_SET = {
           ["Deine Herkunft","Considering Your Origins",31],["Abstammung","Ancestry",32],["Kultur","Culture",40]]],
         ["werte","Werte","Character Statistics","mb-handbook",49,[
           ["Über deine Werte","About Your Statistics",49],["Attribute","Attributes",50],["Defenses und Deflect","Defenses · Deflect",53],["Expertisen","Expertises",54],
-          ["Health, Focus und Investiture","Health, Focus, and Investiture",56],["Sinne","Senses",57],["Skills","Skills",59]]],
+          ["Health, Focus und Investitur","Health, Focus, and Investiture",56],["Sinne","Senses",57],["Skills","Skills",59]]],
         ["pfade","Heroische Pfade","Heroic Paths","mb-handbook",73,[
           ["Pfade und Talente","Using Paths and Talents",73],["Agent","Agent",78],["Envoy","Envoy",86],["Hunter","Hunter",94],["Leader","Leader",102],["Scholar","Scholar",110],["Warrior","Warrior",118]]],
         ["metallgeborene","Metallgeborene","Metalborn Paths","mb-handbook",127,[
-          ["Metallgeborenen-Pfade","Using Metalborn Paths",127],["Misting","Misting",134],["Nebelgeborene","Mistborn",138],["Feruchemist","Feruchemist",144],["Ferring","Ferring",148],["Twinborn","Twinborn",152]]],
+          ["Metallgeborenen-Pfade","Using Metalborn Paths",127],["Nebeling","Misting",134],["Nebelgeborene","Mistborn",138],["Feruchemist","Feruchemist",144],["Ferring","Ferring",148],["Twinborn","Twinborn",152]]],
         ["metallkuenste","Metallkünste","Metallic Arts","mb-handbook",161,[
           ["Aluminium","Aluminum",172,"start/metall-aluminum"],["Atium","Atium",173,"start/metall-atium"],["Bendalloy","Bendalloy",176,"start/metall-bendalloy"],["Messing","Brass",179,"start/metall-brass"],
           ["Bronze","Bronze",182,"start/metall-bronze"],["Cadmium","Cadmium",185,"start/metall-cadmium"],["Chrom","Chromium",188,"start/metall-chromium"],["Kupfer","Copper",190,"start/metall-copper"],

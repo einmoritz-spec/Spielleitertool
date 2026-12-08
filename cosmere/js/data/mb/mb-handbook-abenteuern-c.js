@@ -38,7 +38,7 @@ COS.abs("mb", "abenteuern", [
     ]]},
     {t:"bild", src:"gal/mb-handbook/full/s318-lessie-wax-said-lessie-she-01", r:"r k"},
     {t:"h", x:"Tod"},
-    "SC sind zäh und halten meist mehrere schwere Verletzungen aus, doch jede Verletzung gibt einen Malus auf künftige Injury Rolls und erhöht die Todesgefahr deutlich. Stirbt deine Figur, kann sie sich gerade lange genug ans Bewusstsein klammern, um letzte Worte zu sprechen: eine letzte Weisheit, ein letzter Scherz, ein letzter Abschied. Ihr kognitiver Aspekt verlässt dann den Körper, bleibt kurz im Cognitive Realm und kehrt dann ins Spiritual Realm zurück, woher die Seele kam.",
+    "SC sind zäh und halten meist mehrere schwere Verletzungen aus, doch jede Verletzung gibt einen Malus auf künftige Injury Rolls und erhöht die Todesgefahr deutlich. Stirbt deine Figur, kann sie sich gerade lange genug ans Bewusstsein klammern, um letzte Worte zu sprechen: eine letzte Weisheit, ein letzter Scherz, ein letzter Abschied. Ihr kognitiver Aspekt verlässt dann den Körper, bleibt kurz im kognitiven Reich und kehrt dann ins spirituelle Reich zurück, woher die Seele kam.",
     "Nach Ende der Szene kannst du beschreiben, wie ihre Seele in die Beyond übergeht: eine stillere, nachdenkliche Verabschiedung. Ob deine Figur hofft, sich dem Survivor anzuschließen oder sanft ins Nichts zu gleiten, es ist das Ende ihrer Reise, und das Ziel bleibt unbekannt.",
     {t:"spalten", x:[[
       {t:"karte", n:"Zurück ins Leben", b:["In seltenen Fällen können geheimnisvolle Magien im Cosmere eine verweilende Seele wieder an ihren Körper binden. Die Seele muss aber willig sein."]}

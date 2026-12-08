@@ -167,7 +167,7 @@ function cosBogen(S){
       a.b.forEach(function(x){ var m = typeof x === "string" && /Nutz-Expertise in Themen wie (.+?) wählen/.exec(x); if(m) put(m[1]); }); }); return o; }
   function builds(){ var o = []; kap("pfade").abschnitte.forEach(function(a){ blocks(a.b, function(b){ if(b.t === "karte" && /-Build/.test(b.k || "")) o.push({g:ohneEra(a.t) + " · Builds", t:b.n + (eraVon(b.k) ? " (Ära " + eraVon(b.k) + ")" : ""), pfad:ohneEra(a.t), b:b.b, i:txt(b.b)}); }); }); return o; }
   function Dsl(){
-    var d = {pfade:[], spez:[], orden:[], tal:[], abst:[{t:"Mensch", i:""}, {t:"Singer", i:""}], kult:[], waffen:[], ruest:[], ausr:[], kits:[], zust:[], zweck:[], hind:[], ziele:[], util:util(), builds:builds(), mpfade:[], metalle:[], erbe:[]};
+    var d = {pfade:[], spez:[], orden:[], tal:[], abst:[{t:"Mensch", i:""}, {t:"Sänger", i:""}], kult:[], waffen:[], ruest:[], ausr:[], kits:[], zust:[], zweck:[], hind:[], ziele:[], util:util(), builds:builds(), mpfade:[], metalle:[], erbe:[]};
     var tl = function(a, gruppe){ blocks(a.b, function(b){ if(b.t === "talent") d.tal.push({g:gruppe, t:b.n, akt:b.akt, i:rein(b.vor) + "\n\n" + (b.fl ? rein(b.fl) + "\n\n" : "") + txt(b.b), kurz:(function(){ var k = satz1((b.b || [])[0] || b.fl); return /:$/.test(k) && b.fl ? satz1(b.fl) : k; })()}); }); };
     kap("pfade").abschnitte.forEach(function(a){
       if(!/^(agent|envoy|hunter|leader|scholar|warrior)$/.test(a.id)) return;
@@ -283,7 +283,7 @@ function cosBogen(S){
   var KARTE = [[2, 86.3], [306.3, 86.3], [2, 435], [306.3, 432.8]];
   function seite3(c){
     var h = lab(30, 62.5, 177, "Metallkünste", "c fett gr");
-    [["Allomancy", "allo", 275.2], ["Feruchemy", "fer", 426.4]].forEach(function(a){
+    [["Allomantie", "allo", 275.2], ["Ferrochemie", "fer", 426.4]].forEach(function(a){
       h += lab(a[2], 3.5, 135, a[0], "c fett gr");
       [["Mod", "mod", 0], ["Reichweite", "rng", 46.3], ["Würfel", "die", 92.5]].forEach(function(b){
         h += lab(a[2] + b[2], 20, 42.2, b[0], "c mini2") + der(c, a[1] + "." + b[1], a[2] + b[2] + 3, 34, 36.2, 32, "res c mk");
@@ -341,7 +341,7 @@ function cosBogen(S){
       bx("Rüstung & Ausrüstung", bt(c, "ausr", "mittel") + '<div class="bboxing"><small>' + (S === "sl" ? "Marks" : "Boxings") + '</small>' + bi(c, "box") + "</div>", "", "ausr") +
       '<div class="bziele">' + bx("Purpose", bt(c, "zweck", "klein"), "", "zweck") + bx("Obstacle", bt(c, "hind", "klein"), "", "hind") +
       bx("Ziele", c.ziele.map(function(z, i){ return S === "sl" ? '<div class="bzr">' + bi(c, "ziele." + i, "zl") + zpips(i, n(c.zp[i]), null, null, "bpip") + "</div>" : bi(c, "ziele." + i, "zl"); }).join(""), "", "ziel", -1) + "</div></div>";
-    if(S === "mb") h += '<div class="bmet"><div class="bmkopf"><h3>Metallkünste</h3>' + [["Allomancy", "allo"], ["Feruchemy", "fer"]].map(function(a){
+    if(S === "mb") h += '<div class="bmet"><div class="bmkopf"><h3>Metallkünste</h3>' + [["Allomantie", "allo"], ["Ferrochemie", "fer"]].map(function(a){
       return '<div class="bmk"><b>' + a[0] + "</b>" + [["Mod", "mod"], ["Reichweite", "rng"], ["Würfel", "die"]].map(function(b){ return "<div><small>" + b[0] + "</small>" + bd(c, a[1] + "." + b[1], "c") + "</div>"; }).join("") + "</div>";
     }).join("") + '</div><div class="bkarten">' + c.met.map(function(M, i){
       return '<section class="bb bkarte"><h4>Metall<button class="bdd" onclick="MBB.p(this,event,\'met\',' + i + ')" aria-label="Auswahl">▾</button><label class="bzk"><button class="mzk' + (M.z ? " an" : "") + '" onclick="MBB.zk(' + i + ')"></button>Metalborn-Ziel erfüllt</label></h4>' +

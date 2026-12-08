@@ -14,16 +14,16 @@ COS.kap("mb", {
         ["Defenses","Legt ein anderer Charakter einen Test gegen dich ab, entscheiden deine Defenses, ob er gelingt. Ebenso zielen deine Fähigkeiten auf die Defenses deiner Gegner – je höher, desto schwerer der Test."],
         ["Deflect","Dein Deflect-Wert steht für deine Widerstandskraft gegen Schaden. Mit ihm verringerst du Energy-, Impact- und Keen-Schaden."],
         ["Expertises","Deine Skills zeigen, was du tust, deine Expertises, was du weißt – ob du dich in Kulturen zurechtfindest, dich an Wissen erinnerst oder Feuerwaffen baust."],
-        ["Health, Focus, Investiture","Health schützt dich vor Verletzung und Tod, Focus und Investiture treiben deine Talente und anderen Fähigkeiten an."],
+        ["Health, Focus, Investitur","Health schützt dich vor Verletzung und Tod, Focus und Investitur treiben deine Talente und anderen Fähigkeiten an."],
         ["Skills","Deine Skills stehen für erlernte und geübte Fähigkeiten und bestimmen, wie wahrscheinlich deine Tests gelingen."]
       ]},
       "Außerdem beeinflussen deine Attribute weitere Aspekte deines Charakters; dein Speed bestimmt zum Beispiel deine Bewegungsrate. Der Abschnitt jedes Attributs nennt, was es beeinflusst, und die Charaktererschaffung führt dich durch die Berechnung.",
       {t:"h", x:"Physisch, Kognitiv und Spirituell"},
-      "Im gesamten Cosmere besteht die Wirklichkeit aus drei Facetten: dem Physical Realm, dem Cognitive Realm und dem Spiritual Realm. Viele deiner Werte gehören einer dieser Facetten an – wie die drei Spalten deines Charakterbogens zeigen:",
+      "Im gesamten Cosmere besteht die Wirklichkeit aus drei Facetten: dem Körperreich, dem kognitiven Reich und dem spirituellen Reich. Viele deiner Werte gehören einer dieser Facetten an – wie die drei Spalten deines Charakterbogens zeigen:",
       {t:"reiche", x:[
         {n:"Physisch", en:"1. Spalte", r:"p", att:["Strength","Speed"], sk:["Agility","Athletics","Heavy Weaponry","Light Weaponry","Stealth","Thievery"], w:[["Defense","Physical Defense"],["Ressource","Health"],["Weitere","Bewegungsrate, Hebekraft"]]},
-        {n:"Kognitiv", en:"2. Spalte", r:"g", att:["Intellect","Willpower"], sk:["Crafting","Deduction","Lore","Medicine","Discipline","Intimidation","Allomancy","Feruchemy"], w:[["Defense","Cognitive Defense"],["Ressource","Focus"],["Weitere","Recovery Die, Expertises"]]},
-        {n:"Spirituell", en:"3. Spalte", r:"s", att:["Awareness","Presence"], sk:["Insight","Perception","Survival","Deception","Leadership","Persuasion"], w:[["Defense","Spiritual Defense"],["Ressource","Investiture"],["Weitere","Sinnesreichweite, Verbindungen"]]}
+        {n:"Kognitiv", en:"2. Spalte", r:"g", att:["Intellect","Willpower"], sk:["Crafting","Deduction","Lore","Medicine","Discipline","Intimidation","Allomantie","Ferrochemie"], w:[["Defense","Cognitive Defense"],["Ressource","Focus"],["Weitere","Recovery Die, Expertises"]]},
+        {n:"Spirituell", en:"3. Spalte", r:"s", att:["Awareness","Presence"], sk:["Insight","Perception","Survival","Deception","Leadership","Persuasion"], w:[["Defense","Spiritual Defense"],["Ressource","Investitur"],["Weitere","Sinnesreichweite, Verbindungen"]]}
       ]},
       "Die Kategorien halten den Bogen übersichtlich, und einige Regeln beziehen sich auf sie; so gewährt das erste Talent des Heroic Path Scholar zusätzliche Ränge in kognitiven Skills. Skills, die Strength oder Speed nutzen, sind physische Skills, solche mit Intellect oder Willpower kognitive und solche mit Awareness oder Presence spirituelle Skills."
     ]},
@@ -46,22 +46,22 @@ COS.kap("mb", {
         {t:"att", n:"Intellect", kurz:"INT", k:"Kognitiv", r:"g", b:[
           "Deine angewandte Intelligenz und dein Witz: die Fähigkeit, Wissen zu speichern, abzurufen und Tatsachen zu erschließen.",
           "**Zusätzliche Expertises.** Bei der Charaktererschaffung wählen alle Charaktere zwei kulturelle Expertises. Ist dein Intellect 1 oder höher, wählst du zusätzlich so viele Expertises, wie dein Wert beträgt (siehe „Expertises“). Steigt dein Intellect später, erhältst du für jeden neuen Punkt eine weitere Expertise."
-        ], fx:["Cognitive Defense","Anzahl der Expertises","Crafting","Deduction","Feruchemy","Lore","Medicine"]},
+        ], fx:["Cognitive Defense","Anzahl der Expertises","Crafting","Deduction","Ferrochemie","Lore","Medicine"]},
         {t:"att", n:"Willpower", kurz:"WIL", k:"Kognitiv", r:"g", b:[
           "Deine Entschlossenheit und geistige Standhaftigkeit: kognitive Widerstandskraft, die Fähigkeit, anderen deinen Willen aufzuzwingen, und Widerstand gegen äußere Einflüsse.",
           {t:"tbl", head:["WIL","Recovery Die"], rows:[["0","1W4"],["1–2","1W6"],["3–4","1W8"],["5–6","1W10"],["7–8","1W12"],["9+","1W20"]]},
           "**Recovery Die.** Er bestimmt, wie wirksam du Health und Focus bei einer Rast wiederherstellst (siehe „Resting“ in Kapitel 9)."
-        ], fx:["Cognitive Defense","Focus","Recovery Die","Allomancy","Discipline","Intimidation"]},
+        ], fx:["Cognitive Defense","Focus","Recovery Die","Allomantie","Discipline","Intimidation"]},
         {t:"att", n:"Awareness", kurz:"AWA", k:"Spirituell", r:"s", b:[
           "Deine Weisheit und Verbindung zur Welt: die Fähigkeit, deine Umgebung wahrzunehmen und dich auf andere einzustellen.",
           {t:"tbl", head:["AWA","Sinnesreichweite"], rows:[["0","5 Fuß"],["1–2","10 Fuß"],["3–4","20 Fuß"],["5–6","50 Fuß"],["7–8","100 Fuß"],["9+","Von getrübten Sinnen unbeeinträchtigt"]]},
           "**Sinne** umfassen nicht nur Sehen und Hören, sondern jede Art, die Welt wahrzunehmen. Je höher deine Awareness, desto weiter nimmst du wahr, während Dunkelheit, Lärm oder Ablenkung deine Sinne trüben (siehe „Sinne“)."
-        ], fx:["Spiritual Defense","Investiture (falls nicht Presence)","Sinnesreichweite","Insight","Perception","Survival"]},
+        ], fx:["Spiritual Defense","Investitur (falls nicht Presence)","Sinnesreichweite","Insight","Perception","Survival"]},
         {t:"att", n:"Presence", kurz:"PRE", k:"Spirituell", r:"s", b:[
           "Dein Charisma und deine Ausstrahlung: die Fähigkeit, andere zu beeinflussen, Vertrauen aufzubauen und die Massen zu erreichen.",
           {t:"tbl", head:["PRE","Zeit, um Verbindungen zu knüpfen"], rows:[["0","1 Jahr"],["1–2","50 Tage"],["3–4","5 Tage"],["5–6","1 Tag"],["7–8","1 Stunde"],["9+","Dein Ruf eilt dir voraus – du hast Verbindungen an Orten, die du nie besucht hast."]]},
           "**Verbindungen knüpfen.** Führen dich deine Abenteuer in Städte, willst du oft wissen, ob du dort jemanden kennst. Deine Presence hilft der SL zu entscheiden, ob du früher lange genug in der Gegend warst, um eine bestehende Verbindung zu nutzen; die Tabelle ist ein Anhaltspunkt."
-        ], fx:["Spiritual Defense","Investiture (falls nicht Awareness)","Bestehende Verbindungen","Deception","Leadership","Persuasion"]}
+        ], fx:["Spiritual Defense","Investitur (falls nicht Awareness)","Bestehende Verbindungen","Deception","Leadership","Persuasion"]}
       ]},
       {t:"band", h:300, x:["gal/mb-handbook/full/s053-character-statistics-strong-characters-excel-01","gal/mb-handbook/full/s055-character-statistics-twinborn-performer-01","gal/mb-handbook/full/s062-skilled-iron-misting-01"]}
     ]},
@@ -110,7 +110,7 @@ COS.kap("mb", {
         {t:"karte", n:"Spezialist", k:"Specialist", b:["Eingeschränkte Wissensbereiche, etwa das Führen ungewöhnlicher Waffen wie Koloss-Klingen. Wissen, das der Geschichte verloren ging oder Normalsterblichen verschlossen ist: verlorene Geschichte vor dem Obersten Herrscher, neuartige oder verbotene Waffen und Technik, Wissen mächtiger Gruppen.","**Einschränkung.** Nicht über deinen Intellect wählbar – nur durch Talent, Belohnung oder Erlaubnis der SL."]}
       ]}
     ]},
-    { id: "ressourcen", t: "Health, Focus und Investiture", p: 56, b: [
+    { id: "ressourcen", t: "Health, Focus und Investitur", p: 56, b: [
       "Viele deiner Fähigkeiten werden von drei verbrauchbaren Ressourcen angetrieben oder beeinflusst. Sie berechnen sich vor allem aus deinen Attributen, können aber durch Boni oder Mali aus Talenten und anderen Effekten verändert werden.",
       {t:"pool", x:[
         {n:"Health", k:"Physisch", r:"p", f:"10 + Strength + Boni/Mali", b:[
@@ -125,10 +125,10 @@ COS.kap("mb", {
           "Ohne Focus schweift deine Aufmerksamkeit ab, du starrst angestrengt auf ein Problem, oder Frust und andere Gefühle überwältigen dich.",
           "Bei einer Short Rest stellst du einen Teil wieder her, bei einer Long Rest alles."
         ]},
-        {n:"Investiture", k:"Spirituell", r:"s", f:"2 + Awareness oder Presence (höherer Wert) + Boni/Mali", b:[
-          "Deine Fähigkeit, Investiture zu halten und zu lenken – die Energie, die das Cosmere durchdringt. Auf Scadrial erreichen Allomanten sie, indem sie bestimmte Metalle schlucken und verbrennen.",
-          "Wählst du einen Pfad mit Allomantie, erhältst du einen Investiture-Pool, der ähnlich wie Focus funktioniert.",
-          "Regeln dazu stehen unter „Allomancy: Using Investiture“ in Kapitel 5."
+        {n:"Investitur", k:"Spirituell", r:"s", f:"2 + Awareness oder Presence (höherer Wert) + Boni/Mali", b:[
+          "Deine Fähigkeit, Investitur zu halten und zu lenken – die Energie, die das Cosmere durchdringt. Auf Scadrial erreichen Allomanten sie, indem sie bestimmte Metalle schlucken und verbrennen.",
+          "Wählst du einen Pfad mit Allomantie, erhältst du einen Investitur-Pool, der ähnlich wie Focus funktioniert.",
+          "Regeln dazu stehen unter „Allomantie: Using Investitur“ in Kapitel 5."
         ]}
       ]}
     ]},

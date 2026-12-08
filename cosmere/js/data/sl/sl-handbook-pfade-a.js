@@ -3,12 +3,12 @@ COS.kap("sl", {
   abschnitte: [
   { id: "uebersicht", t: "Übersicht", voll: 1, b: [{t:"kueb", art:"pfade", h:"Die Heroischen Pfade", c:"226,197,138", bg:"gal/sl-handbook/full/s104-105-doppelseite-heroic-paths-decisive-command-leader-key-01"}]},
   { id: "ueber", t: "Pfade und Talente nutzen", p: 69, b: [
-    "Die Charaktere in Stormlight-Kampagnen sind Helden: Sie helfen Bedürftigen, retten Unschuldige und kämpfen gegen die steigende Flut von Odiums Macht. Die sechs Heroischen Pfade in diesem Kapitel stehen für die alltäglichen Fähigkeiten, mit denen jeder Held seine Spuren in der Welt hinterlässt. Ob geschickter Agent, gelehrter Scholar oder unbeugsamer Warrior – dein Pfad und seine Talente stehen für die einzigartige Kombination aus Tricks und Techniken, mit der du dich durchs Leben auf Roshar schlägst.",
+    "Die Charaktere in Sturmlicht-Kampagnen sind Helden: Sie helfen Bedürftigen, retten Unschuldige und kämpfen gegen die steigende Flut von Odiums Macht. Die sechs Heroischen Pfade in diesem Kapitel stehen für die alltäglichen Fähigkeiten, mit denen jeder Held seine Spuren in der Welt hinterlässt. Ob geschickter Agent, gelehrter Scholar oder unbeugsamer Warrior – dein Pfad und seine Talente stehen für die einzigartige Kombination aus Tricks und Techniken, mit der du dich durchs Leben auf Roschar schlägst.",
     {t:"h", x:"Pfade und Talente nutzen"},
     "Als Spielercharakter stammen die Fähigkeiten auf deinem Charakterbogen vor allem aus deinen Talenten (siehe „Talente nutzen“ weiter unten in diesem Abschnitt). Dein erstes Talent erhältst du bei der Charaktererschaffung, weitere wählst du mit jedem Levelaufstieg.",
-    "Dein Pfad gibt vor, wie du deine Talente wählst. Er beginnt mit einem Key Talent, das – sobald gewählt – den Zugang zu den Talenten der drei Spezialisierungen des Pfads freischaltet. Wenn du zum Beispiel das Talent Vigilant Stance (Warrior Key) wählst, erhältst du Zugang zu den Spezialisierungen Duelist, Shardbearer und Soldier im Warrior-Pfad.",
-    {t:"h", x:"Heroische und Radiante Pfade"},
-    "Im Lauf ihrer Abenteurerlaufbahn können Spielercharaktere Talente aus mehreren Pfaden und Spezialisierungen wählen – und die meisten tun das auch. Das können weitere Heroische Pfade sein oder ein Radianter Pfad. Möglicherweise kannst du auch einzigartige Talente aus anderen Quellen wählen, etwa aus dem Singer-Talentbaum in Kapitel 2.",
+    "Dein Pfad gibt vor, wie du deine Talente wählst. Er beginnt mit einem Key Talent, das – sobald gewählt – den Zugang zu den Talenten der drei Spezialisierungen des Pfads freischaltet. Wenn du zum Beispiel das Talent Vigilant Stance (Warrior Key) wählst, erhältst du Zugang zu den Spezialisierungen Duelist, Splitterträger und Soldier im Warrior-Pfad.",
+    {t:"h", x:"Heroische und Strahlende Pfade"},
+    "Im Lauf ihrer Abenteurerlaufbahn können Spielercharaktere Talente aus mehreren Pfaden und Spezialisierungen wählen – und die meisten tun das auch. Das können weitere Heroische Pfade sein oder ein Strahlender Pfad. Möglicherweise kannst du auch einzigartige Talente aus anderen Quellen wählen, etwa aus dem Sänger-Talentbaum in Kapitel 2.",
     "Alle Spielercharaktere beginnen damit, einen Heroischen Pfad zu wählen und ein Talent daraus zu erhalten. Dieses Kapitel stellt sechs Heroische Pfade vor:",
     {t:"dl", x:[
       ["Agent.","Ein talentierter Spezialist, der Probleme mit scharfem Verstand oder flinker Hand löst. Die Spezialisierungen des Agent sind Investigator, Spy und Thief."],
@@ -16,12 +16,12 @@ COS.kap("sl", {
       ["Hunter.","Ein erfahrener Scharfschütze und Naturkundiger, der Probleme aufspürt und beseitigt. Die Spezialisierungen des Hunter sind Archer, Assassin und Tracker."],
       ["Leader.","Ein gelassener Anführer, der andere lenkt und dazu bringt, ihr Bestes zu geben. Die Spezialisierungen des Leader sind Champion, Officer und Politico."],
       ["Scholar.","Ein gewandter Denker, der im Planen und Bauen glänzt. Die Spezialisierungen des Scholar sind Artifabrian, Strategist und Surgeon."],
-      ["Warrior.","Ein Kämpfer, der sich auf sein Können, rohe Kraft oder unbeugsamen Willen verlässt. Die Spezialisierungen des Warrior sind Duelist, Shardbearer und Soldier."]
+      ["Warrior.","Ein Kämpfer, der sich auf sein Können, rohe Kraft oder unbeugsamen Willen verlässt. Die Spezialisierungen des Warrior sind Duelist, Splitterträger und Soldier."]
     ]},
-    "Manche Charaktere bleiben bei diesen Heroischen Pfaden, während sie Level aufsteigen, doch im Verlauf der Erzählung binden viele irgendwann ein Spren, sprechen ihr Erstes Ideal und werden Radiant. Wie in den Kapiteln 5–6 beschrieben, enthalten die Radianten Pfade die Kräfte und Fähigkeiten, die ein Charakter durch seine Spren-Bindung erlangen kann: Surges, Radiante Shardblades und mehr.",
+    "Manche Charaktere bleiben bei diesen Heroischen Pfaden, während sie Level aufsteigen, doch im Verlauf der Erzählung binden viele irgendwann ein Sprengsel, sprechen ihr Erstes Ideal und werden Strahlenden. Wie in den Kapiteln 5–6 beschrieben, enthalten die Strahlenden Pfade die Kräfte und Fähigkeiten, die ein Charakter durch seine Sprengsel-Bindung erlangen kann: Wogen, Strahlende Splitterklingen und mehr.",
     "*Adolin Kholin, Alethkars begabtester junger Krieger.*",
     {t:"h", x:"Deinen Helden erschaffen"},
-    "Der Eintrag zu jedem Heroischen Pfad beginnt mit einer Einführung, die seine drei Spezialisierungen beschreibt, empfiehlt, welche Werte du bei der Charaktererschaffung bevorzugen solltest, und mehrere ikonische Stormlight-Figuren vorschlägt, die du mit diesem Pfad bauen könntest. Der Rest jedes Eintrags stellt die Talente des Pfads vor, gegliedert nach Spezialisierung. Wie du deinen Charakter erschaffst und deinen ersten Heroischen Pfad wählst, steht in Kapitel 1.",
+    "Der Eintrag zu jedem Heroischen Pfad beginnt mit einer Einführung, die seine drei Spezialisierungen beschreibt, empfiehlt, welche Werte du bei der Charaktererschaffung bevorzugen solltest, und mehrere ikonische Sturmlicht-Figuren vorschlägt, die du mit diesem Pfad bauen könntest. Der Rest jedes Eintrags stellt die Talente des Pfads vor, gegliedert nach Spezialisierung. Wie du deinen Charakter erschaffst und deinen ersten Heroischen Pfad wählst, steht in Kapitel 1.",
     {t:"h4", x:"Tipps zur Erschaffung"},
     "Bedenke bei der Erschaffung, wie dein Charakter in allen Szenenarten gebraucht werden kann, nicht nur im Kampf (siehe „Szenen“ in Kapitel 9).",
     "Du kannst Charaktere aus jedem Pfad mit nahezu jeder Kombination aus Attributen, Skills und Talenten erschaffen, doch manche Kombinationen passen besonders gut zusammen. Die allgemeinen Ratschläge in der Einführung jedes Pfads helfen dir beim Einstieg – aber die Möglichkeiten sind endlos, und diese Tipps passen vielleicht nicht zur Rolle, die du dir für deinen Charakter vorstellst."
@@ -30,11 +30,11 @@ COS.kap("sl", {
     "Jeder Pfad enthält einen vollständigen Talentbaum für die Spezialisierungen des Pfads. Dein Charakter kommt in einem Talentbaum voran, indem er einen Level aufsteigt – und damit ein neues Talent erhält. Wenn du ein Talent erwirbst, schaltest du den Zugang zu den mächtigeren Talenten weiter unten im Pfad frei.",
     {t:"h4", x:"Key Talent"},
     "Wenn du ein neues Talent wählst, steht dir das Key Talent (das oberste Talent jedes Pfads) immer zur Verfügung, sofern du alle Voraussetzungen erfüllst (siehe „Voraussetzungen“ am Ende von Kapitel 1). Hast du dieses Key Talent, schaltet es den Zugang zu den Spezialisierungen dieses Pfads frei.",
-    "Du kannst beliebig vielen Heroischen Pfaden und Spezialisierungen folgen. Du kannst sogar einem mächtigen Radianten Pfad folgen (siehe Kapitel 5) – sein Key Talent wählst du genau wie die der Heroischen Pfade.",
+    "Du kannst beliebig vielen Heroischen Pfaden und Spezialisierungen folgen. Du kannst sogar einem mächtigen Strahlenden Pfad folgen (siehe Kapitel 5) – sein Key Talent wählst du genau wie die der Heroischen Pfade.",
     {t:"h4", x:"Zugang zu anderen Talenten"},
     "Du kannst auch Talente wählen, die tiefer in deinen vorhandenen Pfaden liegen, solange du ihre Voraussetzungen erfüllst. Diese tieferen Talente stehen unterhalb oder neben dem Talent, das sie freischaltet, und sind durch eine Linie verbunden; du hast Zugang zu jedem Talent, das mit einem bereits erworbenen verbunden ist. (Neben diesen Linien im Baum kannst du im Text jedes Talents nachlesen, welche Talente es freischalten.)",
     {t:"h4", x:"Talente mit Zielen"},
-    "Gibt ein Talent dir ein bestimmtes Ziel, musst du dieses Ziel erreichen, bevor du spätere Talente in diesem Baum wählst. Hast du zum Beispiel zuvor das Talent Third Ideal aus einem Radianten Pfad gewählt, aber sein Ziel „Swear the Third Ideal“ noch nicht erreicht, kannst du das Fourth Ideal, Deepened Bond oder Take Squire noch nicht wählen.",
+    "Gibt ein Talent dir ein bestimmtes Ziel, musst du dieses Ziel erreichen, bevor du spätere Talente in diesem Baum wählst. Hast du zum Beispiel zuvor das Talent Third Ideal aus einem Strahlenden Pfad gewählt, aber sein Ziel „Swear the Third Ideal“ noch nicht erreicht, kannst du das Fourth Ideal, Deepened Bond oder Take Knappe noch nicht wählen.",
     {t:"h4", x:"Talente mit doppelten Namen"},
     "Manche Talente in verschiedenen Pfaden heißen gleich (zum Beispiel erscheint das Talent Hardy in den Pfaden Agent, Hunter, Leader und Warrior). Hast du bereits ein Talent mit demselben Namen, giltst du als Besitzer dieses Talents in jedem Pfad, also kannst (und musst) du das doppelte Talent im Baum überspringen.",
     {t:"h4", x:"Startpfad und Startskill"},
@@ -76,7 +76,7 @@ COS.kap("sl", {
       {t:"ul", x:[
         "**Rounds und Turns.** Kämpfe sind in Rounds unterteilt. In jeder Round wählst du einen Fast Turn oder einen Slow Turn. Ein Fast Turn lässt dich vor den Gegnern handeln, ein Slow Turn gewährt dir mehr Actions in deinem Zug.",
         "**Actions und Reactions.** In jeder Round bestimmst du, was dein Charakter tut. Normalerweise handelst du in deinem Zug, doch einige besondere Reactions lassen dich im Zug eines anderen Charakters handeln.",
-        "**Attacking.** Du kannst die Health eines Gegners senken, indem du ihn mit einer Nahkampfwaffe, einer Fernkampfwaffe, Radianten Surges und mehr angreifst.",
+        "**Attacking.** Du kannst die Health eines Gegners senken, indem du ihn mit einer Nahkampfwaffe, einer Fernkampfwaffe, Strahlenden Wogen und mehr angreifst.",
         "**Targeting und Range.** Wenn du im Kampf einen Charakter anvisierst, gelten eventuell Einschränkungen wie sein Standort, seine Entfernung zu dir oder ob du ihn wahrnehmen kannst.",
         "**Movement und Positioning.** Wie du dich über das Schlachtfeld bewegen kannst, bestimmen deine Bewegungsrate, das Gelände in der Nähe, die Größe deiner Gegner und mehr."
       ]},

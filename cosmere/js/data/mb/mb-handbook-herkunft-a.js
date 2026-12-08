@@ -35,8 +35,8 @@ COS.kap("mb", {
     { id: "mensch", t: "Menschen", p: 32, b: [
       {t:"bild", src:"gal/mb-handbook/full/s035-choosing-human-ancestry-01", r:"r", x:""},
       "Auf Scadrial setzte der Oberste Herrscher eine strenge Trennung der menschlichen Volksgruppen durch. Seine Versuche genetischer Eingriffe und seine verordneten Zuchtprogramme nährten die Vorstellung, Skaa, Adlige und Terris im Letzten Reich hätten unterschiedliche körperliche Merkmale – etwa Größe, Widerstandskraft und Fruchtbarkeit. Die Lehre des Stahlministeriums nannte dies das Gleichgewicht. In Wahrheit gelang es dem Obersten Herrscher kaum, solche erblichen Unterschiede zu erschaffen, doch er richtete dabei tiefen kulturellen Schaden an.",
-      "Der wesentliche Unterschied zwischen den Volksgruppen war ihr Potenzial für Metallgeborenen-Fähigkeiten, die über Blutlinien weitergegeben wurden. Während des Letzten Reichs konnten Menschen Nebelgeborene, Feruchemisten und Mistings sein.",
-      "Nach der Catacendre stellte Harmony alle direkt veränderten menschlichen Erbanlagen wieder her, und die Trennung der Volksgruppen endete – mit vielfältigeren, verschiedenartigeren Menschen als Folge. Daraus gingen auch die Twinborn hervor: seltene Menschen, die eine Misting- und eine Ferring-Kraft zugleich entwickeln.",
+      "Der wesentliche Unterschied zwischen den Volksgruppen war ihr Potenzial für Metallgeborenen-Fähigkeiten, die über Blutlinien weitergegeben wurden. Während des Letzten Reichs konnten Menschen Nebelgeborene, Feruchemisten und Nebelinge sein.",
+      "Nach der Catacendre stellte Harmony alle direkt veränderten menschlichen Erbanlagen wieder her, und die Trennung der Volksgruppen endete – mit vielfältigeren, verschiedenartigeren Menschen als Folge. Daraus gingen auch die Twinborn hervor: seltene Menschen, die eine Nebeling- und eine Ferring-Kraft zugleich entwickeln.",
       "Die Regeln für die menschliche Abstammung gelten für alle Menschen Scadrials, auch für die Südscadrianer, die nie dem Letzten Reich unterworfen waren. Metallgeborenen-Fähigkeiten bilden die Talente in den Kapiteln 5 und 6 ab; die Geschichte deiner Volksgruppe kannst du über deine Expertises darstellen – der Abschnitt „Kultur“ in diesem Kapitel beschreibt die Regionen Scadrials und ihre Bewohner.",
       {t:"box", h:"Menschliche Abstammung wählen", b:[
         "Wählst du die menschliche Abstammung, ist deine Größe Mittel, und du erhältst auf den angegebenen Stufen folgende Vorteile:",
@@ -117,7 +117,7 @@ COS.kap("mb", {
             "Dein Deflect-Wert steigt gegen Keen-Schaden um 5.",
             "Du ignorierst die Waffeneigenschaft Pierce, wenn du Keen-Schaden erleidest.",
             "Ist dein Verletzungswurf niedriger als 0, zählt er stattdessen als 0 – außer die Verletzung stammt von Säure, Feuer oder anderem, das einen Kandra-Körper völlig zerstören würde.",
-            "Emotionale Allomantie (auch Messing- und Zink-Allomantie) wirkt nur auf dich, wenn ihr Anwender mindestens 6 Investiture ausgibt."
+            "Emotionale Allomantie (auch Messing- und Zink-Allomantie) wirkt nur auf dich, wenn ihr Anwender mindestens 6 Investitur ausgibt."
           ]},
           "Solange du in deiner natürlichen Gestalt bist, gilt außerdem:",
           {t:"ul", x:[

@@ -1,17 +1,17 @@
 COS.abs("sl", "gegner", [
   { id: "buerger", t: "Bürger", p: 195, b: [
     {t:"bild", src:"welt/gg-buerger", r:"r", x:""},
-    "Die Menschen Roshars stammen aus vielfältigen Kulturen, und jeder hat eigene Hoffnungen, Träume und Fähigkeiten. Die meisten gewöhnlichen Bürger meiden Gewalt, schützen ihre Lieben und suchen den Wohlstand, den sie finden können.",
+    "Die Menschen Roschars stammen aus vielfältigen Kulturen, und jeder hat eigene Hoffnungen, Träume und Fähigkeiten. Die meisten gewöhnlichen Bürger meiden Gewalt, schützen ihre Lieben und suchen den Wohlstand, den sie finden können.",
     {t:"dl", x:[
-      ["Gemeine","Die typischen Bürger jeder Nation Roshars. Bauer, Bäcker, Weber, Schreiber oder sonst jemand mit einfachem Leben kann ein Gemeiner sein."],
+      ["Gemeine","Die typischen Bürger jeder Nation Roschars. Bauer, Bäcker, Weber, Schreiber oder sonst jemand mit einfachem Leben kann ein Gemeiner sein."],
       ["Fachleute","Ob in der Großstadt oder im abgelegenen Dorf: Sie heben sich von der Menge ab – ein örtlicher Anführer, ein dickköpfiger junger Mensch oder ein gewiefter Händler. Fähiger als der Durchschnitt, sind sie einprägsame Bürger mit festen Überzeugungen."],
       ["Gesellschaftslöwen","Von hoher Geburt oder Stellung, verströmen sie überall Reichtum und Einfluss. Meist aus einer angesehenen Familie oder Organisation, führen sie Worte und Politik so geschickt wie Waffen. Manches ihrer Geschäfte wirkt belanglos, doch ihre Beweggründe sind so undurchsichtig und bissig wie ihre wechselnden Loyalitäten."]
     ]},
     {t:"h4", x:"Persönliche Gegenstände"},
     {t:"tbl", head:["W6","Was ein Bürger bei sich tragen könnte"], w:1, rows:[
       ["1","Ein verstecktes Messer"],
-      ["2","2W10 Diamantchips (Gemeiner), Marks (Fachmann) oder Broams (Gesellschaftslöwe) in einem kleinen Stoffbeutel"],
-      ["3","Eine Karte, in einen flachgedrückten Cremlingpanzer geritzt"],
+      ["2","2W10 Diamantchips (Gemeiner), Marks (Fachmann) oder Brom (Gesellschaftslöwe) in einem kleinen Stoffbeutel"],
+      ["3","Eine Karte, in einen flachgedrückten Kremlingpanzer geritzt"],
       ["4","Ein Gürtelbeutel aus Schweinsleder mit dem Werkzeug seines Handwerks"],
       ["5","Eine verschlüsselte Nachricht in stilisierten Glyphen"],
       ["6","Der Schlüssel zu einer nahen Tür oder Truhe"]
@@ -52,25 +52,25 @@ COS.abs("sl", "gegner", [
       "**Gesellschaftslöwen** glänzen in Gesprächen, wo ihre Charmante Persönlichkeit ihnen Macht und Fassung bewahrt und die des Gegners zerschlägt; Flurfunk verschafft ihnen weiteren Hebel. Kämpfen wollen sie nur gezwungen und fliehen lieber. In die Enge getrieben, schwächen sie Feinde mit Betörender Einfluss und Ablenkende Miene für stärkere Verbündete und greifen erst zuletzt zum Messer."
     ]}
   ]},
-  { id: "cremlinge", t: "Cremlingschwarm", p: 197, b: [
+  { id: "cremlinge", t: "Kremlingschwarm", p: 197, b: [
     {t:"bild", src:"welt/gg-cremlinge", r:"r k", x:""},
-    "Cremling ist der Sammelbegriff für viele Arten winziger, aasfressender Krustentiere. Sie sehen sehr unterschiedlich aus, mit verschiedenen Farben, Schwanzformen, Scherengrößen und Fühlerlängen, doch die meisten haben einen langgestreckten Körper und viele Beine.",
-    "Manche Cremlinge fressen Blut und Fleisch toter Geschöpfe, andere sind Pflanzenfresser, die nach einem Highstorm die Vegetation abweiden, wenn Roshars Pflanzen ihr verletzliches Inneres zeigen; manche fressen beides. Einige Cremlinge sind giftig, doch die meisten Arten sind harmlos, solange sie sich nicht zu einem größeren Schwarm sammeln. Ein Cremlingschwarm – oder sogar ein einzelner Cremling – ist allerdings nicht immer, was er scheint, wie das Profil der Sleepless zeigt.",
-    "Überall auf Roshar gelten Cremlinge als lästiges Ungeziefer. Das Wort ist eine verbreitete Beleidigung und beschreibt oft feiges Verhalten.",
-    {t:"gegner", id:"cremlingschwarm", n:"Cremlingschwarm", tier:1, rolle:"Rival", typ:"Mittelgroßer Schwarm",
+    "Kremling ist der Sammelbegriff für viele Arten winziger, aasfressender Krustentiere. Sie sehen sehr unterschiedlich aus, mit verschiedenen Farben, Schwanzformen, Scherengrößen und Fühlerlängen, doch die meisten haben einen langgestreckten Körper und viele Beine.",
+    "Manche Kremlinge fressen Blut und Fleisch toter Geschöpfe, andere sind Pflanzenfresser, die nach einem Großsturm die Vegetation abweiden, wenn Roschars Pflanzen ihr verletzliches Inneres zeigen; manche fressen beides. Einige Kremlinge sind giftig, doch die meisten Arten sind harmlos, solange sie sich nicht zu einem größeren Schwarm sammeln. Ein Kremlingschwarm – oder sogar ein einzelner Kremling – ist allerdings nicht immer, was er scheint, wie das Profil der Sleepless zeigt.",
+    "Überall auf Roschar gelten Kremlinge als lästiges Ungeziefer. Das Wort ist eine verbreitete Beleidigung und beschreibt oft feiges Verhalten.",
+    {t:"gegner", id:"cremlingschwarm", n:"Kremlingschwarm", tier:1, rolle:"Rival", typ:"Mittelgroßer Schwarm",
       att:{str:1,spd:3,int:1,wil:2,awa:2,pre:1}, def:{phy:14,cog:13,spi:13},
       hp:"22 (17–27)", focus:4, inv:0, move:"30 Fuß", senses:"10 Fuß (Sicht)", immun:"Immobilized, Prone, Restrained, Stunned",
       fk:{k:"Agility +5"}, lang:"keine",
       merk:[["Schwarm","Der Schwarm besteht aus vielen winzigen Geschöpfen und kann keine Gesundheit zurückgewinnen. Er kann sich durch von anderen Charakteren belegte Felder und durch Öffnungen von 3 Zoll Durchmesser bewegen, solange er seine Bewegung vollständig auf der anderen Seite beendet."]],
       akt:[
         ["Strike: Biss","A1","Angriff +5, Reichweite 5 Fuß, ein Ziel. **Graze:** 5 (2W4) Keen-Schaden, oder 2 (1W4) bei höchstens halber Gesundheit. **Hit:** 10 (2W4 + 5) Keen-Schaden, oder 4 (1W4 + 2) bei höchstens halber Gesundheit."],
-        ["Kreischen (Kostet 2 Focus)","A2","Der Schwarm stößt ein ohrenbetäubendes Kreischen und Klicken aus. Jeder Charakter im Umkreis von 10 Fuß legt eine Discipline-Probe gegen SG 14 ab. Bei Misserfolg muss er 2 Focus ausgeben oder ist bis zum Ende seines nächsten Zuges Disoriented. Cremlinge und Charaktere, die nicht hören können, bestehen automatisch."]
+        ["Kreischen (Kostet 2 Focus)","A2","Der Schwarm stößt ein ohrenbetäubendes Kreischen und Klicken aus. Jeder Charakter im Umkreis von 10 Fuß legt eine Discipline-Probe gegen SG 14 ab. Bei Misserfolg muss er 2 Focus ausgeben oder ist bis zum Ende seines nächsten Zuges Disoriented. Kremlinge und Charaktere, die nicht hören können, bestehen automatisch."]
       ]},
-    {t:"box", h:"Taktik: Cremlingschwarm", b:["Ein Cremlingschwarm kreischt, solange möglichst viele Feinde in Reichweite sind, und beißt dann, um so viel Schaden wie möglich zu machen, bevor er ausdünnt. Unter halber Gesundheit versucht er, mit Gain Advantage über Agility genauer zu treffen."]}
+    {t:"box", h:"Taktik: Kremlingschwarm", b:["Ein Kremlingschwarm kreischt, solange möglichst viele Feinde in Reichweite sind, und beißt dann, um so viel Schaden wie möglich zu machen, bevor er ausdünnt. Unter halber Gesundheit versucht er, mit Gain Advantage über Agility genauer zu treffen."]}
   ]},
   { id: "kriminelle", t: "Kriminelle", p: 198, b: [
     {t:"bild", src:"welt/gg-dieb", r:"r k", x:""},
-    "Im besten Fall schaffen Gesetze Ordnung und stützen die Gemeinschaft, doch manche brechen sie immer. Im Schatten von Roshars Städten lauern viele gewöhnliche Kriminelle – kleine Diebe, charmante Betrüger, kaltblütige Mörder – und jene, die sie anführen. Manche gehen ihrem Gewerbe am helllichten Tag nach, andere halten sich an zwielichtige Märkte und verrufene Spelunken für Glücksspiel, Ringkampf oder Firemoss.",
+    "Im besten Fall schaffen Gesetze Ordnung und stützen die Gemeinschaft, doch manche brechen sie immer. Im Schatten von Roschars Städten lauern viele gewöhnliche Kriminelle – kleine Diebe, charmante Betrüger, kaltblütige Mörder – und jene, die sie anführen. Manche gehen ihrem Gewerbe am helllichten Tag nach, andere halten sich an zwielichtige Märkte und verrufene Spelunken für Glücksspiel, Ringkampf oder Firemoss.",
     "Scharfäugige Ganoven erkennen leicht, wer fehl am Platz ist, und stürzen sich schnell auf scheinbar wehrlose Leute in fremdem Gebiet.",
     {t:"h4", x:"Vorgehen"},
     "Ein kleiner Dieb rempelt sein Opfer auf einem belebten Markt an, schnappt sich einen losen Sphärenbeutel oder Schmuck und verschwindet in der Menge. Andere ziehen den Betrug vor: Sie lungern in Tavernen, Gasthäusern und an anderen Orten voller Gelegenheiten herum, bereit, einem Narren mit silberner Zunge Reichtum und Würde abzuschwatzen.",
@@ -111,68 +111,68 @@ COS.abs("sl", "gegner", [
       "Ein **Gangsterboss** kämpft selten ohne Diebe oder Banditen an seiner Seite. Er beherrscht die Szene und schwächt Feinde mit Einschüchtern, Blitz-Fabrial und Messer, während Zwingender Anführer und Enttäusch mich nicht seine Leute scharf und wirksam halten."
     ]}
   ]},
-  { id: "dustbringer", t: "Dustbringer", p: 200, b: [
+  { id: "dustbringer", t: "Staubbringer", p: 200, b: [
     {t:"bild", src:"welt/gg-dustbringer", r:"r k", x:""},
-    "Der Orden der Dustbringers gehört zu den Knights Radiant. Sie gehen eine Nahel-Bindung mit Ashspren ein und sind Surgebinder mit Zugriff auf die Surges Division und Abrasion.",
-    "Früher mochten die Dustbringers ihren Ordensnamen wegen seiner Ähnlichkeit zu Voidbringer nicht und nannten sich lieber Releasers. Wegen der zerstörerischen Natur ihrer Surges hielten Öffentlichkeit und andere Radiants – besonders die Skybreakers – sie oft für gefährlich. Orden und Eide drehten sich um die Beherrschung dieser zerstörerischen Macht; innerhalb der Knights Radiant dienten sie oft als Pioniere, Strategen und Ingenieure. Seit der Neugründung der Radiants sind die Dustbringers in ihrer Loyalität wankelmütig: Manche arbeiten gegen Dalinars Koalition, und selbst die, die scheinbar in ihr wirken, sind ungehorsam und aufmüpfig.",
-    {t:"h4", x:"Surgebinding"},
-    "Mit der Surge Division lassen Dustbringers Gegenstände – oder lebendes Fleisch – brennen, zerfallen oder zu Staub werden. Ihre genaue Kontrolle erlaubt flächendeckende Zerstörung ebenso wie feinste Gravuren. Die Surge Abrasion verändert die Reibung zwischen zwei Oberflächen, sodass sie sich ungehindert durch Wasser und anderes schwieriges Gelände bewegen. Zusammen verleihen diese Surges enorme Beweglichkeit und Zerstörungskraft: Auf dem Schlachtfeld sind Dustbringers gefürchtete Pioniere und bewegliche Artillerie, in friedlicheren Zeiten neigen sie zu Ingenieurswesen und anderen Tätigkeiten, die Präzision verlangen.",
-    {t:"box", h:"Radiant-Gegner improvisieren", b:[
-      "In seltenen Fällen kämpfen SC gegen Knights Radiant, etwa wegen widerstreitender Ideale, Ziele oder Einmischung von außen. Dieses Kapitel bietet Profile für Skybreakers und Dustbringers, die beiden Orden, mit denen SC am ehesten aneinandergeraten. Radiant-Gegner anderer Orden improvisierst du so:",
-      {t:"ol", x:["**Werteblock wählen.** Nimm einen Humanoiden-Werteblock.","**Orden wählen.** Wähle einen Radiant-Orden (Kapitel 5 des Stormlight Handbook). Füge beide Surge-Fertigkeiten des Ordens hinzu, jeweils mit so vielen Rängen, wie der Werteblock Tier hat.","**Investiture hinzufügen.** Gib einen Investiture-Wert von 2 + Awareness oder Presence.","**Surge-Talente wählen.** Gib dem Gegner aus den Radiant- und Surge-Talenten für SC (Kapitel 5 und 6) so viele Talente, wie sein Ideal beträgt. Achte auf Fertigkeits-, aber nicht auf Talentvoraussetzungen."]},
-      "Fertig ist der Radiant-Gegner! Das Tier musst du nicht anpassen, doch die Surgebinding-Fähigkeiten machen ihn spürbar stärker. Überlege auch, wie seine Ideale seine Taktik prägen: Handelt ein Radiant offen gegen seine Eide, leiden Spren-Bindung und Zugriff auf die Surges."
+    "Der Orden der Staubbringer gehört zu den Strahlenden Rittern. Sie gehen eine Nahel-Bindung mit Aschesprengsel ein und sind Wogenbinder mit Zugriff auf die Wogen Division und Abrasion.",
+    "Früher mochten die Staubbringer ihren Ordensnamen wegen seiner Ähnlichkeit zu Bringer der Leere nicht und nannten sich lieber Releasers. Wegen der zerstörerischen Natur ihrer Wogen hielten Öffentlichkeit und andere Strahlende – besonders die Himmelsbrecher – sie oft für gefährlich. Orden und Eide drehten sich um die Beherrschung dieser zerstörerischen Macht; innerhalb der Strahlenden Ritter dienten sie oft als Pioniere, Strategen und Ingenieure. Seit der Neugründung der Strahlenden sind die Staubbringer in ihrer Loyalität wankelmütig: Manche arbeiten gegen Dalinars Koalition, und selbst die, die scheinbar in ihr wirken, sind ungehorsam und aufmüpfig.",
+    {t:"h4", x:"Wogenbinden"},
+    "Mit der Woge Division lassen Staubbringer Gegenstände – oder lebendes Fleisch – brennen, zerfallen oder zu Staub werden. Ihre genaue Kontrolle erlaubt flächendeckende Zerstörung ebenso wie feinste Gravuren. Die Woge Abrasion verändert die Reibung zwischen zwei Oberflächen, sodass sie sich ungehindert durch Wasser und anderes schwieriges Gelände bewegen. Zusammen verleihen diese Wogen enorme Beweglichkeit und Zerstörungskraft: Auf dem Schlachtfeld sind Staubbringer gefürchtete Pioniere und bewegliche Artillerie, in friedlicheren Zeiten neigen sie zu Ingenieurswesen und anderen Tätigkeiten, die Präzision verlangen.",
+    {t:"box", h:"Strahlenden-Gegner improvisieren", b:[
+      "In seltenen Fällen kämpfen SC gegen Strahlende Ritter, etwa wegen widerstreitender Ideale, Ziele oder Einmischung von außen. Dieses Kapitel bietet Profile für Himmelsbrecher und Staubbringer, die beiden Orden, mit denen SC am ehesten aneinandergeraten. Strahlenden-Gegner anderer Orden improvisierst du so:",
+      {t:"ol", x:["**Werteblock wählen.** Nimm einen Humanoiden-Werteblock.","**Orden wählen.** Wähle einen Strahlenden-Orden (Kapitel 5 des Sturmlicht-Handbuch). Füge beide Woge-Fertigkeiten des Ordens hinzu, jeweils mit so vielen Rängen, wie der Werteblock Tier hat.","**Investitur hinzufügen.** Gib einen Investitur-Wert von 2 + Awareness oder Presence.","**Woge-Talente wählen.** Gib dem Gegner aus den Strahlenden- und Woge-Talenten für SC (Kapitel 5 und 6) so viele Talente, wie sein Ideal beträgt. Achte auf Fertigkeits-, aber nicht auf Talentvoraussetzungen."]},
+      "Fertig ist der Strahlenden-Gegner! Das Tier musst du nicht anpassen, doch die Wogenbinden-Fähigkeiten machen ihn spürbar stärker. Überlege auch, wie seine Ideale seine Taktik prägen: Handelt ein Strahlender offen gegen seine Eide, leiden Sprengsel-Bindung und Zugriff auf die Wogen."
     ]},
-    {t:"gegner", id:"dustbringer2", n:"Dustbringer des Zweiten Ideals", tier:2, rolle:"Rival", typ:"Mittelgroßer Humanoid",
+    {t:"gegner", id:"dustbringer2", n:"Staubbringer des Zweiten Ideals", tier:2, rolle:"Rival", typ:"Mittelgroßer Humanoid",
       att:{str:2,spd:3,int:3,wil:2,awa:3,pre:1}, def:{phy:15,cog:15,spi:14},
-      hp:"40 (30–50)", focus:4, inv:5, deflect:"2 (Kette)", move:"40 Fuß (30 Fuß bei Investiture 0)", senses:"20 Fuß (Sicht)",
+      hp:"40 (30–50)", focus:4, inv:5, deflect:"2 (Kette)", move:"40 Fuß (30 Fuß bei Investitur 0)", senses:"20 Fuß (Sicht)",
       fk:{k:"Agility +6, Light Weaponry +6, Stealth +6", g:"Discipline +4, Intimidation +4", s:"Leadership +3, Perception +5", w:"Abrasion +5 (2 Ränge), Division +6 (3 Ränge)"}, lang:"je nach Kultur",
       akt:[
-        ["Strike: Seitschwert","A1","Angriff +6, Reichweite 5 Fuß, ein Ziel. **Graze:** 3 (1W6) Keen-Schaden. **Hit:** 9 (1W6 + 6) Keen-Schaden, und der Dustbringer kann 1 Focus ausgeben, um Disengage als {FREI} zu nutzen."],
+        ["Strike: Seitschwert","A1","Angriff +6, Reichweite 5 Fuß, ein Ziel. **Graze:** 3 (1W6) Keen-Schaden. **Hit:** 9 (1W6 + 6) Keen-Schaden, und der Staubbringer kann 1 Focus ausgeben, um Disengage als {FREI} zu nutzen."],
         ["Strike: Kurzbogen","A1","Angriff +6, Distanz 80/320 Fuß, ein Ziel. **Graze:** 3 (1W6) Keen-Schaden. **Hit:** 9 (1W6 + 6) Keen-Schaden."],
-        ["Zersetzende Berührung (Kostet 1 Investiture)","A1","Angriff +6 gegen spirituelle Verteidigung, Reichweite 5 Fuß, ein Ziel. **Graze:** 13 (3W8) Geist-Schaden. **Hit:** 19 (3W8 + 6) Geist-Schaden, und das Ziel muss eine Agility-Probe gegen SG 14 bestehen, sonst rostet und zerfällt seine Rüstung, deren Deflect-Wert dauerhaft um 1 sinkt. Mit passendem Material lässt sie sich in der Downtime reparieren."],
-        ["Flammenstoß (Kostet 2 Investiture)","A3","Der Dustbringer stößt einen Feuerschwall aus, der jedem Charakter im Umkreis von 10 Fuß 4 (1W8) Energie-Schaden zufügt und unbeaufsichtigte Gegenstände dort in Brand setzt. Zusätzlich kann er 1 oder mehr Focus ausgeben, um ebenso viele Feinde im Umkreis von 30 Fuß mit Funken zu überschütten; jedes Ziel muss eine Agility-Probe gegen SG 14 bestehen oder verliert in seinem nächsten Zug ein {A1}."],
-        ["Erodierende Flucht (Kostet 1 Investiture)","A1","Der Dustbringer wählt sich oder einen Verbündeten in Reichweite und beendet dort einen Zustand, der Immobilized, Restrained oder einen Nachteil auf eine körperliche Probe bewirkt."],
-        ["Regenerate (Kostet 1 Investiture)","FREI","Der Dustbringer erhält 5 (1W6 + 2) Gesundheit zurück. Diese freie Aktion kann er auch Unconscious oder anderweitig handlungsunfähig nutzen."],
-        ["Gleiten (Kostet 2 Focus)","FREI","Der Dustbringer bewegt sich in gerader Linie bis zu seiner Bewegungsrate."]
+        ["Zersetzende Berührung (Kostet 1 Investitur)","A1","Angriff +6 gegen spirituelle Verteidigung, Reichweite 5 Fuß, ein Ziel. **Graze:** 13 (3W8) Geist-Schaden. **Hit:** 19 (3W8 + 6) Geist-Schaden, und das Ziel muss eine Agility-Probe gegen SG 14 bestehen, sonst rostet und zerfällt seine Rüstung, deren Deflect-Wert dauerhaft um 1 sinkt. Mit passendem Material lässt sie sich in der Downtime reparieren."],
+        ["Flammenstoß (Kostet 2 Investitur)","A3","Der Staubbringer stößt einen Feuerschwall aus, der jedem Charakter im Umkreis von 10 Fuß 4 (1W8) Energie-Schaden zufügt und unbeaufsichtigte Gegenstände dort in Brand setzt. Zusätzlich kann er 1 oder mehr Focus ausgeben, um ebenso viele Feinde im Umkreis von 30 Fuß mit Funken zu überschütten; jedes Ziel muss eine Agility-Probe gegen SG 14 bestehen oder verliert in seinem nächsten Zug ein {A1}."],
+        ["Erodierende Flucht (Kostet 1 Investitur)","A1","Der Staubbringer wählt sich oder einen Verbündeten in Reichweite und beendet dort einen Zustand, der Immobilized, Restrained oder einen Nachteil auf eine körperliche Probe bewirkt."],
+        ["Regenerate (Kostet 1 Investitur)","FREI","Der Staubbringer erhält 5 (1W6 + 2) Gesundheit zurück. Diese freie Aktion kann er auch Unconscious oder anderweitig handlungsunfähig nutzen."],
+        ["Gleiten (Kostet 2 Focus)","FREI","Der Staubbringer bewegt sich in gerader Linie bis zu seiner Bewegungsrate."]
       ]},
-    {t:"gegner", id:"dustbringer3", n:"Dustbringer des Dritten Ideals", tier:3, rolle:"Rival", typ:"Mittelgroßer Humanoid",
+    {t:"gegner", id:"dustbringer3", n:"Staubbringer des Dritten Ideals", tier:3, rolle:"Rival", typ:"Mittelgroßer Humanoid",
       att:{str:2,spd:4,int:4,wil:3,awa:4,pre:1}, def:{phy:16,cog:17,spi:15},
-      hp:"47 (37–57)", focus:5, inv:6, deflect:"2 (Kette)", move:"40 Fuß (30 Fuß bei Investiture 0)", senses:"20 Fuß (Sicht)",
+      hp:"47 (37–57)", focus:5, inv:6, deflect:"2 (Kette)", move:"40 Fuß (30 Fuß bei Investitur 0)", senses:"20 Fuß (Sicht)",
       fk:{k:"Agility +8, Light Weaponry +8, Stealth +8", g:"Discipline +6, Intimidation +6", s:"Leadership +5, Perception +7", w:"Abrasion +7 (3 Ränge), Division +8 (4 Ränge)"}, lang:"je nach Kultur",
-      merk:[["Aalglatt","Solange er mindestens 1 Investiture hat, kann der Dustbringer nicht gestreift werden (kein Graze), und Reactive Strikes gegen ihn erhalten einen Nachteil."]],
+      merk:[["Aalglatt","Solange er mindestens 1 Investitur hat, kann der Staubbringer nicht gestreift werden (kein Graze), und Reactive Strikes gegen ihn erhalten einen Nachteil."]],
       akt:[
-        ["Strike: Shardblade","A1","Angriff +8, Reichweite 5 Fuß, ein Ziel. **Graze:** 11 (2W10) Geist-Schaden. **Hit:** 19 (2W10 + 8) Geist-Schaden, und der Dustbringer kann 1 Focus ausgeben, um Disengage als {FREI} zu nutzen."],
+        ["Strike: Splitterklinge","A1","Angriff +8, Reichweite 5 Fuß, ein Ziel. **Graze:** 11 (2W10) Geist-Schaden. **Hit:** 19 (2W10 + 8) Geist-Schaden, und der Staubbringer kann 1 Focus ausgeben, um Disengage als {FREI} zu nutzen."],
         ["Strike: Kurzbogen","A1","Angriff +8, Distanz 80/320 Fuß, ein Ziel. **Graze:** 3 (1W6) Keen-Schaden. **Hit:** 11 (1W6 + 8) Keen-Schaden."],
-        ["Zersetzende Berührung (Kostet 1 Investiture)","A1","Angriff +8 gegen spirituelle Verteidigung, Reichweite 10 Fuß, ein Ziel. **Graze:** 16 (3W10) Geist-Schaden. **Hit:** 24 (3W10 + 8) Geist-Schaden, und das Ziel muss eine Agility-Probe gegen SG 14 bestehen, sonst rostet und zerfällt seine Rüstung, deren Deflect-Wert dauerhaft um 1 sinkt. Mit passendem Material lässt sie sich in der Downtime reparieren."],
-        ["Flammenstoß (Kostet 2 Investiture)","A2","Feuerschwall: 6 (1W12) Energie-Schaden an jedem Charakter im Umkreis von 10 Fuß, unbeaufsichtigte Gegenstände fangen Feuer. Für je 1 Focus trifft ein Funkenregen einen Feind im Umkreis von 30 Fuß; jedes Ziel muss eine Agility-Probe gegen SG 14 bestehen oder verliert in seinem nächsten Zug ein {A1}."],
-        ["Erodierende Flucht (Kostet 1 Investiture)","A1","Der Dustbringer wählt sich oder einen Verbündeten in Reichweite und beendet dort einen Zustand, der Immobilized, Restrained oder einen Nachteil auf eine körperliche Probe bewirkt."],
-        ["Regenerate (Kostet 1 Investiture)","FREI","Der Dustbringer erhält 6 (1W6 + 3) Gesundheit zurück, auch wenn er Unconscious oder anderweitig handlungsunfähig ist."],
-        ["Gleiten (Kostet 1 Focus)","FREI","Der Dustbringer bewegt sich bis zu seiner Bewegungsrate."]
+        ["Zersetzende Berührung (Kostet 1 Investitur)","A1","Angriff +8 gegen spirituelle Verteidigung, Reichweite 10 Fuß, ein Ziel. **Graze:** 16 (3W10) Geist-Schaden. **Hit:** 24 (3W10 + 8) Geist-Schaden, und das Ziel muss eine Agility-Probe gegen SG 14 bestehen, sonst rostet und zerfällt seine Rüstung, deren Deflect-Wert dauerhaft um 1 sinkt. Mit passendem Material lässt sie sich in der Downtime reparieren."],
+        ["Flammenstoß (Kostet 2 Investitur)","A2","Feuerschwall: 6 (1W12) Energie-Schaden an jedem Charakter im Umkreis von 10 Fuß, unbeaufsichtigte Gegenstände fangen Feuer. Für je 1 Focus trifft ein Funkenregen einen Feind im Umkreis von 30 Fuß; jedes Ziel muss eine Agility-Probe gegen SG 14 bestehen oder verliert in seinem nächsten Zug ein {A1}."],
+        ["Erodierende Flucht (Kostet 1 Investitur)","A1","Der Staubbringer wählt sich oder einen Verbündeten in Reichweite und beendet dort einen Zustand, der Immobilized, Restrained oder einen Nachteil auf eine körperliche Probe bewirkt."],
+        ["Regenerate (Kostet 1 Investitur)","FREI","Der Staubbringer erhält 6 (1W6 + 3) Gesundheit zurück, auch wenn er Unconscious oder anderweitig handlungsunfähig ist."],
+        ["Gleiten (Kostet 1 Focus)","FREI","Der Staubbringer bewegt sich bis zu seiner Bewegungsrate."]
       ],
-      oc:["Ein Feind kann {OPP} ausgeben, damit der Dustbringer bis zum Ende seines nächsten Zuges weder Flammenstoß noch Regenerate nutzen kann.","Der SL kann {KOMP} aus der Probe eines Feindes ausgeben, damit Zersetzende Berührung und Gleiten bis zum Ende des nächsten Zuges des Dustbringers keine Investiture kosten."]},
-    {t:"gegner", id:"dustbringer4", n:"Dustbringer des Vierten Ideals", tier:4, rolle:"Rival", typ:"Mittelgroßer Humanoid",
+      oc:["Ein Feind kann {OPP} ausgeben, damit der Staubbringer bis zum Ende seines nächsten Zuges weder Flammenstoß noch Regenerate nutzen kann.","Der SL kann {KOMP} aus der Probe eines Feindes ausgeben, damit Zersetzende Berührung und Gleiten bis zum Ende des nächsten Zuges des Staubbringers keine Investitur kosten."]},
+    {t:"gegner", id:"dustbringer4", n:"Staubbringer des Vierten Ideals", tier:4, rolle:"Rival", typ:"Mittelgroßer Humanoid",
       att:{str:"4∗",spd:"6∗",int:5,wil:4,awa:5,pre:3}, def:{phy:16,cog:19,spi:17},
-      hp:"65 (50–80)", focus:6, inv:7, deflect:"5 (Radiant-Shardplate)", move:"50 Fuß (−10 Fuß bei Investiture 0, weitere −10 Fuß ohne Shardplate)", senses:"50 Fuß (Sicht)",
+      hp:"65 (50–80)", focus:6, inv:7, deflect:"5 (Strahlenden-Splitterrüstung)", move:"50 Fuß (−10 Fuß bei Investitur 0, weitere −10 Fuß ohne Splitterrüstung)", senses:"50 Fuß (Sicht)",
       fk:{k:"Agility +11∗, Light Weaponry +10∗, Stealth +10∗", g:"Discipline +9, Intimidation +8", s:"Leadership +7, Perception +8", w:"Abrasion +10∗ (4 Ränge), Division +9 (4 Ränge)"}, lang:"je nach Kultur",
       merk:[
-        ["Radiant-Shardplate (4 Ladungen)","Der Dustbringer trägt Shardplate. Bevor er Schaden nimmt, kann er eine Ladung verbrauchen (keine Aktion nötig), um seinen Deflect-Wert gegen diesen Schaden um 10 zu erhöhen. Solange die Rüstung Ladungen hat, erhalten alle Investierten Proben gegen ihn einen Nachteil, und ihr Deflect gilt gegen alle Schadensarten. Sind die Ladungen verbraucht, sinken einige Attribute und Fertigkeiten samt Modifikatoren um 2 (mit ∗ markiert)."],
-        ["Zerbrechliche Rüstung","Nachdem der Dustbringer von einem Angriff getroffen wurde, kann der Angreifer {OPP} ausgeben, damit die Shardplate 1 Ladung verliert."],
-        ["Aalglatt","Solange er mindestens 1 Investiture hat, kann der Dustbringer nicht gestreift werden (kein Graze), und Reactive Strikes gegen ihn erhalten einen Nachteil."]
+        ["Strahlenden-Splitterrüstung (4 Ladungen)","Der Staubbringer trägt Splitterrüstung. Bevor er Schaden nimmt, kann er eine Ladung verbrauchen (keine Aktion nötig), um seinen Deflect-Wert gegen diesen Schaden um 10 zu erhöhen. Solange die Rüstung Ladungen hat, erhalten alle Investierten Proben gegen ihn einen Nachteil, und ihr Deflect gilt gegen alle Schadensarten. Sind die Ladungen verbraucht, sinken einige Attribute und Fertigkeiten samt Modifikatoren um 2 (mit ∗ markiert)."],
+        ["Zerbrechliche Rüstung","Nachdem der Staubbringer von einem Angriff getroffen wurde, kann der Angreifer {OPP} ausgeben, damit die Splitterrüstung 1 Ladung verliert."],
+        ["Aalglatt","Solange er mindestens 1 Investitur hat, kann der Staubbringer nicht gestreift werden (kein Graze), und Reactive Strikes gegen ihn erhalten einen Nachteil."]
       ],
       akt:[
-        ["Strike: Shardblade","A1","Angriff +10∗, Reichweite 5 Fuß, ein Ziel. **Graze:** 11 (2W10) Geist-Schaden. **Hit:** 21 (2W10 + 10) Geist-Schaden, und der Dustbringer kann 1 Focus ausgeben, um Disengage als {FREI} zu nutzen."],
+        ["Strike: Splitterklinge","A1","Angriff +10∗, Reichweite 5 Fuß, ein Ziel. **Graze:** 11 (2W10) Geist-Schaden. **Hit:** 21 (2W10 + 10) Geist-Schaden, und der Staubbringer kann 1 Focus ausgeben, um Disengage als {FREI} zu nutzen."],
         ["Strike: Kurzbogen","A1","Angriff +10∗, Distanz 80/320 Fuß, ein Ziel. **Graze:** 3 (1W6) Keen-Schaden. **Hit:** 13 (1W6 + 10) Keen-Schaden."],
-        ["Zersetzende Berührung (Kostet 1 Investiture)","A1","Angriff +9 gegen spirituelle Verteidigung, Reichweite 20 Fuß, ein Ziel. **Graze:** 16 (3W10) Geist-Schaden. **Hit:** 25 (3W10 + 9) Geist-Schaden, und das Ziel muss eine Agility-Probe gegen SG 16 bestehen, sonst rostet und zerfällt seine Rüstung, deren Deflect-Wert dauerhaft um 1 sinkt. Mit passendem Material lässt sie sich in der Downtime reparieren."],
-        ["Flammenstoß (Kostet 2 Investiture)","A2","Feuerschwall: 6 (1W12) Energie-Schaden an jedem Charakter im Umkreis von 20 Fuß, unbeaufsichtigte Gegenstände fangen Feuer. Für je 1 Focus trifft ein Funkenregen einen Feind im Umkreis von 30 Fuß; jedes Ziel muss eine Agility-Probe gegen SG 16 bestehen oder verliert in seinem nächsten Zug ein {A1}."],
-        ["Erodierende Flucht (Kostet 1 Investiture)","A1","Der Dustbringer wählt sich oder einen Verbündeten in Reichweite und beendet dort einen Zustand, der Immobilized, Restrained oder einen Nachteil auf eine körperliche Probe bewirkt."],
-        ["Regenerate (Kostet 1 Investiture)","FREI","Der Dustbringer erhält 7 (1W6 + 4) Gesundheit zurück, auch wenn er Unconscious oder anderweitig handlungsunfähig ist."],
-        ["Gleiten (Kostet 1 Focus)","FREI","Der Dustbringer bewegt sich bis zu seiner Bewegungsrate."]
+        ["Zersetzende Berührung (Kostet 1 Investitur)","A1","Angriff +9 gegen spirituelle Verteidigung, Reichweite 20 Fuß, ein Ziel. **Graze:** 16 (3W10) Geist-Schaden. **Hit:** 25 (3W10 + 9) Geist-Schaden, und das Ziel muss eine Agility-Probe gegen SG 16 bestehen, sonst rostet und zerfällt seine Rüstung, deren Deflect-Wert dauerhaft um 1 sinkt. Mit passendem Material lässt sie sich in der Downtime reparieren."],
+        ["Flammenstoß (Kostet 2 Investitur)","A2","Feuerschwall: 6 (1W12) Energie-Schaden an jedem Charakter im Umkreis von 20 Fuß, unbeaufsichtigte Gegenstände fangen Feuer. Für je 1 Focus trifft ein Funkenregen einen Feind im Umkreis von 30 Fuß; jedes Ziel muss eine Agility-Probe gegen SG 16 bestehen oder verliert in seinem nächsten Zug ein {A1}."],
+        ["Erodierende Flucht (Kostet 1 Investitur)","A1","Der Staubbringer wählt sich oder einen Verbündeten in Reichweite und beendet dort einen Zustand, der Immobilized, Restrained oder einen Nachteil auf eine körperliche Probe bewirkt."],
+        ["Regenerate (Kostet 1 Investitur)","FREI","Der Staubbringer erhält 7 (1W6 + 4) Gesundheit zurück, auch wenn er Unconscious oder anderweitig handlungsunfähig ist."],
+        ["Gleiten (Kostet 1 Focus)","FREI","Der Staubbringer bewegt sich bis zu seiner Bewegungsrate."]
       ],
-      oc:["Ein Feind kann {OPP} ausgeben, damit der Dustbringer bis zum Ende seines nächsten Zuges weder Flammenstoß noch Regenerate nutzen kann.","Der SL kann {KOMP} aus der Probe eines Feindes ausgeben, damit Zersetzende Berührung und Gleiten bis zum Ende des nächsten Zuges des Dustbringers keine Investiture kosten."]},
-    {t:"box", h:"Taktik: Dustbringer", b:[
-      "Ein Dustbringer des **Zweiten Ideals** zieht eine Schneise der Zerstörung in den Nahkampf und wieder hinaus: Er gleitet heran, schlägt mit dem Seitschwert zu und löst sich wieder. Gegen Gruppen setzt er vor allem Flammenstoß ein, Zersetzende Berührung schwächt robustere Feinde. Er verwüstet ein Gebiet und ist schwer zu stellen – dafür sorgt Erodierende Flucht.",
-      "Nach dem nächsten Eid wird ein Dustbringer des **Dritten Ideals** stärker, besser im Surgebinding und kann eine Shardblade führen.",
-      "Als vollwertiger Knight Radiant des **Vierten Ideals** ist er noch mächtiger und hat einen Schwarm Gravitationspren, den er als Shardplate beschwören kann."
+      oc:["Ein Feind kann {OPP} ausgeben, damit der Staubbringer bis zum Ende seines nächsten Zuges weder Flammenstoß noch Regenerate nutzen kann.","Der SL kann {KOMP} aus der Probe eines Feindes ausgeben, damit Zersetzende Berührung und Gleiten bis zum Ende des nächsten Zuges des Staubbringers keine Investitur kosten."]},
+    {t:"box", h:"Taktik: Staubbringer", b:[
+      "Ein Staubbringer des **Zweiten Ideals** zieht eine Schneise der Zerstörung in den Nahkampf und wieder hinaus: Er gleitet heran, schlägt mit dem Seitschwert zu und löst sich wieder. Gegen Gruppen setzt er vor allem Flammenstoß ein, Zersetzende Berührung schwächt robustere Feinde. Er verwüstet ein Gebiet und ist schwer zu stellen – dafür sorgt Erodierende Flucht.",
+      "Nach dem nächsten Eid wird ein Staubbringer des **Dritten Ideals** stärker, besser im Wogenbinden und kann eine Splitterklinge führen.",
+      "Als vollwertiger Strahlender Ritter des **Vierten Ideals** ist er noch mächtiger und hat einen Schwarm Gravitationsprengsel, den er als Splitterrüstung beschwören kann."
     ]}
   ]}
 ]);

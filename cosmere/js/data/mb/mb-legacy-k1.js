@@ -196,7 +196,7 @@ COS.kap("mb", {
     {t:"h4", x:"C13: Lagerhaus"},
     "Hier lagern Importwaren – und manche Leichen im Keller der Wenigen, wörtlich wie im übertragenen Sinn. Eine Tür in der Ostwand führt unauffällig in eine Gasse.",
     {t:"vl", x:"Die Plattform rastet ein und gibt den Blick auf ein stilles Lagerhaus frei. Eine einzelne Fackel brennt in einem eisernen Halter. Stoffballen und Regale werfen knorrige Schatten über Kistenstapel. An der Nordwand liegen nebeneinander zwei sechs Fuß lange Holzkisten, eine davon angelehnt offen."},
-    "Die Kisten enthalten die Leichen von Idren Seeris (er) und Annite Urbain (sie), adligen Mistings, die sich für das Gitterwerk der Stachel opferten – konserviert, in feinen Kleidern, Goldflocken auf den geschlossenen Lidern. Zwischen den spröden Fingern des Mannes steckt ein Brief an Lord Idren Seeris (Handout „Brief an Idren“):",
+    "Die Kisten enthalten die Leichen von Idren Seeris (er) und Annite Urbain (sie), adligen Nebelinge, die sich für das Gitterwerk der Stachel opferten – konserviert, in feinen Kleidern, Goldflocken auf den geschlossenen Lidern. Zwischen den spröden Fingern des Mannes steckt ein Brief an Lord Idren Seeris (Handout „Brief an Idren“):",
     {t:"vl", x:"Idren,\ndu musst dich Vadileks Launen und seinem verdammten System nicht beugen. Er weiß vieles, aber den Wert eines Mannes kann er weder messen noch beurteilen. Du musst die Welt nicht „neu erschaffen“ oder „geschmiedet“ werden. Verlass Urteau. Es ist keine Schande und kein Versagen, das Überleben zu wählen. Komm nach Hause.\n– Dein Vater"},
     "Haben die SC das Lagerhaus erkundet, drängt Enge zum Aufbruch."
   ]},

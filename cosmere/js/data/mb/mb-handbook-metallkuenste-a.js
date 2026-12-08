@@ -23,16 +23,16 @@
   // Tabelle: [Wirkung, Name, Einordnung]
   var T = [
     ["eisen","iron","Eisen","Iron",["Zieht Metall in der Nähe heran","Lurcher","Physisch · extern · Pulling"],["Speichert Gewicht","Skimmer","Physisch · rein"]],
-    ["stahl","steel","Stahl","Steel",["Stößt Metall in der Nähe weg","Coinshot","Physisch · extern · Pushing"],["Speichert körperliches Tempo","Steelrunner","Physisch · Legierung"]],
-    ["zinn","tin","Zinn","Tin",["Schärft deine Sinne","Tineye","Physisch · intern · Pulling"],["Speichert Sinne","Windwhisperer","Physisch · rein"]],
+    ["stahl","steel","Stahl","Steel",["Stößt Metall in der Nähe weg","Münzwerfer","Physisch · extern · Pushing"],["Speichert körperliches Tempo","Steelrunner","Physisch · Legierung"]],
+    ["zinn","tin","Zinn","Tin",["Schärft deine Sinne","Zinnauge","Physisch · intern · Pulling"],["Speichert Sinne","Windwhisperer","Physisch · rein"]],
     ["weissblech","pewter","Weißblech","Pewter",["Steigert deine körperlichen Fähigkeiten","Pewterarm/Thug","Physisch · intern · Pushing"],["Speichert Kraft","Brute","Physisch · Legierung"]],
     ["zink","zinc","Zink","Zinc",["Entfacht die Gefühle anderer","Rioter","Mental · extern · Pulling"],["Speichert geistiges Tempo","Sparker","Kognitiv · rein"]],
     ["messing","brass","Messing","Brass",["Dämpft die Gefühle anderer","Soother","Mental · extern · Pushing"],["Speichert Wärme","Firesoul","Kognitiv · Legierung"]],
     ["kupfer","copper","Kupfer","Copper",["Verbirgt Invested Arts in der Nähe","Smoker/Coppercloud","Mental · intern · Pulling"],["Speichert Erinnerungen","Archivist","Kognitiv · rein"]],
-    ["bronze","bronze","Bronze","Bronze",["Spürt den Einsatz von Invested Arts auf","Seeker","Mental · intern · Pushing"],["Speichert Wachheit","Sentry","Kognitiv · Legierung"]],
-    ["chrom","chromium","Chrom","Chromium",["Löscht die Investiture-Reserven anderer","Leecher","Verstärkung · extern · Pulling {ERA2}"],["Speichert spirituelles Fortune","Spinner","Spirituell · rein {ERA2}"]],
+    ["bronze","bronze","Bronze","Bronze",["Spürt den Einsatz von Invested Arts auf","Sucher","Mental · intern · Pushing"],["Speichert Wachheit","Sentry","Kognitiv · Legierung"]],
+    ["chrom","chromium","Chrom","Chromium",["Löscht die Investitur-Reserven anderer","Leecher","Verstärkung · extern · Pulling {ERA2}"],["Speichert spirituelles Fortune","Spinner","Spirituell · rein {ERA2}"]],
     ["nicrosil","nicrosil","Nicrosil","Nicrosil",["Entlädt die Invested-Effekte anderer schlagartig","Nicroburst","Verstärkung · extern · Pushing {ERA2}"],["Speichert Invested-Fähigkeiten","Soulbearer","Spirituell · Legierung {ERA2}"]],
-    ["aluminium","aluminum","Aluminium","Aluminum",["Löscht deine eigene Investiture-Reserve","Aluminum Gnat/Void","Verstärkung · intern · Pulling {ERA2}"],["Speichert spirituelle Identity","Trueself","Spirituell · rein {ERA2}"]],
+    ["aluminium","aluminum","Aluminium","Aluminum",["Löscht deine eigene Investitur-Reserve","Aluminum Gnat/Void","Verstärkung · intern · Pulling {ERA2}"],["Speichert spirituelle Identity","Trueself","Spirituell · rein {ERA2}"]],
     ["duralumin","duralumin","Duralumin","Duralumin",["Entlädt deine eigenen Invested-Effekte schlagartig","Duralumin Gnat","Verstärkung · intern · Pushing {ERA2}"],["Speichert spirituelle Connection","Connector","Spirituell · Legierung {ERA2}"]],
     ["cadmium","cadmium","Cadmium","Cadmium",["Erzeugt eine Blase verlangsamter Zeit","Pulser","Zeitlich · extern · Pulling {ERA2}"],["Speichert Atem","Gasper","Hybrid · rein {ERA2}"]],
     ["bendalloy","bendalloy","Bendalloy","Bendalloy",["Erzeugt eine Blase beschleunigter Zeit","Slider","Zeitlich · extern · Pushing {ERA2}"],["Speichert Nahrung","Subsumer","Hybrid · Legierung {ERA2}"]],
@@ -50,7 +50,7 @@
       { id: "uebersicht", t: "Übersicht", voll: 1, b: [{t:"kueb", art:"kopf", h:"Die Metallkünste", x:"Zu jedem Metall gehören eine Allomantische und eine Feruchemische Kraft.", c:"226,197,138", bg:"gal/mb-handbook/full/s199-metallic-arts-allomancy-01"}, {t:"mrad", m:R}, {t:"kueb", art:"metalle", nur:["haemalurgie"]}]},
       { id: "ueber", t: "Die Metalle von Scadrial", p: 161, b: [
         {t:"glos", sp:3, x:[
-          ["Allomantie","Du schluckst ein Metall und verbrennst es. Die Investiture daraus erzeugt eine Wirkung, die je nach Metall auf dich oder auf deine Umgebung zielt."],
+          ["Allomantie","Du schluckst ein Metall und verbrennst es. Die Investitur daraus erzeugt eine Wirkung, die je nach Metall auf dich oder auf deine Umgebung zielt."],
           ["Feruchemie","Du speicherst eine Eigenschaft in einem Metalmind und schwächst dich dabei. Später zapfst du sie an und steigerst dich dafür umso stärker."],
           ["Hämalurgie","Metallstacheln rauben einem Opfer eine Eigenschaft oder Kraft, meist tödlich, und verleihen sie einem neuen Träger. SC nutzen sie nur als Belohnung (Kap. 8)."]
         ]},
@@ -61,7 +61,7 @@
       { id: "regeln", t: "Metallkünste nutzen", p: 161, b: [
         "Eine Allomantische Kraft ist eine **Burn**-Action. Eine Feruchemische Kraft hat zwei Actions: **Store** speichert die Eigenschaft, **Tap** ruft sie ab. Talente aus dem Baum der Kraft erweitern sie, wählbar erst nach dem passenden Metalborn-Ziel. Die Regeln bilden nur ab, was die Menschen der jeweiligen Ära wissen; kreative Einsätze sind ausdrücklich erwünscht.",
         {t:"spalten", x:[[
-          {t:"box", h:"Nascente Kräfte", b:["Vor dem Metalborn-Ziel gibt es nur kleine erzählerische Effekte, nach Ermessen der SL:", {t:"ul", x:["**Bewusst:** Use a Skill mit Allomancy oder Feruchemy für eine begrenzte Wirkung.","**Instinktiv:** {OPP} für eine abgeschwächte Version.","**Versehentlich:** eine Complication als Kraft, die zur Unzeit losgeht.","**Geübt:** in der Downtime gefahrlos üben."]}, "Allomantie braucht mindestens 1 Investiture und darf nicht Depleted sein. Feruchemie braucht Berührung mit genug passendem Metall, speichert aber keine Ladungen."]}
+          {t:"box", h:"Nascente Kräfte", b:["Vor dem Metalborn-Ziel gibt es nur kleine erzählerische Effekte, nach Ermessen der SL:", {t:"ul", x:["**Bewusst:** Use a Skill mit Allomantie oder Ferrochemie für eine begrenzte Wirkung.","**Instinktiv:** {OPP} für eine abgeschwächte Version.","**Versehentlich:** eine Complication als Kraft, die zur Unzeit losgeht.","**Geübt:** in der Downtime gefahrlos üben."]}, "Allomantie braucht mindestens 1 Investitur und darf nicht Depleted sein. Feruchemie braucht Berührung mit genug passendem Metall, speichert aber keine Ladungen."]}
         ],[
           {t:"h4", x:"Skalierung"},
           "Mit deinen Rängen im Invested Skill wachsen **Limit** (höchste Ausgabe für eine Wirkung), **Würfel** (Schaden, Heilung) und **Reichweite** (ohne Sichtlinie, durch Hindernisse).",
@@ -88,8 +88,8 @@
         {t:"dl", x:[
           ["Gewöhnlich","Alle physischen und mentalen Metalle, in beiden Ären leicht zu bekommen."],
           ["Selten","Verstärkungs-, Zeit- und Gottmetalle: einzeln kaufen oder als Belohnung einen festen Vorrat sichern (Kap. 5)."],
-          ["Gottmetalle","Verkörperte Macht der Shards. Ära 1: Lerasium (Preservation) und Atium (Ruin). Ära 2: Harmonium (Harmony), dazu Trellium."],
-          ["Ende von Ära 1","Aluminium, Elektrum und Gold-Mistings werden nach dem Sturz des Obersten Herrschers bekannt, Duralumin wird entdeckt."],
+          ["Gottmetalle","Verkörperte Macht der Splitter. Ära 1: Lerasium (Bewahr) und Atium (Ruin). Ära 2: Harmonium (Harmony), dazu Trellium."],
+          ["Ende von Ära 1","Aluminium, Elektrum und Gold-Nebelinge werden nach dem Sturz des Obersten Herrschers bekannt, Duralumin wird entdeckt."],
           ["Ära 2","Die Gottmetalle von Ära 1 sind verloren; Bendalloy, Cadmium, Chrom, Harmonium und Nicrosil sind entdeckt."]
         ]}
       ]}

@@ -24,7 +24,7 @@ COS.abs("mb", "pfade", [
     "Wenn du dich von den Mistborn-Romanen inspirieren lassen möchtest, findest du hier Builds für ikonische Hunter-Charaktere.",
     {t:"raster", sp:3, x:[
       {t:"karte", n:"Hauskundschafter", k:"Hunter-Build {ERA1}", b:[
-        "Wenn Adelshäuser miteinander kämpfen, ist es von höchster Bedeutung, so viel wie möglich über die Unternehmungen der Rivalen zu wissen – von ihren Verstecken bis zur Analyse ihrer Verhaltensmuster. Hauskundschafter folgen geschickt Mistings und anderen Agenten des Hauses, sammeln wichtige Informationen, planen (und umgehen) raffinierte Fallen und überleben lange genug, um ihre Erkenntnisse den Hausoberhäuptern zu überbringen.",
+        "Wenn Adelshäuser miteinander kämpfen, ist es von höchster Bedeutung, so viel wie möglich über die Unternehmungen der Rivalen zu wissen – von ihren Verstecken bis zur Analyse ihrer Verhaltensmuster. Hauskundschafter folgen geschickt Nebelinge und anderen Agenten des Hauses, sammeln wichtige Informationen, planen (und umgehen) raffinierte Fallen und überleben lange genug, um ihre Erkenntnisse den Hausoberhäuptern zu überbringen.",
         "**Einen Hauskundschafter bauen.** Wähle menschliche Abstammung und die Cultural-Expertises Luthadel und High Society. Beginne mit hohem Awareness und entweder hohem Intellect oder Speed. Zusätzlich zum Perception-Skill-Rang aus Hunter steckst du je 1 Rang in Agility, Deduction, Stealth und Survival.",
         "Wähle zusätzlich zum Talent Seek Quarry (Hunter Key) dank deiner menschlichen Abstammung das Talent Deadly Trap in der Spezialisierung Tracker. Wähle schließlich die Startausrüstung Courtier oder Underworld.",
         "Arbeite beim Levelaufstieg auf das Talent Hunter’s Edge hin und erwäge Talente aus der Spezialisierung Investigator des Agent, um die Bewegungen feindlicher Agenten zu verfolgen."
@@ -52,19 +52,19 @@ COS.abs("mb", "pfade", [
 
     {t:"spezkopf", id:"hu-hazekiller", n:"Hazekiller", k:"Hunter-Spezialisierung · empfohlen für {ERA1}"},
     {t:"ttree", n:"Hunter – Hazekiller", cols:2, rh:158, x:[
-      {id:"hu-seek-allomancer", n:"Seek Allomancer", akt:"REAKT", vor:"Perception 1+", b:"Gib 1 Focus aus, um ein Investiture ausgebendes Ziel zu deiner Quarry zu machen. Außerdem verdoppelt sich deine Sinnesreichweite, solange eine feindliche Quarry innerhalb von 200 Fuß ist.", r:0, c:0},
+      {id:"hu-seek-allomancer", n:"Seek Allomancer", akt:"REAKT", vor:"Perception 1+", b:"Gib 1 Focus aus, um ein Investitur ausgebendes Ziel zu deiner Quarry zu machen. Außerdem verdoppelt sich deine Sinnesreichweite, solange eine feindliche Quarry innerhalb von 200 Fuß ist.", r:0, c:0},
       {id:"hu-hazekiller-weaponry", n:"Hazekiller Weaponry", akt:"PASSIV", b:"Erhalte eine Expertise für eine Waffe oder Munitions Crafting. Waffen, die Invested Arts kontern, erhalten das Merkmal Quickdraw und richten zusätzlichen Schaden in Höhe deiner Ränge in Insight an.", r:0, c:1},
       {id:"hu-collected", n:"Collected", akt:"PASSIV", b:"Erhöhe deine Cognitive und Spiritual Defense um 2.", r:1, c:0, von:["hu-seek-allomancer"]},
       {id:"hu-delicate-touch", n:"Delicate Touch", akt:"PASSIV", vor:"Perception 2+", b:"Ignoriere das Merkmal Fragile. Deine Opportunity-Reichweite steigt bei Fragile Waffen um 2.", r:1, c:1, von:["hu-hazekiller-weaponry"]},
       {id:"hu-two-steps-ahead", n:"Two Steps Ahead", akt:"PASSIV", vor:"Perception 2+", b:"Solange deine feindliche Quarry in Reichweite ist, kannst du nicht gestreift werden, und deine Quarry muss zum Disengage zusätzlich {A1} ausgeben.", r:2, c:0, von:["hu-collected","hu-extinguish"], oder:true},
-      {id:"hu-extinguish", n:"Extinguish", akt:"REAKT", vor:"Insight 3+", b:"Führe einen Reactive Strike aus, bevor deine Quarry Investiture erholt. Bei Hit oder Graze erholt sie nur halb so viel und ist Stunned.", r:2, c:1, von:["hu-delicate-touch","hu-two-steps-ahead"], oder:true},
+      {id:"hu-extinguish", n:"Extinguish", akt:"REAKT", vor:"Insight 3+", b:"Führe einen Reactive Strike aus, bevor deine Quarry Investitur erholt. Bei Hit oder Graze erholt sie nur halb so viel und ist Stunned.", r:2, c:1, von:["hu-delicate-touch","hu-two-steps-ahead"], oder:true},
       {id:"hu-reckless-ferocity", n:"Reckless Ferocity", akt:"A2", b:"Führe zwei Nahkampf-Waffenangriffe gegen Physical aus. Der zweite Angriff erhält einen Nachteil.", r:3, c:0, von:["hu-two-steps-ahead"]},
       {id:"hu-foresight", n:"Foresight", akt:"PASSIV", vor:"Perception 3+", b:"Erhalte in jedem Zug eine zusätzliche {REAKT}.", r:3, c:1, von:["hu-extinguish"]}
     ]},
     "Die folgenden Talente stehen hier in der Reihenfolge des Talentbaums und gehören im Hunter-Talentbaum zur Spezialisierung Hazekiller.",
     {t:"raster", sp:2, x:[
       {t:"talent", id:"hu-seek-allomancer", n:"Seek Allomancer", akt:"REAKT", vor:"Voraussetzung: Perception 1+; Key Talent Seek Quarry", fl:"Enthüllt sich ein Allomant, kommt dein Adrenalin in Wallung und schärft deine Sinne, während du seine Bewegungen und Techniken studierst.", b:[
-        "Nachdem ein Charakter, den du wahrnehmen kannst, Investiture ausgegeben hat, kannst du, wenn du dir dessen bewusst bist, diese Reaction nutzen und 1 Focus ausgeben, um ihn zu deiner Quarry zu machen.",
+        "Nachdem ein Charakter, den du wahrnehmen kannst, Investitur ausgegeben hat, kannst du, wenn du dir dessen bewusst bist, diese Reaction nutzen und 1 Focus ausgeben, um ihn zu deiner Quarry zu machen.",
         "Außerdem verdoppelt sich, nachdem du dieses Talent erworben hast, deine Sinnesreichweite, solange sich eine Quarry, die dein Feind ist, innerhalb von 200 Fuß um dich befindet."
       ]},
       {t:"talent", id:"hu-hazekiller-weaponry", n:"Hazekiller Weaponry", akt:"PASSIV", vor:"Voraussetzung: Key Talent Seek Quarry", fl:"Kugeln sind nicht immer, was sie scheinen. Du hast Messer und Munition sorgfältig präpariert, um dreiste Allomanten zu überlisten, die aus Instinkt handeln.", b:[
@@ -81,7 +81,7 @@ COS.abs("mb", "pfade", [
         "Solange sich deine Quarry, die dein Feind ist, in deiner Reichweite befindet, kannst du von feindlichen Angriffen nicht gestreift werden, und deine Quarry muss zum Disengage zusätzlich {A1} ausgeben."
       ]},
       {t:"talent", id:"hu-extinguish", n:"Extinguish", akt:"REAKT", vor:"Voraussetzung: Insight 3+; Talent Delicate Touch oder Talent Two Steps Ahead", fl:"Du weißt, dass die Chancen von Anfang an gegen dich standen, doch das ungleiche Spielfeld weckt in dir einen Kampfgeist, der sich nicht leicht niederringen lässt.", b:[
-        "Bevor deine Quarry in deiner Reichweite Investiture erholt, kannst du die Reaction Reactive Strike gegen sie nutzen, als hätte sie deine Reichweite freiwillig verlassen. Triffst oder streifst du sie mit diesem Angriff, erholt sie nur halb so viel Investiture und ist bis zum Ende ihres nächsten Zugs Stunned."
+        "Bevor deine Quarry in deiner Reichweite Investitur erholt, kannst du die Reaction Reactive Strike gegen sie nutzen, als hätte sie deine Reichweite freiwillig verlassen. Triffst oder streifst du sie mit diesem Angriff, erholt sie nur halb so viel Investitur und ist bis zum Ende ihres nächsten Zugs Stunned."
       ]},
       {t:"talent", id:"hu-reckless-ferocity", n:"Reckless Ferocity", akt:"A2", vor:"Voraussetzung: Talent Two Steps Ahead", fl:"Nachdem dein Angriff gelandet ist, schlägst du ohne Zögern erneut zu. Gegen einen verwundeten Feind ist selbst ein schlampiger Angriff einen Versuch wert.", b:[
         "Führe zwei Nahkampf-Waffenangriffe gegen die Physical Defense eines Ziels aus. Der zweite Angriff erhält einen Nachteil."
@@ -93,7 +93,7 @@ COS.abs("mb", "pfade", [
 
     {t:"spezkopf", id:"hu-sharpshooter", n:"Sharpshooter", k:"Hunter-Spezialisierung · empfohlen für {ERA2}"},
     {t:"ttree", n:"Hunter – Sharpshooter", cols:2, rh:150, x:[
-      {id:"hu-sharp-eye", n:"Sharp Eye", akt:"SPEZ", vor:"Perception 1+", b:"Beobachte ein Ziel, dann teste Perception gegen Cognitive, um sein niedrigstes Attribut, seine niedrigste Defense oder zu erfahren, ob sein Health, Focus oder Investiture unter der Hälfte liegt.", r:0, c:0},
+      {id:"hu-sharp-eye", n:"Sharp Eye", akt:"SPEZ", vor:"Perception 1+", b:"Beobachte ein Ziel, dann teste Perception gegen Cognitive, um sein niedrigstes Attribut, seine niedrigste Defense oder zu erfahren, ob sein Health, Focus oder Investitur unter der Hälfte liegt.", r:0, c:0},
       {id:"hu-fire-discipline", n:"Fire Discipline", akt:"SPEZ", b:"Erhalte eine Expertise für eine Loaded Waffe und für Crossbow Maintenance oder Gun Maintenance. Verfehlt deine Loaded Waffe, streife ohne Focus-Ausgabe.", r:0, c:1},
       {id:"hu-steady-aim", n:"Steady Aim", akt:"A1", vor:"Agility 1+", b:"Erhöhe deine Waffenreichweite um die Hälfte und richte zusätzlichen Schaden in Höhe deiner Ränge in Perception an.", r:1, c:0, von:["hu-sharp-eye"]},
       {id:"hu-deft-drop", n:"Deft Drop", akt:"A1", vor:"Agility 1+", b:"Steige ab und wirf dich Prone, dann nutze Ready oder lade deine Waffe nach.", r:1, c:1, von:["hu-fire-discipline"]},
@@ -106,7 +106,7 @@ COS.abs("mb", "pfade", [
     {t:"raster", sp:2, x:[
       {t:"talent", id:"hu-sharp-eye", n:"Sharp Eye", akt:"SPEZ", vor:"Voraussetzung: Perception 1+; Key Talent Seek Quarry", fl:"Dein geübtes Auge erkennt Stärken und Schwächen deiner Feinde – besonders deiner erwählten Quarry.", b:[
         "Nachdem du deine Quarry für {A1} beobachtet hast oder einen anderen Charakter mindestens 1 Minute lang, lege einen Perception-Test gegen seine Cognitive Defense ab. Bei einem Erfolg erfährst du eines der Folgenden nach deiner Wahl:",
-        {t:"ul", x:["Den niedrigsten Attributswert des Ziels.","Die niedrigste Defense des Ziels.","Ob das Ziel mehr als die Hälfte seines maximalen Health, Focus oder Investiture verloren hat (wähle eines)."]}
+        {t:"ul", x:["Den niedrigsten Attributswert des Ziels.","Die niedrigste Defense des Ziels.","Ob das Ziel mehr als die Hälfte seines maximalen Health, Focus oder Investitur verloren hat (wähle eines)."]}
       ]},
       {t:"talent", id:"hu-fire-discipline", n:"Fire Discipline", akt:"SPEZ", vor:"Voraussetzung: Key Talent Seek Quarry", fl:"Du weißt, wie man Projektilwaffen sicher und präzise führt und wartet.", b:[
         "Einmal pro Round kannst du, wenn du mit einem Angriff mit einer Loaded Waffe verfehlst, ein Ziel dieses Angriffs streifen, ohne Focus auszugeben.",

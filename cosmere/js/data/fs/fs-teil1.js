@@ -10,7 +10,7 @@ FS.reg("teil1", {
   grp: ["D","D1","D2","D3","D4"],
   head: [
     {t:"h4", x:"Teil 1 leiten"},
-    "Die Charaktere sind Teil einer Karawane auf dem Weg zu den Zerbrochenen Ebenen, einer vom Krieg zerrissenen Gegend, in der die Alethi gegen ihre Feinde kämpfen, die Listener. Die Listener, von den Alethi Parshendi genannt, sind ein nicht menschliches Volk, das auf den Zerbrochenen Ebenen heimisch ist. Leider hat die korrupte Karawanenführerin Brightlady Ralanat sich mit dem Shardbearer Brightlord Resi verschworen, den Konvoi zu vernichten. Resi ist ein kleiner Adliger im Heer der Thanadals, den der Besitzer der Karawane, Brightlord Adolin Kholin, gedemütigt hat – und nun will Resi Adolin auf Umwegen treffen.",
+    "Die Charaktere sind Teil einer Karawane auf dem Weg zu den Zerbrochenen Ebenen, einer vom Krieg zerrissenen Gegend, in der die Alethi gegen ihre Feinde kämpfen, die Lauscher. Die Lauscher, von den Alethi Parschendi genannt, sind ein nicht menschliches Volk, das auf den Zerbrochenen Ebenen heimisch ist. Leider hat die korrupte Karawanenführerin Hellherrin Ralanat sich mit dem Splitterträger Hellherr Resi verschworen, den Konvoi zu vernichten. Resi ist ein kleiner Adliger im Heer der Thanadals, den der Besitzer der Karawane, Hellherr Adolin Kholin, gedemütigt hat – und nun will Resi Adolin auf Umwegen treffen.",
     "Das Abenteuer beginnt mit einer Erzählszene, die Schauplatz, Karawane und Hinterhalt vorstellt. Danach bietest du den Spielern vier Möglichkeiten an. Jede führt zu einer anderen Szene und verzweigt sich in einzelne Geschichten, mit denen die Spieler festlegen, wie ihr Charakter auf Situationen reagiert – und damit Persönlichkeit und Vorgeschichte schaffen.",
     "Mehrere Spieler dürfen dieselbe Möglichkeit wählen. Spiele immer einen Erzählstrang vollständig durch, bevor du zum nächsten Spieler wechselst, und gib jedem etwa gleich viel Rampenlicht – aber halte die Szenen zügig. Dieser Teil ist ablaufgesteuert und klar umrissen. Er zeigt, wie man für Proben würfelt, und führt in leichtes beschreibendes Rollenspiel ein. Fühlen sich Spieler eingeengt, beruhige sie: In Teil 2 und 3 haben sie viel mehr Freiheit.",
     {t:"h4", x:"Der Charakterbogen"},
@@ -35,11 +35,11 @@ FS.reg("teil1", {
     {t:"h4", x:"Expertise"},
     "Neben Attributen und Fertigkeiten haben Charaktere mehrere Expertises – spezialisiertes Wissen aus persönlicher Erfahrung. Eine Expertise kann die genaue Kenntnis einer Waffenart sein, jahrelanges Studium eines Wissensgebiets oder tiefe Vertrautheit mit einer Kultur. Manche Expertises ergeben sich aus Entscheidungen, andere legt der Spieler selbst fest. Beispiele für Kultur-, Waffen-, Rüstungs- und Alltagsexpertises stehen in Anhang C.",
     {t:"h4", x:"Ziele"},
-    "Auf ihren Reisen durch Roshar wachsen Charaktere nicht nur durch Stufenaufstiege, sondern auch durch persönliche Ziele. Jedes Ziel hat drei Meilenstein-Kästchen für den Fortschritt; meist kann pro Sitzung nur eines abgehakt werden. Nach Abschluss eines Ziels erhält der Charakter Belohnungen: mächtige Gegenstände, Beziehungen oder Fähigkeiten. Mehr dazu in Kapitel 8 des Stormlight Handbook."
+    "Auf ihren Reisen durch Roschar wachsen Charaktere nicht nur durch Stufenaufstiege, sondern auch durch persönliche Ziele. Jedes Ziel hat drei Meilenstein-Kästchen für den Fortschritt; meist kann pro Sitzung nur eines abgehakt werden. Nach Abschluss eines Ziels erhält der Charakter Belohnungen: mächtige Gegenstände, Beziehungen oder Fähigkeiten. Mehr dazu in Kapitel 8 des Sturmlicht-Handbuch."
   ],
 
   tree: [
-    vl("Seit Wochen habt ihr die Windklingen von Kholinar nicht mehr gesehen, als ihr euch dieser Karawane anschlosst und die Reise zu den Zerbrochenen Ebenen begannt. Euer Weg führte euch südlich durch Kholinar und entlang der Thanadal-Grenze, dann weiter nach Osten zu den Kriegslagern. Am Ende eines weiteren langen Tages beschließt Brightlady Ralanat, die adlige Anführerin der Karawane, das Lager in einer nahen Schlucht aufzuschlagen. Ihre steilen Wände versprechen Schutz vor Banditen und vor Großstürmen – den Tempesten, die alle paar Tage über Roshar toben. Die Chulls, pferdegroße Krustentiere, steigen langsam in die Schlucht hinab.\n\nWährend ihr euch einrichtet, hört ihr nur das leise Gespräch der Kholin-Soldaten und das sanfte Klicken dösender Chulls. Auch ihr nickt ein, als ein panischer Wachposten ruft: „Banditen!“\n\nAufgeschreckt eilt ihr in die Lagermitte und seht Speerinfanterie die Ostseite der Schlucht herabströmen. Das sind keine undisziplinierten Banditen. Sie bewegen sich mit militärischer Präzision. Im Westen pfeifen Pfeile auf Zivilisten zu, die ihre Habe umklammern und rennen. Viele fallen, Pfeilschäfte ragen aus ihren Rücken. Fearspren sickern aus dem Boden und bilden violette Lachen um die Stiefel der winzigen Kholin-Truppe, die die Karawane bewacht."),
+    vl("Seit Wochen habt ihr die Windklingen von Kholinar nicht mehr gesehen, als ihr euch dieser Karawane anschlosst und die Reise zu den Zerbrochenen Ebenen begannt. Euer Weg führte euch südlich durch Kholinar und entlang der Thanadal-Grenze, dann weiter nach Osten zu den Kriegslagern. Am Ende eines weiteren langen Tages beschließt Hellherrin Ralanat, die adlige Anführerin der Karawane, das Lager in einer nahen Schlucht aufzuschlagen. Ihre steilen Wände versprechen Schutz vor Banditen und vor Großstürmen – den Tempesten, die alle paar Tage über Roschar toben. Die Chulle, pferdegroße Krustentiere, steigen langsam in die Schlucht hinab.\n\nWährend ihr euch einrichtet, hört ihr nur das leise Gespräch der Kholin-Soldaten und das sanfte Klicken dösender Chulle. Auch ihr nickt ein, als ein panischer Wachposten ruft: „Banditen!“\n\nAufgeschreckt eilt ihr in die Lagermitte und seht Speerinfanterie die Ostseite der Schlucht herabströmen. Das sind keine undisziplinierten Banditen. Sie bewegen sich mit militärischer Präzision. Im Westen pfeifen Pfeile auf Zivilisten zu, die ihre Habe umklammern und rennen. Viele fallen, Pfeilschäfte ragen aus ihren Rücken. Fearsprengsel sickern aus dem Boden und bilden violette Lachen um die Stiefel der winzigen Kholin-Truppe, die die Karawane bewacht."),
     p("Nach dem Vorlesetext stellst du den Spielern die Möglichkeiten der „Wahl in Teil 1“. Hat jeder Spieler A, B, C oder D gewählt, spielst du die Szene eines Spielers durch und kehrst dann zur Wahl zurück. Spiele die Szenen der Reihe nach: erst die Spieler mit A, dann mit B und so weiter. Die meisten Spieler spielen ihre Szene einzeln. Wer D wählt, spielt diese Szene gemeinsam."),
 
     q("w1", "Wahl in Teil 1: Was tust du?", [
@@ -56,7 +56,7 @@ FS.reg("teil1", {
       ], null, "A"),
       o("B · Nach den Menschen sehen, die die Bogenschützen überfallen haben", [], [ref("B")], null, "B"),
       o("C · Eine Waffe greifen und die Speerinfanterie angreifen", [], [ref("C")], null, "C"),
-      o("D · Zur Lagermitte rennen und Brightlady Ralanat suchen", [], [ref("D")], null, "D")
+      o("D · Zur Lagermitte rennen und Hellherrin Ralanat suchen", [], [ref("D")], null, "D")
     ])
   ],
 
@@ -69,11 +69,11 @@ FS.reg("teil1", {
         o("Dolch", ["P:Agent","A:Intellect",{e:"Dolch"}]),
         o("Kurzbogen", ["P:Hunter","A:Awareness",{e:"Kurzbogen"}]),
         o("Kurzspeer", ["P:Warrior","A:Willpower",{e:"Kurzspeer"}], [
-          p("In Alethkar ist ein Speer eine Waffe, die meist Männer der nicht adligen Darkeyes tragen."),
+          p("In Alethkar ist ein Speer eine Waffe, die meist Männer der nicht adligen Dunkelaugen tragen."),
           q("a1c3", "Bist du …", [ o("Alethi?", [{x:"Alethi"}]), o("Fremd?", [{x:"Andere Kultur (siehe Anhang C)"}]) ])
         ]),
         o("Seitenschwert", ["P:Leader","A:Presence",{e:"Seitenschwert"}], [
-          p("In Alethkar ist ein Seitenschwert eine Waffe, die meist Adlige der Lighteyes tragen."),
+          p("In Alethkar ist ein Seitenschwert eine Waffe, die meist Adlige der Hellaugen tragen."),
           q("a1c4", "Bist du …", [ o("Alethi?", [{x:"Alethi"}]), o("Fremd?", [{x:"Andere Kultur (siehe Anhang C)"}]) ])
         ])
       ]),
@@ -98,7 +98,7 @@ FS.reg("teil1", {
     /* ---------------- A2 Spanreed ---------------- */
     A2: [
       fxc("a2x", ["A:Willpower|Presence"]),
-      p("Du greifst deinen Rucksack und ziehst den Spanreed hervor, den du tragen solltest. Du nimmst das dünne Tuch ab und setzt den gespaltenen, mit Stormlight gefüllten Rubin in die Fassung. Der Spanreed erwacht zum Leben, und der Stift beginnt sich zu bewegen, gelenkt von fernen, unsichtbaren Händen."),
+      p("Du greifst deinen Rucksack und ziehst den Spanreed hervor, den du tragen solltest. Du nimmst das dünne Tuch ab und setzt den gespaltenen, mit Sturmlicht gefüllten Rubin in die Fassung. Der Spanreed erwacht zum Leben, und der Stift beginnt sich zu bewegen, gelenkt von fernen, unsichtbaren Händen."),
       q("a2s", "Liest du die Frauenschrift der Alethi, oder ist die Nachricht in Glyphen geschrieben?", [
         o("Frauenschrift", [{x:"Literature"}], null, "Du kneifst die Augen zusammen und liest die scharfen Linien im Chaos um dich herum: „Beeilt Euch. Wir brauchen Eure Expertise in den Kriegslagern.“"),
         o("Glyphen", [{x:"Stormwardens"}], null, "Schnelle Bewegungen ritzen mehrere Glyphen: ein Schiff mit gesetzten Segeln, ein leeres Buch und gekreuzte Speere hinter einer niedrigen Mauer. Du deutest die Nachricht so: „Reise schnell. Große Not. Kriegslager.“")
@@ -107,7 +107,7 @@ FS.reg("teil1", {
         o("Die Kholins, eine ehrenhafte Alethi-Adelsfamilie mit dem König und seinen Beratern.", []),
         o("Die Thanadals, eine intrigante Alethi-Adelsfamilie.", []),
         o("Die Ghostbloods, eine Geheimorganisation mit sehr findigen und vielseitigen Mitgliedern.", []),
-        o("Die Sons of Honor, eine Geheimorganisation, die die Vorin-Kirche wieder an die Macht bringen will.", [])
+        o("Die Söhne der Ehre, eine Geheimorganisation, die die Vorin-Kirche wieder an die Macht bringen will.", [])
       ]),
       q("a2f", "Was wollen sie von dir?", [
         o("Durchsetzung und Einschüchterung.", ["P:Warrior","A:Strength"]),
@@ -161,7 +161,7 @@ FS.reg("teil1", {
     /* ---------------- A4 Fabrial ---------------- */
     A4: [
       fxc("a4x", ["A:Intellect|Willpower"]),
-      p("Du suchst fieberhaft und seufzt erleichtert, als du das kleine Fabrial findest. Es mag einfach sein, hat für dich aber große Bedeutung. Der Edelstein im Drahtgehäuse leuchtet, geladen mit Stormlight."),
+      p("Du suchst fieberhaft und seufzt erleichtert, als du das kleine Fabrial findest. Es mag einfach sein, hat für dich aber große Bedeutung. Der Edelstein im Drahtgehäuse leuchtet, geladen mit Sturmlicht."),
       q("a4w", "Woher hast du dieses Fabrial?", [
         o("Du hast deinem Mentor geholfen, es zu bauen.", ["I:Potential","S:Crafting:2"]),
         o("Du hast es aus einer Karawane geborgen, die ein Großsturm zerstört hatte.", ["I:Remembrance","S:Stealth:2"]),
@@ -204,7 +204,7 @@ FS.reg("teil1", {
         o("Die Standorte von Informanten in einem der Kriegslager.", ["I:Truth","P:Agent"]),
         o("Geschäftsgeheimnisse, die einem Händler in einem der Kriegslager übergeben werden müssen.", ["I:Secrecy","P:Envoy"]),
         o("Späherberichte über Banditenaktivität in den Unclaimed Hills, die den Kholin-Patrouillen in den Kriegslagern übergeben werden müssen.", ["I:Protection","P:Hunter"]),
-        o("Ausbildungs- und Konfliktberichte deines Citylords an einen Highprince in einem der Kriegslager.", ["I:Tenacity","P:Leader"]),
+        o("Ausbildungs- und Konfliktberichte deines Citylords an einen Großprinz in einem der Kriegslager.", ["I:Tenacity","P:Leader"]),
         o("Der letzte Brief eines kranken Elternteils an einen Soldaten, mit dem du ausgebildet wurdest. Du findest ihn in einem der Kriegslager.", ["I:Remembrance","P:Warrior"]),
         o("Baupläne für eine neue Kriegsmaschine, die einem Ingenieur in einem der Kriegslager übergeben werden müssen.", ["I:SelfMastery","P:Scholar"])
       ]),
@@ -234,7 +234,7 @@ FS.reg("teil1", {
       q("a6d", "Nun hast du deinen Kasten. Wohin geht es?", [
         o("Zu den gefallenen Kholin-Karawanensoldaten im Osten.", ["I:Tenacity","S:Athletics:1"], [T("a6d1","Athletics",10,"Beschreibe, wie du medizinische Hilfe leistest.",["R:2"],"Beschreibe, wie und warum du nicht helfen kannst.",[])]),
         o("Zu den gefallenen Zivilisten, die von den Pfeilen aus dem Westen getroffen wurden.", ["I:Protection","S:Agility:1"], [T("a6d2","Agility",10,"Beschreibe, wie du den Pfeilsalven ausweichst und Verletzte in Sicherheit ziehst.",["R:2"],"Beschreibe, wie dich das Kampfgetümmel daran hindert, alle zu retten.",[])]),
-        o("Mehr Verbandsmaterial aus der Karawane holen.", ["I:SelfMastery","S:Deduction:1"], [T("a6d3","Deduction",10,"Du sprintest zu den Wagen und versteckst dich hinter den Chulls, die sich in ihre Schutzpanzer zurückgezogen haben. Du wühlst in den Säcken und findest schwaches Antiseptikum.",[{e:"Antiseptikum (schwach, 5 Dosen)"}],"Du durchsuchst die Wagen, findest aber nichts Brauchbares.",[])]),
+        o("Mehr Verbandsmaterial aus der Karawane holen.", ["I:SelfMastery","S:Deduction:1"], [T("a6d3","Deduction",10,"Du sprintest zu den Wagen und versteckst dich hinter den Chulle, die sich in ihre Schutzpanzer zurückgezogen haben. Du wühlst in den Säcken und findest schwaches Antiseptikum.",[{e:"Antiseptikum (schwach, 5 Dosen)"}],"Du durchsuchst die Wagen, findest aber nichts Brauchbares.",[])]),
         o("Die Umstehenden organisieren, damit sie die Verwundeten in den Schutz der Wagen bringen.", ["I:Freedom","S:Leadership:1"], [T("a6d4","Leadership",10,"Beschreibe, wie du die Nichtkämpfer um dich organisierst.",["R:2"],"Du sammelst eine kleine Gruppe Nichtkämpfer um dich, doch die Kämpfe sind zu heftig, um an einem Ort zu bleiben.",[]),fxc("a6e",[{e:"Chirurgisches Besteck"}])])
       ]),
       E1
@@ -244,10 +244,10 @@ FS.reg("teil1", {
     B: [
       p("Einige Händler, die sich der Karawane erst gestern des Schutzes wegen angeschlossen haben, liegen am Boden festgenagelt, die Körper von Pfeilen durchlöchert – Pfeilen mit braun-roten Federn."),
       q("b0", "Erkennst du die Farben der Pfeile?", [
-        o("Ja.", [{x:"Alethi"}], null, "Das sind die Farben von Highprince Thanadal. Thanadal ist ein Rivale von Brightlord Adolin, dem Besitzer eurer Karawane."),
+        o("Ja.", [{x:"Alethi"}], null, "Das sind die Farben von Großprinz Thanadal. Thanadal ist ein Rivale von Hellherr Adolin, dem Besitzer eurer Karawane."),
         o("Nein.", [{x:"Andere Kultur (siehe Anhang C)"}])
       ]),
-      p("Einst kostbare Pakete liegen verstreut, ihr Inhalt über den Boden verschüttet. Eine der Händlerinnen, eine Thaylen-Frau, liegt auf der Seite und hustet Blut auf ihr leuchtend orangefarbenes Kleid. „Helft mir …“, sagt sie verzweifelt, Blut rinnt aus ihrem Mundwinkel. Violette Fearspren-Kügelchen winden sich um sie und den Pfeil in ihrem Rücken. Bevor du handeln kannst, ruft eine Stimme vom Kamm: „Bogenschützen, bereit!“"),
+      p("Einst kostbare Pakete liegen verstreut, ihr Inhalt über den Boden verschüttet. Eine der Händlerinnen, eine Thaylen-Frau, liegt auf der Seite und hustet Blut auf ihr leuchtend orangefarbenes Kleid. „Helft mir …“, sagt sie verzweifelt, Blut rinnt aus ihrem Mundwinkel. Violette Fearsprengsel-Kügelchen winden sich um sie und den Pfeil in ihrem Rücken. Bevor du handeln kannst, ruft eine Stimme vom Kamm: „Bogenschützen, bereit!“"),
       q("b1", "Was tust du?", [
         o("Der Frau helfen?", [], [ref("B1")], null, "B1"),
         o("Greifen, was am Boden liegt, und rennen, bevor du das nächste Ziel bist?", [], [ref("B2")], null, "B2"),
@@ -316,13 +316,13 @@ FS.reg("teil1", {
           T("b2a2","Agility",10,"Beschreibe, wie du schnell oder behutsam ein weiteres Paket birgst. Was enthält es?",[],"Die Pfeile fallen mit Wut, und du musst umkehren und Deckung suchen, bevor du an die verstreuten Pakete kommst.",["R:-1"]),
           q("b2z", "Was enthält das zweite Paket? (nur bei Erfolg)", [
             o("Einen großen Klumpen hellen, glänzenden Metalls, sorgsam in Stoff gewickelt.", ["P:Scholar",{e:"Klumpen hellen Metalls"}]),
-            o("Den Stabkopf eines Ardents, per Soulcasting in Kristall verwandelt.", ["P:Envoy",{e:"Ardent-Stabkopf aus Kristall"}]),
+            o("Den Stabkopf eines Feuerer, per Seelengießen in Kristall verwandelt.", ["P:Envoy",{e:"Feuerer-Stabkopf aus Kristall"}]),
             o("Einen Sack Ridgebark, eine Medizin.", ["P:Scholar",{e:"Sack Ridgebark"}]),
             o("Eine Flasche Mudbeer.", ["P:Envoy",{e:"Flasche Mudbeer"}])
           ])
         ])
       ]),
-      p("Du suchst Schutz vor dem Pfeilhagel, und mehrere Zivilisten drängen sich hinter dich – und bringen damit alle in Gefahr –, während sich schwarze Kreuze aus Anxietyspren um euch winden."),
+      p("Du suchst Schutz vor dem Pfeilhagel, und mehrere Zivilisten drängen sich hinter dich – und bringen damit alle in Gefahr –, während sich schwarze Kreuze aus Anxietysprengsel um euch winden."),
       q("b2b", "Was tust du?", [
         o("Sie mit Galgenhumor beruhigen und aufheitern?", ["I:Secrecy","S:Persuasion:1"], [
           T("b2b1","Persuasion",10,"Beschreibe, wie du genau das Richtige sagst.",["R:1"],"Die Zivilisten starren dich ausdruckslos an, dann schlägt einer vor, alle sollten einfach die Köpfe unten halten.",["R:-1"])
@@ -381,7 +381,7 @@ FS.reg("teil1", {
 
     /* ---------------- C: In den Kampf ---------------- */
     C: [
-      p("Du greifst, was nach einer Kampfwaffe aussieht, und eilst den bedrängten Kholin-Karawanensoldaten zu Hilfe – nur um die meisten aufgespießt am Ende eines Speers zu finden. Die feindlichen Soldaten rücken im Gleichschritt auf deine Stellung vor, Schilde und Speere bereit. Du stehst da, deine behelfsmäßige Waffe in der Hand, eine einzelne Person, die einer ganzen Truppe trotzt. Rote Anticipationspren strömen um dich herum und wehen im Wind."),
+      p("Du greifst, was nach einer Kampfwaffe aussieht, und eilst den bedrängten Kholin-Karawanensoldaten zu Hilfe – nur um die meisten aufgespießt am Ende eines Speers zu finden. Die feindlichen Soldaten rücken im Gleichschritt auf deine Stellung vor, Schilde und Speere bereit. Du stehst da, deine behelfsmäßige Waffe in der Hand, eine einzelne Person, die einer ganzen Truppe trotzt. Rote Anticipationsprengsel strömen um dich herum und wehen im Wind."),
       q("c0", "Was tust du?", [
         o("Dich den anrückenden Soldaten stellen?", ["I:Tenacity","I:Protection"], [ref("C1")], null, "C1"),
         o("In die Schatten zurückweichen und hoffen, dass die Speerinfanterie dich im Getümmel nicht entdeckt?", [], [ref("C2")], null, "C2"),
@@ -405,11 +405,11 @@ FS.reg("teil1", {
         o("Dolch", ["P:Agent","A:Intellect",{e:"Dolch"}]),
         o("Kurzbogen", ["P:Hunter","A:Awareness",{e:"Kurzbogen"}]),
         o("Kurzspeer", ["P:Warrior","A:Willpower",{e:"Kurzspeer"}], [
-          p("In Alethkar ist ein Speer meist eine Waffe der nicht adligen Darkeyes."),
+          p("In Alethkar ist ein Speer meist eine Waffe der nicht adligen Dunkelaugen."),
           q("c1c3", "Bist du …", [ o("Alethi?", [{x:"Alethi"}]), o("Fremd?", [{x:"Andere Kultur (siehe Anhang C)"}]) ])
         ]),
         o("Seitenschwert", ["P:Leader","A:Presence",{e:"Seitenschwert"}], [
-          p("In Alethkar ist ein Seitenschwert meist eine Waffe adliger Lighteyes."),
+          p("In Alethkar ist ein Seitenschwert meist eine Waffe adliger Hellaugen."),
           q("c1c4", "Bist du …", [ o("Alethi?", [{x:"Alethi"}]), o("Fremd?", [{x:"Andere Kultur (siehe Anhang C)"}]) ])
         ])
       ]),
@@ -441,55 +441,55 @@ FS.reg("teil1", {
     ],
 
     C3: [
-      p("Auch wenn es dich schmerzt, Menschen unter feindlichen Speeren fallen zu sehen: Dein Selbsterhaltungstrieb überwiegt jede tollkühne Idee eines glorreichen Untergangs. Du kehrst um und fliehst zum Kommandopavillon in der Lagermitte. Rote und weiße Shamespren schweben wie Blütenblätter in deinem Kielwasser zu Boden."),
+      p("Auch wenn es dich schmerzt, Menschen unter feindlichen Speeren fallen zu sehen: Dein Selbsterhaltungstrieb überwiegt jede tollkühne Idee eines glorreichen Untergangs. Du kehrst um und fliehst zum Kommandopavillon in der Lagermitte. Rote und weiße Schamsprengsel schweben wie Blütenblätter in deinem Kielwasser zu Boden."),
       ende("Weiter mit D (gemeinsame Szene).")
     ],
 
     /* ---------------- D: Brightlady Ralanat finden (Gruppenszene) ---------------- */
     D: [
       p("Alle Spieler dieser Szene entscheiden als Gruppe und lösen die Szene gemeinsam auf. Bei Entscheidungen ohne Probe erhalten alle SC dieselben Vorteile auf dem Charakterbogen oder dem Tracking-Bogen. Verlangt eine Entscheidung eine Probe, würfeln alle SC. Gelingt sie auch nur einem, geht die Geschichte weiter, als wäre sie allen gelungen – aber nur die SC, die die Probe bestanden haben, erhalten die Vorteile des Erfolgs. SC, die scheitern, tragen nichts ein."),
-      vl("Die Lagermitte ist im Chaos. Soldaten in Kholin-Blau rennen nach Osten, wo die Feinde zuerst die Verteidigung der Karawane durchbrochen haben. Andere Nichtkämpfer rennen wirr zwischen den Zelten, um zu entkommen. Im Tumult fragt niemand, was du in der Nähe von Brightlady Ralanats Kommandopavillon zu suchen hast.\n\nZwei Menschen – eine Frau und ein Mann – fallen auf, weil sie gegen den Strom der fliehenden Masse gehen. Die Frau mit dem langen weißen Haar ist Brightlady Ralanat; ihre Safehand ist vom linken Ärmel ihres lavendelfarbenen Havah-Kleids bedeckt. Der Mann ist ihr Gehilfe, ein weiterer Alethi namens Zinden. Sie betreten den Kommandopavillon, wühlen herum und bewegen sich verschwörerisch. Sie besprechen ihre Flucht."),
+      vl("Die Lagermitte ist im Chaos. Soldaten in Kholin-Blau rennen nach Osten, wo die Feinde zuerst die Verteidigung der Karawane durchbrochen haben. Andere Nichtkämpfer rennen wirr zwischen den Zelten, um zu entkommen. Im Tumult fragt niemand, was du in der Nähe von Hellherrin Ralanats Kommandopavillon zu suchen hast.\n\nZwei Menschen – eine Frau und ein Mann – fallen auf, weil sie gegen den Strom der fliehenden Masse gehen. Die Frau mit dem langen weißen Haar ist Hellherrin Ralanat; ihre Safehand ist vom linken Ärmel ihres lavendelfarbenen Havah-Kleids bedeckt. Der Mann ist ihr Gehilfe, ein weiterer Alethi namens Zinden. Sie betreten den Kommandopavillon, wühlen herum und bewegen sich verschwörerisch. Sie besprechen ihre Flucht."),
       npc("ralanat"), npc("zinden"),
       q("d0", "Was tust du?", [
         o("Dich schnell und leise nähern, um sie besser zu hören?", ["P:Hunter","I:Truth"], [ref("D1")], null, "D1"),
-        o("Das Zelt betreten und Brightlady Ralanat des Verrats an den Kholins bezichtigen?", ["I:Truth"], [ref("D2")], null, "D2"),
-        o("Das Zelt betreten und Brightlady Ralanat deine Hilfe anbieten?", ["P:Agent"], [ref("D3")], null, "D3"),
-        o("Warten und Brightlady Ralanat aus der Entfernung folgen, um diesem Hinterhalt zu entkommen?", ["P:Hunter"], [ref("D4")], null, "D4")
+        o("Das Zelt betreten und Hellherrin Ralanat des Verrats an den Kholins bezichtigen?", ["I:Truth"], [ref("D2")], null, "D2"),
+        o("Das Zelt betreten und Hellherrin Ralanat deine Hilfe anbieten?", ["P:Agent"], [ref("D3")], null, "D3"),
+        o("Warten und Hellherrin Ralanat aus der Entfernung folgen, um diesem Hinterhalt zu entkommen?", ["P:Hunter"], [ref("D4")], null, "D4")
       ])
     ],
 
     D1: [
       fxc("d1x", ["S:Stealth:1"]),
-      T("d1t","Stealth",10,"Du hörst Folgendes mit: „Zinden, sammle alle Broams ein“, zischt Brightlady Ralanat. „Ich vernichte alles, was als Beweis gegen mich dienen könnte.“ – „Ja, Brightlady“, kommt die Antwort. Die Sphären klirren, als sie in einen Beutel fallen, während etwas anderes im Feuer knistert. Brandgeruch und Asche wehen aus dem Zelt zu dir.\n\n„Dieser aufgeblasene Narr Adolin ist wirklich in den Crem getreten“, lacht Ralanat höhnisch. „Brightlord Resi wird Adolin die Demütigung heimzahlen, die er bei ihrem letzten Duell durch diesen Gecken erlitten hat! Es wird Adolin und seinen selbstgerechten Vater diese ganze verdammte Karawane kosten! Ashs Augen, ich wünschte, ich könnte dabei sein, wenn Adolin erfährt, dass seine kostbare Karawane zerstört wurde!“\n\n„Aber wir waren so vorsichtig, Brightlady“, erwidert Zinden mit gespielter Ernsthaftigkeit. „Wir wussten nicht, dass diese Schlucht innerhalb von Thanadals Grenzen liegt.“ Sie lachen finster über ihren Verrat, bevor sie den Pavillon schwer beladen mit Beuteln verlassen und nach Norden gehen.",
-        [], "In deiner Hast machst du ein kleines Geräusch und erstarrst.\n\n„Was war das, Brightlady?“, fragt Zinden aus dem Zelt. „Sicher nichts“, antwortet sie hochmütig, aber vorsichtig, nun, da ihr Argwohn geweckt ist. „Unsere Truppen werden leiden“, sagt Zinden, seine Stimme verklingt leise. „Nicht mein Problem. Jeder Soldat, den dieser Trottel heute tötet, ist wie ein Schnitt in Kholin selbst“, flüstert Ralanat. „Dafür hat er bezahlt. Wir müssen schnell zum Nordrand!“\n\nDie beiden verlassen den Pavillon leise, jeder mit mehreren Beuteln. Du hast nicht alles gehört, aber genug, um zu wissen, dass etwas faul ist.", []),
-      p("**Brightlady Ralanat hat die Kholins verraten!**"),
+      T("d1t","Stealth",10,"Du hörst Folgendes mit: „Zinden, sammle alle Brom ein“, zischt Hellherrin Ralanat. „Ich vernichte alles, was als Beweis gegen mich dienen könnte.“ – „Ja, Hellherrin“, kommt die Antwort. Die Sphären klirren, als sie in einen Beutel fallen, während etwas anderes im Feuer knistert. Brandgeruch und Asche wehen aus dem Zelt zu dir.\n\n„Dieser aufgeblasene Narr Adolin ist wirklich in den Crem getreten“, lacht Ralanat höhnisch. „Hellherr Resi wird Adolin die Demütigung heimzahlen, die er bei ihrem letzten Duell durch diesen Gecken erlitten hat! Es wird Adolin und seinen selbstgerechten Vater diese ganze verdammte Karawane kosten! Ashs Augen, ich wünschte, ich könnte dabei sein, wenn Adolin erfährt, dass seine kostbare Karawane zerstört wurde!“\n\n„Aber wir waren so vorsichtig, Hellherrin“, erwidert Zinden mit gespielter Ernsthaftigkeit. „Wir wussten nicht, dass diese Schlucht innerhalb von Thanadals Grenzen liegt.“ Sie lachen finster über ihren Verrat, bevor sie den Pavillon schwer beladen mit Beuteln verlassen und nach Norden gehen.",
+        [], "In deiner Hast machst du ein kleines Geräusch und erstarrst.\n\n„Was war das, Hellherrin?“, fragt Zinden aus dem Zelt. „Sicher nichts“, antwortet sie hochmütig, aber vorsichtig, nun, da ihr Argwohn geweckt ist. „Unsere Truppen werden leiden“, sagt Zinden, seine Stimme verklingt leise. „Nicht mein Problem. Jeder Soldat, den dieser Trottel heute tötet, ist wie ein Schnitt in Kholin selbst“, flüstert Ralanat. „Dafür hat er bezahlt. Wir müssen schnell zum Nordrand!“\n\nDie beiden verlassen den Pavillon leise, jeder mit mehreren Beuteln. Du hast nicht alles gehört, aber genug, um zu wissen, dass etwas faul ist.", []),
+      p("**Hellherrin Ralanat hat die Kholins verraten!**"),
       q("d1p", "Was hast du vor?", [
         o("Ihren Eidbruch den Kholins melden, sobald ihr ein Kriegslager erreicht?", ["P:Leader","I:Truth",{g:"„Ich melde Ralanat den Kholins.“"}]),
         o("Diese Information verkaufen, um eigene Ziele zu fördern?", ["P:Agent","I:Secrecy",{g:"„Ich finde einen Käufer für Ralanats Geheimnis.“"}])
       ]),
       q("d1n", "Was tust du jetzt?", [
-        o("Dich nähern und Brightlady Ralanat deine Hilfe anbieten?", ["P:Agent"], [ref("D3")], null, "D3"),
-        o("Warten und Brightlady Ralanat aus der Entfernung folgen?", ["P:Hunter"], [ref("D4")], null, "D4")
+        o("Dich nähern und Hellherrin Ralanat deine Hilfe anbieten?", ["P:Agent"], [ref("D3")], null, "D3"),
+        o("Warten und Hellherrin Ralanat aus der Entfernung folgen?", ["P:Hunter"], [ref("D4")], null, "D4")
       ])
     ],
 
     D2: [
       fxc("d2x", ["A:Willpower|Presence"]),
-      p("Du stürmst in den Pavillon und bezichtigst Brightlady Ralanat des Verrats an den Kholins. Sie und Zinden halten inne und wenden sich dir zu. „Was meint Ihr damit?“, fragt Ralanat, ihre Safehand bedeckt schockiert ihren Mund. Als die Hand sinkt, lächelt sie warm. Ihre Augen aber bleiben kalt. „Ich weiß nicht, was Ihr gehört zu haben glaubt“, sinniert sie, „aber Verrat ist eine sehr ernste Anschuldigung. Niemand wird glauben, dass ich so etwas tun könnte. Ich bin doch das Musterbild einer loyalen Adligen“, sagt sie und klimpert spöttisch mit ihren hellen Augen. „Nicht wahr, Zinden?“ – „Ja, Brightlady“, antwortet Zinden und setzt seine Arbeit fort – er packt mehr Broams in einen Beutel, als du je gesehen hast."),
+      p("Du stürmst in den Pavillon und bezichtigst Hellherrin Ralanat des Verrats an den Kholins. Sie und Zinden halten inne und wenden sich dir zu. „Was meint Ihr damit?“, fragt Ralanat, ihre Safehand bedeckt schockiert ihren Mund. Als die Hand sinkt, lächelt sie warm. Ihre Augen aber bleiben kalt. „Ich weiß nicht, was Ihr gehört zu haben glaubt“, sinniert sie, „aber Verrat ist eine sehr ernste Anschuldigung. Niemand wird glauben, dass ich so etwas tun könnte. Ich bin doch das Musterbild einer loyalen Adligen“, sagt sie und klimpert spöttisch mit ihren hellen Augen. „Nicht wahr, Zinden?“ – „Ja, Hellherrin“, antwortet Zinden und setzt seine Arbeit fort – er packt mehr Brom in einen Beutel, als du je gesehen hast."),
       q("d2a", "Was tust du?", [
-        o("Brightlady Ralanat befehlen, sich in deinen Gewahrsam zu begeben?", ["P:Leader","I:Justice","A:Presence"]),
-        o("Brightlady Ralanat und ihren Gehilfen angreifen?", ["P:Warrior","I:Protection","A:Strength|Speed"]),
-        o("Brightlady Ralanat packen und zu den Kholin-Soldaten bringen?", ["P:Envoy","I:SelfMastery","A:Strength"])
+        o("Hellherrin Ralanat befehlen, sich in deinen Gewahrsam zu begeben?", ["P:Leader","I:Justice","A:Presence"]),
+        o("Hellherrin Ralanat und ihren Gehilfen angreifen?", ["P:Warrior","I:Protection","A:Strength|Speed"]),
+        o("Hellherrin Ralanat packen und zu den Kholin-Soldaten bringen?", ["P:Envoy","I:SelfMastery","A:Strength"])
       ]),
-      p("Bevor du handeln kannst, aktiviert Zinden ein seltsames Fabrial, dessen Drähte unter den Teppich zu deinen Füßen laufen. Schmerz erfüllt deinen Körper, deine Muskeln verkrampfen. Als du dich erholst, sind Brightlady Ralanat und Zinden entkommen – ein Riss in der Pavillonwand ist ihr wahrscheinlichster Ausgang."),
+      p("Bevor du handeln kannst, aktiviert Zinden ein seltsames Fabrial, dessen Drähte unter den Teppich zu deinen Füßen laufen. Schmerz erfüllt deinen Körper, deine Muskeln verkrampfen. Als du dich erholst, sind Hellherrin Ralanat und Zinden entkommen – ein Riss in der Pavillonwand ist ihr wahrscheinlichster Ausgang."),
       q("d2b", "Was tust du?", [
         o("Nach belastenden Beweisen suchen, die sie zurückgelassen haben?", ["P:Agent","I:Secrecy","S:Perception:1"], [
-          T("d2b1","Perception",10,"Du findest einen Schweinsleder-Kartenköcher, den Ralanat bei der Flucht fallen ließ. Er enthält Karten der Grenze zwischen Thanadal und Kholin, die die Gebiete der Highprinces zeigen und beweisen, dass diese Schlucht eindeutig in Thanadals Einflusssphäre liegt.",["R:1",{e:"Schweinsleder-Kartenköcher mit Karten"}],"Brightlady Ralanat und Zinden scheinen alles Interessante mitgenommen oder vernichtet zu haben.",[])
+          T("d2b1","Perception",10,"Du findest einen Schweinsleder-Kartenköcher, den Ralanat bei der Flucht fallen ließ. Er enthält Karten der Grenze zwischen Thanadal und Kholin, die die Gebiete der Großprinzen zeigen und beweisen, dass diese Schlucht eindeutig in Thanadals Einflusssphäre liegt.",["R:1",{e:"Schweinsleder-Kartenköcher mit Karten"}],"Hellherrin Ralanat und Zinden scheinen alles Interessante mitgenommen oder vernichtet zu haben.",[])
         ]),
         o("Ralanat und Zinden verfolgen?", ["P:Hunter","I:Justice","S:Athletics:1"], [
-          T("d2b2","Athletics",10,"Du folgst Brightlady Ralanat und Zinden bis zum Lagerrand und siehst, wie sie einer Gruppe Soldaten in Rot und Braun ein Zeichen gibt. Diese geleiten die beiden aus dem Kampfgebiet, außerhalb deiner Reichweite.",[],"Im nächtlichen Chaos verlierst du Brightlady Ralanat und Zinden.",[]),
+          T("d2b2","Athletics",10,"Du folgst Hellherrin Ralanat und Zinden bis zum Lagerrand und siehst, wie sie einer Gruppe Soldaten in Rot und Braun ein Zeichen gibt. Diese geleiten die beiden aus dem Kampfgebiet, außerhalb deiner Reichweite.",[],"Im nächtlichen Chaos verlierst du Hellherrin Ralanat und Zinden.",[]),
           q("d2f", "Erkennst du die Farben der Soldaten? (nur bei Erfolg)", [
-            o("Ja.", [{x:"Alethi"},"R:2"], null, "Das sind die Farben von Highprince Thanadal. Thanadal ist ein Rivale von Brightlord Adolin, dem Besitzer eurer Karawane."),
+            o("Ja.", [{x:"Alethi"},"R:2"], null, "Das sind die Farben von Großprinz Thanadal. Thanadal ist ein Rivale von Hellherr Adolin, dem Besitzer eurer Karawane."),
             o("Nein.", [{x:"Andere Kultur (siehe Anhang C)"},"R:2"])
           ])
         ])
@@ -499,41 +499,41 @@ FS.reg("teil1", {
 
     D3: [
       fxc("d3x", ["A:Presence|Strength"]),
-      p("„Nun denn … ich könnte ein paar starke Rücken gebrauchen“, sagt Brightlady Ralanat und tippt mit dem Finger an ihre Lippe. „Zehn Marks im Voraus für Eure Dienste“, verkündet sie und reicht dir eine Sphäre und einige schwere Beutel, „und noch eine, wenn wir unser Ziel erreichen. Und jetzt beeilt Euch! Wir haben nicht viel Zeit!“"),
+      p("„Nun denn … ich könnte ein paar starke Rücken gebrauchen“, sagt Hellherrin Ralanat und tippt mit dem Finger an ihre Lippe. „Zehn Marks im Voraus für Eure Dienste“, verkündet sie und reicht dir eine Sphäre und einige schwere Beutel, „und noch eine, wenn wir unser Ziel erreichen. Und jetzt beeilt Euch! Wir haben nicht viel Zeit!“"),
       fxc("d3m", [{m:"10 Marks"}]),
       q("d3a", "Was tust du?", [
-        o("Brightlady Ralanat ins Kampfgetümmel folgen?", ["P:Hunter","I:Potential","A:Speed","S:Agility:1"], [
-          T("d3t1","Agility",10,"Mit deiner Last folgst du Ralanat und Zinden durch die wechselnden Linien. Als zwei Angreifer euch abfangen wollen, rufst du um Hilfe. Ralanat sieht dich mit kalten, grausamen Augen an und wendet sich ab, um deine Notlage für ihre Flucht zu nutzen.",[],"Du versuchst, hinterherzukommen, wirst aber nach und nach von Brightlady Ralanat und Zinden getrennt.",[]),
+        o("Hellherrin Ralanat ins Kampfgetümmel folgen?", ["P:Hunter","I:Potential","A:Speed","S:Agility:1"], [
+          T("d3t1","Agility",10,"Mit deiner Last folgst du Ralanat und Zinden durch die wechselnden Linien. Als zwei Angreifer euch abfangen wollen, rufst du um Hilfe. Ralanat sieht dich mit kalten, grausamen Augen an und wendet sich ab, um deine Notlage für ihre Flucht zu nutzen.",[],"Du versuchst, hinterherzukommen, wirst aber nach und nach von Hellherrin Ralanat und Zinden getrennt.",[]),
           q("d3b", "Was tust du? (nur bei Erfolg)", [
             o("Die Soldaten angreifen?", ["P:Warrior","I:Tenacity","R:1","S:"+WAFF+":1"], null, "Beschreibe, wie du einen schnellen, wilden Kampf mit den beiden Soldaten führst."),
             o("Dich vor den Soldaten zurückziehen?", ["P:Agent","I:SelfMastery","R:1","S:Athletics:1"], null, "Beschreibe, wie du den Soldaten entgehst."),
-            o("Ihnen deinen schwer beladenen Beutel überlassen?", ["P:Envoy","I:Freedom","S:Discipline:1","S:Insight:1"], null, "Du lässt den schweren Beutel fallen und rennst zurück in den wilden Kampf. Die beiden Soldaten verfolgen dich nicht – aber du erhältst nicht Brightlady Ralanats schwer beladenen Beutel (siehe Ende dieses Abschnitts).")
+            o("Ihnen deinen schwer beladenen Beutel überlassen?", ["P:Envoy","I:Freedom","S:Discipline:1","S:Insight:1"], null, "Du lässt den schweren Beutel fallen und rennst zurück in den wilden Kampf. Die beiden Soldaten verfolgen dich nicht – aber du erhältst nicht Hellherrin Ralanats schwer beladenen Beutel (siehe Ende dieses Abschnitts).")
           ])
         ]),
         o("Vorschlagen, dass ihr besser fahrt, wenn ihr euch trennt und später trefft?", ["P:Envoy","I:Potential","A:Presence","S:Persuasion:1"], [
-          T("d3t2","Persuasion",10,"Brightlady Ralanat nickt zustimmend, die Augen weit vor dem Gemetzel um sie. Sie ruft dir Anweisungen über den Lärm zu, doch du verstehst nur die Worte: „Findet mich in den Kriegslagern!“",["R:1",{g:"„Ich überbringe Brightlady Ralanats Beutel.“"}],"Brightlady Ralanat will deiner Einschätzung gerade widersprechen, als ihr ein Pfeil in die Brust schlägt. Sie bricht zusammen, und ein Pfeilhagel zwingt dich in Deckung. Als der Beschuss nachlässt, sind Ralanat und Zinden nirgends zu finden.",[])
+          T("d3t2","Persuasion",10,"Hellherrin Ralanat nickt zustimmend, die Augen weit vor dem Gemetzel um sie. Sie ruft dir Anweisungen über den Lärm zu, doch du verstehst nur die Worte: „Findet mich in den Kriegslagern!“",["R:1",{g:"„Ich überbringe Hellherrin Ralanats Beutel.“"}],"Hellherrin Ralanat will deiner Einschätzung gerade widersprechen, als ihr ein Pfeil in die Brust schlägt. Sie bricht zusammen, und ein Pfeilhagel zwingt dich in Deckung. Als der Beschuss nachlässt, sind Ralanat und Zinden nirgends zu finden.",[])
         ])
       ]),
-      fxc("d3e", [{e:"Brightlady Ralanats schwer beladener Beutel"}]),
+      fxc("d3e", [{e:"Hellherrin Ralanats schwer beladener Beutel"}]),
       p("Dieser Beutel enthält eine Auswahl an Büchern, darunter einen schweren, abgegriffenen Band mit vielen leeren Seiten, gebunden zwischen Deckeln aus Schweinsleder. (Hast du den Beutel abgegeben oder verloren, trägst du ihn nicht ein.)"),
       ende("Alle Spieler sollten nun eine Szene abgeschlossen haben; weiter zu Teil 2 (S. 24). Sonst zurück zur Wahl in Teil 1.")
     ],
 
     D4: [
       fxc("d4x", ["A:Speed|Intellect"]),
-      p("Du wartest, bis Brightlady Ralanat und Zinden auf ihre Flucht konzentriert sind, bevor du ihnen aus der Entfernung folgst. Das Paar windet sich zwischen den Zelten auf einem Umweg zum Nordrand der Schlucht. Ein direkterer Weg wäre schneller, doch sie meiden die überfülltesten Teile des Lagers. Selbst wenn sie auf Scharmützel stoßen, meiden die angreifenden Soldaten die Brightlady und ihren Gefolgsmann und lassen sie unbehelligt vorbei. Irgendetwas an dieser ganzen Sache stinkt."),
+      p("Du wartest, bis Hellherrin Ralanat und Zinden auf ihre Flucht konzentriert sind, bevor du ihnen aus der Entfernung folgst. Das Paar windet sich zwischen den Zelten auf einem Umweg zum Nordrand der Schlucht. Ein direkterer Weg wäre schneller, doch sie meiden die überfülltesten Teile des Lagers. Selbst wenn sie auf Scharmützel stoßen, meiden die angreifenden Soldaten die Hellherrin und ihren Gefolgsmann und lassen sie unbehelligt vorbei. Irgendetwas an dieser ganzen Sache stinkt."),
       q("d4a", "Was tust du?", [
         o("So vorsichtig wie möglich folgen, von Deckung zu Deckung huschen und Konfrontation meiden?", ["P:Agent","I:Truth","I:Secrecy","S:Stealth:1"], [
-          T("d4a1","Stealth",10,"Du folgst Brightlady Ralanat und Zinden bis zum Lagerrand, wo Ralanat einer Gruppe feindlicher Soldaten ein Zeichen gibt. Diese sammeln sich um sie und bringen sie aus dem Kampfgebiet, außerhalb deiner Reichweite.",["R:1"],"Im nächtlichen Chaos verlierst du Brightlady Ralanat und Zinden.",[])
+          T("d4a1","Stealth",10,"Du folgst Hellherrin Ralanat und Zinden bis zum Lagerrand, wo Ralanat einer Gruppe feindlicher Soldaten ein Zeichen gibt. Diese sammeln sich um sie und bringen sie aus dem Kampfgebiet, außerhalb deiner Reichweite.",["R:1"],"Im nächtlichen Chaos verlierst du Hellherrin Ralanat und Zinden.",[])
         ]),
         o("Herausfinden, wo sie die Schlucht verlassen wollen, und dann deinen eigenen Weg dorthin finden?", ["P:Hunter","I:Potential","I:SelfMastery","S:Deduction:1"], [
-          T("d4a2","Deduction",10,"Du suchst die Kämme der Schlucht ab und entdeckst einen wahrscheinlichen Fluchtpunkt. Als du ankommst, siehst du, wie Brightlady Ralanat und Zinden sich mit einer Gruppe feindlicher Soldaten treffen. Diese geleiten die beiden außerhalb deiner Reichweite.",["R:1"],"Der Lärm der Schlacht drängt um dich, und du verlierst deine Beute.",[])
+          T("d4a2","Deduction",10,"Du suchst die Kämme der Schlucht ab und entdeckst einen wahrscheinlichen Fluchtpunkt. Als du ankommst, siehst du, wie Hellherrin Ralanat und Zinden sich mit einer Gruppe feindlicher Soldaten treffen. Diese geleiten die beiden außerhalb deiner Reichweite.",["R:1"],"Der Lärm der Schlacht drängt um dich, und du verlierst deine Beute.",[])
         ]),
         o("Die Jagd aufgeben und den verletzten Zivilisten helfen?", ["P:Scholar","I:Remembrance","I:Freedom","A:Intellect","S:Medicine:1"], [
-          T("d4a3","Medicine",10,"Du lässt die Machenschaften der Lighteyes hinter dir und hilfst den Verwundeten.",["R:2"],"Du findest dich unter den Zivilisten wieder und versorgst Pfeil- und Speerwunden. Es ist lange, harte, erschöpfende Arbeit.",[])
+          T("d4a3","Medicine",10,"Du lässt die Machenschaften der Hellaugen hinter dir und hilfst den Verwundeten.",["R:2"],"Du findest dich unter den Zivilisten wieder und versorgst Pfeil- und Speerwunden. Es ist lange, harte, erschöpfende Arbeit.",[])
         ])
       ]),
-      p("Brightlady Ralanat verhielt sich verdächtig."),
+      p("Hellherrin Ralanat verhielt sich verdächtig."),
       q("d4b", "Was hast du vor?", [
         o("Ihr Verhalten für die Kholins untersuchen, sobald ihr die Zerbrochenen Ebenen erreicht?", ["P:Leader","I:Truth","S:Leadership:1",{g:"„Ich untersuche Ralanats Taten.“"}]),
         o("Diese Information verkaufen, um eigene Ziele zu fördern?", ["P:Agent","I:Secrecy","S:Insight:1",{g:"„Ich finde einen Käufer für Ralanats Geheimnis.“"}])
@@ -544,8 +544,8 @@ FS.reg("teil1", {
   },
 
   npcs: {
-    ralanat: {n:"Brightlady Ralanat", img:"fs/ralanat", merk:"Hochmütig, stur, listig.", ziel:"Mit ihren Reichtümern aus der Schlucht entkommen und dafür sorgen, dass sie nicht mit dem Angriff in Verbindung gebracht wird.", aus:"Ralanat (RAHL-uh-naht; sie/ihr) ist eine große, würdevolle Alethi mit gelben Augen und kunstvoll geflochtenem weißem Haar.", b:["Ralanat gehört zum dritten Dahn der Alethi und ist damit eine Person von einiger Bedeutung unter dem Adel. Von ihren Eltern des zweiten Dahn erbte sie nichts, also hat Ralanat beschlossen, ihr Glück selbst zu machen. Sie befiehlt jedem unter ihr, als wäre er ihr persönlicher Diener. Ihre Safehand benutzt sie nie – und ihre Freehand täte sie es am liebsten auch nicht, hätte sie etwas zu sagen."]},
-    zinden: {n:"Zinden", img:"", merk:"Pflichtbewusst, stoisch, starr.", ziel:"Den Interessen von Brightlady Ralanat dienen und sie schützen.", aus:"Zinden (ZIN-dehn; er/ihm) ist ein älterer Alethi mit der typischen gebräunten Haut und schwarzem Haar im Pferdeschwanz. Er trägt schlichte, gut gemachte Kleidung. Als Angehöriger nur des zehnten Dahn meidet er alles Protzige. Seine hellvioletten Augen sind das einzige Zeichen, dass er ein Lighteyes ist.", b:["Zinden ist Brightlady Ralanats persönlicher Gehilfe, auch wenn sie ihn eher wie einen Leibeigenen behandelt. Er mag mit Ralanats Taten nicht einverstanden sein, widerspricht ihr aber nie laut und führt ihre Befehle nach bestem Können aus."]}
+    ralanat: {n:"Hellherrin Ralanat", img:"fs/ralanat", merk:"Hochmütig, stur, listig.", ziel:"Mit ihren Reichtümern aus der Schlucht entkommen und dafür sorgen, dass sie nicht mit dem Angriff in Verbindung gebracht wird.", aus:"Ralanat (RAHL-uh-naht; sie/ihr) ist eine große, würdevolle Alethi mit gelben Augen und kunstvoll geflochtenem weißem Haar.", b:["Ralanat gehört zum dritten Dahn der Alethi und ist damit eine Person von einiger Bedeutung unter dem Adel. Von ihren Eltern des zweiten Dahn erbte sie nichts, also hat Ralanat beschlossen, ihr Glück selbst zu machen. Sie befiehlt jedem unter ihr, als wäre er ihr persönlicher Diener. Ihre Safehand benutzt sie nie – und ihre Freehand täte sie es am liebsten auch nicht, hätte sie etwas zu sagen."]},
+    zinden: {n:"Zinden", img:"", merk:"Pflichtbewusst, stoisch, starr.", ziel:"Den Interessen von Hellherrin Ralanat dienen und sie schützen.", aus:"Zinden (ZIN-dehn; er/ihm) ist ein älterer Alethi mit der typischen gebräunten Haut und schwarzem Haar im Pferdeschwanz. Er trägt schlichte, gut gemachte Kleidung. Als Angehöriger nur des zehnten Dahn meidet er alles Protzige. Seine hellvioletten Augen sind das einzige Zeichen, dass er ein Hellaugen ist.", b:["Zinden ist Hellherrin Ralanats persönlicher Gehilfe, auch wenn sie ihn eher wie einen Leibeigenen behandelt. Er mag mit Ralanats Taten nicht einverstanden sein, widerspricht ihr aber nie laut und führt ihre Befehle nach bestem Können aus."]}
   }
 });
 })();

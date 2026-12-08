@@ -70,7 +70,7 @@ COS.abs("mb", "endeavors", [
       ["Thievery","Ein Schloss öffnen, mit Fingerfertigkeit einen Schlüssel stehlen oder stibitzen oder eine Falle entschärfen."]
     ]},
     {t:"tbl", h:"Plot Die: Beispielergebnisse", head:["{OPP} Opportunity","{KOMP} Complication"], rows:[
-      ["Du wirst vor einem Seeker gewarnt, oder du findest einen Vorrat an Metallphiolen.","Eine dienstfreie Wache kehrt unerwartet zurück, um ein verlegtes Andenken zu suchen."]
+      ["Du wirst vor einem Sucher gewarnt, oder du findest einen Vorrat an Metallphiolen.","Eine dienstfreie Wache kehrt unerwartet zurück, um ein verlegtes Andenken zu suchen."]
     ]}
   ]}
 ]);

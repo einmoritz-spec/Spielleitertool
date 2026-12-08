@@ -9,17 +9,17 @@ COS.abs("sl", "pfade", [
       ["Tracker.","In unberührter Wildnis ist niemand fähiger als Tracker. Mit treuen Tiergefährten an ihrer Seite beschaffen sie Vorräte, queren geschickt unwirtliches Gelände und stellen gefährliche Fallen."]
     ]},
     {t:"h", x:"Einen Hunter bauen"},
-    "Der folgende Abschnitt „Hunters auf Roshar“ schlägt Beispiel-Builds für ikonische Charaktere vor. Hast du eine andere Idee im Kopf, helfen dir diese allgemeinen Tipps für einen wirksamen Hunter:",
+    "Der folgende Abschnitt „Hunters auf Roschar“ schlägt Beispiel-Builds für ikonische Charaktere vor. Hast du eine andere Idee im Kopf, helfen dir diese allgemeinen Tipps für einen wirksamen Hunter:",
     {t:"dl", x:[
       ["Attribute.","Meist ist es sinnvoll, Awareness, Strength und Speed zu bevorzugen."],
       ["Skills.","Nützliche Skills sind Agility, Perception, Stealth, Survival und entweder Light Weaponry oder Heavy Weaponry."],
       ["Andere Heroische Pfade.","Die Pfade Warrior und Agent sind ausgezeichnete Multi-Pfad-Kombinationen."],
-      ["Belohnungen.","Bei der Wahl deiner Belohnungen kannst du mit einem Animal Companion, einem Grandbow oder einer Shardblade nichts falsch machen."]
+      ["Belohnungen.","Bei der Wahl deiner Belohnungen kannst du mit einem Animal Companion, einem Grandbow oder einer Splitterklinge nichts falsch machen."]
     ]},
-    {t:"h", x:"Hunters auf Roshar"},
-    "Wenn du dich von den Stormlight Archive inspirieren lassen möchtest, findest du hier Builds für ikonische Hunter-Charaktere.",
+    {t:"h", x:"Hunters auf Roschar"},
+    "Wenn du dich von den Sturmlicht-Chroniken inspirieren lassen möchtest, findest du hier Builds für ikonische Hunter-Charaktere.",
     {t:"karte", n:"Emulischer Rekrut", k:"Hunter-Build", b:[
-      "Wenn neue Rekruten in Emuls Militär eingezogen werden, um im Krieg der Achtzig zu kämpfen, erhalten sie kaum mehr als Bogen und Pfeile. Die Bedrohung durch gnadenlose tukarische Invasoren hängt Tag und Nacht über ihnen, doch der Mut der Rekruten bleibt ungebrochen. Diese Emuli müssen Feinde ausschalten, bevor sie nahe genug kommen, um zu dominieren – nicht nur um der Rekruten selbst willen, sondern für den Anspruch ihres Königreichs auf die heilige Hauptstadt Sesemalex Dar. Die unerschütterlichen Rekruten erinnern ganz Roshar daran, dass mit emulischer Kameradschaft und emulischem Patriotismus nicht zu spaßen ist.",
+      "Wenn neue Rekruten in Emuls Militär eingezogen werden, um im Krieg der Achtzig zu kämpfen, erhalten sie kaum mehr als Bogen und Pfeile. Die Bedrohung durch gnadenlose tukarische Invasoren hängt Tag und Nacht über ihnen, doch der Mut der Rekruten bleibt ungebrochen. Diese Emuli müssen Feinde ausschalten, bevor sie nahe genug kommen, um zu dominieren – nicht nur um der Rekruten selbst willen, sondern für den Anspruch ihres Königreichs auf die heilige Hauptstadt Sesemalex Dar. Die unerschütterlichen Rekruten erinnern ganz Roschar daran, dass mit emulischer Kameradschaft und emulischem Patriotismus nicht zu spaßen ist.",
       "**Einen Rekruten bauen.** Wähle menschliche Abstammung und die Cultural-Expertises Azish und Tashikki. Beginne mit hoher Strength und Awareness. Zusätzlich zum Perception-Skill-Rang aus Hunter steckst du 2 Skill-Ränge in Heavy Weaponry und je 1 Skill-Rang in Agility und Perception.",
       "Wähle zusätzlich zum Talent Seek Quarry (Hunter Key) dank deiner menschlichen Abstammung das Talent Tagging Shot in der Spezialisierung Archer. Wähle schließlich das Starter-Kit Military.",
       "Strebe beim Levelaufstieg das Talent Unrelenting Salvo an."
@@ -48,7 +48,7 @@ COS.abs("sl", "pfade", [
       ["SPEZ","Seek Quarry (Hunter Key)","","Wähle einen Charakter als dein Quarry und erhalte einen Vorteil bei Tests, ihn zu finden, anzugreifen und zu studieren."],
       ["A3","Tagging Shot","Voraussetzung: Perception 2+","Bewege dich 5 Fuß und führe einen Fernkampfangriff aus. Bei einem Hit oder Graze wird das Ziel dein Quarry."],
       ["SPEZ","Combat Training","","Erhalte Expertisen in einer Waffe, einer Rüstung und Military Life. Einmal pro Round Graze ohne Focus-Ausgabe."],
-      ["SPEZ","Sharp Eye","","Beobachte ein Ziel und teste dann Perception gegen Cognitive, um sein niedrigstes Attribut, seine niedrigste Defense oder zu erfahren, ob seine Health, sein Focus oder seine Investiture unter der Hälfte liegen."],
+      ["SPEZ","Sharp Eye","","Beobachte ein Ziel und teste dann Perception gegen Cognitive, um sein niedrigstes Attribut, seine niedrigste Defense oder zu erfahren, ob seine Health, sein Focus oder seine Investitur unter der Hälfte liegen."],
       ["A1","Steady Aim","Voraussetzung: Agility 1+","Erhöhe die Reichweite deiner Waffe um die Hälfte und richte zusätzlichen Schaden in Höhe deiner Ränge in Perception an."],
       ["FREI","Exploit Weakness","Voraussetzung: Perception 3+","Nutze Gain Advantage gegen dein Quarry, ohne {A1} auszugeben."],
       ["FREI","Backstep","Voraussetzung: Agility 2+","Gib nach einem Fernkampfangriff 2 Focus aus, um ohne {A1} ein Disengage auszuführen, und Brace, wenn du in Deckung oder einen verdeckten Bereich gelangst."],
@@ -77,7 +77,7 @@ COS.abs("sl", "pfade", [
     ]},
     {t:"h", x:"Archer-Spezialisierung"},
     "Die folgenden Talente, hier in alphabetischer Reihenfolge, gehören im Hunter-Talentbaum zur Spezialisierung Archer.",
-    {t:"talent", n:"Backstep", akt:"FREI", vor:"Voraussetzung: Agility 2+; Talent Steady Aim", fl:"Du hast gelernt, zu schießen und dann auf Roshars unerbittlichen Schlachtfeldern zu verschwinden und sicheren Abstand zu schwer bewaffneten Feinden zu halten, die einen Nahkampf erzwingen könnten.", b:[
+    {t:"talent", n:"Backstep", akt:"FREI", vor:"Voraussetzung: Agility 2+; Talent Steady Aim", fl:"Du hast gelernt, zu schießen und dann auf Roschars unerbittlichen Schlachtfeldern zu verschwinden und sicheren Abstand zu schwer bewaffneten Feinden zu halten, die einen Nahkampf erzwingen könnten.", b:[
       "Nachdem du einen Fernkampfangriff ausgeführt hast, kannst du 2 Focus ausgeben, um als {FREI} ein Disengage auszuführen. Beendest du deinen Zug dann in Deckung oder in einem Bereich, in dem die Sinne deines Feindes beeinträchtigt sind, erhältst du den Vorteil der Action Brace."
     ]},
     {t:"talent", n:"Combat Training", akt:"SPEZ", vor:"Voraussetzung: Key Talent Seek Quarry", fl:"Du wurdest in den Grundlagen des Waffenhandwerks und in elementarer Kampftaktik ausgebildet.", b:[
@@ -96,7 +96,7 @@ COS.abs("sl", "pfade", [
       {t:"ul", x:[
         "den niedrigsten Attributwert des Ziels.",
         "die niedrigste Defense des Ziels.",
-        "ob das Ziel mehr als die Hälfte seiner maximalen Health, seines Focus oder seiner Investiture verloren hat (wähle eines davon)."
+        "ob das Ziel mehr als die Hälfte seiner maximalen Health, seines Focus oder seiner Investitur verloren hat (wähle eines davon)."
       ]}
     ]},
     {t:"talent", n:"Steady Aim", akt:"A1", vor:"Voraussetzung: Agility 1+; Talent Combat Training", fl:"Dein Schuss findet sein Ziel selbst über schwindelerregende Entfernungen.", b:[

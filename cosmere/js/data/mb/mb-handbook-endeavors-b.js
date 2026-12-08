@@ -40,17 +40,17 @@ COS.abs("mb", "endeavors", [
       [["Verzweifelte Taten","Eine Bande in den Cracks namens Rusty Nails hat nach Yantov gesucht."],[
         ["Ausgestiegen","Yantov arbeitete früher als Muskelkraft für die Rusty Nails, hörte aber vor einigen Monaten auf."],
         ["Ehrliche Arbeit","Yantov hat eine feste Nachtarbeit bei einer Skaa-Trägerfirma im Handelsviertel bekommen. (↔ Neue Romanze)"],
-        ["Die Bright-Street-Träger","Ohne Wissen der Firmeninhaber riskiert Yantovs Vorarbeiter, Skaa-Pewter-Mistings einzusetzen, damit sie länger arbeiten und schwerere Lasten tragen. Yantov verstand sich prächtig mit einer anderen Pewterarm, Fessen. (↔ Verwüstete Wohnung)"],
+        ["Die Bright-Street-Träger","Ohne Wissen der Firmeninhaber riskiert Yantovs Vorarbeiter, Skaa-Pewter-Nebelinge einzusetzen, damit sie länger arbeiten und schwerere Lasten tragen. Yantov verstand sich prächtig mit einer anderen Weißblecharm, Fessen. (↔ Verwüstete Wohnung)"],
         ["Romantischer Rückzugsort","Yantov und Fessen haben oft ihren Lieblingsort zum Entspannen nach der Schicht erwähnt – ein verlassenes Dockhaus mit herrlichem Blick auf Southbridge."],
-        ["Das Gesetz des Stahlministeriums","Wer den Obligatoren folgt oder die Docks absucht, findet Yantovs und Fessens heruntergekommenes Dockhaus. Die Gruppe trifft genau ein, als vier Obligatoren des Canton of Inquisition die beiden Misting-Jugendlichen in Gewahrsam nehmen. Die Obligatoren beschuldigen die Gruppe, diesen Kriminellen geholfen zu haben, und greifen die SC an! (↔ Kurz vor dem Ziel)"]
+        ["Das Gesetz des Stahlministeriums","Wer den Obligatoren folgt oder die Docks absucht, findet Yantovs und Fessens heruntergekommenes Dockhaus. Die Gruppe trifft genau ein, als vier Obligatoren des Canton of Inquisition die beiden Nebeling-Jugendlichen in Gewahrsam nehmen. Die Obligatoren beschuldigen die Gruppe, diesen Kriminellen geholfen zu haben, und greifen die SC an! (↔ Kurz vor dem Ziel)"]
       ]],
       [["Familienbande","Yantov hat eine Schwester, die in einer Suppenküche in den Cracks arbeitet."],[
         ["Schwelender Groll","Yantovs Schwester Nelle hat drei Kinder und ist auf die zusätzlichen Boxings angewiesen, die ihr Bruder mit ihr teilt."],
         ["Neue Romanze","Nelle glaubt, Yantov habe sie und die Familie wegen eines Mädchens verlassen, das er letzten Monat bei einer Trägerfirma kennengelernt hat. Dieses Mädchen, Fessen, wohnt im Handelsviertel. (↔ Ehrliche Arbeit)"],
-        ["Verwüstete Wohnung","Fessens Mietwohnung wurde von Obligatoren wüst durchsucht. Zerschmetterte Pewter-Misting-Phiolen liegen auf dem Boden. (↔ Die Bright-Street-Träger, Ermittlungen des Cantons, Kurz vor dem Ziel)"]
+        ["Verwüstete Wohnung","Fessens Mietwohnung wurde von Obligatoren wüst durchsucht. Zerschmetterte Pewter-Nebeling-Phiolen liegen auf dem Boden. (↔ Die Bright-Street-Träger, Ermittlungen des Cantons, Kurz vor dem Ziel)"]
       ]],
       [["Wetten in der Gasse","Yantov trifft sich regelmäßig mit Freunden in einer Gasse im Skaa-Markt, um um Essensmarken zu spielen."],[
-        ["Vertraute","Eine von Yantovs Freundinnen gesteht, sie wisse, dass Yantov ein Pewterarm ist, und habe sein Geheimnis gehütet."],
+        ["Vertraute","Eine von Yantovs Freundinnen gesteht, sie wisse, dass Yantov ein Weißblecharm ist, und habe sein Geheimnis gehütet."],
         ["Befragungen","Obligatoren haben kürzlich einige der Spieler befragt, und Yantovs Freunde glauben, der Junge sei in Gewahrsam genommen worden."],
         ["Ermittlungen des Cantons","Wer den Obligatoren folgt oder sich nach ihnen erkundigt, erfährt, dass sie ihr Ziel noch nicht gefunden haben. Derzeit durchsuchen sie die Cracks nach weiteren Spuren. (↔ Verwüstete Wohnung)"],
         ["Kurz vor dem Ziel","Die Obligatoren haben Hinweise und Aussagen zusammengesetzt. Sie kommen Yantov nahe und haben ihre Suche auf die Docks konzentriert. (↔ Verwüstete Wohnung, Das Gesetz des Stahlministeriums)"]

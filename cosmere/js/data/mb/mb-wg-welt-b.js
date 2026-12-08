@@ -6,21 +6,21 @@ COS.abs("mb", "scadrial", [
     {t:"bild", src:"gal/mb-world-guide/full/s012-pursuer-01", r:"r k"},
     "Allomantie ist die Metallkunst Preservations. Meist verbrennt ein Allomant ein geschlucktes Metall und entfaltet die zugehörige Kraft; mit dem Segen Preservations oder Harmonys kann er auch direkt aus den Nebeln schöpfen. Im Letzten Reich entdecken Menschen mit adligem Erbe ihre Gabe oft erst nach schwerem Schmerz oder Trauma – dem *Zerbrechen* (Snapping). Nach der Catacendre zeigt sie sich um die Pubertät, ganz ohne Trauma.",
     {t:"dinge", sp:2, x:[
-      {n:"Verbreitung", b:"Im Klassischen Scadrial ist Allomantie kaum bekannt. Gegen Ruins wachsenden Einfluss lässt Preservation über die Nebel neue Nebelinge zerbrechen – damals noch traumatischer als später –, und die Menschen halten das für bösartige Angriffe. Im Letzten Reich ist Allomantie unter Adligen weit häufiger; jeder Skaa-Allomant hat einen Adligen unter den nahen Vorfahren. Der Kanton der Inquisition jagt und tötet bekannte Skaa-Allomanten, sodass sie zu Gestalten aus Skaa-Märchen werden; echte Nebelgeborene sind unter Skaa fast unbekannt."},
+      {n:"Verbreitung", b:"Im Klassischen Scadrial ist Allomantie kaum bekannt. Gegen Ruins wachsenden Einfluss lässt Bewahr über die Nebel neue Nebelinge zerbrechen – damals noch traumatischer als später –, und die Menschen halten das für bösartige Angriffe. Im Letzten Reich ist Allomantie unter Adligen weit häufiger; jeder Skaa-Allomant hat einen Adligen unter den nahen Vorfahren. Der Kanton der Inquisition jagt und tötet bekannte Skaa-Allomanten, sodass sie zu Gestalten aus Skaa-Märchen werden; echte Nebelgeborene sind unter Skaa fast unbekannt."},
       {n:"Einteilung", b:["**Kategorie:** physisch, mental, verstärkend oder zeitlich – dazu die rätselhaften Gottmetalle. Die Kategorie zeigt grob die Art der Wirkung.","**Extern oder intern:** Ein internes Metall wirkt auf den Allomanten selbst, ein externes auf die Welt um ihn. Die Legierung teilt meist die Einordnung ihres reinen Metalls.","**Ziehen oder Stoßen:** Reine Metalle gelten als *ziehend*, ihre Legierungen als *stoßend* – ursprünglich Begriffe für Eisen und Stahl, inzwischen für alle Metalle."]}
     ]},
     "Die Nebelgeborenen der Ära 1 nutzen alle ihnen verfügbaren Metalle, Nebelinge beider Ären nur eines. Die Tafel zeigt die sechzehn Metalle mit dem Namen ihrer Nebelinge:",
     {t:"metalle", x:[
       {h:"Physisch", m:[
         {img:"iron", n:"Eisen", k:"Lurcher (Eisenzieher)", tg:["extern","ziehend"], b:"Zieht nahes Metall zum Allomanten hin."},
-        {img:"steel", n:"Stahl", k:"Coinshot (Münzwerfer)", tg:["extern","stoßend"], b:"Stößt nahes Metall vom Allomanten weg."},
-        {img:"tin", n:"Zinn", k:"Tineye (Zinnauge)", tg:["intern","ziehend"], b:"Schärft die Sinne des Allomanten."},
-        {img:"pewter", n:"Weißblech", k:"Pewterarm oder Thug (Schläger)", tg:["intern","stoßend"], b:"Steigert Kraft, Geschick und Ausdauer."}]},
+        {img:"steel", n:"Stahl", k:"Münzwerfer (Münzwerfer)", tg:["extern","stoßend"], b:"Stößt nahes Metall vom Allomanten weg."},
+        {img:"tin", n:"Zinn", k:"Zinnauge (Zinnauge)", tg:["intern","ziehend"], b:"Schärft die Sinne des Allomanten."},
+        {img:"pewter", n:"Weißblech", k:"Weißblecharm oder Thug (Schläger)", tg:["intern","stoßend"], b:"Steigert Kraft, Geschick und Ausdauer."}]},
       {h:"Mental", m:[
         {img:"zinc", n:"Zink", k:"Rioter (Aufwiegler)", tg:["extern","ziehend"], b:"Entfacht die Gefühle anderer."},
         {img:"brass", n:"Messing", k:"Soother (Besänftiger)", tg:["extern","stoßend"], b:"Dämpft die Gefühle anderer."},
         {img:"copper", n:"Kupfer", k:"Smoker oder Coppercloud (Raucher)", tg:["intern","ziehend"], b:"Verbirgt Allomantie in einem Umkreis und schützt vor Zink und Messing."},
-        {img:"bronze", n:"Bronze", k:"Seeker (Sucher)", tg:["intern","stoßend"], b:"Spürt den Einsatz von Allomantie auf, mit Übung sogar die Art des Metalls."}]},
+        {img:"bronze", n:"Bronze", k:"Sucher (Sucher)", tg:["intern","stoßend"], b:"Spürt den Einsatz von Allomantie auf, mit Übung sogar die Art des Metalls."}]},
       {h:"Zeitlich", m:[
         {img:"cadmium", n:"Cadmium", k:"Pulser", tg:["extern","ziehend"], era:2, b:"Schafft eine Blase verlangsamter Zeit um den Allomanten."},
         {img:"bendalloy", n:"Bendalloy", k:"Slider", tg:["extern","stoßend"], era:2, b:"Schafft eine Blase beschleunigter Zeit um den Allomanten."},
@@ -33,16 +33,16 @@ COS.abs("mb", "scadrial", [
         {img:"duralumin", n:"Duralumin", k:"Duralumin Gnat", tg:["intern","stoßend"], b:"Entlädt die eigenen Reserven in einem explosiven Ausbruch. Fast die ganze Ära 1 unbekannt."}]}
     ]},
     {t:"h4", x:"Gottmetalle"},
-    "Gottmetalle passen in keine Einteilung: Jedes ist die Investitur eines Shards in fester Form – manchmal sein *Körper* genannt – oder eine Legierung daraus.",
+    "Gottmetalle passen in keine Einteilung: Jedes ist die Investitur eines Splitter in fester Form – manchmal sein *Körper* genannt – oder eine Legierung daraus.",
     {t:"dinge", art:"mas", x:[
       {n:"Atium", hl:"Ruin", b:"Im Letzten Reich das wichtigste Metall überhaupt: Wer es brennt, sieht die Schatten der unmittelbaren Zukunft anderer und reagiert intuitiv darauf – nur ein anderer Atium-Brenner kann ihn besiegen. Nebelinge heißen Seers. Die meisten halten es für ein gewöhnliches, mächtiges Metall, das der Oberste Herrscher an die Häuser verkauft; die Macht eines Hauses misst man an seinen Nebelgeborenen und Atiumvorräten. In Ära 2 wird keines mehr gewonnen."},
-      {n:"Lerasium", hl:"Preservation", b:"Überaus selten. Mit der nötigen Vorbereitung kann jeder Mensch im Cosmere Lerasium brennen und wird dadurch zum Nebelgeborenen."},
+      {n:"Lerasium", hl:"Bewahr", b:"Überaus selten. Mit der nötigen Vorbereitung kann jeder Mensch im Cosmere Lerasium brennen und wird dadurch zum Nebelgeborenen."},
       {n:"Malatium", hl:"Atium + Gold", b:"Zeigt Schatten dessen, wer ein anderer mit anderen Entscheidungen hätte sein können. Nebelinge heißen Diviners; in den letzten Tagen des Reichs ist es als „Elftes Metall“ bekannt. In Ära 2 nicht mehr hergestellt."},
       {n:"Harmonium / Ettmetall", hl:"Harmony", b:"Das Gottmetall Harmonys, im Süden Ettmetall genannt. Reagiert gefährlich mit Wasser; seine allomantische Nutzung ist unbekannt (siehe „Wissenschaft und Technik“)."}
     ]},
     {t:"h4", x:"Ferochemie"},
     {t:"bild", src:"gal/mb-world-guide/full/s017-sazeds-metalminds-01", r:"r s"},
-    "Ferochemie ist eine Kunst des Gleichgewichts und gehört Preservation wie Ruin. Ferochemisten können keine Kraft erschaffen oder vernichten; sie speichern eigene Reserven in **Metallgeistern** und rufen sie später ab. Jedes Metall trägt ihre Fähigkeiten durch die Zeit: Heute einzahlen, an einem anderen Tag abheben. Im Klassischen Scadrial und im Letzten Reich gibt es Ferochemie nur bei den Terris. Der Oberste Herrscher versucht jahrhundertelang, sie durch Unterwerfung und streng gelenkte Fortpflanzung auszulöschen, doch die geheimen Bewahrer erhalten das Erbe.",
+    "Ferochemie ist eine Kunst des Gleichgewichts und gehört Bewahr wie Ruin. Ferochemisten können keine Kraft erschaffen oder vernichten; sie speichern eigene Reserven in **Metallgeistern** und rufen sie später ab. Jedes Metall trägt ihre Fähigkeiten durch die Zeit: Heute einzahlen, an einem anderen Tag abheben. Im Klassischen Scadrial und im Letzten Reich gibt es Ferochemie nur bei den Terris. Der Oberste Herrscher versucht jahrhundertelang, sie durch Unterwerfung und streng gelenkte Fortpflanzung auszulöschen, doch die geheimen Bewahrer erhalten das Erbe.",
     "**Twinborn** {ERA2}: Sehr seltene Menschen gemischten Erbes haben eine allomantische und eine ferochemische Kraft – 256 mögliche Kombinationen. Nutzen beide dasselbe Metall, heißen sie Compounder: Ihre Allomantie befeuert die Ferochemie zu nahezu unbegrenzten Reserven.",
     "Die vollen Ferochemisten der Ära 1 haben Zugriff auf alle sechzehn Metalle; in Ära 2 treten Ferrings an ihre Stelle, die nur eines nutzen. Die Metalle teilen sich in physisch, kognitiv, spirituell und hybrid:",
     {t:"metalle", x:[
@@ -68,7 +68,7 @@ COS.abs("mb", "scadrial", [
         {img:"duralumin", n:"Duralumin", k:"Connector", b:"Speichert Verbindung; fast die ganze Ära 1 unbekannt."}]}
     ]},
     "**Atium** speichert in der Ferochemie Jugend; nach Ära 1 wird es nicht mehr gewonnen.",
-    {t:"box", h:"Weitere Geheimnisse der Metalle", b:["Atium, wie man es im Letzten Reich kennt, ist nicht das reine Gottmetall: In den Gruben von Hathsin verunreinigt ein natürlicher Vorgang es mit Elektrum, und erst diese Legierung zeigt Atiumschatten und speichert Jugend. Auch die Tafel der sechzehn Metalle bleibt ein unvollkommenes Werkzeug der Gelehrten – doch Preservation nutzte die Zahl Sechzehn vor der Catacendre als Botschaft an die Menschen."]},
+    {t:"box", h:"Weitere Geheimnisse der Metalle", b:["Atium, wie man es im Letzten Reich kennt, ist nicht das reine Gottmetall: In den Gruben von Hathsin verunreinigt ein natürlicher Vorgang es mit Elektrum, und erst diese Legierung zeigt Atiumschatten und speichert Jugend. Auch die Tafel der sechzehn Metalle bleibt ein unvollkommenes Werkzeug der Gelehrten – doch Bewahr nutzte die Zahl Sechzehn vor der Catacendre als Botschaft an die Menschen."]},
     {t:"h4", x:"Hämalurgie"},
     "Die am wenigsten bekannte Metallkunst gehört Ruin. Sie ist eine Kunst der Zerstörung, des Schmerzes und der Grausamkeit und verlangt fast immer großes Opfer und Leid. Ein Hämalurg treibt einen Metalldorn präzise ins Fleisch eines Opfers und entzieht ihm ein Stück Macht (wobei meist etwas verloren geht); in einen anderen Körper getrieben, verleiht der Dorn diese Macht. So lassen sich allomantische oder ferochemische Kräfte erschließen – oder der Träger wird verwandelt.",
     {t:"dinge", art:"mas", x:[

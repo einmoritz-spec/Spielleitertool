@@ -178,6 +178,6 @@ COS.abs("mb", "pfade", [
         "Es ist zum Beispiel vernünftig zu enthüllen, dass du ein mächtiges Artefakt an einem anderen Ort versteckt hast als zuvor behauptet, oder dass du deine Armee nach Osten statt nach Westen bewegt hast. Es ist nicht vernünftig zu enthüllen, dass ein gewöhnlicher Gegenstand in Wahrheit ein unbezahlbares Artefakt ist, oder plötzlich zu erklären, du hättest eine Armee angeworben, obwohl du zuvor gesagt hast, dass du keine Verbündeten in der Region hast. Die SL entscheidet abschließend, welche Art von List du enthüllen kannst."
       ]}
     ]},
-    {t:"raster", sp:2, x:[{t:"bild", src:"gal/mb-handbook/full/s110-general-demoux-leads-01", r:"v", x:"General Demoux leitet eine Übung."},{t:"bild", src:"gal/mb-handbook/full/s112-edgard-breeze-ladrian-01", r:"v", x:"Edgard „Breeze“ Ladrian, Brass-Misting und Politico."}]},
+    {t:"raster", sp:2, x:[{t:"bild", src:"gal/mb-handbook/full/s110-general-demoux-leads-01", r:"v", x:"General Demoux leitet eine Übung."},{t:"bild", src:"gal/mb-handbook/full/s112-edgard-breeze-ladrian-01", r:"v", x:"Edgard „Breeze“ Ladrian, Brass-Nebeling und Politico."}]},
   ]}
 ]);

@@ -60,15 +60,15 @@ COS.abs("mb", "endeavors", [
       ["SL","Sehr gut, die aktuelle Distanz sinkt auf 2. Ein paar Passanten müssen ausweichen, aber es gibt keine Verletzten."],
       ["Lucas (spielt Rubble Roger)","Kann ich einen Reifen ausschießen? Und brenne ich noch Pewter aus der letzten Szene?"],
       ["SL","Ja und ja. Erhöhe die Einsätze. Wie viel Pewter brennst du?"],
-      ["Lucas (spielt Rubble Roger)","Hmm, ich brenne einfach 1 Investiture und halte es jede Runde aufrecht."]
+      ["Lucas (spielt Rubble Roger)","Hmm, ich brenne einfach 1 Investitur und halte es jede Runde aufrecht."]
     ]},
-    {t:"box", h:"Wurf", b:["Lucas vermerkt 1 ausgegebene Investiture. Er würfelt einen d20 zusammen mit dem Plot Die und erzielt eine 2 auf dem d20 und eine {KOMP} 2 auf dem Plot Die. Er addiert seinen Heavy-Weaponry-Modifikator von +4, die +2 vom Plot Die und +1 für sein Enhanced [Strength +1] aus seiner Pewter-Allomantie, insgesamt 9. Das ist niedriger als die 15 aus dem letzten Agility-Test der Fahrerin, die der SL als DC festgelegt hat."]},
+    {t:"box", h:"Wurf", b:["Lucas vermerkt 1 ausgegebene Investitur. Er würfelt einen d20 zusammen mit dem Plot Die und erzielt eine 2 auf dem d20 und eine {KOMP} 2 auf dem Plot Die. Er addiert seinen Heavy-Weaponry-Modifikator von +4, die +2 vom Plot Die und +1 für sein Enhanced [Strength +1] aus seiner Pewter-Allomantie, insgesamt 9. Das ist niedriger als die 15 aus dem letzten Agility-Test der Fahrerin, die der SL als DC festgelegt hat."]},
     {t:"glos", sp:1, x:[
       ["SL","Dein Schuss geht daneben und sprengt das Fenster eines Schuhgeschäfts. Und die aktuelle Distanz steigt auf 3."],
       ["Harper (spielt Harven)","„Roger! Keinen Kollateralschaden mehr!“"],
-      ["SL","Der bullige Dieb beäugt Rogers Waffe und streckt die Hand aus, als wolle er etwas fangen. Er ist ein Eisen-Misting! Das ist eine weitere Opposed Probe, also, Lucas, teste Athletics."]
+      ["SL","Der bullige Dieb beäugt Rogers Waffe und streckt die Hand aus, als wolle er etwas fangen. Er ist ein Eisen-Nebeling! Das ist eine weitere Opposed Probe, also, Lucas, teste Athletics."]
     ]},
-    {t:"box", h:"Wurf", b:["Lucas würfelt einen d20 und erzielt eine 18. Er addiert seinen Athletics-Modifikator von +3 und die +1 aus seinem Enhanced [Strength +1], insgesamt 22. Der SL würfelt einen d20 für den Eisen-Misting und erzielt eine 18. Er addiert dessen Allomancy-Modifikator von +3, insgesamt 21. Lucas besteht die Opposed Probe."]},
+    {t:"box", h:"Wurf", b:["Lucas würfelt einen d20 und erzielt eine 18. Er addiert seinen Athletics-Modifikator von +3 und die +1 aus seinem Enhanced [Strength +1], insgesamt 22. Der SL würfelt einen d20 für den Eisen-Nebeling und erzielt eine 18. Er addiert dessen Allomantie-Modifikator von +3, insgesamt 21. Lucas besteht die Opposed Probe."]},
     {t:"glos", sp:1, x:[
       ["SL","Das war knapp! Aber du behältst deine Waffe, und die aktuelle Distanz sinkt wieder auf 2."],
       ["Harper (spielt Harven)","Harven hat vor einigen Jahrzehnten im Achten Oktanten gelebt. Kann ich herausfinden, welche Route die Diebe wahrscheinlich nehmen?"],
@@ -83,7 +83,7 @@ COS.abs("mb", "endeavors", [
     ]},
     {t:"box", h:"Wurf", b:["Akua würfelt einen d20 und erzielt eine 12. Sie addiert ihren Discipline-Modifikator von +2, insgesamt 14. Der SL würfelt einen d20 für die Fahrerin und erzielt eine 15. Er addiert deren Discipline-Modifikator von +2, insgesamt 17. Die Fahrerin besteht die Opposed Probe."]},
     {t:"glos", sp:1, x:[
-      ["SL","Die aktuelle Distanz steigt auf 2. Tolle Runde! Als der Eisen-Misting euch auf den Gleisen sieht, bekommt er einen wilden Blick. Er greift nach einem der gestohlenen Malwish-Geräte, grinst und wirft den kleinen Würfel vor euren Wagen! Als sich der Würfel aktiviert, bleibt euer treuer Mountaineer wie festgenagelt stehen, während die Diebe davonrasen. Die aktuelle Distanz steigt auf 3, und ihr müsst den Wagen befreien, bevor ihr weiterkommt."],
+      ["SL","Die aktuelle Distanz steigt auf 2. Tolle Runde! Als der Eisen-Nebeling euch auf den Gleisen sieht, bekommt er einen wilden Blick. Er greift nach einem der gestohlenen Malwish-Geräte, grinst und wirft den kleinen Würfel vor euren Wagen! Als sich der Würfel aktiviert, bleibt euer treuer Mountaineer wie festgenagelt stehen, während die Diebe davonrasen. Die aktuelle Distanz steigt auf 3, und ihr müsst den Wagen befreien, bevor ihr weiterkommt."],
       ["Lucas (spielt Rubble Roger)","Ich versuche, an den Würfel zu kommen! Kann ich ihn zerbrechen?"],
       ["SL","Mach eine Crafting-Probe und erhöhe die Einsätze."]
     ]},
@@ -95,7 +95,7 @@ COS.abs("mb", "endeavors", [
       ["Harper (spielt Harven)","Kann ich mit meinem Ortswissen eine richtig tolle Abkürzung finden?"],
       ["SL","Klingt nach einer Lore-Probe. Erhöhe die Einsätze wegen des 3:10 nach Tathingdwel."]
     ]},
-    {t:"box", h:"Wurf", b:["Lucas vermerkt 1 ausgegebene Investiture. Harper würfelt einen d20 zusammen mit dem Plot Die und erzielt eine natürliche 20 mit einer {OPP} auf dem Plot Die. Sie addiert ihren Lore-Modifikator von +5 auf den d20, insgesamt 25. Das ist höher als der vom SL festgelegte DC – und sie hat zwei Opportunities, dank Plot Die und natürlicher 20!"]},
+    {t:"box", h:"Wurf", b:["Lucas vermerkt 1 ausgegebene Investitur. Harper würfelt einen d20 zusammen mit dem Plot Die und erzielt eine natürliche 20 mit einer {OPP} auf dem Plot Die. Sie addiert ihren Lore-Modifikator von +5 auf den d20, insgesamt 25. Das ist höher als der vom SL festgelegte DC – und sie hat zwei Opportunities, dank Plot Die und natürlicher 20!"]},
     {t:"glos", sp:1, x:[
       ["Harper (spielt Harven)","Doppelte Opportunity!"],
       ["SL","Mit der doppelten Opportunity senken wir die Distanz zwei weitere Male. Die aktuelle Distanz ist 1. Gelingt es Ardashwy, habt ihr es geschafft."],

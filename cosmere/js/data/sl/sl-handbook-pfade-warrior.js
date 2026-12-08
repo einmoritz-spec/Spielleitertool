@@ -1,40 +1,40 @@
 COS.abs("sl", "pfade", [
   { id: "warrior", t: "Warrior", p: 114, b: [
-    "Roshar ist eine von Konflikten zerrissene Welt, und viele ihrer Bewohner folgen dem Pfad des Warrior – zum Guten wie zum Schlechten. Ein Warrior mag das Kämpfen als Berufung, Ethos, Beruf oder einfach als unangenehme Notwendigkeit zum Überleben sehen – doch in jedem Fall folgt ihm die Schlacht wie ein Schatten.",
+    "Roschar ist eine von Konflikten zerrissene Welt, und viele ihrer Bewohner folgen dem Pfad des Warrior – zum Guten wie zum Schlechten. Ein Warrior mag das Kämpfen als Berufung, Ethos, Beruf oder einfach als unangenehme Notwendigkeit zum Überleben sehen – doch in jedem Fall folgt ihm die Schlacht wie ein Schatten.",
     "Wer lange genug überlebt, um ein erfahrener Kämpfer zu werden, ist meist hart, widerstandsfähig und geübt darin, Schaden zuzufügen. Ein erfahrener Warrior kann sich in jeder gefährlichen Kampfsituation behaupten, sei es ein förmliches Duell, eine Gassenschlägerei oder der furchterregende Zusammenprall von Armeen.",
     {t:"h", x:"Warrior-Spezialisierungen"},
     "Der Warrior-Pfad bietet Talente in drei Spezialisierungen:",
     {t:"dl", x:[
       ["Duelist.","In den inneren Kreisen der Elite wetteifern geschickte Duelists um Ruhm und politischen Einfluss und führen ihre Waffen mit brutaler Anmut."],
-      ["Shardbearer.","Warriors, die das Glück haben, Shardblades und Shardplate zu besitzen (oder zu leihen), dienen als Shardbearers. Sie führen diese Waffen und Rüstungen uralten Ursprungs, um das Schlachtfeld mit mythischer Macht zu beherrschen."],
-      ["Soldier.","Als gewöhnlichste Kampftruppe bilden Soldiers den Großteil von Roshars gewaltigen Armeen. Sie beherrschen die Taktiken, die nötig sind, um wirksam in Einheiten zu kämpfen und in einer tödlichen Welt am Leben zu bleiben."]
+      ["Splitterträger.","Warriors, die das Glück haben, Splitterklingen und Splitterrüstung zu besitzen (oder zu leihen), dienen als Splitterträger. Sie führen diese Waffen und Rüstungen uralten Ursprungs, um das Schlachtfeld mit mythischer Macht zu beherrschen."],
+      ["Soldier.","Als gewöhnlichste Kampftruppe bilden Soldiers den Großteil von Roschars gewaltigen Armeen. Sie beherrschen die Taktiken, die nötig sind, um wirksam in Einheiten zu kämpfen und in einer tödlichen Welt am Leben zu bleiben."]
     ]},
     {t:"h", x:"Einen Warrior bauen"},
-    "Der folgende Abschnitt „Warriors auf Roshar“ schlägt Beispiel-Builds für ikonische Charaktere vor. Hast du eine andere Idee im Kopf, helfen dir diese allgemeinen Tipps für einen wirksamen Warrior:",
+    "Der folgende Abschnitt „Warriors auf Roschar“ schlägt Beispiel-Builds für ikonische Charaktere vor. Hast du eine andere Idee im Kopf, helfen dir diese allgemeinen Tipps für einen wirksamen Warrior:",
     {t:"dl", x:[
       ["Attribute.","Meist ist es sinnvoll, Speed und Strength zu bevorzugen und dann Awareness und Willpower zu erwägen."],
       ["Skills.","Nützliche Skills sind Athletics, Light Weaponry, Heavy Weaponry, Intimidation, Leadership und Persuasion."],
       ["Andere Heroische Pfade.","Die Pfade Leader und Hunter sind ausgezeichnete Multi-Pfad-Kombinationen."],
-      ["Belohnungen.","Bei der Wahl deiner Belohnungen kannst du mit einer Shardblade, Shardplate und einem schicken Militärtitel nichts falsch machen."]
+      ["Belohnungen.","Bei der Wahl deiner Belohnungen kannst du mit einer Splitterklinge, Splitterrüstung und einem schicken Militärtitel nichts falsch machen."]
     ]},
-    {t:"h", x:"Warriors auf Roshar"},
-    "Wenn du dich von den Stormlight Archive inspirieren lassen möchtest, findest du hier Builds für ikonische Warrior-Charaktere.",
+    {t:"h", x:"Warriors auf Roschar"},
+    "Wenn du dich von den Sturmlicht-Chroniken inspirieren lassen möchtest, findest du hier Builds für ikonische Warrior-Charaktere.",
     {t:"karte", n:"Alethischer Duelist", k:"Warrior-Build", b:[
-      "In Alethkar gilt Kampfkunst als Voraussetzung für Führung, und viele in Shardplate gekleidete Brightlords gehen in die Arena oder aufs Schlachtfeld, um ihre Stärke zu beweisen und ihre Feinde zu zerschmettern. Manche spezialisieren sich auf Duelle, bei denen oft Shards auf den Ausgang gewettet werden – ein Preis, der besonders verlockend für einen Duelist ist, der auf geliehenes Shardplate angewiesen ist. Ein siegreiches Duell bringt gewaltigen Reichtum und Ruhm, sei es für den Sieger oder für den Highprince, dem er dient.",
+      "In Alethkar gilt Kampfkunst als Voraussetzung für Führung, und viele in Splitterrüstung gekleidete Hellherren gehen in die Arena oder aufs Schlachtfeld, um ihre Stärke zu beweisen und ihre Feinde zu zerschmettern. Manche spezialisieren sich auf Duelle, bei denen oft Splitter auf den Ausgang gewettet werden – ein Preis, der besonders verlockend für einen Duelist ist, der auf geliehenes Splitterrüstung angewiesen ist. Ein siegreiches Duell bringt gewaltigen Reichtum und Ruhm, sei es für den Sieger oder für den Großprinz, dem er dient.",
       "**Einen alethischen Duelist bauen.** Wähle menschliche Abstammung, die Cultural-Expertise Alethi und eine weitere Cultural-Expertise. Beginne mit hoher Strength und Willpower. Zusätzlich zum Athletics-Skill-Rang aus Warrior steckst du 2 Ränge in Heavy Weaponry und je 1 Rang in Athletics und Perception.",
-      "Wähle zusätzlich zum Talent Vigilant Stance (Warrior Key) dank deiner menschlichen Abstammung das Talent Stonestance aus der Spezialisierung Shardbearer. Wähle schließlich das Starter-Kit Military.",
-      "Strebe beim Levelaufstieg die Talente Mighty und Shattering Blow an. Wenn du deine eigene Shardblade oder dein eigenes Shardplate erwirbst (siehe „Belohnungen“ in Kapitel 8), wähle das Talent Shard Training, damit du sie sicher führen kannst."
+      "Wähle zusätzlich zum Talent Vigilant Stance (Warrior Key) dank deiner menschlichen Abstammung das Talent Stonestance aus der Spezialisierung Splitterträger. Wähle schließlich das Starter-Kit Military.",
+      "Strebe beim Levelaufstieg die Talente Mighty und Shattering Blow an. Wenn du deine eigene Splitterklinge oder dein eigenes Splitterrüstung erwirbst (siehe „Belohnungen“ in Kapitel 8), wähle das Talent Splitter Training, damit du sie sicher führen kannst."
     ]},
     {t:"karte", n:"Bridge Runner", k:"Warrior-Build", b:[
-      "In Alethkar sind nicht nur die Eliten Krieger. Wann immer ein Krieg ausbricht, werden Bürger aller Ränge angeworben – oder eingezogen –, um in den Armeen zu dienen. Alethkars jüngstes militärisches Unterfangen ist der sogenannte Krieg der Abrechnung gegen die Listener der Shattered Plains. Auf beiden Seiten dieses Konflikts sind unzählige Soldaten unfreiwillig Teilnehmer an einem Krieg geworden, den sie nicht wollen. Die Unglücklichsten werden in Bridge-Crews gezwungen und tragen schwere Holzbrücken, um die Abgründe der Shattered Plains zu überspannen.",
+      "In Alethkar sind nicht nur die Eliten Krieger. Wann immer ein Krieg ausbricht, werden Bürger aller Ränge angeworben – oder eingezogen –, um in den Armeen zu dienen. Alethkars jüngstes militärisches Unterfangen ist der sogenannte Krieg der Abrechnung gegen die Lauscher der Zerbrochene Ebene. Auf beiden Seiten dieses Konflikts sind unzählige Soldaten unfreiwillig Teilnehmer an einem Krieg geworden, den sie nicht wollen. Die Unglücklichsten werden in Bridge-Crews gezwungen und tragen schwere Holzbrücken, um die Abgründe der Zerbrochene Ebene zu überspannen.",
       "**Einen Bridge Runner bauen.** Wähle menschliche Abstammung, die Cultural-Expertise Alethi und eine weitere Cultural-Expertise. Beginne mit hoher Strength und Speed. Zusätzlich zum Athletics-Skill-Rang aus Warrior steckst du 2 Ränge in Discipline, 1 Rang in Athletics und 1 Rang in Heavy Weaponry, Light Weaponry oder Survival.",
       "Wähle zusätzlich zum Talent Vigilant Stance (Warrior Key) dank deiner menschlichen Abstammung das Talent Cautious Advance aus der Spezialisierung Soldier. Wähle schließlich das Starter-Kit Military oder Prisoner.",
       "Strebe beim Levelaufstieg die Talente Combat Training und Formation Drills an und ergänze Hardy für zusätzliche Health."
     ]},
-    {t:"karte", n:"Warpair-Partner (Listener)", k:"Warrior-Build", b:[
-      "In der Kultur der Listener ist „Krieger“ weniger ein Beruf als eine Rolle, die man in Zeiten des Konflikts einnimmt. Bis vor Kurzem waren der Wille und die Technik, die nötig sind, um das Spren anzulocken, das Warform annimmt, in der Zeit verloren gegangen (siehe „Singer-Abstammung“ in Kapitel 2). Doch der jüngste Konflikt hat viele Listener dazu gebracht, sich in ihrer Nutzung zu üben. Die meisten Listener ziehen in Warpairs in die Schlacht, gemeinsam mit einem anderen Listener, mit dem sie eine Bindung teilen. Das ist oft ihr Once-Mate, kann aber auch ein anderer Listener sein, dem sie sehr nahestehen.",
-      "**Einen Warpair-Partner bauen.** Wähle Singer-Abstammung und die Cultural-Expertises Listener und Alethi. Beginne mit hoher Strength und Willpower. Zusätzlich zum Athletics-Skill-Rang aus Warrior steckst du je 2 Ränge in Heavy Weaponry und Intimidation.",
-      "Wähle zusätzlich zum Talent Vigilant Stance (Warrior Key) und zum Talent Change Form (Singer Key) dank deiner Singer-Abstammung das Singer-Talent Forms of Resolve und beginne in Warform.",
+    {t:"karte", n:"Warpair-Partner (Lauscher)", k:"Warrior-Build", b:[
+      "In der Kultur der Lauscher ist „Krieger“ weniger ein Beruf als eine Rolle, die man in Zeiten des Konflikts einnimmt. Bis vor Kurzem waren der Wille und die Technik, die nötig sind, um das Sprengsel anzulocken, das Warform annimmt, in der Zeit verloren gegangen (siehe „Sänger-Abstammung“ in Kapitel 2). Doch der jüngste Konflikt hat viele Lauscher dazu gebracht, sich in ihrer Nutzung zu üben. Die meisten Lauscher ziehen in Warpairs in die Schlacht, gemeinsam mit einem anderen Lauscher, mit dem sie eine Bindung teilen. Das ist oft ihr Once-Mate, kann aber auch ein anderer Lauscher sein, dem sie sehr nahestehen.",
+      "**Einen Warpair-Partner bauen.** Wähle Sänger-Abstammung und die Cultural-Expertises Lauscher und Alethi. Beginne mit hoher Strength und Willpower. Zusätzlich zum Athletics-Skill-Rang aus Warrior steckst du je 2 Ränge in Heavy Weaponry und Intimidation.",
+      "Wähle zusätzlich zum Talent Vigilant Stance (Warrior Key) und zum Talent Change Form (Sänger Key) dank deiner Sänger-Abstammung das Sänger-Talent Forms of Resolve und beginne in Warform.",
       "Nimm beim Levelaufstieg das Talent Flamestance aus der Spezialisierung Duelist. Strebe außerdem Signature Weapon und Wit’s End an."
     ]},
     {t:"h", x:"Warrior-Key-Talent"},
@@ -60,15 +60,15 @@ COS.abs("sl", "pfade", [
       ["A1","Vinestance","Voraussetzung: Athletics 3+","Nimm Vinestance ein: Deine Physical und Cognitive Defense steigen um 1. Nachdem du im Nahkampf getroffen oder mit Graze getroffen wurdest, gib {REAKT} aus, um Athletics gegen Cognitive zu testen; der Angreifer verliert 1W4 Focus und wird weggestoßen."],
       ["A2","Wit’s End","Voraussetzung: Intimidation 3+","Gib 1 Focus aus, um dich um deine halbe Bewegung zu bewegen und dann einen Nahkampfwaffenangriff gegen die Cognitive eines Ziels mit 0 Focus auszuführen. Dieser Angriff ignoriert Deflect, richtet zusätzlich 4W6 Schaden an und kann kein Graze erzielen."]
     ]},
-    {t:"baum", n:"Warrior – Shardbearer", x:[
-      ["SPEZ","Shard Training","Voraussetzung: Zugang zu einer Shardblade und Shardplate","Erhalte die Expertise Shardplate und entweder Grandbow, Shardblade oder Warhammer. Dein Shardplate hat 2 zusätzliche Charges. Deine Shardblade-Strikes treffen zusätzliche Ziele mit Graze, bis zu deinen Rängen im genutzten Skill."],
+    {t:"baum", n:"Warrior – Splitterträger", x:[
+      ["SPEZ","Splitter Training","Voraussetzung: Zugang zu einer Splitterklinge und Splitterrüstung","Erhalte die Expertise Splitterrüstung und entweder Grandbow, Splitterklinge oder Warhammer. Dein Splitterrüstung hat 2 zusätzliche Charges. Deine Splitterklinge-Strikes treffen zusätzliche Ziele mit Graze, bis zu deinen Rängen im genutzten Skill."],
       ["A1","Stonestance","","Nimm Stonestance ein: Dein Deflect steigt um 1, und Feinde in deiner Reichweite müssen zusätzlich {A1} ausgeben, um deine Verbündeten anzugreifen, die nicht in Stonestance sind."],
       ["A1","Windstance","Voraussetzung: Perception 1+","Nimm Windstance ein: Erhalte einen Vorteil bei Agility. Solange du mehrere Feinde erreichen kannst, nutze {FREI}, um {A1} für Disengage oder Angriff zu erhalten."],
       ["PASSIV","Mighty","","Wenn du mit einer Waffe oder unbewaffnet triffst, richtest du für jedes ausgegebene {A1} zusätzlichen Schaden in Höhe von 1 + deinem Tier an."],
       ["SPEZ","Shattering Blow","Voraussetzung: Perception 2+","Wenn du im Nahkampf triffst, gib 2 Focus aus, um 1 Charge ihrer Rüstung zu entladen, und jedes Ziel, das du verletzt, wird 5 Fuß weggestoßen."],
       ["A1","Bloodstance","Voraussetzung: Athletics 2+","Nimm Bloodstance ein: Deine Opportunity-Spanne für Angriffe und körperliche Tests erweitert sich um 2, aber deine Physical, Cognitive und Spiritual Defense sinken um 2."],
-      ["REAKT","Precise Parry","Voraussetzung: Perception 3+","Gib vor einem Nahkampftreffer 1 Focus aus, um ihn in ein Graze zu verwandeln. Unbewaffnet: Teste Athletics gegen den auslösenden Angriff, mit Nachteil, außer bei einer Shardblade. Bewaffnet: Teste Light/Heavy Weaponry gegen den auslösenden Angriff."],
-      ["A2","Meteoric Leap","Voraussetzung: Athletics 3+","Gib 2 Focus aus, um ein Viertel deiner Bewegung zu springen und einen unbewaffneten Angriff gegen Physical mehrerer Ziele auszuführen, wobei der Schaden verdoppelt wird und schwächere Ziele Prone werden. Erhalte in Shardplate einen Vorteil."]
+      ["REAKT","Precise Parry","Voraussetzung: Perception 3+","Gib vor einem Nahkampftreffer 1 Focus aus, um ihn in ein Graze zu verwandeln. Unbewaffnet: Teste Athletics gegen den auslösenden Angriff, mit Nachteil, außer bei einer Splitterklinge. Bewaffnet: Teste Light/Heavy Weaponry gegen den auslösenden Angriff."],
+      ["A2","Meteoric Leap","Voraussetzung: Athletics 3+","Gib 2 Focus aus, um ein Viertel deiner Bewegung zu springen und einen unbewaffneten Angriff gegen Physical mehrerer Ziele auszuführen, wobei der Schaden verdoppelt wird und schwächere Ziele Prone werden. Erhalte in Splitterrüstung einen Vorteil."]
     ]},
     {t:"baum", n:"Warrior – Soldier", x:[
       ["A2","Cautious Advance","Voraussetzung: Discipline 1+","Bewege dich bis zur Hälfte deiner Bewegung und ignoriere dabei schwieriges Gelände, dann erhalte {A2} für Brace oder Gain Advantage."],
@@ -120,35 +120,35 @@ COS.abs("sl", "pfade", [
       "Gib 1 Focus aus, um dich bis zur Hälfte deiner Bewegungsrate zu bewegen und dann einen Nahkampfwaffenangriff gegen die Cognitive Defense eines Ziels auszuführen, das 0 Focus hat. Dieser Angriff ignoriert den Deflect-Wert deines Ziels und richtet bei einem Hit zusätzlich 4W6 Schaden an. Er kann kein Graze erzielen, nur verfehlen oder treffen.",
       "Dieses Talent wird stärker, wenn dein Tier steigt: Auf Tier 3 würfelst du zusätzlich 6W6 Schaden (statt 4W6), auf Tier 4 stattdessen zusätzlich 8W6 Schaden und auf Tier 5 stattdessen zusätzlich 10W6 Schaden."
     ]},
-    {t:"h", x:"Shardbearer-Spezialisierung"},
-    "Die folgenden Talente, hier in alphabetischer Reihenfolge, gehören im Warrior-Talentbaum zur Spezialisierung Shardbearer.",
-    {t:"talent", n:"Bloodstance", akt:"A1", vor:"Voraussetzung: Athletics 2+; Talent Mighty oder Talent Shard Training", fl:"Du nimmst eine rücksichtslose, gewalttätige Haltung ein, die Verteidigung gegen tödliche Kraft eintauscht.", b:[
+    {t:"h", x:"Splitterträger-Spezialisierung"},
+    "Die folgenden Talente, hier in alphabetischer Reihenfolge, gehören im Warrior-Talentbaum zur Spezialisierung Splitterträger.",
+    {t:"talent", n:"Bloodstance", akt:"A1", vor:"Voraussetzung: Athletics 2+; Talent Mighty oder Talent Splitter Training", fl:"Du nimmst eine rücksichtslose, gewalttätige Haltung ein, die Verteidigung gegen tödliche Kraft eintauscht.", b:[
       "Wenn du dieses Talent erwirbst, lernst du eine neue Stance, die du als {A1} einnehmen kannst:",
       {t:"dl", x:[
         ["Bloodstance.","Solange du in dieser Stance bist, erweitert sich deine Opportunity-Spanne für Angriffstests und körperliche Tests um 2, aber deine Physical, Cognitive und Spiritual Defense sinken um 2."]
       ]}
     ]},
-    {t:"talent", n:"Meteoric Leap", akt:"A2", vor:"Voraussetzung: Athletics 3+; Talent Bloodstance", fl:"Du springst angriffslustig über deine Feinde hinweg und schmetterst dich mit deinem ganzen Gewicht auf sie – ein Sprung, der durch unnachgiebiges Shardplate noch furchterregender wird.", b:[
-      "Gib 2 Focus aus, um bis zu einem Viertel deiner Bewegungsrate zu springen und dann einen unbewaffneten Angriff gegen die Physical Defense jedes Charakters deiner Wahl in deiner Reichweite auszuführen. Trägst du Shardplate, erhältst du einen Vorteil bei diesem Test. Würfle für diesen Angriff die doppelte übliche Zahl an Schadenswürfeln. Bei einem Hit wird außerdem jedes Ziel, dessen Strength-Wert niedriger ist als deiner, Prone geworfen."
+    {t:"talent", n:"Meteoric Leap", akt:"A2", vor:"Voraussetzung: Athletics 3+; Talent Bloodstance", fl:"Du springst angriffslustig über deine Feinde hinweg und schmetterst dich mit deinem ganzen Gewicht auf sie – ein Sprung, der durch unnachgiebiges Splitterrüstung noch furchterregender wird.", b:[
+      "Gib 2 Focus aus, um bis zu einem Viertel deiner Bewegungsrate zu springen und dann einen unbewaffneten Angriff gegen die Physical Defense jedes Charakters deiner Wahl in deiner Reichweite auszuführen. Trägst du Splitterrüstung, erhältst du einen Vorteil bei diesem Test. Würfle für diesen Angriff die doppelte übliche Zahl an Schadenswürfeln. Bei einem Hit wird außerdem jedes Ziel, dessen Strength-Wert niedriger ist als deiner, Prone geworfen."
     ]},
     {t:"talent", n:"Mighty", akt:"PASSIV", vor:"Voraussetzung: Talent Stonestance", fl:"Du führst deine Hiebe, Schläge und Tritte mit geübter Effizienz.", b:[
       "Wenn du mit einer Waffe oder unbewaffnet triffst, erhöhst du für jedes {A1}, das du für die Action dieses Angriffs eingesetzt hast, den von dir verursachten Schaden um 1 + dein Tier. Bist du zum Beispiel Level 6 und führst einen Angriff aus, der {A2} kostet, richtet jedes {A1} zusätzlich 1 + 2 Schaden an, insgesamt 6 Schaden."
     ]},
-    {t:"talent", n:"Precise Parry", akt:"REAKT", vor:"Voraussetzung: Perception 3+; Talent Shattering Blow", fl:"Ein Shardbearer muss wissen, wann er einen nahenden Hieb abwehren, wann er ihn auf seinem Shardplate auffangen und wann er ausweichen soll. In extremen Fällen fängt ein verzweifelter Kämpfer in einem verzweifelten Manöver namens Lastclap sogar eine Shardblade zwischen den bloßen Händen.", b:[
+    {t:"talent", n:"Precise Parry", akt:"REAKT", vor:"Voraussetzung: Perception 3+; Talent Shattering Blow", fl:"Ein Splitterträger muss wissen, wann er einen nahenden Hieb abwehren, wann er ihn auf seiner Splitterrüstung auffangen und wann er ausweichen soll. In extremen Fällen fängt ein verzweifelter Kämpfer in einem verzweifelten Manöver namens Lastclap sogar eine Splitterklinge zwischen den bloßen Händen.", b:[
       "Bevor du von einem Nahkampfangriff getroffen wirst, kannst du diese Reaction nutzen und 1 Focus ausgeben, um den Schlag zu parieren. Je nachdem, ob du unbewaffnet bist oder eine Waffe führst, lege einen der folgenden Tests ab:",
       {t:"dl", x:[
-        ["Unbewaffnet.","Lege einen Athletics-Test ab; du erhältst einen Nachteil, außer du wirst mit einer Shardblade angegriffen. Du kannst {OPP} ausgeben, um deinen Gegner zu entwaffnen und die Kontrolle über seine Waffe zu übernehmen (und sie auf Wunsch zu führen)."],
-        ["Mit Waffe.","Lege einen Light-Weaponry- oder Heavy-Weaponry-Test ab (mit dem zu deiner Waffe passenden Skill). Führst du eine Shardblade und ist die Waffe deines Gegners nicht Invested, kannst du {OPP} ausgeben, um seine Waffe zu zerstören."]
+        ["Unbewaffnet.","Lege einen Athletics-Test ab; du erhältst einen Nachteil, außer du wirst mit einer Splitterklinge angegriffen. Du kannst {OPP} ausgeben, um deinen Gegner zu entwaffnen und die Kontrolle über seine Waffe zu übernehmen (und sie auf Wunsch zu führen)."],
+        ["Mit Waffe.","Lege einen Light-Weaponry- oder Heavy-Weaponry-Test ab (mit dem zu deiner Waffe passenden Skill). Führst du eine Splitterklinge und ist die Waffe deines Gegners nicht Invested, kannst du {OPP} ausgeben, um seine Waffe zu zerstören."]
       ]},
       "Der SG dieses Tests entspricht dem Ergebnis des Angriffstests, der dich getroffen hat. Bei einem Erfolg wird der Treffer gegen dich zu einem Graze."
     ]},
-    {t:"talent", n:"Shard Training", akt:"SPEZ", vor:"Voraussetzung: Zugang zu einer Shardblade und Shardplate zum Training; Key Talent Vigilant Stance", fl:"Angesichts der Seltenheit von Shardblades und Shardplate ist es außerordentlich schwierig, aus erster Hand Erfahrung mit diesen Relikten zu sammeln. Du hast dieses Kunststück geschafft und gelernt, Hiebe mit maximaler Wirkung auszuteilen und Schläge so effizient wie möglich aufzufangen.", b:[
-      "Einmal pro Round kannst du, wenn du die Action Strike nutzt, um mit einer Shardblade anzugreifen, eine Anzahl zusätzlicher Feinde bis zu deinen Rängen in dem für diesen Strike genutzten Skill wählen. Jedes Ziel muss sich in der Reichweite deiner Shardblade befinden. Ohne Focus auszugeben, triffst du jedes zusätzliche Ziel mit Graze, dessen Physical Defense gleich oder niedriger ist als das Testergebnis deines Strikes.",
-      "Außerdem erhältst du, wenn du dieses Talent erwirbst, eine Specialist-Expertise in Shardplate und eine Specialist-Expertise in entweder Grandbows, Shardblades oder Warhammers.",
-      "Schließlich hat dein Shardplate, solange du es trägst, für dich 2 zusätzliche Charges."
+    {t:"talent", n:"Splitter Training", akt:"SPEZ", vor:"Voraussetzung: Zugang zu einer Splitterklinge und Splitterrüstung zum Training; Key Talent Vigilant Stance", fl:"Angesichts der Seltenheit von Splitterklingen und Splitterrüstung ist es außerordentlich schwierig, aus erster Hand Erfahrung mit diesen Relikten zu sammeln. Du hast dieses Kunststück geschafft und gelernt, Hiebe mit maximaler Wirkung auszuteilen und Schläge so effizient wie möglich aufzufangen.", b:[
+      "Einmal pro Round kannst du, wenn du die Action Strike nutzt, um mit einer Splitterklinge anzugreifen, eine Anzahl zusätzlicher Feinde bis zu deinen Rängen in dem für diesen Strike genutzten Skill wählen. Jedes Ziel muss sich in der Reichweite deiner Splitterklinge befinden. Ohne Focus auszugeben, triffst du jedes zusätzliche Ziel mit Graze, dessen Physical Defense gleich oder niedriger ist als das Testergebnis deines Strikes.",
+      "Außerdem erhältst du, wenn du dieses Talent erwirbst, eine Specialist-Expertise in Splitterrüstung und eine Specialist-Expertise in entweder Grandbows, Splitterklingen oder Warhammers.",
+      "Schließlich hat deine Splitterrüstung, solange du es trägst, für dich 2 zusätzliche Charges."
     ]},
-    {t:"talent", n:"Shattering Blow", akt:"SPEZ", vor:"Voraussetzung: Perception 2+; Talent Windstance", fl:"Ob du eine verbarrikadierte Tür, einen Shardbearer oder einen hilflosen Feind auf dem Feld triffst – du weißt, wie du mit einem präzisen beidhändigen Hieb Schwachstellen durchbrichst oder Feinde durch die Luft schleuderst.", b:[
-      "Wenn du ein Ziel mit einem Nahkampfangriff triffst, und zwar entweder mit einer Zweihandwaffe oder mit einer freien Hand, kannst du 2 Focus ausgeben, um mit bemerkenswerter Wucht zu treffen. Bevor der Schaden dieses Angriffs aufgelöst wird, verliert die Rüstung deines Ziels 1 Charge, wenn es eine Rüstung mit Charges trägt (etwa Shardplate oder ein Half-Shard).",
+    {t:"talent", n:"Shattering Blow", akt:"SPEZ", vor:"Voraussetzung: Perception 2+; Talent Windstance", fl:"Ob du eine verbarrikadierte Tür, einen Splitterträger oder einen hilflosen Feind auf dem Feld triffst – du weißt, wie du mit einem präzisen beidhändigen Hieb Schwachstellen durchbrichst oder Feinde durch die Luft schleuderst.", b:[
+      "Wenn du ein Ziel mit einem Nahkampfangriff triffst, und zwar entweder mit einer Zweihandwaffe oder mit einer freien Hand, kannst du 2 Focus ausgeben, um mit bemerkenswerter Wucht zu treffen. Bevor der Schaden dieses Angriffs aufgelöst wird, verliert die Rüstung deines Ziels 1 Charge, wenn es eine Rüstung mit Charges trägt (etwa Splitterrüstung oder ein Half-Splitter).",
       "Nach diesem Angriff wird jedes Ziel, das durch deinen Angriff Health verloren hat, horizontal 5 Fuß von dir weggestoßen. Ist deine Strength größer als 5, werden sie für jeden weiteren Punkt Strength zusätzliche 5 Fuß weggestoßen; ist deine Strength zum Beispiel 7, werden sie zusätzliche 10 Fuß weggestoßen, insgesamt also 15 Fuß. Trifft dein Ziel bei dieser erzwungenen Bewegung ein mittelgroßes oder größeres Objekt, erleidet es Schaden, als wäre es die weggestoßene Strecke gefallen (1W6 Impact-Schaden pro 10 Fuß); nach Ermessen der SL kann auch das Objekt Schaden nehmen."
     ]},
     {t:"talent", n:"Stonestance", akt:"A1", vor:"Voraussetzung: Key Talent Vigilant Stance", fl:"Du gehst in eine feste Haltung über und teilst kräftige Hiebe aus, ohne dem Feind Boden zu überlassen.", b:[
@@ -157,7 +157,7 @@ COS.abs("sl", "pfade", [
         ["Stonestance.","Solange du in dieser Stance bist, steigt dein Deflect-Wert um 1. Bevor außerdem ein Feind in der Reichweite deiner Nahkampfwaffe ein oder mehrere {A1} ausgibt, um einen deiner Verbündeten anzugreifen, der nicht in Stonestance ist, muss dieser Feind ein zusätzliches {A1} ausgeben."]
       ]}
     ]},
-    {t:"talent", n:"Windstance", akt:"A1", vor:"Voraussetzung: Perception 1+; Talent Shard Training", fl:"Du nimmst eine bewegliche Haltung ein, die deinen Angriffsbereich maximiert und mit weiten Hieben über Gruppen von Feinden schneidet.", b:[
+    {t:"talent", n:"Windstance", akt:"A1", vor:"Voraussetzung: Perception 1+; Talent Splitter Training", fl:"Du nimmst eine bewegliche Haltung ein, die deinen Angriffsbereich maximiert und mit weiten Hieben über Gruppen von Feinden schneidet.", b:[
       "Wenn du dieses Talent erwirbst, lernst du eine neue Stance, die du als {A1} einnehmen kannst:",
       {t:"dl", x:[
         ["Windstance.","Solange du in dieser Stance bist, erhältst du einen Vorteil bei Agility-Tests. Solange sich außerdem zwei oder mehr Feinde in deiner Reichweite befinden, kannst du mit {FREI} ein {A1} erhalten, das du nur für Disengage oder für eine Action mit einem Angriffstest gegen einen oder mehrere dieser Feinde ausgeben kannst."]

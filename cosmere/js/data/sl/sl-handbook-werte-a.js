@@ -7,29 +7,29 @@ COS.kap("sl", {
   abschnitte: [
     { id: "ueber", t: "Über deine Werte", p: 47, b: [
       "Worin ist dein Charakter besonders gut? Ist er charmant und schlagfertig oder still und zurückhaltend? Ist er flink und geschickt oder hat er zwei linke Füße? Hat er einen eisernen Willen oder gibt er schnell nach, um Konflikte zu vermeiden? Ist er eine Quelle der Weisheit oder so albern wie ein Huhn?",
-      "Diese Eigenschaften deines Charakters – und viele weitere – werden durch die Werte dargestellt, die du auf deinem Charakterbogen festhältst. Mit diesen Werten tritt dein Charakter in Wechselwirkung mit den Regeln dieses Spiels und damit mit der Welt von Roshar.",
+      "Diese Eigenschaften deines Charakters – und viele weitere – werden durch die Werte dargestellt, die du auf deinem Charakterbogen festhältst. Mit diesen Werten tritt dein Charakter in Wechselwirkung mit den Regeln dieses Spiels und damit mit der Welt von Roschar.",
       "Dieses Kapitel beschreibt die Werte, die du bei der Charaktererschaffung wählst (siehe Kapitel 1), und wie sie verschiedene Aspekte des Spiels beeinflussen. Zu deinen Werten gehören:",
       {t:"dl", x:[
         ["Attribute.","Deine sechs Attribute bestimmen deine angeborenen Eigenschaften. Im Spiel musst du diesen Bausteinen kaum Beachtung schenken, aber sie beeinflussen viele Elemente deiner anderen Werte."],
         ["Defenses.","Wenn ein anderer Charakter einen Test gegen dich ablegt, bestimmen deine Defenses, ob sein Test gelingt. Ebenso zielen deine Fähigkeiten auf die Defenses deines Gegners – je höher seine Defense, desto schwerer der Test."],
         ["Deflect.","Dein Deflect-Wert steht für deine Widerstandskraft gegen Schaden. Er erlaubt dir, Energy-, Impact- und Keen-Schaden zu verringern."],
         ["Expertises.","Deine Skills spiegeln wider, was du tust, deine Expertises, was du weißt. Dieses spezialisierte Wissen kann dir helfen, dich in Kulturen zurechtzufinden, Informationen abzurufen, Fabriale herzustellen und vieles mehr."],
-        ["Health, Focus und Investiture.","Deine Health schützt dich vor Verletzung oder Tod, während Focus und Investiture deine Talente und anderen Fähigkeiten antreiben."],
+        ["Health, Focus und Investitur.","Deine Health schützt dich vor Verletzung oder Tod, während Focus und Investitur deine Talente und anderen Fähigkeiten antreiben."],
         ["Skills.","Deine Skills stehen für deine erlernten und geübten Fähigkeiten und bestimmen, wie wahrscheinlich deine Tests gelingen."],
         ["Sonstige Werte.","Deine Attribute beeinflussen weitere Aspekte deines Charakters; dein Speed wirkt sich zum Beispiel auf deine Bewegungsrate aus. Der Abschnitt jedes Attributs beschreibt, was es beeinflusst, und die Charaktererschaffung führt dich durch die Berechnung dieser Werte."]
       ]},
       {t:"h", x:"Physical, Cognitive und Spiritual"},
-      "Im gesamten Cosmere besteht die Wirklichkeit aus drei Facetten: dem Physical Realm, dem Cognitive Realm und dem Spiritual Realm. Viele deiner Werte sind einer dieser Facetten zugeordnet, wie du an den drei Spalten deines Charakterbogens siehst:",
+      "Im gesamten Cosmere besteht die Wirklichkeit aus drei Facetten: dem Körperreich, dem kognitiven Reich und dem spirituellen Reich. Viele deiner Werte sind einer dieser Facetten zugeordnet, wie du an den drei Spalten deines Charakterbogens siehst:",
       {t:"dl", x:[
         ["Physical.","Zu deinen physischen Werten gehören deine Attribute Strength und Speed, alle Skills, die diese Attribute nutzen, deine Physical Defense, deine Health, deine Bewegungsrate und deine Hebekraft. Sie stehen in der ersten Spalte deines Charakterbogens."],
         ["Cognitive.","Zu deinen kognitiven Werten gehören deine Attribute Intellect und Willpower, alle Skills, die diese Attribute nutzen, deine Cognitive Defense, dein Focus und dein Recovery Die. Sie stehen in der zweiten Spalte deines Charakterbogens."],
-        ["Spiritual.","Zu deinen spirituellen Werten gehören deine Attribute Awareness und Presence, alle Skills, die diese Attribute nutzen, deine Spiritual Defense, deine Investiture und deine Sinnesreichweite. Sie stehen in der dritten Spalte deines Charakterbogens."]
+        ["Spiritual.","Zu deinen spirituellen Werten gehören deine Attribute Awareness und Presence, alle Skills, die diese Attribute nutzen, deine Spiritual Defense, deine Investitur und deine Sinnesreichweite. Sie stehen in der dritten Spalte deines Charakterbogens."]
       ]},
       "Diese Kategorien halten nicht nur den Charakterbogen übersichtlich, sondern manche Spielregeln beziehen sich auch auf sie; so gewährt das Key Talent des Heroic Path Scholar dir zusätzliche Ränge in kognitiven Skills. Die von Strength oder Speed beeinflussten Skills sind physische Skills, die von Intellect oder Willpower beeinflussten sind kognitive Skills, und die von Awareness oder Presence beeinflussten sind spirituelle Skills."
     ]},
     { id: "attribute", t: "Attribute", p: 48, b: [
       "Jeder Charakter hat sechs Attribute, die seine angeborenen Eigenschaften bestimmen: Strength, Speed, Intellect, Willpower, Awareness und Presence.",
-      "Jedes Attribut ist eine Zahl – je höher, desto besser. Sie legen die körperlichen, geistigen und spirituellen Grenzen deines Charakters fest. Auf Roshar haben die meisten Menschen und Singer keine Attribute über 2. Spielercharaktere sind jedoch außergewöhnlich (schon auf Stufe 1), und mit steigender Stufe kannst du deine Attributwerte bis auf 5 steigern. Dieser Bereich kann für manche Singer-Formen, Invested-Charaktere, riesige Bestien und andere mächtige Kreaturen sogar noch größer sein.",
+      "Jedes Attribut ist eine Zahl – je höher, desto besser. Sie legen die körperlichen, geistigen und spirituellen Grenzen deines Charakters fest. Auf Roschar haben die meisten Menschen und Sänger keine Attribute über 2. Spielercharaktere sind jedoch außergewöhnlich (schon auf Stufe 1), und mit steigender Stufe kannst du deine Attributwerte bis auf 5 steigern. Dieser Bereich kann für manche Sänger-Formen, Invested-Charaktere, riesige Bestien und andere mächtige Kreaturen sogar noch größer sein.",
       "Jeder Skill ist einem Attribut zugeordnet (in Klammern auf deinem Charakterbogen aufgeführt). Wie im späteren Abschnitt „Skills“ beschrieben, beeinflusst dieser Attributwert deinen Skill-Modifikator und damit, wie wahrscheinlich du mit diesem Skill Erfolg hast.",
       "Attribute bestimmen außerdem andere Elemente deines Charakters, von der Menge, die du tragen kannst, bis zur Zahl deiner Expertises. Die folgenden Abschnitte beschreiben die Attribute und wie sie das Spiel beeinflussen.",
       {t:"h", x:"Strength"},
@@ -76,7 +76,7 @@ COS.kap("sl", {
       {t:"tbl", h:"Recovery Die", head:["Willpower","Recovery Die"], rows:[["0","W4"],["1–2","W6"],["3–4","W8"],["5–6","W10"],["7–8","W12"],["9+","W20"]]},
       {t:"h4", x:"Betroffene Werte"},
       "Dein Willpower-Wert beeinflusst mehrere deiner Werte. Wenn sich deine Willpower ändert, aktualisiere die folgenden Bereiche deines Charakterbogens:",
-      {t:"ul", x:["Cognitive Defense","Focus","Recovery Die","Willpower-basierte Skill-Modifikatoren (Discipline, Intimidation, Cohesion-Woge, Transformation-Woge)"]},
+      {t:"ul", x:["Cognitive Defense","Focus","Recovery Die","Willpower-basierte Skill-Modifikatoren (Discipline, Intimidation, Kohäsion-Woge, Transformation-Woge)"]},
       {t:"h", x:"Awareness"},
       "Awareness ist deine Weisheit und deine Verbindung zur Welt um dich. Sie steht für deine Fähigkeit, deine Umgebung wahrzunehmen und dich auf die Menschen um dich einzustellen.",
       {t:"h4", x:"Sinne"},
@@ -84,7 +84,7 @@ COS.kap("sl", {
       {t:"tbl", h:"Sinnesreichweite", head:["Awareness","Sinnesreichweite"], rows:[["0","5 Fuß"],["1–2","10 Fuß"],["3–4","20 Fuß"],["5–6","50 Fuß"],["7–8","100 Fuß"],["9+","Von getrübten Sinnen unbeeinträchtigt"]]},
       {t:"h4", x:"Betroffene Werte"},
       "Dein Awareness-Wert beeinflusst mehrere deiner Werte. Wenn sich deine Awareness ändert, aktualisiere die folgenden Bereiche deines Charakterbogens:",
-      {t:"ul", x:["Spiritual Defense","Investiture (es sei denn, du nutzt Presence)","Sinnesreichweite","Awareness-basierte Skill-Modifikatoren (Insight, Perception, Survival, Gravitation-Woge, Progression-Woge)"]},
+      {t:"ul", x:["Spiritual Defense","Investitur (es sei denn, du nutzt Presence)","Sinnesreichweite","Awareness-basierte Skill-Modifikatoren (Insight, Perception, Survival, Gravitation-Woge, Progression-Woge)"]},
       {t:"h", x:"Presence"},
       "Presence ist dein Charisma und deine Ausstrahlung. Sie steht für deine Fähigkeit, andere zu beeinflussen, Vertrauen aufzubauen und die Massen zu erreichen.",
       {t:"h4", x:"Verbindungen knüpfen"},
@@ -92,7 +92,7 @@ COS.kap("sl", {
       {t:"tbl", h:"Verbindungen knüpfen", head:["Presence","Zeit, um Verbindungen zu knüpfen"], rows:[["0","1 Jahr"],["1–2","50 Tage"],["3–4","5 Tage"],["5–6","1 Tag"],["7–8","1 Stunde"],["9+","Dein Ruf eilt dir voraus. Du hast Verbindungen an Orten, die du nie besucht hast."]]},
       {t:"h4", x:"Betroffene Werte"},
       "Dein Presence-Wert beeinflusst mehrere deiner Werte. Wenn sich deine Presence ändert, aktualisiere die folgenden Bereiche deines Charakterbogens:",
-      {t:"ul", x:["Spiritual Defense","Investiture (es sei denn, du nutzt Awareness)","Bestehende Verbindungen","Presence-basierte Skill-Modifikatoren (Deception, Leadership, Persuasion, Adhesion-Woge, Illumination-Woge)"]}
+      {t:"ul", x:["Spiritual Defense","Investitur (es sei denn, du nutzt Awareness)","Bestehende Verbindungen","Presence-basierte Skill-Modifikatoren (Deception, Leadership, Persuasion, Haftung-Woge, Illumination-Woge)"]}
     ]},
     { id: "defenses", t: "Defenses und Deflect", p: 51, b: [
       "Deine Attribute verbinden sich zu deinen Defenses, die dich vor unerwünschten Effekten schützen. Du hast drei Defense-Werte: Physical Defense (beeinflusst von Strength und Speed), Cognitive Defense (beeinflusst von Intellect und Willpower) und Spiritual Defense (beeinflusst von Awareness und Presence).",
@@ -112,7 +112,7 @@ COS.kap("sl", {
       "Wie in Schritt 4 der Charaktererschaffung beschrieben, beginnt dein Charakter mit zwei kulturellen Expertises aus Kapitel 2 sowie zusätzlichen Expertises in Höhe deines Intellect-Attributwerts. Du erhältst jedes Mal eine zusätzliche Expertise, wenn dein Intellect-Wert um 1 steigt. Du kannst Expertises auch durch andere Entscheidungen bei der Charaktererschaffung, Talente, Belohnungen, Erlebnisse in Abenteuern oder Training in der Downtime erhalten (siehe „Training“ in Kapitel 9).",
       "Die meisten Quellen von Expertises nennen entweder die genaue Expertise, die du erhältst, oder weisen dich an, aus einer bestimmten Kategorie zu wählen (siehe „Expertise-Kategorien“). Ist nichts angegeben, erhältst du eine Rüstungs-, Kultur-, Nutz- oder Waffen-Expertise deiner Wahl. (Du kannst keine Spezialisten-Expertise wählen, es sei denn, deine SL macht eine Ausnahme.)",
       {t:"h", x:"Expertises wählen"},
-      "Anders als bei Attributen, Defenses und Skills gibt es keine feste Liste von Expertises. Jede Expertise benennt ein allgemeines Wissensgebiet, doch du entscheidest, wie dein Charakter eine Expertise erworben hat und welches Wissen sie vermittelt. Ein Charakter mit der Expertise Military Life könnte zum Beispiel ein Singer sein, der in Odiums Streitkräften diente, ein anderer ein Mensch, der sein Wissen über Kriegsführung durch die Erziehung in der alethischen Kultur aufgenommen hat. Obwohl diese beiden Charaktere dieselbe Expertise teilen, kann ihr Wissen völlig verschieden sein.",
+      "Anders als bei Attributen, Defenses und Skills gibt es keine feste Liste von Expertises. Jede Expertise benennt ein allgemeines Wissensgebiet, doch du entscheidest, wie dein Charakter eine Expertise erworben hat und welches Wissen sie vermittelt. Ein Charakter mit der Expertise Military Life könnte zum Beispiel ein Sänger sein, der in Odiums Streitkräften diente, ein anderer ein Mensch, der sein Wissen über Kriegsführung durch die Erziehung in der alethischen Kultur aufgenommen hat. Obwohl diese beiden Charaktere dieselbe Expertise teilen, kann ihr Wissen völlig verschieden sein.",
       "Überlege bei der Wahl einer Expertise, mit welchen Kulturen, Waffen, Rüstungen und Studiengebieten dein Charakter erhebliche Erfahrung hat; das kann aus deiner Hintergrundgeschichte stammen oder von aktuellen Abenteuern beeinflusst sein. Der Abschnitt „Expertise-Kategorien“ nennt Beispiele für gängige Expertises, aber mit Erlaubnis deiner SL kannst du stattdessen eine neue Expertise erschaffen.",
       "Je spezifischer eine Expertise, desto größer ihre erzählerische Wirkung. Hat dein Charakter zum Beispiel die Expertise Religion, hast du allgemeines Wissen über alle rosharischen Religionen, musst aber vielleicht einen Lore-Test ablegen, um dich an obskure Einzelheiten des Stone Shamanism zu erinnern. Dagegen könntest du mit Erlaubnis deiner SL eine Expertise in Stone Shamanism wählen; diese Expertise hilft dir nicht bei Tests zum Vorinismus, aber du weißt viel mehr über den Stone Shamanism, ohne dafür testen zu müssen.",
       {t:"h", x:"Vorteile von Expertises"},
@@ -155,12 +155,12 @@ COS.kap("sl", {
       "**Beispiele.** Du kannst eine Expertise in jeder nicht-speziellen Waffenart aus Kapitel 7 wählen – zum Beispiel die Expertise Shortbow. Du kannst auch die Expertise Improvised Weapon und die Expertise Unarmed Attacks wählen, obwohl sie spezielle Waffen sind.",
       {t:"h4", x:"Spezialisten-Expertises"},
       "Spezialisten-Expertises beziehen sich auf eingeschränkte Wissensbereiche, etwa das Führen von Splitterklingen und Splitterpanzern.",
-      "Hast du eine Spezialisten-Expertise, hast du erhebliches Wissen über ein Thema, das der Geschichte verloren gegangen oder für den Durchschnittsmenschen anderweitig unzugänglich ist. Auf Roshar gehören dazu vor allem Shards, Fabriale, die verlorene Geschichte der Singer und die verlorene Geschichte der Radiants.",
+      "Hast du eine Spezialisten-Expertise, hast du erhebliches Wissen über ein Thema, das der Geschichte verloren gegangen oder für den Durchschnittsmenschen anderweitig unzugänglich ist. Auf Roschar gehören dazu vor allem Splitter, Fabriale, die verlorene Geschichte der Sänger und die verlorene Geschichte der Strahlenden.",
       "**Einschränkungen.** Du kannst keine Spezialisten-Expertises wählen, wenn du eine Expertise aus deinem Intellect erhältst. Sie können nur durch ein Talent, eine Belohnung oder die Erlaubnis deiner SL gewährt werden.",
-      "**Beispiele.** Du könntest eine Spezialisten-Expertise in Themen wie Half-Shards, Grandbows, Shardblades, Shardplate, Warhammers, Fabrial Crafting, Singer History oder Knights Radiant erhalten."
+      "**Beispiele.** Du könntest eine Spezialisten-Expertise in Themen wie Half-Splitter, Grandbows, Splitterklingen, Splitterrüstung, Warhammers, Fabrial Crafting, Sänger History oder Strahlende Ritter erhalten."
     ]},
-    { id: "ressourcen", t: "Health, Focus und Investiture", p: 54, b: [
-      "Viele deiner Fähigkeiten werden von drei verbrauchbaren Ressourcenpools angetrieben oder beeinflusst: Health, Focus und Investiture. Sie werden in erster Linie aus deinen Attributen berechnet, können aber auch durch Boni oder Mali aus Talenten und anderen Effekten beeinflusst werden.",
+    { id: "ressourcen", t: "Health, Focus und Investitur", p: 54, b: [
+      "Viele deiner Fähigkeiten werden von drei verbrauchbaren Ressourcenpools angetrieben oder beeinflusst: Health, Focus und Investitur. Sie werden in erster Linie aus deinen Attributen berechnet, können aber auch durch Boni oder Mali aus Talenten und anderen Effekten beeinflusst werden.",
       {t:"h", x:"Health"},
       "Deine Health ist eine körperliche Ressource, die deine Ausdauer und Widerstandskraft gegen kleinere Wunden darstellt. Wenn du deinen Charakter erschaffst, beträgt deine maximale Health:",
       {t:"vl", x:"10 + Strength + alle Boni oder Mali"},
@@ -174,11 +174,11 @@ COS.kap("sl", {
       "Du kannst Focus ausgeben, um Talente und andere Fähigkeiten anzutreiben oder um Manipulation zu widerstehen (siehe „Focus in Conversations“ in Kapitel 11).",
       "Hast du keinen Focus mehr, kann deine Aufmerksamkeit nachlassen, du starrst vielleicht angestrengt, während du ein Problem durchdenkst, oder Frustration oder ein anderes Gefühl überwältigt dich.",
       "Du kannst bei einer Short Rest teilweise Focus wiederherstellen und nach einer Long Rest deinen gesamten Focus (siehe „Resting“ in Kapitel 9).",
-      {t:"h", x:"Investiture"},
-      "Investiture ist eine spirituelle Ressource, die deine Fähigkeit darstellt, Investiture – eine Energie, die das Cosmere durchdringt – zu halten und zu lenken. Auf Roshar steht sie für deine Fähigkeit, Sturmlicht einzuatmen und zu halten.",
-      "Neue Charaktere haben keine Investiture, doch wenn du später einen Radiant Path wählst, erhältst du einen Investiture-Pool, der ähnlich funktioniert wie dein Focus. Dann beträgt deine maximale Investiture:",
+      {t:"h", x:"Investitur"},
+      "Investitur ist eine spirituelle Ressource, die deine Fähigkeit darstellt, Investitur – eine Energie, die das Cosmere durchdringt – zu halten und zu lenken. Auf Roschar steht sie für deine Fähigkeit, Sturmlicht einzuatmen und zu halten.",
+      "Neue Charaktere haben keine Investitur, doch wenn du später einen Strahlenden Path wählst, erhältst du einen Investitur-Pool, der ähnlich funktioniert wie dein Focus. Dann beträgt deine maximale Investitur:",
       {t:"vl", x:"2 + entweder deine Awareness oder deine Presence (je nachdem, was höher ist) + alle Boni oder Mali"},
-      "Regeln zur Nutzung deiner Investiture stehen unter „Investiture and Stormlight“ in Kapitel 5."
+      "Regeln zur Nutzung deiner Investitur stehen unter „Investitur and Sturmlicht“ in Kapitel 5."
     ]},
     { id: "sinne", t: "Sinne", p: 54, b: [
       "In jeder Szene sind deine Sinne und das, was du wahrnimmst, entscheidend. Das kann auf einem offenen Feld an einem sonnigen Tag unkompliziert sein, doch Sinne werden komplizierter, wenn Dunkelheit und Nebel ins Spiel kommen – oder wenn Lichtgewebte Illusionen die Wahrheit der Welt verschleiern.",

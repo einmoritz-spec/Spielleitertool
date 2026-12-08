@@ -10,15 +10,15 @@ COS.abs("sl", "pfade", [
       ["Thief.","Ein schneller Verstand ist zwar eine unschätzbare Gabe, doch Thieves trainieren auch ihren Körper, um mitzuhalten. Aus Not oder Ehrgeiz riskieren sie alles, um die unüberwindlichen Hürden zwischen sich und ihrer Beute zu überlisten."]
     ]},
     {t:"h", x:"Einen Agent bauen"},
-    "Der folgende Abschnitt „Agents auf Roshar“ schlägt Beispiel-Builds für ikonische Charaktere vor. Hast du eine andere Idee im Kopf, helfen dir diese allgemeinen Tipps für einen wirksamen Agent:",
+    "Der folgende Abschnitt „Agents auf Roschar“ schlägt Beispiel-Builds für ikonische Charaktere vor. Hast du eine andere Idee im Kopf, helfen dir diese allgemeinen Tipps für einen wirksamen Agent:",
     {t:"dl", x:[
       ["Attribute.","Meist ist es sinnvoll, Awareness, Intellect und Speed zu bevorzugen."],
       ["Skills.","Nützliche Skills sind Agility, Deception, Deduction, Insight, Light Weaponry und Thievery."],
       ["Andere Heroische Pfade.","Die Pfade Hunter und Scholar sind ausgezeichnete Multi-Pfad-Kombinationen."],
       ["Belohnungen.","Bei der Wahl deiner Belohnungen kannst du mit einem Leibwächter als Companion und Patronen aus der Unterwelt oder der feinen Gesellschaft nichts falsch machen."]
     ]},
-    {t:"h", x:"Agents auf Roshar"},
-    "Wenn du dich von den Stormlight Archive inspirieren lassen möchtest, findest du hier Builds für ikonische Agent-Charaktere.",
+    {t:"h", x:"Agents auf Roschar"},
+    "Wenn du dich von den Sturmlicht-Chroniken inspirieren lassen möchtest, findest du hier Builds für ikonische Agent-Charaktere.",
     {t:"karte", n:"Azisher Konstabler", k:"Agent-Build", b:[
       "Azishe Konstabler reisen regelmäßig durch Azir, um das Gesetz durchzusetzen. Sie sind befugt, über Unschuld und Schuld zu urteilen, doch Korruption oder Gleichgültigkeit können zu schwerem Unrecht führen. Die regionalen Einsatzgebiete wechseln, unterbrochen von verpflichtenden Reisen zu bestimmten Zentren, wo sie über die neueste Gesetzgebung unterrichtet werden. In seltenen Fällen werden Konstabler in andere Mitgliedsstaaten des Azishen Kaiserreichs entsandt, wenn es um äußerst wichtige Angelegenheiten geht.",
       "**Einen Konstabler bauen.** Wähle menschliche Abstammung und die Cultural-Expertises Azish und Wayfarer. Beginne mit hohem Intellect und Willpower. Zusätzlich zum Insight-Skill-Rang aus Agent steckst du 2 Ränge in Deduction und je 1 Rang in Insight und Light Weaponry.",
@@ -26,15 +26,15 @@ COS.abs("sl", "pfade", [
       "Strebe beim Levelaufstieg die Talente Gather Evidence und Sleuth’s Instincts an."
     ]},
     {t:"karte", n:"Straßenkind", k:"Agent-Build", b:[
-      "Von der Gesellschaft verstoßen, lernen Straßenkinder früh, dass Risiko gleichbedeutend mit Überleben ist. Die Umstände waren nie freundlich, also schaffen sie ihr eigenes Glück und ihre eigene Freundlichkeit. Manche stehlen nur, um satt zu werden, andere aus frechem Triumph – so oder so tun Straßenkinder, was sie tun müssen, um weiterzumachen. Im Elend und Dreck flackert die Hoffnung wie eine verblassende Sphere, doch sie kämpfen weiter, um einen weiteren Tag zu erleben.",
+      "Von der Gesellschaft verstoßen, lernen Straßenkinder früh, dass Risiko gleichbedeutend mit Überleben ist. Die Umstände waren nie freundlich, also schaffen sie ihr eigenes Glück und ihre eigene Freundlichkeit. Manche stehlen nur, um satt zu werden, andere aus frechem Triumph – so oder so tun Straßenkinder, was sie tun müssen, um weiterzumachen. Im Elant und Dreck flackert die Hoffnung wie eine verblassende Kugel, doch sie kämpfen weiter, um einen weiteren Tag zu erleben.",
       "**Ein Straßenkind bauen.** Wähle eine beliebige Abstammung und zwei beliebige Cultural-Expertises. Beginne mit hohem Speed und Willpower. Zusätzlich zum Insight-Skill-Rang aus Agent steckst du 2 Ränge in Thievery und je 1 Rang in Light Weaponry und Stealth.",
-      "Wähle zusätzlich zum Talent Opportunist (Agent Key) als Mensch das Talent Cheap Shot in der Spezialisierung Thief. Bist du ein Singer, wähle die Singer-Talente Change Form und Forms of Finesse und erwirb später Cheap Shot. Wähle schließlich das Starter-Kit Underworld oder Prisoner.",
+      "Wähle zusätzlich zum Talent Opportunist (Agent Key) als Mensch das Talent Cheap Shot in der Spezialisierung Thief. Bist du ein Sänger, wähle die Sänger-Talente Change Form und Forms of Finesse und erwirb später Cheap Shot. Wähle schließlich das Starter-Kit Underworld oder Prisoner.",
       "Strebe beim Levelaufstieg die Talente Risky Behavior, Shadow Step und Trickster’s Hand an."
     ]},
-    {t:"karte", n:"Verdeckte Workform (Listener)", k:"Agent-Build", b:[
-      "Menschen halten Listener in Workform leicht für die „Parshmen“, die von Roshars Menschen seit Langem ausgebeutet und versklavt werden. Ein Listener kann das zu seinem Vorteil nutzen, indem er in Workform verdeckt Informationen sammelt und dabei seine bekümmerte Empörung unterdrückt. Allein an einem neuen Ort beobachtet er, wie andere, die aussehen wie er, endlos schuften, gefangen in der Slaveform. Manche Menschen versuchen Wohltätigkeit, verschmähen und erniedrigen aber aus Unwissenheit. Häufiger finden Listener in Workform Misstrauen und Verachtung, die den dünnen Chitinpanzer der menschlichen Gesichter übertrieben furchen. Wachsam warten die Listener begierig auf den Tag, an dem sie ihre Freiheit beanspruchen, ihre Individualität behaupten und Gerechtigkeit für ihr Volk einfordern können.",
-      "**Eine verdeckte Workform bauen.** Wähle Singer-Abstammung, die Cultural-Expertise Listener und eine menschliche Kultur, in der du verdeckt lebst. Beginne mit hoher Awareness und Presence. Zusätzlich zum Insight-Skill-Rang aus Agent steckst du 2 Ränge in Deception und je 1 Rang in Insight und Light Weaponry.",
-      "Wähle zusätzlich zum Talent Opportunist (Agent Key) und zum Talent Change Form (Singer Key) dank deiner Singer-Abstammung das Singer-Talent Forms of Resolve und beginne in Workform. Wähle schließlich das Starter-Kit Underworld.",
+    {t:"karte", n:"Verdeckte Workform (Lauscher)", k:"Agent-Build", b:[
+      "Menschen halten Lauscher in Workform leicht für die „Parscher“, die von Roschars Menschen seit Langem ausgebeutet und versklavt werden. Ein Lauscher kann das zu seinem Vorteil nutzen, indem er in Workform verdeckt Informationen sammelt und dabei seine bekümmerte Empörung unterdrückt. Allein an einem neuen Ort beobachtet er, wie andere, die aussehen wie er, endlos schuften, gefangen in der Slaveform. Manche Menschen versuchen Wohltätigkeit, verschmähen und erniedrigen aber aus Unwissenheit. Häufiger finden Lauscher in Workform Misstrauen und Verachtung, die den dünnen Chitinpanzer der menschlichen Gesichter übertrieben furchen. Wachsam warten die Lauscher begierig auf den Tag, an dem sie ihre Freiheit beanspruchen, ihre Individualität behaupten und Gerechtigkeit für ihr Volk einfordern können.",
+      "**Eine verdeckte Workform bauen.** Wähle Sänger-Abstammung, die Cultural-Expertise Lauscher und eine menschliche Kultur, in der du verdeckt lebst. Beginne mit hoher Awareness und Presence. Zusätzlich zum Insight-Skill-Rang aus Agent steckst du 2 Ränge in Deception und je 1 Rang in Insight und Light Weaponry.",
+      "Wähle zusätzlich zum Talent Opportunist (Agent Key) und zum Talent Change Form (Sänger Key) dank deiner Sänger-Abstammung das Sänger-Talent Forms of Resolve und beginne in Workform. Wähle schließlich das Starter-Kit Underworld.",
       "Wähle beim Levelaufstieg das Talent Plausible Excuse in der Spezialisierung Spy und strebe Mercurial Facade an."
     ]},
     {t:"h", x:"Agent-Key-Talent"},

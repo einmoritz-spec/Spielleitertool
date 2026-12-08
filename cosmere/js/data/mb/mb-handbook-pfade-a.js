@@ -59,7 +59,7 @@ COS.kap("mb", {
       {t:"h4", x:"Zugang zu anderen Talenten"},
       "Du kannst auch Talente wählen, die tiefer in deinen vorhandenen Pfaden liegen, solange du ihre Voraussetzungen erfüllst. Diese tieferen Talente stehen unterhalb oder neben dem Talent, das sie freischaltet, und sind durch eine Linie verbunden; du hast Zugang zu jedem Talent, das mit einem bereits erworbenen verbunden ist. (Neben diesen Linien im Baum kannst du im Text jedes Talents nachlesen, welche Talente es freischalten.)",
       {t:"h4", x:"Talente mit Zielen"},
-      "Gibt ein Talent dir ein bestimmtes Ziel, musst du dieses Ziel erreichen, bevor du spätere Talente in diesem Baum wählst. Hast du zum Beispiel zuvor das Key Talent Misting Snap aus dem Misting-Pfad gewählt, aber sein Ziel „Train Your Power“ noch nicht erreicht, kannst du die Talente Invested und Instinctual Burn noch nicht wählen.",
+      "Gibt ein Talent dir ein bestimmtes Ziel, musst du dieses Ziel erreichen, bevor du spätere Talente in diesem Baum wählst. Hast du zum Beispiel zuvor das Key Talent Nebeling Snap aus dem Nebeling-Pfad gewählt, aber sein Ziel „Train Your Power“ noch nicht erreicht, kannst du die Talente Invested und Instinctual Burn noch nicht wählen.",
       {t:"h4", x:"Talente mit doppelten Namen"},
       "Manche Talente in verschiedenen Pfaden heißen gleich (zum Beispiel erscheint das Talent Hardy in den Pfaden Agent und Warrior). Hast du bereits ein Talent mit demselben Namen, giltst du als Besitzer dieses Talents in jedem Pfad, also kannst (und musst) du das doppelte Talent im Baum überspringen.",
       {t:"h4", x:"Startpfad und Startskill"},

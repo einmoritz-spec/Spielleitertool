@@ -18,7 +18,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   /* Bilder eines Abschnitts werden in den Text eingewoben: neben langen Absätzen (abwechselnd rechts/links), breite als Banner */
   function figH(o, cls){ return '<figure class="kib ' + cls + (o.tr ? " tr" : "") + '"><img loading="lazy" src="' + o.src + '" width="' + o.w + '" height="' + o.h + '" alt="" onclick="zoom(\'' + o.gross + '\')"></figure>'; }
   function mitBildern(arr, L){
-    arr = arr || []; if(!L || !L.length || arr.some(function(x){ return x && x.t === "unmade"; })) return bl(arr);
+    arr = arr || []; if(!L || !L.length || arr.some(function(x){ return x && (x.t === "unmade" || x.t === "pantheon"); })) return bl(arr);
     var out = arr.map(blk), slots = [], vor = {}, seite = 0;
     arr.forEach(function(b, i){ if(typeof b === "string" && b.length > 220 && i + 1 < arr.length + 1) slots.push(i); });
     var rest = [];
@@ -68,6 +68,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       case "sternkarte": return sternkarte(b);
       case "reise": return reise(b);
       case "unmade": return unmadeKreis(b);
+      case "pantheon": return pantheon(b);
       case "dossier": return dossier(b);
       case "orden": return '<div class="kord">' + b.x.map(function(o){ return '<a class="ko' + (o.np ? " np" : "") + '" style="--c:' + o.c + '" onclick="kapZu(\'' + o.id + '\')"><span class="kob" style="background-image:url(img/orden/' + o.id + '-bild.webp)"></span><span class="koz" style="background-image:url(img/orden/' + o.id + '-zeichen.webp)"></span>' + (o.np ? "" : '<span class="kos" style="background-image:url(img/orden/' + o.id + '-spren.webp)"></span>') + (o.np ? '<span class="konp">' + esc(o.np) + "</span>" : "") + '<span class="kot"><b>' + esc(o.n) + "</b><span>" + esc(o.sp) + "</span><small>" + o.su.split(" · ").map(function(x){ return '<span class="nw">' + inl(x) + "</span>"; }).join(" · ") + "</small><i>" + inl(o.mo) + "</i></span></a>"; }).join("") + "</div>";
       case "wogen": if(b.verborgen) return ""; return '<div class="kwog">' + b.x.map(function(o){ return '<a class="kw" onclick="kapZu(\'' + o.id + '\')"><span class="kwb" style="background-image:url(img/wogen/' + o.id + '-bild.webp)"></span><img class="kwg" src="img/wogen/' + o.id + '.webp" alt=""><span class="kwt"><b>' + esc(o.n) + "</b><small>" + esc(o.att) + "</small><i>" + inl(o.kurz) + "</i><span>" + inl(o.or) + "</span></span></a>"; }).join("") + "</div>";
@@ -576,11 +577,16 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       var g = z.querySelector(".zsg"), l = z.querySelector(".zsl");
       window.onscroll = function(){ var r = l.getBoundingClientRect(), v = Math.min(1, Math.max(0, (innerHeight * .7 - r.top) / r.height)); g.style.height = (v * 100).toFixed(1) + "%"; };
       window.onscroll(); return; }
+    var ph = document.querySelector(".phk");
+    if(ph){ b.classList.add("ph"); b.style.setProperty("--mcr", "226,197,138"); b.style.setProperty("--mcr2", "226,197,138"); b.style.setProperty("--mta", "url(img/welt/kos-h-jezrien.webp)");
+      var ph2 = ph.closest(".kab").querySelector("h2"); if(ph2){ var pg1 = ph2.querySelector(".pg"); if(pg1){ var o1 = document.createElement("div"); o1.className = "okp"; o1.appendChild(pg1); ph.prepend(o1); } ph2.remove(); }
+      window.__phI = -1; phSel(0); var M1 = {}; D.forEach(function(x){ M1[x.id] = 1; }); seiteSchlank(M1); return; }
     var um = document.querySelector(".umk");
     if(um){ b.classList.add("um"); b.style.setProperty("--mcr", "214,60,52"); b.style.setProperty("--mcr2", "226,197,138"); b.style.setProperty("--mta", "url(img/welt/kos-u-5.webp)");
       var sh = um.closest(".kab").querySelector("h2"); if(sh){ var pg0 = sh.querySelector(".pg"); if(pg0){ var o0 = document.createElement("div"); o0.className = "okp"; o0.appendChild(pg0); um.appendChild(o0); } sh.remove(); }
       umSel(-1); var M0 = {}; D.forEach(function(x){ M0[x.id] = 1; }); seiteSchlank(M0); return; }
     var s = document.querySelector(".ktext > .kab"), id = s && s.id.replace("kab-", ""), i = 0, d = D.filter(function(x, j){ if(x.id === id){ i = j; return 1; } })[0]; if(!d) return;
+    var sec0 = (window.__kapK && window.__kapK.abschnitte || []).filter(function(x){ return x.id === id; })[0] || {}; if(sec0.ohneKopfbild) d = Object.assign({}, d, {img:""});
     if(d.img) b.style.setProperty("--mta", "url(img/" + d.img + ".webp)");
     var h2 = s.querySelector("h2"), pg = h2 && h2.querySelector(".pg"), k = document.createElement("div"); k.className = "gskopf";
     k.innerHTML = (d.img ? '<div class="gskb" style="background-image:url(img/' + d.img + '.webp)"></div>' : "") + '<div class="gskt"><em>' + (KO ? "Kosmologie" : SP ? "Schauplatz" : OG ? "Akte " + ("0" + (i + 1)).slice(-2) : i ? "Epoche " + ROEM[i - 1] : "Geschichte") + (d.era ? ' · <span class="era e' + d.era + '">Ära ' + d.era + "</span>" : "") + "</em><b>" + inl(d.t) + "</b></div>";
@@ -696,6 +702,31 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       '<span class="rft"><span class="rfs"><i>' + (d.era ? "Ära " + d.era : ("0" + (i + 1)).slice(-2)) + '</i></span><b>' + inl(d.t) + '</b><span class="rfx">' + inl(d.txt) + '</span>' + (d.ms.length ? '<span class="rfm">' + d.ms.slice(0, 6).map(function(m){ return "<i>" + inl(m) + "</i>"; }).join("") + "</span>" : "") + '<span class="rfw">Reiseziel ansehen ›</span></span></a>'; }).join("");
     return h + "</div></div>";
   }
+  /* Herolde: zehn Portraitsäulen, darunter die Tafel des gewählten Herolds */
+  function pantheon(b){
+    window.__phL = b.x; window.__phA = b.auf || [];
+    var O = window.OTHEMA || {};
+    return '<div class="phk"><div class="pha">' + (b.auf || []).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("") + '</div><div class="phs">' + b.x.map(function(o, i){ var T = O[o.orden] || {};
+        return '<a class="phc" data-i="' + i + '" style="--oc:' + (T.c || "226,197,138") + '" onmouseenter="phSel(' + i + ',1)" onclick="phSel(' + i + ')"><span class="phb" style="background-image:url(img/' + o.img + '.webp)"></span><span class="phn">' + o.nr + '</span><span class="pht"><b>' + inl(o.n) + "</b><small>" + inl(o.titel) + "</small></span>" + (T.c ? '<img class="phg" src="img/orden/' + o.orden + '-glyphe.webp" alt="">' : "") + "</a>"; }).join("") +
+      '</div><div class="phd"><div class="phf"><img alt=""></div><div class="phi"><em></em><h2></h2><b class="phti"></b><div class="phw"></div><div class="phx"></div></div></div></div>';
+  }
+  window.phSel = function(i, hover){
+    var r = document.querySelector(".phk"); if(!r) return; var o = window.__phL[i], T = (window.OTHEMA || {})[o.orden] || {};
+    if(hover && window.__phI === i) return;
+    window.__phI = i;
+    [].forEach.call(r.querySelectorAll(".phc"), function(m){ m.classList.toggle("on", +m.dataset.i === i); });
+    r.style.setProperty("--oc", T.c || "226,197,138");
+    var d = r.querySelector(".phd"); d.classList.remove("wechsel"); void d.offsetWidth; d.classList.add("wechsel");
+    d.querySelector(".phf img").src = "img/" + o.img + ".webp";
+    d.querySelector("em").textContent = "Herold · " + o.nr;
+    d.querySelector("h2").innerHTML = inl(o.n);
+    d.querySelector(".phti").innerHTML = inl(o.titel);
+    d.querySelector(".phw").innerHTML =
+      '<a class="phw1" onclick="go(\'sl/charaktere/radianten/' + o.orden + '\')"><i>Orden</i><span><img src="img/orden/' + o.orden + '-glyphe.webp" alt="">' + esc(T.de || o.orden) + "</span></a>" +
+      '<div class="phw1"><i>Essenz</i><span>' + inl(o.ess) + "</span></div>" +
+      '<div class="phw1"><i>Eigenschaften</i><span>' + o.tg.map(inl).join(" · ") + "</span></div>";
+    d.querySelector(".phx").innerHTML = [].concat(o.b || []).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("");
+  };
   /* Die Ungemachten: neun Reliefs im Kreis, verbunden durch Odiums neunzackigen Stern */
   function unmadeKreis(b){
     var L = b.x.map(function(o){ var n = parseInt(((o.tg || []).join(" ").match(/(\d)\. Relief/) || [])[1] || 0, 10); return Object.assign({nr:n}, o); }).sort(function(x, y){ return x.nr - y.nr; });

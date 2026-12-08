@@ -1,67 +1,197 @@
 COS.abs("sl", "kosmologie", [
-  { id: "herolde", t: "Herolde", p: 90, b: [
-    "Die vielleicht am meisten verehrten Gestalten Roschars sind die Herolde, Diener des Allmächtigen, die Leersprengsel und Verschmolzene davon abhielten, Roschar zu verwüsten. Die Herolde sind zentrale Figuren des Vorinismus, der größten Religion Roschars. Die Azish kennen sie als die Kadasixes, und auch Menschen vieler anderer Glaubensrichtungen verehren die Herolde in ganz Roschar. Die meisten sehen in ihnen göttliche Beschützer der Menschheit. Das mag einst gestimmt haben, doch heute ist die Wahrheit weit tragischer: In den Äonen seit der Letzte Wüstwerdung hat sich ihr Geisteszustand verschlechtert, zermürbt von Jahrtausenden aus Konflikt und Folter. Ihre Persönlichkeiten wurden zu extremen, besessenen Versionen ihrer sterblichen Selbst verdreht.",
-    "Dieser Abschnitt behandelt die Herolde als verehrte Gestalten, als mächtige Wesen und als Einzelne, die Roschar nun auf neue Weise beeinflussen. Mehr zur Rolle der Herolde in Roschars Geschichte, besonders zum Eidpackt, zu den Strahlenden Rittern und zur Letzte Wüstwerdung, findest du in Kapitel 4.",
-    {t:"h4", x:"Die zehn Herolde"},
-    "Es gibt zehn Herolde, jeder verbunden mit einem der zehn Orden der Strahlenden Ritter und einer der zehn Essences (siehe „Seelengießer Savant“ in Kapitel 8). Die Tabelle nennt Namen, Strahlenden-Orden, Essence und Eigenschaften jedes Herolds, geordnet nach der zugehörigen vorinischen Zahl.",
-    {t:"tbl", w:1, head:["Name","Orden","Vorin-Zahl","Essence","Eigenschaften"], rows:[
-      ["Jezrien","Windläufer","1","Zephyr","Schützend, Führend"],
-      ["Nale","Himmelsbrecher","2","Vapor","Gerecht, Selbstsicher"],
-      ["Chanaranach","Staubbringer","3","Spark","Mutig, Gehorsam"],
-      ["Vedel","Grattänzer","4","Lucentia (Licht)","Liebevoll, Heilend"],
-      ["Pailiah","Wahrheitswächter","5","Pulp","Gelehrt, Gebend"],
-      ["Schalasch","Lichtweber","6","Blood","Kreativ, Ehrlich"],
-      ["Battar","Aufscheiner","7","Tallow","Weise, Vorsichtig"],
-      ["Kalak","Willensformer","8","Foil","Entschlossen, Erbauer"],
-      ["Talenel","Steinwächter","9","Talus","Verlässlich, Einfallsreich"],
-      ["Ischar","Bindeschmiede","10","Sinew","Fromm, Leitend"]
-    ]},
-    {t:"leute", sp:1, q:1, x:[
-      {n:"Jezrien", hl:"Herold der Könige · Windläufer", img:"welt/kos-h-jezrien", m:1, tg:["1","Zephyr","Schützend","Führend"], b:[
-        "Als Herold der Könige und der Windläufer ist Jezrien in ganz Roschar zu einem der größten Menschen, die je lebten, mythologisiert worden. Vor achttausend Jahren war er ein König, der auf dem Planeten Aschyn Odium diente. Als er als Flüchtling auf Roschar eintraf, kam er zusammen mit seinen eigenen Untertanen und denen der Stadtstaaten, gegen die sie gekämpft hatten. Diese Menschen, darunter die anderen künftigen Herolde, suchten auf Roschar ein neues Leben in Frieden.",
-        "Doch Odium folgte den Menschen nach Roschar und fand einen neuen Konflikt zum Anstacheln. Die daraus folgenden Wüstwerdungen veranlassten Jezrien und andere frühere Wogenbinder, Ehr um Macht anzuflehen, die er unter den strengen Bedingungen des Eidpackt gewährte. Jezrien kämpfte an der Seite der anderen Herolde, bis sie dem Eidpackt schließlich den Rücken kehrten.",
-        "Leider zerbrach Jezriens Geist langsam unter der Last der Jahrtausende, und er verlor sich in Verzweiflung. Zu Beginn der Wahren Wüstwerdung (Wahre Wüstwerdung) wurde Jezrien von einem Angreifer mit einem Raysium-Messer endgültig getötet.",
-        "Vorins schwören bei Jezrien, verbrennen Glyphwards im Gebet zu ihm und kennen ihn als König der Herolde. Die Vorin-Königreiche setzen ihn oft mit dem Sturmvater gleich und hängen angeklagte Verbrecher während Großstürme draußen auf, damit Jezrien über sie richtet. In der Gegenwart verbreitet sich jedoch das Wissen, dass Jezrien und der Sturmvater nicht dasselbe Wesen sind.",
-        "Im Königreich Emul ist Jezrien ihr einziger Gott, verehrt unter dem Namen Prime Kadasix. Die Emuli glauben, er habe ihr Königreich und seine Hauptstadt Sesemalex Dar benannt. In den Makabaki-Königreichen ist Jezrien als Yaezir bekannt, Kadasix der Könige. Sie glauben, er wähle jeden neuen Prime Aqasix, ihren gewählten Herrscher, und werde sie zu der Person führen, die er als nächsten Prime bestimmt hat."]},
-      {n:"Nale", hl:"Herold der Gerechtigkeit · Himmelsbrecher", img:"welt/kos-h-nale", m:1, tg:["2","Vapor","Gerecht","Selbstsicher"], b:[
-        "Nale ist unter hundert verschiedenen Namen und mehreren Titeln bekannt, darunter der Illuminator und der Herold der Gerechtigkeit. Er ist der einzige lebende Himmelsbrecher des Fünften Ideals. Wie Ehr, dem er seit dem Krieg auf Aschyn dient, ist Nale vom Gesetz besessen geworden und hat das Mitgefühl aufgegeben. Auf Ishars Geheiß jagte Nale Wogenbinder und tötete sie in der Hoffnung, die Wüstwerdung zu verhindern. Als er sie nicht aufhalten konnte, schloss er sich mit seinen Himmelsbrecher den Sängern an und kämpft seither in Emul für sie. Er kämpft nicht, weil er Odium unterstützt, sondern weil er die Beschwerden der Sänger als berechtigt und gerecht anerkennt.",
-        "Im Vorinismus ist Nale als Nalan bekannt, und Menschen der Vorin-Königreiche schwören in Fragen der Gerechtigkeit oft bei Nalans Hand. Auch viele Redewendungen berufen sich auf ihn; während manche „Nalan send …“ sagen, um Hoffnung auszudrücken, ist „Nales Nüsse“ eine andere (viel gröbere) Wendung.",
-        "In Schinovar ist er als Nin-Sohn-Gott bekannt, ein Gründer der Menschheit. In Azir ist er als Nakku der Richter bekannt."]},
-      {n:"Chanaranach", hl:"Patron der Staubbringer", img:"welt/kos-h-chana", m:1, tg:["3","Spark","Mutig","Gehorsam"], b:[
-        "Mutig und ergeben ist Chanaranach der Schutzpatron der Staubbringer. Auf Aschyn war sie Jezriens Leibwächterin, bekannt für Mut, Selbstbeherrschung und Kampfgeschick. Während der Wüstwerdungen war sie außergewöhnlich darin, Schlachtfelder schnell und präzise zu durchqueren und erst zuzuschlagen, wenn sie sicher war, dass ihr Angriff nur das beabsichtigte Ziel treffen würde.",
-        "Wendungen wie „Chana weiß …“ und „Chana helfe ihnen“ drücken häufig Drohungen oder Schutzbedürfnis aus. Chanaranach gilt als zugängliche, praktische und bescheidene Person in sozialen Situationen. Gerüchten zufolge geht sie als Ebenbürtige neben gewöhnlichen Menschen, ohne je ihren Stand zu offenbaren.",
-        "An diesen Gerüchten ist etwas Wahres. Nachdem die Herolde den Eidpackt verlassen hatten, suchte Chana ein Leben in Frieden. Schließlich entschied sie sich, als Sterbliche zu leben, nahm einen Ehemann und zog fünf Kinder groß. Doch als ihre Tochter sie tötete, wurde Chana nach Braize zurückgeschickt (wie alle Herolde bei ihrem Tod). Unter der Folter brach sie zusammen und kehrte nach Roschar zurück, wodurch sie die Wahre Wüstwerdung auslöste."]},
-      {n:"Vedel", hl:"Patron der Grattänzer", img:"welt/kos-h-vedel", m:1, tg:["4","Lucentia","Liebevoll","Heilend"], b:[
-        "Vedel, auch Vedeledev oder Vev genannt, ist der Schutzpatron der Grattänzer. Auf Aschyn war sie die Königin eines Volkes, das den Krieg zwischen Odium und Ehr nicht überlebte. Während der Wüstwerdungen sorgte sie dafür, dass Wissen über Medizin und die Heilkunst mit den Menschen geteilt wurde.",
-        "Vedel war die Hüterin der Schlüssel zur Unsterblichkeit und dafür verantwortlich, das Leben der Herolde nach ihrem Aufbruch von Aschyn zu verlängern. In der Gegenwart schwören Menschen mitunter „bei Vedeledevs goldenen Schlüsseln“, um Erstaunen auszudrücken."]},
-      {n:"Pailiah", hl:"Herold des Wissens · Wahrheitswächter", img:"welt/kos-h-pailiah", m:1, tg:["5","Pulp","Gelehrt","Gebend"], b:[
-        "Pailiah, die Herold des Wissens, hieß ursprünglich Pralla. Als Patronin der Wahrheitswächter war sie eine Fürsprecherin von Gelehrten und all jenen, die Antworten suchen. Auf Aschyn war sie eine der künftigen Herolde, die „Passion“ dienten, was ihr die Macht der Zukunftssicht gab.",
-        "Menschen gebrauchen „Palis Verstand“ und „Pailiah wusste …“ in Redensarten über Wissen und Gelehrsamkeit. Zusammen mit ihren Wahrheitswächter arbeitete sie daran, menschliches Wissen zwischen den Wüstwerdungen zu bewahren. Doch dieses Ideal wurde zum Zwang, als die Unsterblichkeit ihr Selbstgefühl zerrieb. Seit Jahrtausenden wandelt sie unter Sterblichen, bestiehlt die Menschen, denen sie begegnet, und nimmt deren Besitztümer als Andenken an ihre flüchtigen Leben.",
-        "Das Palanaeum, Kharbranths große Bibliothek, ist nach ihr benannt."]},
-      {n:"Schalasch", hl:"Herold der Schönheit · Lichtweber", img:"welt/kos-h-shalash", m:1, tg:["6","Blood","Kreativ","Ehrlich"], b:[
-        "Schalasch, die ursprünglich Ash hieß, ist Jezriens Tochter und die Herold der Schönheit. „Ashs Augen“ ist ein gängiger Ausruf des Schocks. Unter den anderen Herolden war sie bekannt für ihre Unverblümtheit und ihren starken Willen. Während die anderen Herolde sie mitunter wie eine Jugendliche behandelten, hatte sie eine enge Beziehung zu Taln.",
-        "Einst eine unvergleichliche Künstlerin, ist Schalasch heute besessen davon, Bilder von sich zu zerstören, doch ihr Geist scheint nicht so schwer verfallen zu sein wie der ihrer Mit-Herolde. Als Patronin der Lichtweber versteht sie die symbolische Kraft von Bildern und ihre Bedeutung für Cognitive Shadows.",
-        "Ash und Talenel reisten gemeinsam mit Jasnah Kholin nach Emul, die die Herolde befragen und über sie wachen wollte."]},
-      {n:"Battar", hl:"Patron der Aufscheiner", img:"welt/kos-h-battar", m:1, tg:["7","Tallow","Weise","Vorsichtig"], b:[
-        "Die weise und vorsichtige Battar ist die Schutzpatronin der Aufscheiner. Auf Aschyn war sie Beraterin und Gelehrte und reiste mit den anderen künftigen Herolden nach Roschar.",
-        "Sie ist mitunter als Battah bekannt, und der Tempel von Battah ist einer der ältesten Tempel in Thaylen City. „Battah schicke ihnen Verstand“ kann die Hoffnung ausdrücken, jemand möge klug handeln, während „süße Weisheit Battahs!“ als Ausruf dient.",
-        "Unter der Verkleidung einer Feuerer namens Dova arbeitete Battar Jahre vor Beginn der Wahren Wüstwerdung daran, Roschar vorzubereiten. Sie trat an Taravangian heran und wurde eine Agentin des Diagram, auch wenn ihre Beweggründe unklar sind. Nachdem er die anderen Herolde getroffen hatte, zweifelte Taravangian an Battars Stabilität und wies seine Anhänger an, ihr nicht zu trauen."]},
-      {n:"Kalak", hl:"Patron der Willensformer", img:"welt/kos-h-kalak", m:1, tg:["8","Foil","Entschlossen","Erbauer"], b:[
-        "Kalak, der Patron der Willensformer, ist neben Jezrien einer der am meisten verehrten und angebeteten Herolde. Ebenfalls wie Jezrien wird er oft mit dem Sturmvater gleichgesetzt, besonders in New Natanan. Kalak wird mit Entschlossenheit, Gemeinschaft und Wahrhaftigkeit verbunden.",
-        "Im Vorinismus ist er wegen eines Vokalwandels in den Vorin-Sprachen als Kelek bekannt. Sein Name ist ein gängiger Fluch, und er wird in vielen üblichen Redewendungen Roschars angerufen, etwa: „Dank sei Kelek“, „Kelek helfe ihm“, „Um Keleks willen“, „Keleks Atem“, „Was zu Keleks Zunge“ und „Kelek, Jezerezeh und Herolde droben“.",
-        "Einst für sein gutes Urteil gefeiert, ist Kalak paranoid und pessimistisch geworden. Wann immer er Möglichkeiten abwägt, bedenkt er nur, wie alles schiefgehen könnte. Kalak dient als Oberster Richter in der Ehrensprengsel-Stadt Lasting Integrity, wo sie ihn Heiliger nennen. Unter dem Namen Restares führt er auch die Söhne der Ehre, doch jeder Schritt scheint ihn näher ans Verderben zu bringen."]},
-      {n:"Talenel", hl:"Herold des Krieges · Steinwächter", img:"welt/kos-h-talenel", m:1, tg:["9","Talus","Verlässlich","Einfallsreich"], b:[
-        "Talenel, der Herold des Krieges, wird im Vorinismus als Stonesinew und Träger der Qualen verehrt. In seinem sterblichen Leben war er kein König oder Adliger wie die anderen Herolde. Er war ein Pferdeknecht und Soldat, der Honors Angebot der Unsterblichkeit zunächst ablehnte. Erst als er verstand, dass die Rolle des Herolds Schmerz und Einsamkeit verlangen würde und dass die Bürde, falls er ablehnte, auf einen anderen fallen würde, nahm er an.",
-        "Seine Rolle in den Wüstwerdungen wurde legendär, und er wird mitunter allein im Kampf gegen Hunderte von Voidbringern dargestellt. Talenel ist allgemein unter den Spitznamen Taln oder Talat bekannt; es gibt in Alethkar auch ein ihm gewidmetes Devotary, den Order of Talenelat. Wie die Steinwächter, die ihm nacheifern, ist Taln verlässlich, standhaft und einfallsreich.",
-        "Taln war der einzige Herold, der nie zerbrach, selbst als die anderen Herolde den Eidpackt aufgaben und ihn allein leiden ließen. Nun ist er zurückgekehrt, sein Geist von Jahrtausenden der Folter zersplittert. Er hatte nur wenige Augenblicke der Klarheit, die er damit verbrachte, sich darüber zu freuen, dass sein Leiden der Menschheit Tausende Jahre der Erholung zwischen den Wüstwerdungen verschafft hat."]},
-      {n:"Ischar", hl:"Patron der Bindeschmiede", img:"welt/kos-h-ishar", m:1, tg:["10","Sinew","Fromm","Leitend"], b:[
-        "Ischar, der Patron der Bindeschmiede und einer der ältesten Herolde, gilt als einer der wichtigsten Herolde (neben Jezrien und Kelek). Während Jezrien im Osten als Anführer der Herolde gilt, wird Ischar im Westen als Anführer betrachtet, wo man ihn tief verehrt. „Ischar sei gepriesen“ ist eine gängige Wendung in ganz Roschar, ebenso wie „Tashi droben“ in den westlichen Ländern.",
-        "Ischar führte die menschlichen Flüchtlinge von Aschyn nach Roschar, verband die Welten und öffnete ein Elsegate zwischen ihnen. Er erkannte die Notwendigkeit des Eidpackt und flehte Ehr an, ihnen diese Macht zu verleihen, und er spielte auch eine Schlüsselrolle dabei, den Eidpackt aufzugeben und Taln dessen Qualen allein tragen zu lassen.",
-        "Als Ishars Geist verfiel, erlag er dem Größenwahn. Als „die Stimme“ herrschte er über Schinovar und führte die Stone Shamans mit seinen Wahnvorstellungen in die Irre. In Tukar erklärte er sich zu Tezim, Gottpriester des Allmächtigen. Er überzeugte Nale, Wogenbinder zu jagen und zu vernichten, um die neue Wüstwerdung zu verhindern. Er suchte nach einem Weg, Sprengsel zwangsweise in das Körperreich zu bringen, damit sie gegen Odiums Streitkräfte kämpfen, und entwarf sogar eine schreckliche neue Methode, „menschliche Verschmolzene“ zu erschaffen.",
-        "Hinter diesem zutiefst gestörten Geist steckt die Seele eines Anführers, der den Eidpackt wiederherstellen und Roschar vom Konflikt erlösen will. Doch vorerst dienen Ishars Taten Odium."]}
-    ]},
-    {t:"zitat", x:"„Viertausend Jahre?“, fragte Taln noch einmal. „Ash …“ – „Wir konnten nicht weitermachen, ich … wir dachten …“ – „Ash.“ Er nahm wieder ihre Hand. „Was für eine wunderbare Sache.“ – Wunderbar? „Wir haben dich verlassen, Taln.“ – „Was für ein Geschenk du ihnen gemacht hast! Zeit, sich zwischen den Wüstwerdungen zu erholen, zum ersten Mal. Zeit, Fortschritte zu machen. Sie hatten nie eine Chance. Aber dieses Mal … ja, vielleicht doch.“", wer:"Talenel und Schalasch"}
-  ]},
+  {
+ "id": "herolde",
+ "t": "Herolde",
+ "p": 90,
+ "b": [
+  {
+   "t": "pantheon",
+   "auf": [
+    "Die vielleicht am meisten verehrten Gestalten Roschars sind die Herolde, Diener des Allmächtigen, die Leersprengsel und Verschmolzene davon abhielten, Roschar zu verwüsten. Die Herolde sind zentrale Figuren des Vorinismus, der größten Religion Roschars. Die Azish kennen sie als die Kadasixes, und auch Menschen vieler anderer Glaubensrichtungen verehren die Herolde in ganz Roschar. Die meisten sehen in ihnen göttliche Beschützer der Menschheit. Das mag einst gestimmt haben, doch heute ist die Wahrheit weit tragischer: In den Äonen seit der Letzten Wüstwerdung hat sich ihr Geisteszustand verschlechtert, zermürbt von Jahrtausenden aus Konflikt und Folter. Ihre Persönlichkeiten wurden zu extremen, besessenen Versionen ihrer sterblichen Selbst verdreht.",
+    "Dieser Abschnitt behandelt die Herolde als verehrte Gestalten, als mächtige Wesen und als Einzelne, die Roschar nun auf neue Weise beeinflussen. Mehr zur Rolle der Herolde in Roschars Geschichte, besonders zum Eidpackt, zu den Strahlenden Rittern und zur Letzten Wüstwerdung, findest du in Kapitel 4."
+   ],
+   "x": [
+    {
+     "n": "Jezrien",
+     "nr": 1,
+     "titel": "Herold der Könige",
+     "orden": "windrunners",
+     "ess": "Zephyr",
+     "tg": [
+      "Schützend",
+      "Führend"
+     ],
+     "img": "welt/kos-h-jezrien",
+     "b": [
+      "Als Herold der Könige und der Windläufer ist Jezrien in ganz Roschar zu einem der größten Menschen, die je lebten, mythologisiert worden. Vor achttausend Jahren war er ein König, der auf dem Planeten Aschyn Odium diente. Als er als Flüchtling auf Roschar eintraf, kam er zusammen mit seinen eigenen Untertanen und denen der Stadtstaaten, gegen die sie gekämpft hatten. Diese Menschen, darunter die anderen künftigen Herolde, suchten auf Roschar ein neues Leben in Frieden.",
+      "Doch Odium folgte den Menschen nach Roschar und fand einen neuen Konflikt zum Anstacheln. Die daraus folgenden Wüstwerdungen veranlassten Jezrien und andere frühere Wogenbinder, Ehr um Macht anzuflehen, die er unter den strengen Bedingungen des Eidpackt gewährte. Jezrien kämpfte an der Seite der anderen Herolde, bis sie dem Eidpackt schließlich den Rücken kehrten.",
+      "Leider zerbrach Jezriens Geist langsam unter der Last der Jahrtausende, und er verlor sich in Verzweiflung. Zu Beginn der Wahren Wüstwerdung (Wahre Wüstwerdung) wurde Jezrien von einem Angreifer mit einem Raysium-Messer endgültig getötet.",
+      "Vorins schwören bei Jezrien, verbrennen Glyphwards im Gebet zu ihm und kennen ihn als König der Herolde. Die Vorin-Königreiche setzen ihn oft mit dem Sturmvater gleich und hängen angeklagte Verbrecher während Großstürme draußen auf, damit Jezrien über sie richtet. In der Gegenwart verbreitet sich jedoch das Wissen, dass Jezrien und der Sturmvater nicht dasselbe Wesen sind.",
+      "Im Königreich Emul ist Jezrien ihr einziger Gott, verehrt unter dem Namen Prime Kadasix. Die Emuli glauben, er habe ihr Königreich und seine Hauptstadt Sesemalex Dar benannt. In den Makabaki-Königreichen ist Jezrien als Yaezir bekannt, Kadasix der Könige. Sie glauben, er wähle jeden neuen Prime Aqasix, ihren gewählten Herrscher, und werde sie zu der Person führen, die er als nächsten Prime bestimmt hat."
+     ]
+    },
+    {
+     "n": "Nale",
+     "nr": 2,
+     "titel": "Herold der Gerechtigkeit",
+     "orden": "skybreakers",
+     "ess": "Dampf",
+     "tg": [
+      "Gerecht",
+      "Selbstsicher"
+     ],
+     "img": "welt/kos-h-nale",
+     "b": [
+      "Nale ist unter hundert verschiedenen Namen und mehreren Titeln bekannt, darunter der Illuminator und der Herold der Gerechtigkeit. Er ist der einzige lebende Himmelsbrecher des Fünften Ideals. Wie Ehr, dem er seit dem Krieg auf Aschyn dient, ist Nale vom Gesetz besessen geworden und hat das Mitgefühl aufgegeben. Auf Ishars Geheiß jagte Nale Wogenbinder und tötete sie in der Hoffnung, die Wüstwerdung zu verhindern. Als er sie nicht aufhalten konnte, schloss er sich mit seinen Himmelsbrecher den Sängern an und kämpft seither in Emul für sie. Er kämpft nicht, weil er Odium unterstützt, sondern weil er die Beschwerden der Sänger als berechtigt und gerecht anerkennt.",
+      "Im Vorinismus ist Nale als Nalan bekannt, und Menschen der Vorin-Königreiche schwören in Fragen der Gerechtigkeit oft bei Nalans Hand. Auch viele Redewendungen berufen sich auf ihn; während manche „Nalan send …“ sagen, um Hoffnung auszudrücken, ist „Nales Nüsse“ eine andere (viel gröbere) Wendung.",
+      "In Schinovar ist er als Nin-Sohn-Gott bekannt, ein Gründer der Menschheit. In Azir ist er als Nakku der Richter bekannt."
+     ]
+    },
+    {
+     "n": "Chanaranach",
+     "nr": 3,
+     "titel": "Herold der Tapferkeit",
+     "orden": "dustbringers",
+     "ess": "Funke",
+     "tg": [
+      "Mutig",
+      "Gehorsam"
+     ],
+     "img": "welt/kos-h-chana",
+     "b": [
+      "Mutig und ergeben ist Chanaranach der Schutzpatron der Staubbringer. Auf Aschyn war sie Jezriens Leibwächterin, bekannt für Mut, Selbstbeherrschung und Kampfgeschick. Während der Wüstwerdungen war sie außergewöhnlich darin, Schlachtfelder schnell und präzise zu durchqueren und erst zuzuschlagen, wenn sie sicher war, dass ihr Angriff nur das beabsichtigte Ziel treffen würde.",
+      "Wendungen wie „Chana weiß …“ und „Chana helfe ihnen“ drücken häufig Drohungen oder Schutzbedürfnis aus. Chanaranach gilt als zugängliche, praktische und bescheidene Person in sozialen Situationen. Gerüchten zufolge geht sie als Ebenbürtige neben gewöhnlichen Menschen, ohne je ihren Stand zu offenbaren.",
+      "An diesen Gerüchten ist etwas Wahres. Nachdem die Herolde den Eidpackt verlassen hatten, suchte Chana ein Leben in Frieden. Schließlich entschied sie sich, als Sterbliche zu leben, nahm einen Ehemann und zog fünf Kinder groß. Doch als ihre Tochter sie tötete, wurde Chana nach Braize zurückgeschickt (wie alle Herolde bei ihrem Tod). Unter der Folter brach sie zusammen und kehrte nach Roschar zurück, wodurch sie die Wahre Wüstwerdung auslöste."
+     ]
+    },
+    {
+     "n": "Vedel",
+     "nr": 4,
+     "titel": "Herold des Lebens",
+     "orden": "edgedancers",
+     "ess": "Lucentia",
+     "tg": [
+      "Liebevoll",
+      "Heilend"
+     ],
+     "img": "welt/kos-h-vedel",
+     "b": [
+      "Vedel, auch Vedeledev oder Vev genannt, ist der Schutzpatron der Grattänzer. Auf Aschyn war sie die Königin eines Volkes, das den Krieg zwischen Odium und Ehr nicht überlebte. Während der Wüstwerdungen sorgte sie dafür, dass Wissen über Medizin und die Heilkunst mit den Menschen geteilt wurde.",
+      "Vedel war die Hüterin der Schlüssel zur Unsterblichkeit und dafür verantwortlich, das Leben der Herolde nach ihrem Aufbruch von Aschyn zu verlängern. In der Gegenwart schwören Menschen mitunter „bei Vedeledevs goldenen Schlüsseln“, um Erstaunen auszudrücken."
+     ]
+    },
+    {
+     "n": "Pailiah",
+     "nr": 5,
+     "titel": "Herold des Wissens",
+     "orden": "truthwatchers",
+     "ess": "Fruchtfleisch",
+     "tg": [
+      "Gelehrt",
+      "Gebend"
+     ],
+     "img": "welt/kos-h-pailiah",
+     "b": [
+      "Pailiah, die Herold des Wissens, hieß ursprünglich Pralla. Als Patronin der Wahrheitswächter war sie eine Fürsprecherin von Gelehrten und all jenen, die Antworten suchen. Auf Aschyn war sie eine der künftigen Herolde, die „Passion“ dienten, was ihr die Macht der Zukunftssicht gab.",
+      "Menschen gebrauchen „Palis Verstand“ und „Pailiah wusste …“ in Redensarten über Wissen und Gelehrsamkeit. Zusammen mit ihren Wahrheitswächter arbeitete sie daran, menschliches Wissen zwischen den Wüstwerdungen zu bewahren. Doch dieses Ideal wurde zum Zwang, als die Unsterblichkeit ihr Selbstgefühl zerrieb. Seit Jahrtausenden wandelt sie unter Sterblichen, bestiehlt die Menschen, denen sie begegnet, und nimmt deren Besitztümer als Andenken an ihre flüchtigen Leben.",
+      "Das Palanaeum, Kharbranths große Bibliothek, ist nach ihr benannt."
+     ]
+    },
+    {
+     "n": "Schalasch",
+     "nr": 6,
+     "titel": "Herold der Schönheit",
+     "orden": "lightweavers",
+     "ess": "Blut",
+     "tg": [
+      "Kreativ",
+      "Ehrlich"
+     ],
+     "img": "welt/kos-h-shalash",
+     "b": [
+      "Schalasch, die ursprünglich Ash hieß, ist Jezriens Tochter und die Herold der Schönheit. „Ashs Augen“ ist ein gängiger Ausruf des Schocks. Unter den anderen Herolden war sie bekannt für ihre Unverblümtheit und ihren starken Willen. Während die anderen Herolde sie mitunter wie eine Jugendliche behandelten, hatte sie eine enge Beziehung zu Taln.",
+      "Einst eine unvergleichliche Künstlerin, ist Schalasch heute besessen davon, Bilder von sich zu zerstören, doch ihr Geist scheint nicht so schwer verfallen zu sein wie der ihrer Mit-Herolde. Als Patronin der Lichtweber versteht sie die symbolische Kraft von Bildern und ihre Bedeutung für Cognitive Shadows.",
+      "Ash und Talenel reisten gemeinsam mit Jasnah Kholin nach Emul, die die Herolde befragen und über sie wachen wollte."
+     ]
+    },
+    {
+     "n": "Battar",
+     "nr": 7,
+     "titel": "Herold der Weisheit",
+     "orden": "elsecallers",
+     "ess": "Talg",
+     "tg": [
+      "Weise",
+      "Vorsichtig"
+     ],
+     "img": "welt/kos-h-battar",
+     "b": [
+      "Die weise und vorsichtige Battar ist die Schutzpatronin der Aufscheiner. Auf Aschyn war sie Beraterin und Gelehrte und reiste mit den anderen künftigen Herolden nach Roschar.",
+      "Sie ist mitunter als Battah bekannt, und der Tempel von Battah ist einer der ältesten Tempel in Thaylen City. „Battah schicke ihnen Verstand“ kann die Hoffnung ausdrücken, jemand möge klug handeln, während „süße Weisheit Battahs!“ als Ausruf dient.",
+      "Unter der Verkleidung einer Feuerer namens Dova arbeitete Battar Jahre vor Beginn der Wahren Wüstwerdung daran, Roschar vorzubereiten. Sie trat an Taravangian heran und wurde eine Agentin des Diagram, auch wenn ihre Beweggründe unklar sind. Nachdem er die anderen Herolde getroffen hatte, zweifelte Taravangian an Battars Stabilität und wies seine Anhänger an, ihr nicht zu trauen."
+     ]
+    },
+    {
+     "n": "Kalak",
+     "nr": 8,
+     "titel": "Herold des Willens",
+     "orden": "willshapers",
+     "ess": "Folie",
+     "tg": [
+      "Entschlossen",
+      "Erbauer"
+     ],
+     "img": "welt/kos-h-kalak",
+     "b": [
+      "Kalak, der Patron der Willensformer, ist neben Jezrien einer der am meisten verehrten und angebeteten Herolde. Ebenfalls wie Jezrien wird er oft mit dem Sturmvater gleichgesetzt, besonders in New Natanan. Kalak wird mit Entschlossenheit, Gemeinschaft und Wahrhaftigkeit verbunden.",
+      "Im Vorinismus ist er wegen eines Vokalwandels in den Vorin-Sprachen als Kelek bekannt. Sein Name ist ein gängiger Fluch, und er wird in vielen üblichen Redewendungen Roschars angerufen, etwa: „Dank sei Kelek“, „Kelek helfe ihm“, „Um Keleks willen“, „Keleks Atem“, „Was zu Keleks Zunge“ und „Kelek, Jezerezeh und Herolde droben“.",
+      "Einst für sein gutes Urteil gefeiert, ist Kalak paranoid und pessimistisch geworden. Wann immer er Möglichkeiten abwägt, bedenkt er nur, wie alles schiefgehen könnte. Kalak dient als Oberster Richter in der Ehrensprengsel-Stadt Lasting Integrity, wo sie ihn Heiliger nennen. Unter dem Namen Restares führt er auch die Söhne der Ehre, doch jeder Schritt scheint ihn näher ans Verderben zu bringen."
+     ]
+    },
+    {
+     "n": "Talenel",
+     "nr": 9,
+     "titel": "Herold des Krieges",
+     "orden": "stonewards",
+     "ess": "Talus",
+     "tg": [
+      "Verlässlich",
+      "Einfallsreich"
+     ],
+     "img": "welt/kos-h-talenel",
+     "b": [
+      "Talenel, der Herold des Krieges, wird im Vorinismus als Stonesinew und Träger der Qualen verehrt. In seinem sterblichen Leben war er kein König oder Adliger wie die anderen Herolde. Er war ein Pferdeknecht und Soldat, der Honors Angebot der Unsterblichkeit zunächst ablehnte. Erst als er verstand, dass die Rolle des Herolds Schmerz und Einsamkeit verlangen würde und dass die Bürde, falls er ablehnte, auf einen anderen fallen würde, nahm er an.",
+      "Seine Rolle in den Wüstwerdungen wurde legendär, und er wird mitunter allein im Kampf gegen Hunderte von Voidbringern dargestellt. Talenel ist allgemein unter den Spitznamen Taln oder Talat bekannt; es gibt in Alethkar auch ein ihm gewidmetes Devotary, den Order of Talenelat. Wie die Steinwächter, die ihm nacheifern, ist Taln verlässlich, standhaft und einfallsreich.",
+      "Taln war der einzige Herold, der nie zerbrach, selbst als die anderen Herolde den Eidpackt aufgaben und ihn allein leiden ließen. Nun ist er zurückgekehrt, sein Geist von Jahrtausenden der Folter zersplittert. Er hatte nur wenige Augenblicke der Klarheit, die er damit verbrachte, sich darüber zu freuen, dass sein Leiden der Menschheit Tausende Jahre der Erholung zwischen den Wüstwerdungen verschafft hat."
+     ]
+    },
+    {
+     "n": "Ischar",
+     "nr": 10,
+     "titel": "Herold der Geheimnisse",
+     "orden": "bondsmiths",
+     "ess": "Sehne",
+     "tg": [
+      "Fromm",
+      "Leitend"
+     ],
+     "img": "welt/kos-h-ishar",
+     "b": [
+      "Ischar, der Patron der Bindeschmiede und einer der ältesten Herolde, gilt als einer der wichtigsten Herolde (neben Jezrien und Kelek). Während Jezrien im Osten als Anführer der Herolde gilt, wird Ischar im Westen als Anführer betrachtet, wo man ihn tief verehrt. „Ischar sei gepriesen“ ist eine gängige Wendung in ganz Roschar, ebenso wie „Tashi droben“ in den westlichen Ländern.",
+      "Ischar führte die menschlichen Flüchtlinge von Aschyn nach Roschar, verband die Welten und öffnete ein Elsegate zwischen ihnen. Er erkannte die Notwendigkeit des Eidpackt und flehte Ehr an, ihnen diese Macht zu verleihen, und er spielte auch eine Schlüsselrolle dabei, den Eidpackt aufzugeben und Taln dessen Qualen allein tragen zu lassen.",
+      "Als Ishars Geist verfiel, erlag er dem Größenwahn. Als „die Stimme“ herrschte er über Schinovar und führte die Stone Shamans mit seinen Wahnvorstellungen in die Irre. In Tukar erklärte er sich zu Tezim, Gottpriester des Allmächtigen. Er überzeugte Nale, Wogenbinder zu jagen und zu vernichten, um die neue Wüstwerdung zu verhindern. Er suchte nach einem Weg, Sprengsel zwangsweise in das Körperreich zu bringen, damit sie gegen Odiums Streitkräfte kämpfen, und entwarf sogar eine schreckliche neue Methode, „menschliche Verschmolzene“ zu erschaffen.",
+      "Hinter diesem zutiefst gestörten Geist steckt die Seele eines Anführers, der den Eidpackt wiederherstellen und Roschar vom Konflikt erlösen will. Doch vorerst dienen Ishars Taten Odium."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "zitat",
+   "x": "„Viertausend Jahre?“, fragte Taln noch einmal. „Ash …“ – „Wir konnten nicht weitermachen, ich … wir dachten …“ – „Ash.“ Er nahm wieder ihre Hand. „Was für eine wunderbare Sache.“ – Wunderbar? „Wir haben dich verlassen, Taln.“ – „Was für ein Geschenk du ihnen gemacht hast! Zeit, sich zwischen den Wüstwerdungen zu erholen, zum ersten Mal. Zeit, Fortschritte zu machen. Sie hatten nie eine Chance. Aber dieses Mal … ja, vielleicht doch.“",
+   "wer": "Talenel und Schalasch"
+  }
+ ]
+},
   { id: "unmade", t: "Die Ungemachten", p: 95, b: [
     {t:"unmade", auf:["Die neun Ungemachten sind uralte, verderbte Sprengsel, die Splinter von Odium sind. Sie haben unterschiedlich ausgeprägtes Selbstbewusstsein, und ihre Kräfte unterscheiden sich; manche dienen Odium nicht direkt, doch allgemein sind sie schaurig und verdreht.","Die meisten Menschen halten die Ungemachten für schreckliche Hirngespinste der Mythen und geben ihnen Namen wie Geister der Leere (Spirits of the Void) oder die Neun Schatten (Nine Shadows).","Unklar ist, wie Odium die Ungemachten erschuf, auch ob sie vor seiner Verderbnis Sprengsel oder Menschen waren. Die Ungemachten spielten in den Wüstwerdungen bestimmte Rollen unter Odiums Befehl, doch zwischen den Wüstwerdungen verloren sie ihre Bindung an Odium. In diesen Zeiten verfielen sie entweder für Jahrhunderte in Ruhe oder handelten auf eigene Faust.","Die Ungemachten können von denen, die das richtige Wissen und die richtige Taktik besitzen, in perfekten Edelsteinen gefangen werden."], cap:"Basreliefs der Ungemachten, aus Stein mit eingelegtem Obsidian und Edelsteinen, wiederentdeckt in einer Kammer unter Rall Elorim. Die eingebetteten Edelsteine leuchteten auf, sobald sie mit Sturmlicht erfüllt wurden. Der Bildhauer ist unbekannt, doch der Stil entspricht den in Urithiru gefundenen Reliefs.", x:[
       {n:"Ba-Ado-Mischram", hl:"Architektin der Falschen Wüstwerdung", img:"welt/kos-u-5", tg:["5. Relief","Regals","Connection"], b:[
@@ -73,7 +203,7 @@ COS.abs("sl", "kosmologie", [
       {n:"Dai-Gonarthis", hl:"Die Schwarze Fischerin", img:"welt/kos-u-6", tg:["6. Relief","Transportation"], b:["Die geheimnisvolle Dai-Gonarthis ist mitunter als die Schwarze Fischerin (Black Fisher) bekannt. Es wird vermutet, dass sie für die Verheerung Aimias verantwortlich war, aber danach irgendwie eingedämmt wurde. Sie ist in Transportation begabt und kann Elsegates erschaffen.","Dai-Gonarthis sehnt sich nach der Zerstörung der Welt, sodass selbst Odium zögert, sie zu stärken. Wird ihr Preis jedoch gezahlt, kann sie ein Elsegate öffnen, das groß genug ist, um ein Heer zu transportieren."]},
       {n:"Moelach", hl:"Der Vorhersager", img:"welt/kos-u-9", tg:["9. Relief","Vorauswissen"], b:["Vorauswissen ist Moelachs Domäne. Der Legende nach kann er von den Gedanken Sterbender Besitz ergreifen und ihnen Visionen schrecklicher kommender Dinge schenken. Die letzten Worte der Sterbenden mögen unsinnig klingen, doch die kharbranthischen Gelehrten, die diese „Todesrasseln“ heimlich studieren, haben geschlossen, dass sie prophetisch sind.","Unheilvolle Geräusche wie Kratzen, Schaben und schweres Atmen gelten als Zeichen, dass Moelach in der Nähe ist."]},
       {n:"Nergaoul", hl:"Die Mitreißung", img:"welt/kos-u-8", tg:["8. Relief","Ohne Verstand"], b:"Die Mitreißung, ein berauschender Blutdurst, wird dem verstandlosen Ungemachten namens Nergaoul zugeschrieben. Er schwelgt im Gemetzel und erscheint mitunter als roter Nebel aus aufeinanderprallenden und stürzenden Körpern. Nergaouls Mitreißung kann Soldaten anspornen, unabhängig von Erschöpfung oder auswegloser Lage heftig zu kämpfen. Seine Macht unterscheidet nicht zwischen den Seiten einer Schlacht, ob aus Absicht oder Unvermögen, sodass alle von seinem Appetit auf frohlockendes Morden beflügelt werden. Die Alethi gelten als besonders anfällig für seinen Einfluss, und Nergaoul hat tatsächlich einen Großteil des vergangenen Jahrtausends in Alethkar verbracht."},
-      {n:"Re-Shephir", hl:"Die Mitternachtsmutter", img:"welt/kos-u-1", tg:["1. Relief","Midnight Essence"], b:["Als Mitternachtsmutter (Midnight Mother) oder Spawning Mother bekannt, handelt Re-Shephir instinktiv und wird von Gewalt angezogen. Sie erzeugt die Midnight Essence, eine teerartige Substanz, die nahe Kreaturen nachahmt, um die Welt zu verstehen.","Während ihre Abscheulichkeiten ihre Gestalt je nach Umgebung wechseln, erscheint Re-Shephir als Masse aus dunkler, glitschiger Midnight Essence, aus der Gesichter schreiender Menschen wie Pusteln sprießen. (Mehr zu dieser Ungemachten und ihrer Midnight Essence findest du unter „Midnight Essence“ in Kapitel 8.)"]},
+      {n:"Re-Shephir", hl:"Die Mitternachtsmutter", img:"welt/kos-u-1", tg:["1. Relief","Midnight Essenz"], b:["Als Mitternachtsmutter (Midnight Mother) oder Spawning Mother bekannt, handelt Re-Shephir instinktiv und wird von Gewalt angezogen. Sie erzeugt die Midnight Essenz, eine teerartige Substanz, die nahe Kreaturen nachahmt, um die Welt zu verstehen.","Während ihre Abscheulichkeiten ihre Gestalt je nach Umgebung wechseln, erscheint Re-Shephir als Masse aus dunkler, glitschiger Midnight Essenz, aus der Gesichter schreiender Menschen wie Pusteln sprießen. (Mehr zu dieser Ungemachten und ihrer Midnight Essenz findest du unter „Midnight Essenz“ in Kapitel 8.)"]},
       {n:"Sja-Anat", hl:"Die Geheimnisnehmerin", img:"welt/kos-u-2", tg:["2. Relief","Enlightening"], b:["Die Taker of Secrets, Sja-anat, „verdirbt“ Sprengsel in einem Vorgang, den sie Enlightening nennt. Dabei wird in das bisherige Gleichgewicht aus Ehr und Bebauerin des Sprengsels von Odium abgeleitete Investitur eingespeist. Niedere, von Sja-anat verdorbene Sprengsel dienen ihr als Diener und Spione, während fühlende Sprengsel, die von Sja-anat berührt wurden, ihren eigenen Willen zu behalten scheinen.","Im reflektierten Licht erscheint Sja-anat als tiefschwarzer Schatten, der in die falsche Richtung zeigt, mit weißen Punkten als Augen. Ihre Beweggründe sind so rätselhaft wie ihr Aussehen. Während sie vorgibt, in Odiums Diensten zu stehen, arbeitet sie aktiv gegen ihn und ermutigt ihre „Kinder“, sich mit Strahlende Ritter zu verbinden. Sie will Ba-Ado-Mischram finden und wiederherstellen."]},
       {n:"Yelig-Nar", hl:"Der Blightwind", img:"welt/kos-u-3", tg:["3. Relief","Parasit"], b:["Yelig-nar, der Blightwind, ist ein parasitenartiger Ungemachter, der nur im kognitiven Reich sichtbar ist und seine Macht aus einem Edelstein heraus ausübt. Indem er einen Sänger oder Menschen überzeugt, ihn zu verschlucken, kann er sich mit ihm verbinden, oder, falls dieser zu schwach ist, ihn verzehren. Ist die Bindung erst eingegangen, wird der Sänger oder Mensch mit seiner Macht erfüllt und kann neun der Wogen binden.","Die Augen seiner Wirte glühen rot, ihre Körper bedecken sich mit Kristallen, und ein schwarzer Wind wirbelt um sie. Obwohl Yelig-nars Wirte unglaubliche Macht gewinnen, werden sie schnell von ihm verzehrt. (Mehr zu diesem Ungemachten findest du unter „Servant of Yelig-Nar“ in Kapitel 8.)"]}
     ]}
@@ -99,7 +229,7 @@ COS.abs("sl", "kosmologie", [
     {t:"bild", src:"welt/kos-gebet", r:"r", x:"Ein Gebet um Gerechtigkeit wird verbrannt."},
     "Der Vorinismus ist eine der wichtigsten Religionen ganz Roschars, besonders in den Vorin-Königreichen: Alethkar, Jah Keved, Kharbranth, New Natanan und Thaylenah. Die Religion versuchte lange, Informationen zu kontrollieren und in ganz Roschar Macht auszuüben, doch diese Bestrebungen wurden durch den Beginn der Wahren Wüstwerdung ins Chaos gestürzt.",
     "Dieser Glaube konzentriert sich auf die Verehrung des Allmächtigen (Ehr, des Schöpfers der Menschen) und der zehn Herolde (Gesandte des Allmächtigen). Manche Glaubenssätze unterscheiden sich zwischen den Vorin-Nationen; zum Beispiel halten manche Jezrien und Kalak für die größten der Herolde und setzen einen von ihnen sogar mit dem Sturmvater gleich.",
-    "Viele Kernlehren des Vorinismus dienen seinem Schöpfungsmythos. Dem Vorinismus zufolge stammen die Menschen aus einem Paradies namens Tranquiline Halls. Dort wurden sie von den Voidbringern vertrieben, boshaften Kreaturen aus der Damnation. Die Bringer der Leere folgten ihnen nach Roschar und versuchten, die Menschen zu vernichten oder in die Damnation zu treiben, doch die Menschen wurden von den Herolden gerettet, den Helden der Menschheit. Diese göttlichen Krieger verteidigten die Menschen neunundneunzig Mal in Zeitaltern, die man die Wüstwerdungen nennt, und besiegten die Bringer der Leere schließlich in der Letzte Wüstwerdung und verbannten sie zurück in die Tranquiline Halls. Die Herolde folgten den Voidbringern dorthin und führten Krieg, um sie aus dem Himmel zu vertreiben.",
+    "Viele Kernlehren des Vorinismus dienen seinem Schöpfungsmythos. Dem Vorinismus zufolge stammen die Menschen aus einem Paradies namens Tranquiline Halls. Dort wurden sie von den Voidbringern vertrieben, boshaften Kreaturen aus der Damnation. Die Bringer der Leere folgten ihnen nach Roschar und versuchten, die Menschen zu vernichten oder in die Damnation zu treiben, doch die Menschen wurden von den Herolden gerettet, den Helden der Menschheit. Diese göttlichen Krieger verteidigten die Menschen neunundneunzig Mal in Zeitaltern, die man die Wüstwerdungen nennt, und besiegten die Bringer der Leere schließlich in der Letzten Wüstwerdung und verbannten sie zurück in die Tranquiline Halls. Die Herolde folgten den Voidbringern dorthin und führten Krieg, um sie aus dem Himmel zu vertreiben.",
     "Die folgenden Abschnitte behandeln den Vorinismus als Religion, Kultur und politische Einheit; mehr zu seiner Geschichte findest du unter „Ära der Einsamkeit“ in Kapitel 4.",
     {t:"h4", x:"Kernlehren"},
     "Der Vorinismus verehrt den Allmächtigen als Kraft des Guten. Dieser Abschnitt behandelt einige seiner Kernlehren, denen Vorins in Glaube und Kultur folgen.",

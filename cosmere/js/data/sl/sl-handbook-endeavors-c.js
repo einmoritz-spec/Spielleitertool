@@ -32,7 +32,7 @@ COS.abs("sl", "endeavors", [
     {t:"dl", x:[
       ["SL","Scrivens tintige Gestalt verschmilzt mit der Dunkelheit, als er sich davonschleicht, um sich umzusehen. Kurz darauf kehrt er zurück und sagt, er glaube, er habe ihn gefunden! Er ist in einer Nische in der Höhlenwand direkt links von euch versteckt. Leider ist die Nische von der anderen Seite ausgehöhlt, durch einen Tunnel an den Dieben vorbei. Damit geht es weiter mit der zweiten Runde!"],
       ["Rico (spielt Aj)","Jetzt ist es persönlich! Ich sage den Dieben, ich hätte meine Feuerer-Freundin mit einem Seelengießer dabei. Wenn sie nicht kooperieren oder noch einmal bei den Feuerer stehlen, verwandelt sie sie damit alle in Crem!"],
-      ["Mia (spielt Lisiril)","Das ergibt keinen Sinn. Crem ist keine der zehn Essences."],
+      ["Mia (spielt Lisiril)","Das ergibt keinen Sinn. Crem ist keine der zehn Essenzen."],
       ["Rico (spielt Aj)","Ja, aber das wissen sie nicht! Okay, ich teste Intimidation, richtig?"],
       ["SL","Ja, aber mit einem Disadvantage, weil die Diebe nicht glauben, dass du jemanden dabeihast."]
     ]},

@@ -55,10 +55,10 @@ COS.abs("sl", "ziele", [
     {t:"h4", x:"Edelsteine als Belohnung"},
     "Edelsteine in der Qualität, die zur Herstellung von Fabrialen nötig ist, sind für sich schon selten. Statt eines fertigen Fabrials bietet der SL vielleicht einen solchen Edelstein als Belohnung an, besonders wenn du selbst Fabriale herstellen willst. SL vergeben meist einen Edelstein des Tiers, das deinem entspricht, doch es hängt davon ab, was zur Geschichte passt.",
     {t:"tbl", h:"Beispiel-Fabrialbelohnungen", head:["Tier","Edelstein","Fertiges Fabrial","Einzigartiges Fabrial (eines wählen)"], rows:[
-      ["1","Edelstein Tier 1","Half-Splitter, Repeller, Seelengießer (eine Essence)","Einzigartiges Fabrial Tier 1 mit 1 Mangel und 1 Verbesserung"],
-      ["2","Edelstein Tier 2","Grandbow, Seelengießer (zwei Essences)","Einzigartiges Fabrial Tier 1 mit 1 Verbesserung; oder Effekt-Fabrial Tier 2 mit 1 Mangel und 1 Verbesserung"],
-      ["3","Edelstein Tier 3","Seelengießer (drei Essences)","Einzigartiges Fabrial Tier 1 mit 2 Verbesserungen; einzigartiges Fabrial Tier 2 mit 1 Verbesserung; oder einzigartiges Fabrial Tier 3 mit 1 Mangel und 1 Verbesserung"],
-      ["4+","Edelstein Tier 4","Seelengießer (vier oder mehr Essences)","Einzigartiges Fabrial Tier 1 mit 3 Verbesserungen; einzigartiges Fabrial Tier 2 mit 2 Verbesserungen; einzigartiges Fabrial Tier 3 mit 1 Verbesserung; oder einzigartiges Fabrial Tier 4 mit 1 Mangel und 1 Verbesserung"]
+      ["1","Edelstein Tier 1","Half-Splitter, Repeller, Seelengießer (eine Essenz)","Einzigartiges Fabrial Tier 1 mit 1 Mangel und 1 Verbesserung"],
+      ["2","Edelstein Tier 2","Grandbow, Seelengießer (zwei Essenzen)","Einzigartiges Fabrial Tier 1 mit 1 Verbesserung; oder Effekt-Fabrial Tier 2 mit 1 Mangel und 1 Verbesserung"],
+      ["3","Edelstein Tier 3","Seelengießer (drei Essenzen)","Einzigartiges Fabrial Tier 1 mit 2 Verbesserungen; einzigartiges Fabrial Tier 2 mit 1 Verbesserung; oder einzigartiges Fabrial Tier 3 mit 1 Mangel und 1 Verbesserung"],
+      ["4+","Edelstein Tier 4","Seelengießer (vier oder mehr Essenzen)","Einzigartiges Fabrial Tier 1 mit 3 Verbesserungen; einzigartiges Fabrial Tier 2 mit 2 Verbesserungen; einzigartiges Fabrial Tier 3 mit 1 Verbesserung; oder einzigartiges Fabrial Tier 4 mit 1 Mangel und 1 Verbesserung"]
     ]},
     {t:"h", x:"Ideals"},
     "Um Strahlenden-Kräfte zu erlangen, musst du die Aufmerksamkeit eines Sprengsels gewinnen und schließlich die Words deines Strahlenden-Ordens sprechen, mit denen du dich zu den Ideals des Ordens bekennst. Wie in Kapitel 5 beschrieben, steigst du in den Rängen deines Ordens auf, indem du Ziele abschließt, um jedes Ideal zu schwören.",

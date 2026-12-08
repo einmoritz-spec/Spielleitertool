@@ -4,7 +4,7 @@ COS.abs("sl", "wogen", [
     {t:"talent", ico:"wogen/transformation", n:"Transformation-Woge", akt:"A2", vor:"Attribut: Willpower · Strahlende Orden: {O:elsecallers} Aufscheiner, {O:lightweavers} Lichtweber", b:[
       "Um ein Material zu soulcasten, wähle ein nicht lebendes Objekt oder einen Teil einer Oberfläche in deiner Reichweite und mache einen Transformation-Test (siehe „Transformation-SG“). Dazu brauchst du eine freie Hand und musst das Ziel berühren. Das Ziel darf die Woge-Größe für deine Ränge in Transformation nicht übersteigen.",
       "Du kannst diese Woge nicht auf Invested Objekte (wie Splitterrüstung) anwenden und nicht auf Objekte, die mit Sturmlicht infundiert sind (wie infundierte Sphären oder Objekte unter dem Effekt von Wogen). Außerdem kannst du anfangs keine lebenden Materialien soulcasten, also auch keine Charaktere und Pflanzen (Talente können dir das aber ermöglichen).",
-      "**Transformation-SG.** Ein Material in ein ähnliches zu soulcasten ist relativ einfach, doch je stärker du seine Essence veränderst, desto mehr Können ist nötig. Jedes Material gehört zu einer von sechs Kategorien:",
+      "**Transformation-SG.** Ein Material in ein ähnliches zu soulcasten ist relativ einfach, doch je stärker du seine Essenz veränderst, desto mehr Können ist nötig. Jedes Material gehört zu einer von sechs Kategorien:",
       {t:"ol", x:[
         "Feststoffe wie Metall, Stein und Kristall",
         "Organisches wie Fleisch, Knochen und Fruchtmark",
@@ -45,7 +45,7 @@ COS.abs("sl", "wogen", [
     {t:"talent", n:"Expansive Transmuter", akt:"PASSIV", vor:"Voraussetzung: Talent Flamecasting", fl:"Du bist so mächtig geworden, dass du größere Objekte viel effizienter soulcasten kannst.", b:[
       "Wenn du nicht lebendes Material soulcastest, sinken die Investitur-Kosten um 2 (mindestens 1 Investitur). Ein Small-, Medium- oder Large-Objekt zu soulcasten kostet dich nun also nur 1 Investitur."
     ]},
-    {t:"talent", n:"Flamecasting", akt:"PASSIV", vor:"Voraussetzung: Talent Soulcast Parry", fl:"Du hast die schwierige Kunst gelernt, Essences direkt in augenblickliche Flammenstöße zu soulcasten.", b:[
+    {t:"talent", n:"Flamecasting", akt:"PASSIV", vor:"Voraussetzung: Talent Soulcast Parry", fl:"Du hast die schwierige Kunst gelernt, Essenzen direkt in augenblickliche Flammenstöße zu soulcasten.", b:[
       "Die Liste der Seelengießen-Materialien deiner Woge erhält eine sechste Kategorie „Flamme“, die auf „Klare Luft“ folgt. Soulcastest du ein Material, das auf dieser erweiterten Liste fünf Stufen entfernt ist, beträgt der SG 30 (etwa beim Soulcasten von Stein in Flamme).",
       "Soulcastest du ein Objekt in Flamme, halten die Flammen nur einen Augenblick, bevor sie verlöschen. Vorher können sie aber brennbare Objekte entzünden.",
       "Außerdem nutzt du, wenn du ein Objekt in Flamme soulcastest, das Ergebnis dieses Transformation-Tests für einen Angriff als {FREI} gegen die Physical-Verteidigung jedes Charakters innerhalb von 5 Fuß um das gesoulcastete Objekt. Würfle 2W4 Energy-Schaden. Die Größe dieser Schadenswürfel steigt mit deinen Rängen in Transformation; bei 2 Rängen würfelst du 2W6 (statt 2W4) und so weiter."

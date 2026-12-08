@@ -31,7 +31,7 @@ COS.abs("mb", "metallkuenste", [
           {n:"Hardened Will", akt:"SPEZ", b:"Beim ersten Tap Determination je Szene, bis Szenenende: Determined oder eine vorübergehende Injury ignorieren."},
           {n:"Adamant Resolve", akt:"SPEZ", vor:"Ferrochemie 3+", von:1, b:"Tap Determination mit mehreren Ladungen, bis Ende deines nächsten Zugs: Willpower +(1 + Ladungen), ebenso viele Injuries ignorieren."},
           {n:"Intensity of Purpose", akt:"SPEZ", vor:"Ferrochemie 2+", von:1, b:"Beim Anzapfen {OPP} bei einem Test: Du und beeinflussbare Verbündete werden Determined, beeinflussbare Feinde Exhausted [−1]."},
-          {n:"Indomitable Essence", akt:"SPEZ", vor:"Ferrochemie 3+", von:2, b:"Kommst du aus Unconscious zurück: Ladungen bis Limit, je ein Recovery-Würfel auf Health und/oder Focus."}
+          {n:"Indomitable Essenz", akt:"SPEZ", vor:"Ferrochemie 3+", von:2, b:"Kommst du aus Unconscious zurück: Ladungen bis Limit, je ein Recovery-Würfel auf Health und/oder Focus."}
         ]}
       ]}
     ]]}

@@ -142,7 +142,7 @@ COS.abs("sl", "radianten", [
       ["PASSIV","Endless Illusions","","Du kannst Illusionen unbegrenzt aufrechterhalten. Solange du Investitur hast, verbrauchen Illumination-Infusionen in deiner Sprengsel-Bindungs-Reichweite keine Investitur."]
     ]},
     {t:"baum", n:"Lichtweber – {W:transformation} Transformation (Woge, siehe Kapitel 6)", x:[
-      ["REAKT","Soulcast Defense","Voraussetzung: Speak the First Ideal","Bevor du oder ein Verbündeter von einem Projektil getroffen wird, gib 1 Investitur aus, um Transformation zu testen (SG entspricht dem auslösenden Angriff). Bei Misserfolg streift das Projektil. Bei Erfolg verfehlt es und wird zu einer Essence."],
+      ["REAKT","Soulcast Defense","Voraussetzung: Speak the First Ideal","Bevor du oder ein Verbündeter von einem Projektil getroffen wird, gib 1 Investitur aus, um Transformation zu testen (SG entspricht dem auslösenden Angriff). Bei Misserfolg streift das Projektil. Bei Erfolg verfehlt es und wird zu einer Essenz."],
       ["A2","Living Seelengießen","Voraussetzung: Speak the First Ideal","Gib 1 Investitur aus und führe einen Nahkampf-Transformation-Angriff gegen Spiritual eines lebenden Organismus aus, würfle 3W4 Spirit-Schaden. Das Ziel stirbt, wenn es auf 0 Health sinkt."],
       ["PASSIV","Soulcast Parry","","Du kannst Soulcast Defense gegen Nahkampfwaffen-Angriffe nutzen."],
       ["A2","Bloodcasting","","Gib 1 Investitur aus und teste Transformation (SG 15), um das Ziel von allem Gift zu reinigen und die Erholungszeit einer Injury um 5 Tage zu verkürzen."],

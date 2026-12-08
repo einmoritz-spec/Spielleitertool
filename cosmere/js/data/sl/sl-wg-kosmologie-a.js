@@ -87,7 +87,7 @@ COS.kap("sl", { id: "kosmologie", buch: "sl-world-guide", en: "Cosmology and Rel
       {n:"Yolen", hl:"Yolisches System", tg:["Die Heimat Adonalsiums"], b:["Yolen, eine Welt im Yolischen System, ist einer der ältesten bewohnten Planeten des Cosmere und die frühere Heimat Adonalsiums. Adonalsiums Mörder waren Yolische; nach dem Zerbrechen wurden sie zu den Splitter und verließen Yolen, um zu anderen Planeten zu reisen. Heute ist die verbliebene Bevölkerung Yolens aus Menschen, Drachen und Sho Del sehr klein."]}
     ]}
   ]},
-  { id: "splitter", t: "Roschars drei Splitter", p: 86, b: [
+  { id: "splitter", t: "Roschars drei Splitter", p: 86, ohneKopfbild: 1, b: [
     "Die Welt Roschar wird von drei Splitter von Adonalsium beeinflusst: Ehr, Bebauerin und Odium.",
     "Nach dem Zerbrechen reisten die Vessels von Ehr und Bebauerin, die ein Liebespaar waren, ins rosharische System. Das verletzte den Vertrag zwischen den sechzehn Splitter, die vereinbart hatten, Abstand zueinander zu halten. Es war das erste von vielen Malen, in denen Honors Macht und sein Vessel miteinander im Widerspruch standen.",
     "Die Geschichte des rosharischen Systems ist die eines Konflikts zwischen den Splitter, besonders zwischen Ehr und Odium. Nachdem ihr Streit Aschyn fast zerstört hatte, flohen die überlebenden Menschen nach Roschar. Seitdem fördert Odium weiter Hass, Sklaverei und unablässigen Konflikt unter den Menschen Roschars.",

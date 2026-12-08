@@ -39,7 +39,7 @@ COS.abs("sl", "schauplaetze", [
   { id: "urithiru", t: "Urithiru", p: 161, b: [
     {t:"bild", src:"welt/sch-spionin", r:"r k"},
     "Als die Wahre Verwüstung begann, entdeckten die Alethi die einst verlorene Stadt der Knights Radiant und ehemaliges Zentrum der zehn Silberkönigreiche wieder.",
-    "In der Anfangszeit der Besetzung mussten die Alethi-Truppen mit Isolation, Ressourcenmangel, rauem Klima und einer schleichenden Bösartigkeit zurechtkommen. Diese Heimsuchung entpuppte sich schließlich als Re-Shephir, eine Unmade, die Shallan Davar vertrieb.",
+    "In der Anfangszeit der Besetzung mussten die Alethi-Truppen mit Isolation, Ressourcenmangel, rauem Klima und einer schleichenden Bösartigkeit zurechtkommen. Diese Heimsuchung entpuppte sich schließlich als Re-Shephir, eine Ungemachte, die Shallan Davar vertrieb.",
     "Im folgenden Jahr schuf Dalinar Kholin die Coalition of Monarchs und beaufsichtigte zugleich die wachsende Zahl der Knights Radiant. Gelehrte unter Navani Kholin arbeiteten daran, die Geheimnisse der Stadt zu entschlüsseln, und der Alethi-Adel pflegte unter einer neuen Königin, Jasnah Kholin, seine üblichen politischen Ränke.",
     {t:"zitat", x:"Spionage bedeutet, sorgfältig Informationen zu sammeln. Deine Aufgabe ist es zu beobachten, aber nicht beobachtet zu werden. Du musst sympathisch genug sein, dass die Leute mit dir reden, aber nicht so interessant, dass sie sich an dich erinnern."},
     {t:"h4", x:"Überblick"},

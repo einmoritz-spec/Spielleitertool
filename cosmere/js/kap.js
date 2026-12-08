@@ -679,7 +679,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       '<span class="rft"><span class="rfs"><i>' + (d.era ? "Ära " + d.era : ("0" + (i + 1)).slice(-2)) + '</i></span><b>' + inl(d.t) + '</b><span class="rfx">' + inl(d.txt) + '</span>' + (d.ms.length ? '<span class="rfm">' + d.ms.slice(0, 6).map(function(m){ return "<i>" + inl(m) + "</i>"; }).join("") + "</span>" : "") + '<span class="rfw">Reiseziel ansehen ›</span></span></a>'; }).join("");
     return h + "</div></div>";
   }
-  /* Die Unmade: neun Reliefs im Kreis, verbunden durch Odiums neunzackigen Stern */
+  /* Die Ungemachten: neun Reliefs im Kreis, verbunden durch Odiums neunzackigen Stern */
   function unmadeKreis(b){
     var L = b.x.map(function(o){ var n = parseInt(((o.tg || []).join(" ").match(/(\d)\. Relief/) || [])[1] || 0, 10); return Object.assign({nr:n}, o); }).sort(function(x, y){ return x.nr - y.nr; });
     window.__umL = L; window.__umA = b.auf || []; window.__umLock = -1;
@@ -697,8 +697,8 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     [].forEach.call(r.querySelectorAll(".umm"), function(m){ m.classList.toggle("on", +m.dataset.i === i); });
     [].forEach.call(r.querySelectorAll(".ums line"), function(l){ l.classList.toggle("on", +l.dataset.a === i || +l.dataset.b === i); });
     var p = r.querySelector(".umi"); p.classList.remove("wechsel"); void p.offsetWidth; p.classList.add("wechsel");
-    p.querySelector("em").textContent = o ? (o.nr ? o.nr + ". Relief" : "Unmade") : "Splinter von Odium";
-    p.querySelector("h2").innerHTML = o ? inl(o.n) : "Die Unmade";
+    p.querySelector("em").textContent = o ? (o.nr ? o.nr + ". Relief" : "Ungemachte") : "Splinter von Odium";
+    p.querySelector("h2").innerHTML = o ? inl(o.n) : "Die Ungemachten";
     p.querySelector("b").innerHTML = o ? inl(o.hl || "") : "Geister der Leere · Die Neun Schatten";
     p.querySelector(".umt").innerHTML = o ? (o.tg || []).filter(function(t){ return !/Relief/.test(t); }).map(function(t){ return "<span>" + inl(t) + "</span>"; }).join("") : "";
     p.querySelector(".umx").innerHTML = (o ? [].concat(o.b || []) : window.__umA).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("");

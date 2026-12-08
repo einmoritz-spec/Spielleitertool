@@ -128,7 +128,7 @@ COS.abs("sl", "roshar", [
       {n:"Peakspren", img:"orden/stonewards-spren", hl:"{O:stonewards} Stonewards", b:"Im Physical Realm kleine Steinfiguren. In Shadesmar aus Stein, mit Rissen voll geschmolzenen Lichts in der Haut."}
     ]},
     {t:"h4", x:"Einzigartige Spren"},
-    "Einige Spren gibt es nur einmal, darunter die Unmade (siehe „The Unmade“ in Kapitel 3), der iriali Spren Cusicesh und die Bondsmith-Spren. Anders als bei anderen Surgebindern verleiht einem Bondsmith kein Radiant-Spren seine Kräfte, sondern ein einzigartiger Spren. Drei sind bekannt:",
+    "Einige Spren gibt es nur einmal, darunter die Ungemachten (siehe „Die Ungemachten“ in Kapitel 3), der iriali Spren Cusicesh und die Bondsmith-Spren. Anders als bei anderen Surgebindern verleiht einem Bondsmith kein Radiant-Spren seine Kräfte, sondern ein einzigartiger Spren. Drei sind bekannt:",
     {t:"kacheln", art:"dunkel text", sp:3, x:[
       {k:"The Nightwatcher", b:"Ein Splinter von Cultivation. Anders als die meisten Spren wird sie nicht davon beeinflusst, wie Menschen sie sehen, und zeigt weniger menschliche Züge als die Spren anderer Surgebinder. Sie erscheint als vage menschenförmige Wolke aus dunkelgrünem Nebel mit weiblichem Gesicht. Wer sie anruft, erhält durch die Old Magic eine Gabe und einen Fluch."},
       {k:"The Sibling", b:"Ein Splinter von Honor und Cultivation zugleich. Im Physical Realm zeigt sich das Sibling als die Turmstadt Urithiru samt den meisten ihrer Fabriale, die es mit Towerlight steuern und antreiben kann."},
@@ -148,6 +148,6 @@ COS.abs("sl", "roshar", [
       ["Stormspren","Leuchten rot, mit Blitzfunken. Gebunden verleihen sie die Regal-Stormform."],
       ["Zealspren","Wie knisternde, leuchtend blaue Öltropfen. Gebunden verleihen sie die Regal-Envoyform."]
     ]},
-    {t:"box", h:"Verderbte Spren", b:["Sja-anat, eine der Unmade (siehe „The Unmade“ in Kapitel 3), kann Spren verderben. Verdirbt – oder, wie sie es lieber nennt, *erleuchtet* – sie einen Spren, nimmt er ein drastischeres, übersteigertes Aussehen an. Erleuchtete Shamespren etwa sehen aus wie Glasscherben, und die Hände erleuchteter Painspren werden lang und monströs.","Früher verdarb Sja-anat nur Lesser Spren, doch inzwischen kann sie auch Radiant-Spren verderben. Ein erleuchteter Radiant-Spren, der einen Nahel-Bond eingeht, verleiht womöglich andere Wogeneffekte als andere Radiant-Spren."]}
+    {t:"box", h:"Verderbte Spren", b:["Sja-anat, eine der Ungemachten (siehe „Die Ungemachten“ in Kapitel 3), kann Spren verderben. Verdirbt – oder, wie sie es lieber nennt, *erleuchtet* – sie einen Spren, nimmt er ein drastischeres, übersteigertes Aussehen an. Erleuchtete Shamespren etwa sehen aus wie Glasscherben, und die Hände erleuchteter Painspren werden lang und monströs.","Früher verdarb Sja-anat nur Lesser Spren, doch inzwischen kann sie auch Radiant-Spren verderben. Ein erleuchteter Radiant-Spren, der einen Nahel-Bond eingeht, verleiht womöglich andere Wogeneffekte als andere Radiant-Spren."]}
   ]}
 ]);

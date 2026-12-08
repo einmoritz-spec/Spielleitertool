@@ -12,7 +12,7 @@ COS.abs("sl", "shadesmar", [
     "Zur Zeit der Silberkönigreiche besaß jede der zehn Nationen ein Oathgate. Sie entsprechen im modernen Roshar den folgenden Orten:",
     {t:"dl", x:[
       ["Akinah", "Das Aimia-Oathgate liegt in Akinah. Einst für zerstört gehalten, wurde es inzwischen freigelegt, bleibt aber versperrt."],
-      ["Alethkar", "Das Alethela-Oathgate liegt in Kholinar. Die Oathgate-Spren wurden von der Unmade Sja-anat verderbt. Es ist zwar entsperrt, wird aber derzeit von den Voidbringern kontrolliert."],
+      ["Alethkar", "Das Alethela-Oathgate liegt in Kholinar. Die Oathgate-Spren wurden von der Ungemachten Sja-anat verderbt. Es ist zwar entsperrt, wird aber derzeit von den Voidbringern kontrolliert."],
       ["Azir", "Das Makabakam-Oathgate liegt in Azimir. Es ist entsperrt und betriebsbereit."],
       ["Babatharnam", "Das Sela-Tales-Oathgate liegt in Panatham. Es bleibt versperrt und steht vermutlich unter der Kontrolle von mit Odium verbündeten Iriali-Streitkräften."],
       ["Iri", "Das Iri-Oathgate liegt in Rall Elorim. Es bleibt versperrt, und da die Anführer Iris mit Odium verbündet sind, steht es unter deren Kontrolle."],
@@ -30,7 +30,7 @@ COS.abs("sl", "shadesmar", [
     "Es ist leichter, das Cognitive Realm zu betreten; es zu verlassen ist weit schwieriger. Um ins Physical Realm zurückzureisen, müssen unerfahrene Surgebinder einen Punkt finden, an dem sich Physical und Cognitive Realm berühren.",
     {t:"dinge", sp:2, x:[
       {n:"Worldhopping", b:"Die Natur des Cognitive Realm erlaubt Reisen zwischen anderen Welten des Cosmere. Wie unter „Geografie“ weiter oben besprochen, sind Entfernungen in Shadesmar höchst relativ. Dadurch ist es möglich, die riesigen leeren Räume zwischen den Welten rasch zu überbrücken. So können Einzelne (wie Hoid) und Organisationen (wie die Ghostbloods) im ganzen Cosmere wirken."},
-      {n:"Odiums Streitkräfte", b:"Odium kann Cognitive Shadows und bestimmte Unmade zwischen den Reichen bewegen, indem er ihnen das Kommando über den Körper eines physischen Wirts gibt."}
+      {n:"Odiums Streitkräfte", b:"Odium kann Cognitive Shadows und bestimmte Ungemachte zwischen den Reichen bewegen, indem er ihnen das Kommando über den Körper eines physischen Wirts gibt."}
     ]},
     {t:"box", h:"SL-Tipp: Stormlight in Shadesmar", b:[
       "Stormlight (und Investiture allgemein) ist in Shadesmar eine kostbare Ressource. Es ist die wichtigste Währung der Spren-Gesellschaft und kann Gegenstände aus Perlen manifestieren, doch Stormlight füllt sich in Shadesmar nicht in einem Highstorm auf wie im Physical Realm. Am schlimmsten ist, dass Spheres langsam ihr Licht verlieren, bis sie dun werden.",

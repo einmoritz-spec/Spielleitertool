@@ -54,6 +54,14 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
         b.rows.map(function(r){ return "<tr>" + r.map(function(c){ return "<td>" + inl(c) + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table></div>";
       case "talent": return '<div class="ktal"' + (b.id ? ' id="tal-' + b.id + '"' : "") + '><div class="kth">' + (b.ico ? '<img class="tico" src="img/' + b.ico + '.webp" alt="">' : "") + '<b>' + inl(b.n) + "</b>" + (b.akt ? ak(b.akt) : "") + (b.vor ? '<span class="vor">' + inl(b.vor) + "</span>" : "") + "</div>" + (b.fl ? '<p class="fl">' + inl(b.fl) + "</p>" : "") + bl(b.b) + "</div>";
       case "karte": return '<div class="ktal kkarte" id="kar-' + String(b.n).toLowerCase().replace(/[^a-z0-9]+/g, "-") + '"><div class="kth"><b>' + inl(b.n) + "</b>" + (b.k ? '<span class="vor">' + inl(b.k) + "</span>" : "") + "</div>" + bl(b.b) + "</div>";
+      case "roshar": return '<div class="rs"><div class="rsh" onclick="rsBlitz()"><div class="rsb" style="background-image:url(img/' + b.bild + '.webp)"></div><div class="rsw"></div><div class="rsl"></div>' +
+          b.monde.map(function(m, i){ return '<span class="rsm m' + i + '" style="--c:' + m[1] + '"><i></i><em>' + esc(m[0]) + "</em></span>"; }).join("") +
+          '<div class="rst"><em>' + esc(b.en) + '</em><h1>Eine Welt aus Stürmen und Krieg</h1></div><img class="rse" src="img/' + b.einband + '.webp" alt="" onclick="event.stopPropagation();zoom(this.src)"></div>' +
+          '<div class="rsx">' + b.text.map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("") + '</div><div class="rsq">— ' + esc(b.zit.replace(/^— ?/, "")) + "</div>" +
+          '<div class="rsp">' + b.tafeln.map(function(t, i){ return '<div class="rsa' + (i ? "" : " on") + '" tabindex="0" onmouseenter="rsOn(this)" onclick="rsOn(this)" onfocus="rsOn(this)" style="background-image:url(img/' + t.img + '.webp)"><span class="rsn">' + inl(t.n) + '</span><div class="rsc"><b>' + inl(t.n) + "</b><p>" + inl(t.b) + "</p></div></div>"; }).join("") + "</div>" +
+          '<div class="rsg">' + b.biome.map(function(x){ return '<figure onclick="zoom(\'img/' + x + '.webp\')"><img loading="lazy" src="img/' + x + '.webp" alt=""></figure>'; }).join("") + "</div></div>";
+      case "herolde": return '<div class="hrd"><div class="hrs"><div class="hrf"><img src="" alt=""></div><div class="hri"><em>Herold</em><h3></h3><b></b><div class="hrt"></div></div></div><div class="hrl">' +
+          b.x.map(function(o, i){ return '<button type="button" class="' + (i ? "" : "on") + '" onmouseenter="hrSel(this)" onclick="hrSel(this)" onfocus="hrSel(this)" data-n="' + esc(o.n) + '" data-hl="' + esc(o.hl) + '" data-tg="' + esc(o.tg.join("|")) + '" data-img="' + o.img + '"><img loading="lazy" src="img/' + o.img + '.webp" alt=""><span>' + esc(o.n) + "</span></button>"; }).join("") + "</div></div>";
       case "orden": return '<div class="kord">' + b.x.map(function(o){ return '<a class="ko' + (o.np ? " np" : "") + '" style="--c:' + o.c + '" onclick="kapZu(\'' + o.id + '\')"><span class="kob" style="background-image:url(img/orden/' + o.id + '-bild.webp)"></span><span class="koz" style="background-image:url(img/orden/' + o.id + '-zeichen.webp)"></span>' + (o.np ? "" : '<span class="kos" style="background-image:url(img/orden/' + o.id + '-spren.webp)"></span>') + (o.np ? '<span class="konp">' + esc(o.np) + "</span>" : "") + '<span class="kot"><b>' + esc(o.n) + "</b><span>" + esc(o.sp) + "</span><small>" + o.su.split(" · ").map(function(x){ return '<span class="nw">' + inl(x) + "</span>"; }).join(" · ") + "</small><i>" + inl(o.mo) + "</i></span></a>"; }).join("") + "</div>";
       case "wogen": if(b.verborgen) return ""; return '<div class="kwog">' + b.x.map(function(o){ return '<a class="kw" onclick="kapZu(\'' + o.id + '\')"><span class="kwb" style="background-image:url(img/wogen/' + o.id + '-bild.webp)"></span><img class="kwg" src="img/wogen/' + o.id + '.webp" alt=""><span class="kwt"><b>' + esc(o.n) + "</b><small>" + esc(o.att) + "</small><i>" + inl(o.kurz) + "</i><span>" + inl(o.or) + "</span></span></a>"; }).join("") + "</div>";
       case "dinge": return '<div class="kdg' + (b.art ? " " + b.art : "") + '" style="--sp:' + (b.sp || 3) + '">' + b.x.map(function(o){
@@ -488,6 +496,28 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     if(h2) h2.after(k); else s.prepend(k);
     [].forEach.call(s.querySelectorAll(".kfig img"), function(im){ if(im.getAttribute("src").indexOf(T.img + ".webp") >= 0) im.closest(".kfig").remove(); });
     seiteSchlank(S);
+  };
+  window.hrSel = function(e){ var d = e.closest(".hrd"); if(!d) return;
+    [].forEach.call(d.querySelectorAll(".hrl button"), function(x){ x.classList.toggle("on", x === e); });
+    var st = d.querySelector(".hrs"); st.classList.remove("wechsel"); void st.offsetWidth; st.classList.add("wechsel");
+    d.querySelector(".hrf img").src = "img/" + e.dataset.img + ".webp"; d.querySelector(".hri h3").textContent = e.dataset.n; d.querySelector(".hri b").textContent = e.dataset.hl;
+    d.querySelector(".hrt").innerHTML = e.dataset.tg.split("|").map(function(t){ return "<span>" + esc(t) + "</span>"; }).join("");
+    document.body.style.setProperty("--mta", "url(img/" + e.dataset.img + ".webp)"); };
+  window.heroldeThema = function(){
+    var d = document.querySelector(".hrd"); if(!d || !/^#sl\//.test(location.hash)) return;
+    var b = document.body; b.classList.add("th", "hd"); b.style.setProperty("--mcr", "226,197,138"); b.style.setProperty("--mcr2", "150,190,255");
+    hrSel(d.querySelector(".hrl button"));
+  };
+  window.rsOn = function(e){ [].forEach.call(e.parentNode.children, function(c){ c.classList.toggle("on", c === e); }); };
+  window.rsBlitz = function(){ var h = document.querySelector(".rsh"); if(!h) return; h.classList.remove("blitz"); void h.offsetWidth; h.classList.add("blitz"); };
+  window.rosharThema = function(){
+    var r = document.querySelector(".rs"); if(!r || !/^#sl\//.test(location.hash)) return;
+    var b = document.body; b.classList.add("th", "ro"); b.style.setProperty("--mcr", "150,190,255"); b.style.setProperty("--mcr2", "226,197,138"); b.style.setProperty("--mta", "url(img/welcome/schlucht.webp)");
+    var s = r.closest(".kab"), h2 = s && s.querySelector("h2"), pg = h2 && h2.querySelector(".pg");
+    if(pg){ var p = document.createElement("div"); p.className = "okp"; p.appendChild(pg); r.querySelector(".rsh").appendChild(p); }
+    if(h2) h2.remove();
+    clearInterval(window.__rsT); window.__rsT = setInterval(function(){ if(!document.querySelector(".rsh")){ clearInterval(window.__rsT); return; } if(Math.random() < .45) rsBlitz(); }, 5200);
+    setTimeout(rsBlitz, 700);
   };
   window.tiereThema = function(){ var K = window.__kapK; if(K && K.id === "tiere" && /^#(sl|mb)\//.test(location.hash)) document.body.classList.add("fb"); };
   window.kapFold = function(){ window.__kapZu = !window.__kapZu; var k = document.querySelector(".kap"); if(k) k.classList.toggle("zu", window.__kapZu); };

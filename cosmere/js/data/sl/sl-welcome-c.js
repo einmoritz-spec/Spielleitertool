@@ -9,7 +9,7 @@ COS.abs("sl", "einstieg", [
   ]},
   { id: "herolde", t: "Herolde des Almighty", p: 17, b: [
     "Die zehn Herolde waren Menschen, die göttliche Eigenschaften verkörperten. Auf ganz Roshar sind sich Theologen und Historiker über ihre Bedeutung einig, und sie sind Schlüsselfiguren in den meisten Religionen. Im Azish-Reich werden sie einzeln als Götter verehrt. In den Vorin-Königreichen gelten die Herolde als unsterbliche Diener des Almighty, die ewig in den Tranquiline Halls gegen die Voidbringers kämpfen. Auch wenn die Geschichten variieren: Jeder Herold ist mit bestimmten Eigenschaften und einem bestimmten Bereich verbunden. Die Weisheit der Herolde leitet bis heute religiöse Führer und Gelehrte, auch wenn ihr Leben zur Legende geworden ist.",
-    {t:"leute", sp:5, art:"kunst", x:[
+    {t:"herolde", x:[
       {n:"Jezrien", img:"welcome/h-jezrien", m:1, hl:"Herold der Könige", tg:["Beschützend","Führend"]},
       {n:"Nale", img:"welcome/h-nale", m:1, hl:"Herold der Gerechtigkeit", tg:["Gerecht","Selbstsicher"]},
       {n:"Chana", img:"welcome/h-chana", m:1, hl:"Herold der Tapferkeit", tg:["Tapfer","Gehorsam"]},

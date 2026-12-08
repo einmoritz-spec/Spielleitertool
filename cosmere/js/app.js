@@ -137,7 +137,7 @@ function render(){
   APP.innerHTML = r.html; scrollTo(0, same ? y : 0);
   kopf(v, r);
   window.onresize = null; if(r.atlas) atlasInit(r.atlas, h[3]);
-  window.onscroll = null; if(r.kap){ kapSpy(); if(window.mradInit) mradInit(); if(window.metallThema) metallThema(); if(window.ordenThema) ordenThema(); if(window.wogenThema) wogenThema(); if(window.geboreneThema) geboreneThema(); if(window.heldenThema) heldenThema(); if(window.uebersichtThema) uebersichtThema(); if(window.shadesmarThema) shadesmarThema(); if(window.tiereThema) tiereThema(); }
+  window.onscroll = null; if(r.kap){ kapSpy(); if(window.mradInit) mradInit(); if(window.metallThema) metallThema(); if(window.ordenThema) ordenThema(); if(window.wogenThema) wogenThema(); if(window.geboreneThema) geboreneThema(); if(window.heldenThema) heldenThema(); if(window.uebersichtThema) uebersichtThema(); if(window.shadesmarThema) shadesmarThema(); if(window.tiereThema) tiereThema(); if(window.rosharThema) rosharThema(); if(window.heroldeThema) heroldeThema(); }
   if(r.kap && window.__kapEl){ var ke = window.__kapEl; window.__kapEl = null; setTimeout(function(){ kapEl(ke); }, 120); }
   if(v === "sl" && !h[1]) streifenInit();
   if(r.bogen && window.COS_BOGEN) COS_BOGEN[v].nach();

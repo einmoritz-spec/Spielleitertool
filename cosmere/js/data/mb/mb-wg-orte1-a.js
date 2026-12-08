@@ -1,6 +1,7 @@
 (function(){
 var I = "gal/mb-world-guide/full/", A = "mb/figuren/aera1/", S = "mb/welt/schauplaetze1/";
 COS.kap("mb", { id: "schauplaetze1", buch: "mb-world-guide", en: "Points of Interest in Era 1", de: "Schauplätze der Ära 1", p: 155, abschnitte: [
+  { id: "uebersicht", t: "Übersicht", voll:1, b: [{t:"reise", h:"Schauplätze der Ära 1", en:"Points of Interest · Era 1"}]},
   { id: "einfuehrung", t: "Diese Schauplätze nutzen", p: 155, ico: "gal/mb-world-guide/ico-o-einf1", b: [
     {t:"figur", lage:"q", img:I+"s159-points-interest-vin-elend-work-hold-01", k:"Das Letzte Reich", auf:"Im Letzten Reich ist Scadrial eine gefährliche Welt unter einer autoritären Religion und einem unsterblichen Gottkaiser. Wandel ist unausweichlich, und Ungehorsam und offene Revolution gegen die Tyrannei des Obersten Herrschers nehmen zu. Skaa-Figuren gründen hier vielleicht eine Diebesbande und messen sich mit Stahlministerium und Adel; adlige Figuren lenken die Geschicke ihres Hauses durch tückische Gesellschaft und gegen gerissene Rivalen.",
       f:[["Halbmond-Ödland","Verzweifelte Grenze voller Rebellen, Koloss-Banden und Militär"],["Luthadel","Hauptstadt von maßlosem Reichtum und Grausamkeit – und Keim der Revolution"],["Gruben von Hathsin","Gefängnislager, geheime Atium-Quelle und Kandra-Heimat"],["Terris-Dominanz","Kalte Berge unter der Herrschaft des Kantons der Inquisition"]],

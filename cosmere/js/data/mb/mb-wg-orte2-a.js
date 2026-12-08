@@ -1,6 +1,7 @@
 (function(){
 var I = "gal/mb-world-guide/full/", B = "mb/figuren/aera2/", S = "mb/welt/schauplaetze2/";
 COS.kap("mb", { id: "schauplaetze2", buch: "mb-world-guide", en: "Points of Interest in Era 2", de: "Schauplätze der Ära 2", p: 181, abschnitte: [
+  { id: "uebersicht", t: "Übersicht", voll:1, b: [{t:"reise", h:"Schauplätze der Ära 2", en:"Points of Interest · Era 2"}]},
   { id: "einfuehrung", t: "Diese Schauplätze nutzen", p: 181, ico: "gal/mb-world-guide/ico-o-einf2", b: [
     {t:"figur", img:I+"s183-ganzseitig-01", k:"Nach der Catacendre", auf:"Nach der Catacendre ist Scadrial eine Welt des Erfindungsgeists und des Wandels, unter dem Druck neuer Technik, politischer Ränke und unerwarteter Feinde. Die Figuren geraten vielleicht in das ewige Hin und Her zwischen Verbrechern und Konstablern in Elendel, oder sie bewegen sich als Aristokraten und Unternehmer durch Clubs und Herrenhäuser, schließen Geschäfte und sammeln Macht. Ob neue Grenzen, verlorenes Wissen oder kühne Coups – Scadrial ist reif für Abenteuer.",
       f:[["Bilming","Stadt der Erfindungen mit zunehmend verdorbenem Kern"],["Conrad-Delta","Neue Grenze mit New Tremredare, Brittlespear-Bayou und Ruinen"],["Elendel","Wiege der Zivilisation nach der Catacendre"],["New Seran","Stadt der Wasserfälle, Hort der Unzufriedenheit"],["Nördliche Roughs","Staub, Minengesellschaften, Banditen und Gesetzeshüter"]],

@@ -2092,3 +2092,29 @@ body.gs .ktbl table{color:#dfe5ea}body.gs .ktbl th{background:rgba(var(--mcr),.1
 body.gs .klt{background:rgba(12,15,22,.85)!important;border-color:rgba(var(--mcr),.3)!important;box-shadow:0 0 0 1px rgba(var(--mcr),.25),0 20px 40px -24px #000!important}
 body.gs .klt .kdh b{color:#f3efe4}body.gs .klk p{color:#dfe5ea}
 body.gs .kltg span{background:rgba(var(--mcr),.1);border-color:rgba(var(--mcr),.4);color:#e8e2d2}
+
+/* ===== Schauplätze: Reiseführer ===== */
+.rfk{position:relative;height:420px;margin:0 0 50px;border-radius:12px;overflow:hidden;background:#11131a center 40%/cover;cursor:pointer;box-shadow:0 0 0 1px rgba(var(--mcr),.35),0 30px 70px -30px #000}
+.rfk:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,8,12,.92),rgba(6,8,12,.5) 50%,rgba(6,8,12,.05))}
+.rfkt{position:absolute;z-index:1;left:46px;bottom:40px;max-width:560px}
+.rfkt em{display:block;font:600 12px var(--titel);font-style:normal;letter-spacing:.42em;text-transform:uppercase;color:rgba(var(--mcr),.95)}
+.rfkt h1{margin:10px 0 14px;font:700 56px/1.02 var(--titel);color:#f3efe4;text-shadow:0 0 40px rgba(var(--mcr),.4),0 4px 20px #000}
+.rfkt p{margin:0 0 16px;font:17.5px/1.6 var(--serif,Georgia);color:#e3e8ee}
+.rfkt span{font:600 12px var(--titel);letter-spacing:.25em;text-transform:uppercase;color:rgb(var(--mcr))}
+.rfl{display:flex;flex-direction:column;gap:34px;margin-bottom:60px}
+.rfp{position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);min-height:360px;border-radius:12px;overflow:hidden;background:rgba(10,12,18,.8);box-shadow:0 0 0 1px rgba(var(--mcr),.25),0 26px 60px -30px #000;cursor:pointer;color:inherit;text-decoration:none;opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.rfp.da{opacity:1;transform:none}
+.rfp.r{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}.rfp.r .rfb{order:2}
+.rfp:hover{box-shadow:0 0 0 1px rgba(var(--mcr),.75),0 0 50px -12px rgba(var(--mcr),.55),0 30px 60px -30px #000}
+.rfb{display:block;background:#151821 center/cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1);min-height:360px}
+.rfp:hover .rfb{transform:scale(1.06)}
+.rft{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;padding:34px 36px;background:rgba(10,12,18,.92)}
+.rfs{position:absolute;top:22px;right:24px;width:66px;height:66px;display:grid;place-items:center;border-radius:50%;border:2px dashed rgba(var(--mcr),.6);transform:rotate(-12deg);transition:transform .5s}
+.rfs i{font:700 13px var(--titel);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:rgb(var(--mcr))}
+.rfp:hover .rfs{transform:rotate(6deg) scale(1.08)}
+.rft b{font:700 36px/1.05 var(--titel);color:#f3efe4;padding-right:70px}
+.rfx{margin:12px 0 14px;font:16px/1.6 var(--serif,Georgia);color:rgba(223,229,234,.85)}
+.rfm{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.rfm i{font:600 10.5px var(--titel);font-style:normal;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:20px;border:1px solid rgba(var(--mcr),.3);color:rgba(var(--mcr),.95);background:rgba(var(--mcr),.06)}
+.rfw{font:600 12px var(--titel);letter-spacing:.22em;text-transform:uppercase;color:rgb(var(--mcr))}
+@media(max-width:860px){.rfp,.rfp.r{grid-template-columns:1fr}.rfp.r .rfb{order:0}.rfb{min-height:220px}.rfkt h1{font-size:36px}.rfkt{left:22px;right:22px}}

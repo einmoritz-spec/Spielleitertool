@@ -1,4 +1,5 @@
 COS.kap("sl", { id: "schauplaetze", buch: "sl-world-guide", en: "Points of Interest", de: "Schauplätze", p: 149, abschnitte: [
+  { id: "uebersicht", t: "Übersicht", voll:1, b: [{t:"reise", h:"Schauplätze Roshars", en:"Points of Interest"}]},
   { id: "einleitung", t: "Orte und Handlung", p: 149, b: [
     {t:"bild", src:"welt/sch-urithiru", r:"v", x:"Urithiru über dem herannahenden Highstorm."},
     "Roshar ist eine vielfältige Welt mit unzähligen Orten, die als Kulisse für Handlungsbögen oder ganze Kampagnen dienen können. Dieses Kapitel stellt fünf berühmte Schauplätze des Stormlight Archive vor. An Orten wie diesen könnten Charaktere kühn das Schicksal Roshars verändern – oder eine leisere Rolle spielen: gewöhnliche Menschen retten, erstaunliche Geheimnisse aufdecken oder sich einfach auf die Ankunft einflussreicher Radiants vorbereiten.",

@@ -1,4 +1,5 @@
 COS.kap("mb", { id: "geschichte", buch: "mb-world-guide", en: "History of Scadrial", de: "Geschichte", p: 99, abschnitte: [
+  { id: "uebersicht", t: "Übersicht", voll:1, b: [{t:"zeitstrahl", h:"Geschichte Scadrials", en:"History of Scadrial"}]},
   { id: "falsch", t: "Falsche Geschichte", p: 99, ico: "gal/mb-world-guide/ico-falsch", b: [
     {t:"bild", src:"gal/mb-world-guide/full/s101-ganzseitig-01", r:"r"},
     "Scadrial, kurz nach dem Zerbrechen erschaffen, wurde von den widerstreitenden Kräften Preservation und Ruin geformt und umgeformt: Ewige Regime und Stillstand wichen gewaltsamer Revolution und rasantem Fortschritt. Es ist eine Welt voller Mythen, Legenden, Taten und Wirkung. Im Lauf ihrer Geschichte zieht Scadrial die Aufmerksamkeit anderer Wesen auf sich, die darüber nachsinnen, was als Nächstes kommt und welche Wellen Scadrial durchs Cosmere schicken könnte.",

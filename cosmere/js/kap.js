@@ -62,6 +62,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
           '<div class="rsg">' + b.biome.map(function(x){ return '<figure onclick="zoom(\'img/' + x + '.webp\')"><img loading="lazy" src="img/' + x + '.webp" alt=""></figure>'; }).join("") + "</div></div>";
       case "herolde": return '<div class="hrd"><div class="hrs"><div class="hrf"><img src="" alt=""></div><div class="hri"><em>Herold</em><h3></h3><b></b><div class="hrt"></div></div></div><div class="hrl">' +
           b.x.map(function(o, i){ return '<button type="button" class="' + (i ? "" : "on") + '" onmouseenter="hrSel(this)" onclick="hrSel(this)" onfocus="hrSel(this)" data-n="' + esc(o.n) + '" data-hl="' + esc(o.hl) + '" data-tg="' + esc(o.tg.join("|")) + '" data-img="' + o.img + '"><img loading="lazy" src="img/' + o.img + '.webp" alt=""><span>' + esc(o.n) + "</span></button>"; }).join("") + "</div></div>";
+      case "zeitstrahl": return zeitstrahl(b);
       case "orden": return '<div class="kord">' + b.x.map(function(o){ return '<a class="ko' + (o.np ? " np" : "") + '" style="--c:' + o.c + '" onclick="kapZu(\'' + o.id + '\')"><span class="kob" style="background-image:url(img/orden/' + o.id + '-bild.webp)"></span><span class="koz" style="background-image:url(img/orden/' + o.id + '-zeichen.webp)"></span>' + (o.np ? "" : '<span class="kos" style="background-image:url(img/orden/' + o.id + '-spren.webp)"></span>') + (o.np ? '<span class="konp">' + esc(o.np) + "</span>" : "") + '<span class="kot"><b>' + esc(o.n) + "</b><span>" + esc(o.sp) + "</span><small>" + o.su.split(" · ").map(function(x){ return '<span class="nw">' + inl(x) + "</span>"; }).join(" · ") + "</small><i>" + inl(o.mo) + "</i></span></a>"; }).join("") + "</div>";
       case "wogen": if(b.verborgen) return ""; return '<div class="kwog">' + b.x.map(function(o){ return '<a class="kw" onclick="kapZu(\'' + o.id + '\')"><span class="kwb" style="background-image:url(img/wogen/' + o.id + '-bild.webp)"></span><img class="kwg" src="img/wogen/' + o.id + '.webp" alt=""><span class="kwt"><b>' + esc(o.n) + "</b><small>" + esc(o.att) + "</small><i>" + inl(o.kurz) + "</i><span>" + inl(o.or) + "</span></span></a>"; }).join("") + "</div>";
       case "dinge": return '<div class="kdg' + (b.art ? " " + b.art : "") + '" style="--sp:' + (b.sp || 3) + '">' + b.x.map(function(o){
@@ -507,6 +508,57 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var d = document.querySelector(".hrd"); if(!d || !/^#sl\//.test(location.hash)) return;
     var b = document.body; b.classList.add("th", "hd"); b.style.setProperty("--mcr", "226,197,138"); b.style.setProperty("--mcr2", "150,190,255");
     hrSel(d.querySelector(".hrl button"));
+  };
+  /* Geschichte: Übersicht als leuchtender Zeitstrahl, Daten kommen aus den Abschnitten selbst */
+  function zsDaten(a){
+    var img = "", txt = "", ms = [];
+    (a.b || []).forEach(function(x){
+      if(x && x.t === "bild" && !img) img = x.src.indexOf("gal/") === 0 ? x.src : x.src;
+      if(typeof x === "string" && x.length > 70 && !txt) txt = x;
+      if(x && x.t === "h4") ms.push(x.x);
+    });
+    var era = (a.t.match(/\{ERA(\d)\}/) || [])[1];
+    var satz = txt.replace(/^\*\*[^*]+\*\*\s*/, "").replace(/\*\*/g, "").match(/^.*?[.!?](?=\s|$)/);
+    return {id:a.id, t:a.t.replace(/ ?\{ERA\d\}/g, ""), img:img, txt:satz ? satz[0] : txt, ms:ms, era:era, p:a.p};
+  }
+  var ROEM = ["I","II","III","IV","V","VI","VII","VIII","IX","X"];
+  function zeitstrahl(b){
+    var K = window.__kapK, L = K.abschnitte.filter(function(a){ return !a.voll; }).map(zsDaten);
+    var I = L[0], R = L.slice(1);
+    var h = '<div class="zs"><div class="zsk" onclick="kapZu(\'' + I.id + '\')">' + (I.img ? '<div class="zskb" style="background-image:url(img/' + I.img + '.webp)"></div>' : "") +
+      '<div class="zskt"><em>' + esc(b.en) + '</em><h1>' + esc(b.h) + '</h1><p>' + inl(I.txt) + '</p><span class="zsw">' + esc(I.t) + ' ›</span></div></div><div class="zsl"><i class="zsg"></i>';
+    h += R.map(function(d, i){
+      return '<div class="zss ' + (i % 2 ? "r" : "l") + '"><span class="zsn">' + ROEM[i] + '</span><a class="zsc" onclick="kapZu(\'' + d.id + '\')">' +
+        (d.img ? '<span class="zsb" style="background-image:url(img/' + d.img + '.webp)"></span>' : "") +
+        '<span class="zst">' + (d.era ? '<span class="era e' + d.era + '">Ära ' + d.era + "</span>" : "") + "<b>" + inl(d.t) + "</b><span class=\"zsx\">" + inl(d.txt) + "</span>" +
+        (d.ms.length ? '<span class="zsm">' + d.ms.map(function(m){ return "<i>" + inl(m) + "</i>"; }).join("") + "</span>" : "") + "</span></a></div>";
+    }).join("");
+    return h + "</div></div>";
+  }
+  window.geschichteThema = function(){
+    var K = window.__kapK; if(!K || K.id !== "geschichte" || !/^#(sl|mb)\//.test(location.hash)) return;
+    var b = document.body, mb = location.hash.indexOf("#mb/") === 0;
+    b.classList.add("th", "gs"); b.style.setProperty("--mcr", mb ? "214,120,82" : "226,197,138"); b.style.setProperty("--mcr2", mb ? "190,190,200" : "150,190,255");
+    var D = K.abschnitte.filter(function(a){ return !a.voll; }).map(zsDaten);
+    var z = document.querySelector(".zs");
+    if(z){ b.style.setProperty("--mta", "url(img/" + D[0].img + ".webp)");
+      var io = new IntersectionObserver(function(E){ E.forEach(function(e){ if(e.isIntersecting) e.target.classList.add("da"); }); }, {rootMargin:"0px 0px -12% 0px"});
+      [].forEach.call(z.querySelectorAll(".zss"), function(s){ io.observe(s); });
+      var g = z.querySelector(".zsg"), l = z.querySelector(".zsl");
+      window.onscroll = function(){ var r = l.getBoundingClientRect(), v = Math.min(1, Math.max(0, (innerHeight * .7 - r.top) / r.height)); g.style.height = (v * 100).toFixed(1) + "%"; };
+      window.onscroll(); return; }
+    var s = document.querySelector(".ktext > .kab"), id = s && s.id.replace("kab-", ""), i = 0, d = D.filter(function(x, j){ if(x.id === id){ i = j; return 1; } })[0]; if(!d) return;
+    if(d.img) b.style.setProperty("--mta", "url(img/" + d.img + ".webp)");
+    var h2 = s.querySelector("h2"), pg = h2 && h2.querySelector(".pg"), k = document.createElement("div"); k.className = "gskopf";
+    k.innerHTML = (d.img ? '<div class="gskb" style="background-image:url(img/' + d.img + '.webp)"></div>' : "") + '<div class="gskt"><em>' + (i ? "Epoche " + ROEM[i - 1] : "Geschichte") + (d.era ? ' · <span class="era e' + d.era + '">Ära ' + d.era + "</span>" : "") + "</em><b>" + inl(d.t) + "</b></div>";
+    if(pg){ var p = document.createElement("div"); p.className = "okp"; p.appendChild(pg); k.appendChild(p); }
+    if(h2) h2.replaceWith(k); else s.prepend(k);
+    if(d.img) [].forEach.call(s.querySelectorAll(".kfig img"), function(im){ if(im.getAttribute("src").indexOf(d.img + ".webp") >= 0) im.closest(".kfig").remove(); });
+    s.classList.add("gszl");
+    var hs = [].slice.call(s.querySelectorAll(".gszl > h4"));
+    var io2 = new IntersectionObserver(function(E){ E.forEach(function(e){ if(e.isIntersecting) e.target.classList.add("da"); }); }, {rootMargin:"0px 0px -25% 0px"});
+    hs.forEach(function(x){ io2.observe(x); });
+    var M = {}; D.forEach(function(x){ M[x.id] = 1; }); seiteSchlank(M);
   };
   window.rsOn = function(e){ [].forEach.call(e.parentNode.children, function(c){ c.classList.toggle("on", c === e); }); };
   window.rsBlitz = function(){ var h = document.querySelector(".rsh"); if(!h) return; h.classList.remove("blitz"); void h.offsetWidth; h.classList.add("blitz"); };

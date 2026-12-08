@@ -1,4 +1,5 @@
 COS.kap("sl", { id: "geschichte", buch: "sl-world-guide", en: "History of Roshar", de: "Geschichte", p: 105, abschnitte: [
+  { id: "uebersicht", t: "Übersicht", voll:1, b: [{t:"zeitstrahl", h:"Geschichte Roshars", en:"History of Roshar"}]},
   { id: "umfang", t: "Umfang der Geschichte", p: 105, b: [
     {t:"bild", src:"welt/kos-fused", r:"v", x:"Radiants kämpfen in einer der Desolations gegen die Fused."},
     "Die Welt Roshar, die älter ist als das Zerbrechen, hat eine lange und bewegte Geschichte. Die bedeutenden Ereignisse ihrer Vergangenheit ebnen den Weg für die heutigen Konflikte, die Schlussphase, die über das Schicksal Roshars, seiner Menschen und vielleicht sogar des übrigen Cosmere entscheiden wird.",

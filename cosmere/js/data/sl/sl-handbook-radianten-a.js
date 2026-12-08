@@ -6,13 +6,13 @@ COS.kap("sl", {
       {id:"dustbringers", n:"Staubbringer", sp:"Aschesprengsel", su:"{W:abrasion} Abrasion · {W:division} Division", mo:"Große Macht erfordert starke Disziplin.", c:"#5c2326"},
       {id:"edgedancers", n:"Grattänzer", sp:"Bebauungssprengsel", su:"{W:abrasion} Abrasion · {W:progression} Progression", mo:"Erinnere dich an jene, die andere vergessen.", c:"#5f6678"},
       {id:"elsecallers", n:"Aufscheiner", sp:"Tintensprengsel", su:"{W:transformation} Transformation · {W:transportation} Transportation", mo:"Strebe nach deinem wahren Potenzial.", c:"#227879"},
-      {id:"lightweavers", n:"Lichtweber", sp:"Cryptic", su:"{W:illumination} Illumination · {W:transformation} Transformation", mo:"Trenne Wahrheit von Lügen.", c:"#6d2f42"},
-      {id:"skybreakers", n:"Himmelsbrecher", sp:"Highsprengsel", su:"{W:division} Division · {W:gravitation} Gravitation", mo:"Setze das Gesetz durch und strebe nach Gerechtigkeit.", c:"#34383b"},
+      {id:"lightweavers", n:"Lichtweber", sp:"Kryptiker", su:"{W:illumination} Illumination · {W:transformation} Transformation", mo:"Trenne Wahrheit von Lügen.", c:"#6d2f42"},
+      {id:"skybreakers", n:"Himmelsbrecher", sp:"Großsprengsel", su:"{W:division} Division · {W:gravitation} Gravitation", mo:"Setze das Gesetz durch und strebe nach Gerechtigkeit.", c:"#34383b"},
       {id:"stonewards", n:"Steinwächter", sp:"Gipfelsprengsel", su:"{W:cohesion} Kohäsion · {W:tension} Tension", mo:"Sei die Stütze, auf die sich andere verlassen können.", c:"#792b21"},
       {id:"truthwatchers", n:"Wahrheitswächter", sp:"Dunstsprengsel", su:"{W:illumination} Illumination · {W:progression} Progression", mo:"Suche die grundlegende Wahrheit und teile sie.", c:"#1b553f"},
-      {id:"willshapers", n:"Willensformer", sp:"Lightsprengsel", su:"{W:cohesion} Kohäsion · {W:transportation} Transportation", mo:"Suche Freiheit und Wahl für alle Völker.", c:"#491d4c"},
+      {id:"willshapers", n:"Willensformer", sp:"Lichtsprengsel", su:"{W:cohesion} Kohäsion · {W:transportation} Transportation", mo:"Suche Freiheit und Wahl für alle Völker.", c:"#491d4c"},
       {id:"windrunners", n:"Windläufer", sp:"Ehrensprengsel", su:"{W:adhesion} Haftung · {W:gravitation} Gravitation", mo:"Beschütze die Unschuldigen und Schutzlosen.", c:"#0b2e47"},
-      {id:"bondsmiths", n:"Bindeschmiede", sp:"Sturmvater · Sibling · Nachtschauerin", su:"{W:adhesion} Haftung · {W:tension} Tension", mo:"Vereine, bevor du teilst.", c:"#8c8670", np:"nicht spielbar"}
+      {id:"bondsmiths", n:"Bindeschmiede", sp:"Sturmvater · Zwilling · Nachtschauerin", su:"{W:adhesion} Haftung · {W:tension} Tension", mo:"Vereine, bevor du teilst.", c:"#8c8670", np:"nicht spielbar"}
       ]}
     ]},
   { id: "ueber", t: "Strahlende Pfade nutzen", p: 123, b: [
@@ -177,11 +177,11 @@ COS.kap("sl", {
       ["{O:dustbringers} Staubbringer","Aschesprengsel","{W:abrasion} Abrasion, {W:division} Division","Große Macht erfordert starke Disziplin."],
       ["{O:edgedancers} Grattänzer","Bebauungssprengsel","{W:abrasion} Abrasion, {W:progression} Progression","Erinnere dich an jene, die andere vergessen, und diene ihnen."],
       ["{O:elsecallers} Aufscheiner","Tintensprengsel","{W:transformation} Transformation, {W:transportation} Transportation","Strebe danach, dein wahres Potenzial zu erreichen."],
-      ["{O:lightweavers} Lichtweber","Cryptic","{W:illumination} Illumination, {W:transformation} Transformation","Trenne Wahrheit von Lügen."],
-      ["{O:skybreakers} Himmelsbrecher","Highsprengsel","{W:division} Division, {W:gravitation} Gravitation","Setze das Gesetz durch und strebe nach Gerechtigkeit."],
+      ["{O:lightweavers} Lichtweber","Kryptiker","{W:illumination} Illumination, {W:transformation} Transformation","Trenne Wahrheit von Lügen."],
+      ["{O:skybreakers} Himmelsbrecher","Großsprengsel","{W:division} Division, {W:gravitation} Gravitation","Setze das Gesetz durch und strebe nach Gerechtigkeit."],
       ["{O:stonewards} Steinwächter","Gipfelsprengsel","{W:cohesion} Kohäsion, {W:tension} Tension","Sei die Stütze, auf die sich andere verlassen können."],
       ["{O:truthwatchers} Wahrheitswächter","Dunstsprengsel","{W:illumination} Illumination, {W:progression} Progression","Suche die grundlegende Wahrheit und teile sie."],
-      ["{O:willshapers} Willensformer","Lightsprengsel","{W:cohesion} Kohäsion, {W:transportation} Transportation","Suche Freiheit und Wahlmöglichkeit für alle Völker."],
+      ["{O:willshapers} Willensformer","Lichtsprengsel","{W:cohesion} Kohäsion, {W:transportation} Transportation","Suche Freiheit und Wahlmöglichkeit für alle Völker."],
       ["{O:windrunners} Windläufer","Ehrensprengsel","{W:adhesion} Haftung, {W:gravitation} Gravitation","Beschütze die Unschuldigen und Schutzlosen."],
       ["{O:bondsmiths} Bindeschmiede*","Einzigartige Sprengsel*","{W:adhesion} Haftung, {W:tension} Tension","Vereine, bevor du teilst, und strebe nach Frieden, bevor du in den Krieg ziehst."]
     ]},

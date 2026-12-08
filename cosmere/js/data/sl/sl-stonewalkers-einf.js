@@ -29,7 +29,7 @@ COS.kap("sl", {
       {t:"bild", src:I + "s004-introduction-01", r:"r"}
     ]]},
     {t:"dl", x:[
-      ["Sprengsel","Sprengsel sind kleine sichtbare Splitter von Investitur, die Gefühle, Begriffe und Naturerscheinungen verkörpern. Ein zorniger Mensch zieht Wutsprengsel an, die wie brodelnde Blutlachen aussehen; starker Wind lockt Windsprengsel als Lichtbänder an. Eine mächtige Lüge kann einen Cryptic anziehen, einen denkenden Sprengsel in Gestalt eines verschlungenen, sich wandelnden Musters – ein Beispiel für einen Strahlenden-Sprengsel."],
+      ["Sprengsel","Sprengsel sind kleine sichtbare Splitter von Investitur, die Gefühle, Begriffe und Naturerscheinungen verkörpern. Ein zorniger Mensch zieht Wutsprengsel an, die wie brodelnde Blutlachen aussehen; starker Wind lockt Windsprengsel als Lichtbänder an. Eine mächtige Lüge kann einen Kryptiker anziehen, einen denkenden Sprengsel in Gestalt eines verschlungenen, sich wandelnden Musters – ein Beispiel für einen Strahlenden-Sprengsel."],
       ["Legendäre Sprengsel","Zwei einzigartige, legendäre Sprengsel treten auf: der Gray Remnant und die Nachtschauerin. Beide sind denkende, mächtige, halbgöttliche Wesen mit eigenen Absichten für Roschars Zukunft."],
       ["Odium","Roschar steht unter dem Einfluss von Bebauerin, Ehr und Odium. Diese drei Splitter tragen je einen Teil der göttlichen Schöpfermacht Adonalsium. Odium ist ein Gott des Hasses, der seit Jahrtausenden im Verborgenen wirkt. Zur Zeit des Abenteuers sammelt er erneut seine Kräfte; er beeinflusst auch Ylt, den Hauptgegner."],
       ["Sänger","Die Sänger sind die Ureinwohner Roschars: gepanzerte Humanoide, die sich an die Großstürme angepasst haben. Sie verständigen sich mit Sprache und gesummten Rhythmen. Jeder trägt ein Gemheart im Körper und kann die Form wechseln, indem er in einem Großsturm bereitwillig ein Sprengsel aufnimmt. Im Abenteuer gehen die Sänger von der Versklavung in eine schwierige Befreiung über; viele Gruppen schließen sich zum Schutz Odium an. Sänger sind als Abstammung spielbar (siehe „Sänger im Abenteuer“)."]
@@ -86,7 +86,7 @@ COS.kap("sl", {
     {t:"h4", x:"Sprengsel binden"},
     {t:"dl", x:[
       ["Kapitel 1","Die SC erhalten Po’ahu, Taszos Gipfelsprengsel. Sie reist als wichtige Figur mit und berät die Gruppe – wer Steinwächter werden will, kann sie naheliegend binden."],
-      ["Kapitel 3","Cipher, ein Cryptic, wartet in der Kammer der Herolde."],
+      ["Kapitel 3","Cipher, ein Kryptiker, wartet in der Kammer der Herolde."],
       ["Kapitel 4","Roil, ein Leersprengsel, findet sich im Ewigsturm. Außerdem kann Nale eine Figur bei den Himmelsbrecher aufnehmen. Am Ende lernen die SC Kaiana näher kennen und vielleicht ihren Dunstsprengsel Horizons-Ever-Drifting; stirbt Kaiana, könnte sich dieser Sprengsel irgendwann an einen SC binden."],
       ["Am Ende","Die Gruppe trifft Tyche, Ylts Enlightened Dunstsprengsel."]
     ]},
@@ -163,7 +163,7 @@ COS.kap("sl", {
       ["Calinai (sie)","2","Anführerin einer Sänger-Gruppe, die in der Schlucht ein Familienerbstück sucht."],
       ["Captain Vaqqui (they)","5","Tatkräftiger azishischer Kapitän der Measured Response; verheiratet mit Jazirin."],
       ["Chanil (er)","5","Frisch verheirateter Ehemann von Loxim; Gastgeber im Sesemalex Guest Register."],
-      ["Cipher (they)","3","Cryptic, der sich für prahlerische Figuren interessiert; in der Kammer der Herolde."],
+      ["Cipher (they)","3","Kryptiker, der sich für prahlerische Figuren interessiert; in der Kammer der Herolde."],
       ["Dymab (er)","6","Lilinums Gegenstück; ordentlicher Verwaltungs-Verschmolzene, der die Besetzung Rall Elorims leitet und den Widerstand aufspüren soll."],
       ["Ellar (er)","1","Selbstgefälliger Sergeant bei der Kholin-Karawane, der den Herold Taln schikaniert; führt später einen Einsatz auf den Zerbrochene Ebene."],
       ["Farriqa (sie)","5","Stormform-Regal, die in die Schlacht um Ashiqqil Keep eingreift."],

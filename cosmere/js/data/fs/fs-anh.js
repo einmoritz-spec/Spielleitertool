@@ -38,8 +38,8 @@ FS.reg("anh", {b:[
   ]},
   {t:"h4", x:"Strahlenden-Werte und Philosophien"},
   {t:"tbl", head:["Ideal","Orden","Wogen","Sprengsel","Philosophie"], rows:[
-    ["Freiheit","Willensformer","Kohäsion und Transportation","Lightsprengsel","Suche Freiheit und Wahlfreiheit für alle Völker."],
-    ["Gerechtigkeit","Himmelsbrecher","Division und Gravitation","Highsprengsel","Setze das Gesetz durch und strebe nach Gerechtigkeit."],
+    ["Freiheit","Willensformer","Kohäsion und Transportation","Lichtsprengsel","Suche Freiheit und Wahlfreiheit für alle Völker."],
+    ["Gerechtigkeit","Himmelsbrecher","Division und Gravitation","Großsprengsel","Setze das Gesetz durch und strebe nach Gerechtigkeit."],
     ["Potenzial","Aufscheiner","Transformation und Transportation","Tintensprengsel","Strebe danach, dein wahres Potenzial zu erreichen."],
     ["Schutz","Windläufer","Haftung und Gravitation","Ehrensprengsel","Schütze die Unschuldigen und Wehrlosen."],
     ["Erinnerung","Grattänzer","Abrasion und Progression","Bebauungssprengsel","Erinnere dich an jene, die andere vergessen, und diene ihnen."],

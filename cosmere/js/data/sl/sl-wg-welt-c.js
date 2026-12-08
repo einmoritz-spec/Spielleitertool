@@ -65,7 +65,7 @@ COS.abs("sl", "roshar", [
     {t:"zitat", x:"Tatsächlich sah sie, je länger sie Urithiru studierte, wie die Alten einfache Fabrial-Technik nutzten, um ihre Wunder zu schaffen. Moderne Artifabrians hatten solche Konstruktionen übertroffen; ihre Ingenieure hatten die Aufzüge repariert, umgebaut und verbessert, sodass sie um ein Vielfaches schneller liefen als ursprünglich."},
     "Licht ist die Erscheinungsform von Investitur auf Roschar. Es gibt drei Grundlichter: **Sturmlicht** (von Ehr), **Lifelight** (von Bebauerin) und **Leerlicht** (von Odium). Theoretisch lassen sich je zwei davon zu einem Mischlicht vereinen; zwei der drei möglichen sind bekannt:",
     {t:"kacheln", art:"dunkel text", sp:2, x:[
-      {k:"Towerlight", b:"Das Wesen des Sibling, des Sprengsels, aus dem die Fabriale Urithirus bestehen. Dieses Mischlicht aus Sturmlicht und Lifelight können nur das Sibling und sein Bindeschmied erschaffen."},
+      {k:"Towerlight", b:"Das Wesen des Zwilling, des Sprengsels, aus dem die Fabriale Urithirus bestehen. Dieses Mischlicht aus Sturmlicht und Lifelight können nur das Zwilling und sein Bindeschmied erschaffen."},
       {k:"Warlight", b:"Eine neue Entdeckung aus der Zusammenarbeit der Verschmolzenen-Gelehrten Raboniel und Königin Navani Kholin. Das Mischlicht aus Sturmlicht und Leerlicht entsteht, wenn ein Sänger und ein Mensch die Rhythmen von Odium und Ehr im Einklang singen."}
     ]},
     {t:"bild", src:"welt/raysium", r:"r s"},

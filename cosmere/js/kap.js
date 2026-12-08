@@ -334,7 +334,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     if(b.art === "metalle") K.abschnitte.forEach(function(a){ var T = (window.MTHEMA || {})[a.id], m = (a.b || [])[0]; if(!T || !m || m.t !== "mkopf" || (b.nur && b.nur.indexOf(a.id) < 0)) return;
       L.push({id:a.id, n:ohneEra(a.t), en:T.en, img:T.a, ico:m.ico || "start/metall-" + m.img, rund:1, c:T.c, c2:T.c2, l:[[m.k ? m.k[0] : "Allomantie", m.a[0]], [m.k ? m.k[1] : "Feruchemie", m.f[0]]]}); });
     if(b.art === "orden") b.x.forEach(function(o){ var T = (window.OTHEMA || {})[o.id] || {c:"226,197,138"};
-      L.push({id:o.id, n:T.de || o.n, en:T.en || "", img:"orden/" + o.id + "-bild", ico:"orden/" + o.id + "-glyphe", c:T.c, c2:T.c, np:o.np, l:[["Sprengsel", o.sp], ["Wogen", o.su]], mo:o.mo}); });
+      L.push({id:o.id, n:T.de || o.n, en:"", img:"orden/" + o.id + "-bild", ico:"orden/" + o.id + "-glyphe", c:T.c, c2:T.c, np:o.np, l:[["Sprengsel", o.sp], ["Wogen", o.su]], mo:o.mo}); });
     if(b.art === "wogen"){ var w = finde(K, "wogen"); (w ? w.x : []).forEach(function(o){ var W = (window.WTHEMA || {})[o.id] || {o:[]}, O = window.OTHEMA || {};
       L.push({id:o.id, n:o.n, en:W.sub, img:"wogen/" + o.id + "-bild", frei:W.frei, ico:"wogen/" + o.id, c:(O[W.o[0]] || {c:"226,197,138"}).c, c2:(O[W.o[1]] || {c:"226,197,138"}).c, l:[["Attribut", o.att], ["Orden", o.or]], mo:o.kurz}); }); }
     if(b.art === "pfade"){ var HS = ((window.HTHEMA || {})[location.hash.slice(1).split("/")[0]]) || {};
@@ -420,7 +420,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var h2 = s.querySelector("h2"), pg = h2 && h2.querySelector(".pg-link, .pg");
     var k = document.createElement("div"); k.className = "okopf";
     k.innerHTML = '<i class="okb" style="background-image:url(img/orden/' + id + '-bild.webp)"></i>' +
-      '<div class="okt"><img class="okg" src="img/orden/' + id + '-glyphe.webp" alt=""><b>' + esc(O.de || d.n) + "</b><small>" + esc(O.en || "") + "</small>" +
+      '<div class="okt"><img class="okg" src="img/orden/' + id + '-glyphe.webp" alt=""><b>' + esc(O.de || d.n) + "</b>" +
       '<p class="okm">' + inl(d.mo) + "</p>" +
       '<div class="okk"><div class="okc"><img src="img/orden/' + id + '-spren.webp" alt="" onerror="this.remove()"><em>Sprengsel</em><b>' + esc(d.sp) + '</b></div><div class="okc w"><em>Wogen</em><b>' + inl(d.su) + "</b></div></div></div>" +
       (O.banner ? '<img class="okf" src="img/start/' + O.banner + '.webp" alt="">' : "");

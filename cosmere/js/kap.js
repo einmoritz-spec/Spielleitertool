@@ -18,7 +18,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   /* Bilder eines Abschnitts werden in den Text eingewoben: neben langen Absätzen (abwechselnd rechts/links), breite als Banner */
   function figH(o, cls){ return '<figure class="kib ' + cls + (o.tr ? " tr" : "") + '"><img loading="lazy" src="' + o.src + '" width="' + o.w + '" height="' + o.h + '" alt="" onclick="zoom(\'' + o.gross + '\')"></figure>'; }
   function mitBildern(arr, L){
-    arr = arr || []; if(!L || !L.length || arr.some(function(x){ return x && (x.t === "unmade" || x.t === "pantheon"); })) return bl(arr);
+    arr = arr || []; if(!L || !L.length || arr.some(function(x){ return x && (x.t === "unmade" || x.t === "pantheon" || x.t === "metallkunst"); })) return bl(arr);
     var out = arr.map(blk), slots = [], vor = {}, seite = 0;
     arr.forEach(function(b, i){ if(typeof b === "string" && b.length > 220 && i + 1 < arr.length + 1) slots.push(i); });
     var rest = [];
@@ -69,6 +69,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       case "reise": return reise(b);
       case "unmade": return unmadeKreis(b);
       case "pantheon": return pantheon(b);
+      case "metallkunst": return metallkunst(b);
       case "dossier": return dossier(b);
       case "orden": return '<div class="kord">' + b.x.map(function(o){ return '<a class="ko' + (o.np ? " np" : "") + '" style="--c:' + o.c + '" onclick="kapZu(\'' + o.id + '\')"><span class="kob" style="background-image:url(img/orden/' + o.id + '-bild.webp)"></span><span class="koz" style="background-image:url(img/orden/' + o.id + '-zeichen.webp)"></span>' + (o.np ? "" : '<span class="kos" style="background-image:url(img/orden/' + o.id + '-spren.webp)"></span>') + (o.np ? '<span class="konp">' + esc(o.np) + "</span>" : "") + '<span class="kot"><b>' + esc(o.n) + "</b><span>" + esc(o.sp) + "</span><small>" + o.su.split(" · ").map(function(x){ return '<span class="nw">' + inl(x) + "</span>"; }).join(" · ") + "</small><i>" + inl(o.mo) + "</i></span></a>"; }).join("") + "</div>";
       case "wogen": if(b.verborgen) return ""; return '<div class="kwog">' + b.x.map(function(o){ return '<a class="kw" onclick="kapZu(\'' + o.id + '\')"><span class="kwb" style="background-image:url(img/wogen/' + o.id + '-bild.webp)"></span><img class="kwg" src="img/wogen/' + o.id + '.webp" alt=""><span class="kwt"><b>' + esc(o.n) + "</b><small>" + esc(o.att) + "</small><i>" + inl(o.kurz) + "</i><span>" + inl(o.or) + "</span></span></a>"; }).join("") + "</div>";
@@ -702,6 +703,68 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       '<span class="rft"><span class="rfs"><i>' + (d.era ? "Ära " + d.era : ("0" + (i + 1)).slice(-2)) + '</i></span><b>' + inl(d.t) + '</b><span class="rfx">' + inl(d.txt) + '</span>' + (d.ms.length ? '<span class="rfm">' + d.ms.slice(0, 6).map(function(m){ return "<i>" + inl(m) + "</i>"; }).join("") + "</span>" : "") + '<span class="rfw">Reiseziel ansehen ›</span></span></a>'; }).join("");
     return h + "</div></div>";
   }
+  /* Metallkünste: drei Künste als Siegel, Tafel der sechzehn Metalle als Rad, Kapitel der gewählten Kunst, Gottmetalle */
+  var MKID = {iron:"eisen", steel:"stahl", tin:"zinn", pewter:"weissblech", zinc:"zink", brass:"messing", copper:"kupfer", bronze:"bronze", cadmium:"cadmium", bendalloy:"bendalloy", gold:"gold", electrum:"elektrum", chromium:"chrom", nicrosil:"nicrosil", aluminum:"aluminium", duralumin:"duralumin", atium:"atium"};
+  var MKART = {allo:{c:"143,184,222", g:"Allomantie"}, ferro:{c:"214,158,98", g:"Ferrochemie"}, haem:{c:"200,58,52", g:"Hämalurgie"}};
+  function metallkunst(b){
+    window.__mk = b; var R = 208, C = 300, L = [];
+    b.reihen.forEach(function(r, gi){ r.forEach(function(id, j){ var a = (-90 + gi * 90 + 11.25 + j * 22.5) * Math.PI / 180; L.push({id:id, g:gi, x:C + R * Math.cos(a), y:C + R * Math.sin(a), lx:C + 250 * Math.cos(a), ly:C + 250 * Math.sin(a), ca:Math.cos(a)}); }); });
+    var arcs = "", trenn = "";
+    for(var g = 0; g < 4; g++){ var a0 = (-90 + g * 90 + 6) * Math.PI / 180, a1 = (-90 + g * 90 + 84) * Math.PI / 180, r = 140;
+      arcs += '<path id="mkq' + g + '" d="M' + (C + r * Math.cos(a0)).toFixed(1) + " " + (C + r * Math.sin(a0)).toFixed(1) + " A" + r + " " + r + " 0 0 1 " + (C + r * Math.cos(a1)).toFixed(1) + " " + (C + r * Math.sin(a1)).toFixed(1) + '"/>';
+      var t = (-90 + g * 90) * Math.PI / 180; trenn += '<line x1="' + (C + 122 * Math.cos(t)).toFixed(1) + '" y1="' + (C + 122 * Math.sin(t)).toFixed(1) + '" x2="' + (C + 292 * Math.cos(t)).toFixed(1) + '" y2="' + (C + 292 * Math.sin(t)).toFixed(1) + '"/>'; }
+    var paar = ""; for(var p = 0; p < 16; p += 2){ var A0 = L[p], A1 = L[p + 1]; paar += '<line class="mkp" data-p="' + p + '" x1="' + A0.x.toFixed(1) + '" y1="' + A0.y.toFixed(1) + '" x2="' + A1.x.toFixed(1) + '" y2="' + A1.y.toFixed(1) + '"/>'; }
+    var nebel = ""; for(var n = 0; n < 14; n++) nebel += '<i style="top:' + (Math.random() * 90).toFixed(1) + "%;animation-delay:" + (-Math.random() * 40).toFixed(1) + "s;animation-duration:" + (28 + Math.random() * 24).toFixed(1) + "s;opacity:" + (.25 + Math.random() * .35).toFixed(2) + '"></i>';
+    return '<div class="mkw" data-art="allo">' +
+      '<div class="mkin">' + b.intro.map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("") + "</div>" +
+      '<div class="mka">' + b.kuenste.map(function(k, i){ var s = String(k.text[0] || "").split(/(?<=\.)\s/)[0];
+        return '<a class="mks' + (i ? "" : " on") + '" data-a="' + k.id + '" style="--ac:' + MKART[k.id].c + '" onclick="mkArt(\'' + k.id + '\',1)"><span class="mksb" style="background-image:url(img/' + k.img + '.webp)"></span><span class="mkst"><em>Metallkunst</em><b>' + inl(k.n) + "</b><small>" + inl(s) + "</small></span></a>"; }).join("") + "</div>" +
+      '<div class="mkt"><div class="mknebel">' + nebel + '</div><div class="mkr"><svg viewBox="0 0 600 600" class="mkrs"><defs>' + arcs + '</defs><circle class="mkr1" cx="300" cy="300" r="296"/><circle class="mkr2" cx="300" cy="300" r="282"/><circle class="mkr3" cx="300" cy="300" r="168"/><circle class="mkr4" cx="300" cy="300" r="122"/>' + trenn + paar +
+        [0, 1, 2, 3].map(function(g){ return '<text class="mkql"><textPath href="#mkq' + g + '" startOffset="50%" text-anchor="middle" data-g="' + g + '"></textPath></text>'; }).join("") + "</svg>" +
+        L.map(function(o, i){ var M = b.metalle[o.id]; return '<a class="mkm" data-i="' + i + '" data-id="' + o.id + '" style="left:' + (o.x / 6).toFixed(2) + "%;top:" + (o.y / 6).toFixed(2) + '%" onmouseenter="mkSel(\'' + o.id + '\')" onclick="mkSel(\'' + o.id + '\',1)"><span style="background-image:url(img/start/metall-' + o.id + '.webp)"></span>' + (M.era ? "<sup>Ära " + M.era + "</sup>" : "") + "</a>"; }).join("") +
+        L.map(function(o, i){ return '<b class="mkml' + (o.ca < -.35 ? " li" : o.ca > .35 ? " re" : "") + '" data-i="' + i + '" style="left:' + (o.lx / 6).toFixed(2) + "%;top:" + (o.ly / 6).toFixed(2) + '%">' + inl(b.metalle[o.id].n) + "</b>"; }).join("") +
+        '<div class="mkz"><span class="mkzb"></span><b></b><small></small></div></div>' +
+      '<div class="mki"><div class="mkig"></div><div class="mkih"><em></em><h2></h2><a class="mkil">Zur Metallseite →</a></div><div class="mkiz"></div></div></div>' +
+      '<div class="mkk"></div>' +
+      '<div class="mkg"><div class="mkgh"><em>Jenseits der Tafel</em><h3>Gottmetalle</h3><p>' + inl(b.gott.text) + '</p></div><div class="mkgl">' + b.gott.x.map(function(o){ var id = /^Atium/.test(o.n) ? "atium" : ""; 
+          return '<div class="mkgc' + (id ? " bild" : "") + '">' + (id ? '<span class="mkgb" style="background-image:url(img/start/metall-atium.webp)"></span>' : '<span class="mkgb leer g' + (/^Lerasium/.test(o.n) ? "l" : /^Malatium/.test(o.n) ? "m" : "h") + '"></span>') + '<div class="mkgt"><small>' + inl(o.hl || "") + "</small><b>" + inl(o.n) + "</b><p>" + inl(o.b) + "</p>" + (id ? '<p class="mkgh2"><i>Hämalurgie</i> ' + inl(b.gott.haem) + "</p>" : "") + "</div></div>"; }).join("") + "</div></div></div>";
+  }
+  window.mkArt = function(a, klick){
+    var r = document.querySelector(".mkw"), b = window.__mk; if(!r) return; r.dataset.art = a; r.style.setProperty("--ac", MKART[a].c);
+    [].forEach.call(r.querySelectorAll(".mks"), function(s){ s.classList.toggle("on", s.dataset.a === a); });
+    var G = {}; b.reihen.forEach(function(rr, gi){ var M = b.metalle[rr[0]][a] || b.metalle[rr[0]].allo; G[gi] = M.gruppe; });
+    [].forEach.call(r.querySelectorAll(".mkql textPath"), function(t){ t.textContent = G[t.dataset.g]; });
+    [].forEach.call(r.querySelectorAll(".mkm"), function(m){ var M = b.metalle[m.dataset.id]; m.title = (M[a] && M[a].k) || ""; });
+    var k = b.kuenste.filter(function(x){ return x.id === a; })[0], kk = r.querySelector(".mkk");
+    kk.innerHTML = '<div class="mkkh" style="background-image:url(img/' + k.img + '.webp)"><div><em>Metallkunst</em><h3>' + inl(k.n) + "</h3></div></div>" +
+      '<div class="mkkt">' + k.text.map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("") + (k.nach || []).map(function(t){ return '<p class="mkkn">' + inl(t) + "</p>"; }).join("") + "</div>" +
+      (k.karten ? '<div class="mkkk">' + k.karten.map(function(c){ return '<div class="mkkc"><b>' + inl(c.n) + "</b>" + [].concat(c.b).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("") + "</div>"; }).join("") + "</div>" : "") +
+      (k.box ? '<div class="mkkb"><b>' + inl(k.box.h) + "</b>" + [].concat(k.box.b).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("") + "</div>" : "");
+    kk.classList.remove("wechsel"); void kk.offsetWidth; kk.classList.add("wechsel");
+    mkSel(window.__mkId || "steel");
+    if(klick){ var y = r.querySelector(".mkt").getBoundingClientRect().top; if(y < 60 || y > innerHeight * .5) scrollBy({top:y - 120, behavior:"smooth"}); }
+  };
+  window.mkSel = function(id, fest){
+    var r = document.querySelector(".mkw"), b = window.__mk; if(!r) return; window.__mkId = id; var M = b.metalle[id], a = r.dataset.art, T = (window.MTHEMA || {})[MKID[id]] || {};
+    [].forEach.call(r.querySelectorAll(".mkm"), function(m){ m.classList.toggle("on", m.dataset.id === id); });
+    var i0 = r.querySelector('.mkm[data-id="' + id + '"]').dataset.i; [].forEach.call(r.querySelectorAll(".mkml"), function(m){ m.classList.toggle("on", m.dataset.i === i0); });
+    var i = +r.querySelector('.mkm[data-id="' + id + '"]').dataset.i, p = i - i % 2;
+    [].forEach.call(r.querySelectorAll(".mkp"), function(l){ l.classList.toggle("on", +l.dataset.p === p); });
+    r.style.setProperty("--mm", T.c || "200,200,210");
+    var z = r.querySelector(".mkz"); z.querySelector(".mkzb").style.backgroundImage = "url(img/start/metall-" + id + ".webp)"; z.querySelector("b").innerHTML = inl(M.n); z.querySelector("small").innerHTML = M[a] && M[a].k ? inl(M[a].k) : "";
+    var I = r.querySelector(".mki"); I.classList.remove("wechsel"); void I.offsetWidth; I.classList.add("wechsel");
+    I.querySelector(".mkig").style.backgroundImage = "url(" + (a === "ferro" ? T.f : T.a) + ")";
+    I.querySelector("em").innerHTML = (M.allo.tg || []).map(inl).join(" · ") + (M.era ? ' · <span class="era e' + M.era + '">Ära ' + M.era + "</span>" : "");
+    I.querySelector("h2").innerHTML = inl(M.n);
+    I.querySelector(".mkil").onclick = function(){ go("mb/charaktere/metallkuenste/" + MKID[id]); };
+    I.querySelector(".mkiz").innerHTML = ["allo", "ferro", "haem"].map(function(k){ var x = M[k]; if(!x) return "";
+      return '<div class="mkiz1' + (k === a ? " on" : "") + '" style="--ac:' + MKART[k].c + '" onclick="mkArt(\'' + k + '\')"><i>' + MKART[k].g + (x.gruppe ? " · " + inl(x.gruppe) : "") + "</i>" + (x.k ? "<b>" + inl(x.k) + "</b>" : "") + "<p>" + inl(x.b) + "</p></div>"; }).join("");
+  };
+  window.mkThema = function(){ var mk = document.querySelector(".mkw"), b = document.body;
+    if(mk){ b.classList.add("th", "mkp"); b.style.setProperty("--mcr", "143,184,222"); b.style.setProperty("--mcr2", "226,197,138"); b.style.setProperty("--mta", "url(img/gal/mb-world-guide/full/s012-pursuer-01.webp)");
+      var mh = mk.closest(".kab") && mk.closest(".kab").querySelector("h2"); if(mh){ var pg2 = mh.querySelector(".pg"); if(pg2){ var o2 = document.createElement("div"); o2.className = "okp"; o2.appendChild(pg2); mk.prepend(o2); } mh.remove(); }
+      window.__mkId = "steel"; mkArt("allo"); }
+  };
   /* Herolde: Raster aus zehn Karten, die Tafel klappt unter der Reihe des gewählten Herolds auf */
   function pantheon(b){
     window.__phL = b.x; var O = window.OTHEMA || {};

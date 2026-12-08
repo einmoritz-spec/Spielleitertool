@@ -707,7 +707,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     window.__phL = b.x; var O = window.OTHEMA || {};
     return '<div class="phk"><div class="pha">' + (b.auf || []).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("") + '</div><div class="pkg">' +
       b.x.map(function(o, i){ var T = O[o.orden] || {};
-        return '<a class="pkc" data-i="' + i + '" style="order:' + (i * 2) + ";--oc:" + (T.c || "226,197,138") + '" onclick="phSel(' + i + ')"><span class="pkb" style="background-image:url(img/' + o.img + '.webp)"></span><span class="pkn">' + o.nr + '</span><img class="pkz" src="img/orden/' + o.orden + '-glyphe.webp" alt=""><span class="pkt"><b>' + inl(o.n) + "</b><i>" + inl(o.titel) + '</i><span class="pkm"><span>' + esc(T.de || "") + "</span><span>" + inl(o.ess) + "</span></span></span></a>"; }).join("") +
+        return '<a class="pkc" data-i="' + i + '" style="order:' + (i * 2) + ";--oc:" + (T.c || "226,197,138") + '" onclick="phSel(' + i + ')"><span class="pkb" style="background-image:url(img/' + o.img + '.webp)"></span><img class="pkz" src="img/orden/' + o.orden + '-glyphe.webp" alt=""><span class="pkt"><b>' + inl(o.n) + "</b><i>" + inl(o.titel) + '</i><span class="pkm"><span>' + esc(T.de || "") + "</span><span>" + inl(o.ess) + "</span></span></span></a>"; }).join("") +
       '<div class="pkd" hidden><button class="pkx" type="button" title="Schließen" onclick="phSel(-1)">×</button><div class="phi"><em></em><h2></h2><b class="phti"></b><div class="phw"></div><div class="phx"></div></div></div></div></div>';
   }
   window.phSel = function(i){

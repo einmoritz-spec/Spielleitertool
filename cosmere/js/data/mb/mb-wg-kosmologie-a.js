@@ -1,4 +1,5 @@
 COS.kap("mb", { id: "kosmologie", buch: "mb-world-guide", en: "Cosmology and Religion", de: "Kosmologie und Religion", p: 77, abschnitte: [
+  { id: "uebersicht", t: "Übersicht", voll:1, b: [{t:"sternkarte", h:"Kosmologie und Religion", en:"Cosmology and Religion"}]},
   { id: "adonalsium", t: "Adonalsium", p: 77, ico: "gal/mb-world-guide/ico-adonalsium", b: [
     {t:"bild", src:"gal/mb-world-guide/full/s079-ganzseitig-01", r:"r"},
     "Eine von zwei Shards erschaffene Welt: Scadrial kannte einst Hunderte Glaubensrichtungen für seine vielen Völker und Regionen. Durch das Stahlministerium und die Heere des Obersten Herrschers verblassten sie in der Zeit und in der Erinnerung der Bewahrer. Nach der Catacendre entstanden neue Religionen um den Fall des Obersten Herrschers und den Aufstieg Harmonys, und einige uralte Glauben fanden zu neuem Leben und besonderer Förderung.",

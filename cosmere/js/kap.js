@@ -65,6 +65,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       case "zeitstrahl": return zeitstrahl(b);
       case "bestiarium": return bestiarium(b);
       case "buehne": return buehne(b);
+      case "sternkarte": return sternkarte(b);
       case "orden": return '<div class="kord">' + b.x.map(function(o){ return '<a class="ko' + (o.np ? " np" : "") + '" style="--c:' + o.c + '" onclick="kapZu(\'' + o.id + '\')"><span class="kob" style="background-image:url(img/orden/' + o.id + '-bild.webp)"></span><span class="koz" style="background-image:url(img/orden/' + o.id + '-zeichen.webp)"></span>' + (o.np ? "" : '<span class="kos" style="background-image:url(img/orden/' + o.id + '-spren.webp)"></span>') + (o.np ? '<span class="konp">' + esc(o.np) + "</span>" : "") + '<span class="kot"><b>' + esc(o.n) + "</b><span>" + esc(o.sp) + "</span><small>" + o.su.split(" · ").map(function(x){ return '<span class="nw">' + inl(x) + "</span>"; }).join(" · ") + "</small><i>" + inl(o.mo) + "</i></span></a>"; }).join("") + "</div>";
       case "wogen": if(b.verborgen) return ""; return '<div class="kwog">' + b.x.map(function(o){ return '<a class="kw" onclick="kapZu(\'' + o.id + '\')"><span class="kwb" style="background-image:url(img/wogen/' + o.id + '-bild.webp)"></span><img class="kwg" src="img/wogen/' + o.id + '.webp" alt=""><span class="kwt"><b>' + esc(o.n) + "</b><small>" + esc(o.att) + "</small><i>" + inl(o.kurz) + "</i><span>" + inl(o.or) + "</span></span></a>"; }).join("") + "</div>";
       case "dinge": return '<div class="kdg' + (b.art ? " " + b.art : "") + '" style="--sp:' + (b.sp || 3) + '">' + b.x.map(function(o){
@@ -83,7 +84,8 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
           (b.x ? '<div class="fghx">' + b.x.map(function(o){ return "<div><h5>" + inl(o.n) + "</h5><p>" + inl(o.b) + "</p></div>"; }).join("") + "</div>" : "") +
           (b.v ? '<div class="fghv"><span>Verbunden mit</span>' + b.v.map(function(x){ return '<a onclick="location.hash=\'' + x[0] + '\'">' + inl(x[1]) + "</a>"; }).join("") + "</div>" : "") + "</div></div>";
       case "laufbahn": return '<ol class="fgz">' + b.x.map(function(o){ return "<li>" + (o.img ? '<img class="fgzi" src="img/' + o.img + '.webp" alt="" loading="lazy">' : "") + "<b>" + inl(o.n) + "</b>" + bl(Array.isArray(o.b) ? o.b : [o.b]) + "</li>"; }).join("") + "</ol>";
-      case "leute": return (b.h ? '<h4 class="fgph">' + inl(b.h) + "</h4>" : "") + (b.auf ? '<p class="fgpa">' + inl(b.auf) + "</p>" : "") + '<div class="fgp">' + b.x.map(function(o){ return '<div class="fgpp' + (o.img ? " mi" : "") + '">' + (o.img ? '<img src="img/' + o.img + '.webp" alt="" loading="lazy">' : "") + "<div><b>" + inl(o.n) + "</b>" + (o.r ? "<em>" + inl(o.r) + "</em>" : "") + "<p>" + inl(o.b) + "</p></div></div>"; }).join("") + "</div>";
+      case "leute": if(b.sp || b.q || b.art || b.x.some(function(o){ return o.hl || o.tg || o.m || o.w || Array.isArray(o.b); })) return blk(Object.assign({}, b, {t:"leutek"}));
+        return (b.h ? '<h4 class="fgph">' + inl(b.h) + "</h4>" : "") + (b.auf ? '<p class="fgpa">' + inl(b.auf) + "</p>" : "") + '<div class="fgp">' + b.x.map(function(o){ return '<div class="fgpp' + (o.img ? " mi" : "") + '">' + (o.img ? '<img src="img/' + o.img + '.webp" alt="" loading="lazy">' : "") + "<div><b>" + inl(o.n) + "</b>" + (o.r ? "<em>" + inl(o.r) + "</em>" : "") + "<p>" + inl(o.b) + "</p></div></div>"; }).join("") + "</div>";
       case "patron":
         var stf = function(S){ if(!S) return ""; var drei = S.x[0].length > 2; return '<div class="fgks' + (drei ? " p" : "") + '">' + (S.h ? "<i>" + inl(S.h) + "</i>" : "") + '<div class="fgkr">' + S.x.map(function(r){ return '<div><small>Tier ' + r[0] + "</small>" + (drei ? '<span class="fgkk">' + r[1].split(", ").map(function(k){ return "<u>" + k + "</u>"; }).join("") + "</span><b>" + inl(r[2]) + "</b>" : "<b>" + inl(r[1]) + "</b>") + "</div>"; }).join("") + "</div></div>"; };
         return '<section class="fgk"><header><span>Als Patron</span>' + (b.risiko ? '<em>' + inl(b.risiko) + "</em>" : "") + "</header>" + (b.auf ? '<p class="fgka">' + inl(b.auf) + "</p>" : "") + '<div class="fgkg"><div class="fgkz"><h5>Ziele</h5>' + b.ziele.map(function(z){ return "<p><b>" + inl(z[0]) + "</b>" + inl(z[1]) + "</p>"; }).join("") + '</div><div class="fgkv"><h5>Vorteil</h5>' + b.vorteile.map(function(v){ return '<div class="fgkvi">' + (b.vorteile.length > 1 ? "<b>" + inl(v.n) + "</b>" : "") + bl(Array.isArray(v.b) ? v.b : [v.b]) + stf(v.stufen) + (v.liste ? '<ul>' + v.liste.map(function(x){ return "<li>" + inl(x) + "</li>"; }).join("") + "</ul>" : "") + "</div>"; }).join("") + "</div></div>" +
@@ -171,7 +173,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
           b.x.map(function(o){ return (o.von || []).map(function(v){ var a = P[v]; return '<path d="M' + (a.c + .5) + " " + (a.r + .5) + " C" + (a.c + .5) + " " + (a.r + 1) + " " + (o.c + .5) + " " + (o.r) + " " + (o.c + .5) + " " + (o.r + .5) + '"' + (o.oder ? ' class="oder"' : "") + "/>"; }).join(""); }).join("") + "</svg>" +
           b.x.map(function(o){ return '<a class="ktn' + (o.key ? " key" : "") + '" style="left:' + ((o.c + .5) / C * 100) + "%;top:calc(" + o.r + ' * var(--rh))" onclick="kapEl(\'tal-' + o.id + '\')"><span class="ktnh">' + ak(o.akt) + "<b>" + inl(o.n) + "</b></span>" + (o.vor ? '<span class="vor">' + inl(o.vor) + "</span>" : "") + "<span>" + inl(o.b) + "</span></a>"; }).join("") + "</div></div>";
       case "statg": return '<div class="kstatg">' + bl(b.x) + "</div>";
-      case "leute": return '<div class="klg' + (b.q ? " q" : "") + (b.art ? " " + b.art : "") + '" style="--sp:' + (b.sp || 3) + '">' + b.x.map(function(o){
+      case "leutek": return '<div class="klg' + (b.q ? " q" : "") + (b.art ? " " + b.art : "") + '" style="--sp:' + (b.sp || 3) + '">' + b.x.map(function(o){
           return '<div class="klt' + (o.m ? " m" : "") + '"><div class="klb"><img src="img/' + o.img + '.webp" alt="" loading="lazy"></div><div class="klk"><div class="kdh"><b>' + inl(o.n) + "</b>" + (o.hl ? '<span class="kdhl">' + inl(o.hl) + "</span>" : "") + "</div>" + (o.k ? '<div class="kdu">' + inl(o.k) + "</div>" : "") +
             (o.w ? '<dl class="kdw">' + o.w.map(function(r){ return "<dt>" + inl(r[0]) + "</dt><dd>" + inl(r[1]) + "</dd>"; }).join("") + "</dl>" : "") +
             (o.tg ? '<div class="kltg">' + o.tg.map(function(t){ return "<span>" + inl(t) + "</span>"; }).join("") + "</div>" : "") +
@@ -519,6 +521,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       if(typeof x === "string" && x.length > 70 && !txt) txt = x;
       if(x && x.t === "h4") ms.push(x.x);
     });
+    if(!img && a.p && window.abschnittBilder){ var fb = abschnittBilder(window.__kapBuch, a.p, a.p + 2, ""); if(fb[0]) img = fb[0].gross.replace(/^img\//, "").replace(/\.webp$/, ""); }
     var era = (a.t.match(/\{ERA(\d)\}/) || [])[1];
     var satz = txt.replace(/^\*\*[^*]+\*\*\s*/, "").replace(/\*\*/g, "").match(/^.*?[.!?](?=\s|$)/);
     return {id:a.id, t:a.t.replace(/ ?\{ERA\d\}/g, ""), img:img, txt:satz ? satz[0] : txt, ms:ms, era:era, p:a.p};
@@ -538,10 +541,13 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     return h + "</div></div>";
   }
   window.geschichteThema = function(){
-    var K = window.__kapK; if(!K || K.id !== "geschichte" || !/^#(sl|mb)\//.test(location.hash)) return;
+    var K = window.__kapK; if(!K || (K.id !== "geschichte" && K.id !== "kosmologie") || !/^#(sl|mb)\//.test(location.hash)) return;
+    var KO = K.id === "kosmologie";
     var b = document.body, mb = location.hash.indexOf("#mb/") === 0;
-    b.classList.add("th", "gs"); b.style.setProperty("--mcr", mb ? "214,120,82" : "226,197,138"); b.style.setProperty("--mcr2", mb ? "190,190,200" : "150,190,255");
+    b.classList.add("th", "gs"); if(KO) b.classList.add("ks"); b.style.setProperty("--mcr", mb ? "214,120,82" : "226,197,138"); b.style.setProperty("--mcr2", mb ? "190,190,200" : "150,190,255");
     var D = K.abschnitte.filter(function(a){ return !a.voll; }).map(zsDaten);
+    var sk = document.querySelector(".skk");
+    if(sk){ b.style.setProperty("--mta", "url(img/" + D[0].img + ".webp)"); skSel(0); return; }
     var z = document.querySelector(".zs");
     if(z){ b.style.setProperty("--mta", "url(img/" + D[0].img + ".webp)");
       var io = new IntersectionObserver(function(E){ E.forEach(function(e){ if(e.isIntersecting) e.target.classList.add("da"); }); }, {rootMargin:"0px 0px -12% 0px"});
@@ -552,7 +558,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var s = document.querySelector(".ktext > .kab"), id = s && s.id.replace("kab-", ""), i = 0, d = D.filter(function(x, j){ if(x.id === id){ i = j; return 1; } })[0]; if(!d) return;
     if(d.img) b.style.setProperty("--mta", "url(img/" + d.img + ".webp)");
     var h2 = s.querySelector("h2"), pg = h2 && h2.querySelector(".pg"), k = document.createElement("div"); k.className = "gskopf";
-    k.innerHTML = (d.img ? '<div class="gskb" style="background-image:url(img/' + d.img + '.webp)"></div>' : "") + '<div class="gskt"><em>' + (i ? "Epoche " + ROEM[i - 1] : "Geschichte") + (d.era ? ' · <span class="era e' + d.era + '">Ära ' + d.era + "</span>" : "") + "</em><b>" + inl(d.t) + "</b></div>";
+    k.innerHTML = (d.img ? '<div class="gskb" style="background-image:url(img/' + d.img + '.webp)"></div>' : "") + '<div class="gskt"><em>' + (KO ? "Kosmologie" : i ? "Epoche " + ROEM[i - 1] : "Geschichte") + (d.era ? ' · <span class="era e' + d.era + '">Ära ' + d.era + "</span>" : "") + "</em><b>" + inl(d.t) + "</b></div>";
     if(pg){ var p = document.createElement("div"); p.className = "okp"; p.appendChild(pg); k.appendChild(p); }
     if(h2) h2.replaceWith(k); else s.prepend(k);
     if(d.img) [].forEach.call(s.querySelectorAll(".kfig img"), function(im){ if(im.getAttribute("src").indexOf(d.img + ".webp") >= 0) im.closest(".kfig").remove(); });
@@ -636,6 +642,25 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var b = document.body, mb = location.hash.indexOf("#mb/") === 0; b.classList.add("th", "fz");
     b.style.setProperty("--mcr", mb ? "214,120,82" : "226,197,138"); b.style.setProperty("--mcr2", mb ? "190,190,200" : "150,190,255");
     fgSel(0);
+  };
+  /* Kosmologie: Sternenkarte – Adonalsium in der Mitte, die Abschnitte kreisen als Himmelskörper */
+  function sternkarte(b){
+    var K = window.__kapK, L = K.abschnitte.filter(function(a){ return !a.voll; }).map(zsDaten), Z = L[0], R = L.slice(1);
+    window.__skL = L;
+    var innen = R.slice(0, 3), aussen = R.slice(3);
+    function ring(arr, cls){ return '<div class="skr ' + cls + '">' + arr.map(function(d, i){ var a = Math.round(360 * i / arr.length + (cls === "o" ? 30 : 0));
+      return '<div class="skp" style="--a:' + a + 'deg"><a class="skpk" data-i="' + L.indexOf(d) + '" onmouseenter="skSel(' + L.indexOf(d) + ')" onclick="kapZu(\'' + d.id + '\')"><span class="skpb"' + (d.img ? ' style="background-image:url(img/' + d.img + '.webp)"' : "") + '></span><span class="skpn">' + inl(d.t) + "</span></a></div>"; }).join("") + "</div>"; }
+    return '<div class="skk"><div class="skm"><div class="skst"></div>' + ring(innen, "i") + ring(aussen, "o") +
+      '<a class="sko" data-i="0" onmouseenter="skSel(0)" onclick="kapZu(\'' + Z.id + '\')"><span>' + inl(Z.t) + "</span></a></div>" +
+      '<div class="ski"><em>' + esc(b.en) + '</em><h1>' + esc(b.h) + '</h1><div class="skc"><div class="skcb"></div><b></b><p></p><a class="skcz">Lesen ›</a></div></div></div>';
+  }
+  window.skSel = function(i){
+    var d = (window.__skL || [])[i], r = document.querySelector(".skk"); if(!d || !r) return;
+    [].forEach.call(r.querySelectorAll("[data-i]"), function(x){ x.classList.toggle("on", +x.dataset.i === i); });
+    var c = r.querySelector(".skc"); c.classList.remove("wechsel"); void c.offsetWidth; c.classList.add("wechsel");
+    c.querySelector(".skcb").style.backgroundImage = d.img ? "url(img/" + d.img + ".webp)" : "none";
+    c.querySelector("b").innerHTML = (d.era ? '<span class="era e' + d.era + '">Ära ' + d.era + "</span> " : "") + inl(d.t); c.querySelector("p").innerHTML = inl(d.txt);
+    c.querySelector(".skcz").onclick = function(){ kapZu(d.id); };
   };
   window.rsOn = function(e){ [].forEach.call(e.parentNode.children, function(c){ c.classList.toggle("on", c === e); }); };
   window.rsBlitz = function(){ var h = document.querySelector(".rsh"); if(!h) return; h.classList.remove("blitz"); void h.offsetWidth; h.classList.add("blitz"); };

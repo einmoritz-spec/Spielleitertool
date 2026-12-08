@@ -1,4 +1,5 @@
 COS.kap("sl", { id: "kosmologie", buch: "sl-world-guide", en: "Cosmology and Religion", de: "Kosmologie und Religion", p: 81, abschnitte: [
+  { id: "uebersicht", t: "Übersicht", voll:1, b: [{t:"sternkarte", h:"Kosmologie und Religion", en:"Cosmology and Religion"}]},
   { id: "adonalsium", t: "Adonalsium", p: 81, b: [
     {t:"bild", src:"welt/kos-roshar", r:"r", x:"Roshar und seine drei Monde: Mishim, Salas und Nomon."},
     "Roshars viele Religionen spiegeln allesamt die grundlegenden Wahrheiten des Cosmere wider, auch wenn jede von ihnen im Lauf von Jahrtausenden der Erosion und der Machtinteressen einzelner Gruppen schief oder verdreht geworden ist. Der Glaube ist zerbrechlicher denn je, da sich uralte Wahrheiten Stück für Stück offenbaren. Eines aber ist sicher: Nur wer Roshars verlorene Geschichte aufdeckt, Differenzen beiseitelegt und sich gegen den leibhaftigen Hass vereint, kann den Kreislauf verhängnisvoller Fehler durchbrechen, geboren aus Misstrauen, Verzweiflung und Mutlosigkeit.",

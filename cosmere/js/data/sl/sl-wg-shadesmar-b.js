@@ -29,7 +29,7 @@ COS.abs("sl", "shadesmar", [
     "Die Woge Transportation erlaubt Aufscheiner und Willensformer, zwischen Cognitive und Körperreich zu reisen. Ein weniger erfahrener Wogenbinder kann sich selbst zwischen den Reichen bewegen, während ein Strahlender höherer Ideale eine vorübergehende Perpendicularity erschaffen kann, um nicht nur sich selbst, sondern auch andere Wesen zu befördern.",
     "Es ist leichter, das kognitive Reich zu betreten; es zu verlassen ist weit schwieriger. Um ins Körperreich zurückzureisen, müssen unerfahrene Wogenbinder einen Punkt finden, an dem sich Physical und kognitive Reich berühren.",
     {t:"dinge", sp:2, x:[
-      {n:"Worldhopping", b:"Die Natur des kognitiven Reichs erlaubt Reisen zwischen anderen Welten des Cosmere. Wie unter „Geografie“ weiter oben besprochen, sind Entfernungen in Schadesmar höchst relativ. Dadurch ist es möglich, die riesigen leeren Räume zwischen den Welten rasch zu überbrücken. So können Einzelne (wie Hoid) und Organisationen (wie die Ghostbloods) im ganzen Cosmere wirken."},
+      {n:"Worldhopping", b:"Die Natur des kognitiven Reichs erlaubt Reisen zwischen anderen Welten des Cosmere. Wie unter „Geografie“ weiter oben besprochen, sind Entfernungen in Schadesmar höchst relativ. Dadurch ist es möglich, die riesigen leeren Räume zwischen den Welten rasch zu überbrücken. So können Einzelne (wie Hoid) und Organisationen (wie die Geisterblüter) im ganzen Cosmere wirken."},
       {n:"Odiums Streitkräfte", b:"Odium kann Cognitive Shadows und bestimmte Ungemachte zwischen den Reichen bewegen, indem er ihnen das Kommando über den Körper eines physischen Wirts gibt."}
     ]},
     {t:"box", h:"SL-Tipp: Sturmlicht in Schadesmar", b:[

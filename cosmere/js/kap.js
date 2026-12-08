@@ -721,7 +721,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     p.querySelector(".umx").innerHTML = (o ? [].concat(o.b || []) : window.__umA).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("");
   };
   /* Organisationen: Ermittlungswand mit roten Fäden und Aktenmappen */
-  var DOSA = {odium:"Odium|Verschmolzen|Bringer der Leere", diagramm:"Diagramm|Diagram|Taravangian", ghostbloods:"Ghostblood", himmelsbrecher:"Himmelsbrecher|Skybreaker", soehne:"Söhne der Ehre|Sons of Honor", weltensaenger:"Weltensänger|Worldsinger"};
+  var DOSA = {odium:"Odium|Verschmolzen|Bringer der Leere", diagramm:"Diagramm|Diagram|Taravangian", ghostbloods:"Geisterblüter|Ghostblood", himmelsbrecher:"Himmelsbrecher|Skybreaker", soehne:"Söhne der Ehre|Sons of Honor", weltensaenger:"Weltensänger|Worldsinger"};
   var DOSP = [[16,28,-5],[50,20,3],[84,30,-3],[22,74,4],[56,80,-4],[86,70,5],[50,50,0]];
   function dossier(b){
     var K = window.__kapK, A = K.abschnitte.filter(function(a){ return !a.voll; }), L = A.map(function(a){ return zsDaten(a); });
@@ -729,7 +729,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     window.__dosE = E;
     var svg = '<svg class="dsf" viewBox="0 0 100 100" preserveAspectRatio="none">' + E.map(function(e){ var p = DOSP[e[0]] || DOSP[6], q = DOSP[e[1]] || DOSP[6], mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2 + 7;
       return '<path data-a="' + e[0] + '" data-b="' + e[1] + '" d="M' + p[0] + " " + (p[1] - 9) + " Q" + mx + " " + my + " " + q[0] + " " + (q[1] - 9) + '"/>'; }).join("") + "</svg>";
-    var h = '<div class="ds"><div class="dsk"><em>' + esc(b.en) + '</em><h1>' + esc(b.h) + '</h1><span>Akten Roshars · ' + L.length + ' Gruppierungen</span></div><div class="dsw">' + svg +
+    var h = '<div class="ds"><div class="dsk"><em>' + esc(b.en) + '</em><h1>' + esc(b.h) + '</h1><span>Akten Roschars · ' + L.length + ' Gruppierungen</span></div><div class="dsw">' + svg +
       L.map(function(d, i){ var p = DOSP[i] || DOSP[6]; return '<a class="dsp" data-i="' + i + '" style="left:' + p[0] + "%;top:" + p[1] + "%;--r:" + p[2] + 'deg" onmouseenter="dosSel(' + i + ')" onmouseleave="dosSel(-1)" onclick="kapZu(\'' + d.id + '\')"><i class="dsn"></i><span class="dspb"' + (d.img ? ' style="background-image:url(img/' + d.img + '.webp)"' : "") + '></span><b>' + inl(d.t) + "</b></a>"; }).join("") + "</div>";
     h += '<div class="dsm">' + L.map(function(d, i){ return '<a class="dsa" data-i="' + i + '" onmouseenter="dosSel(' + i + ')" onmouseleave="dosSel(-1)" onclick="kapZu(\'' + d.id + '\')"><span class="dsr">Akte ' + ("0" + (i + 1)).slice(-2) + '</span><span class="dst">Vertraulich</span>' +
       (d.img ? '<span class="dsab" style="background-image:url(img/' + d.img + '.webp)"></span>' : "") + "<b>" + inl(d.t) + '</b><span class="dsx">' + inl(d.txt) + "</span>" + (d.ms.length ? '<span class="dsl">' + d.ms.slice(0, 6).map(function(m){ return "<i>" + inl(m) + "</i>"; }).join("") + "</span>" : "") + "</a>"; }).join("") + "</div></div>";

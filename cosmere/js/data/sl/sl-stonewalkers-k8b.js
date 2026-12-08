@@ -81,21 +81,21 @@ COS.abs("sl", "stonewalkers-8", [
       ]},
     {t:"box", h:"Taktik: Dieb", b:["Ein Dieb beginnt mit der Desorientierenden Ablenkung und – will er einem Kampf aus dem Weg gehen – schließt sofort den Taschendiebstahl an, um seine Beute zu stehlen. Im Kampf ist die Desorientierende Ablenkung ebenso nützlich, um seine Dolchstiche tödlicher zu machen. Wird er festgenagelt, flieht er mit Glitschig."]}
   ]},
-  { id: "berserker", t: "Thrill Berserker", p: 161, ico: G + "k8-berserker", b: [
-    "Der Thrill ist ein Phänomen, beschrieben als verzehrendes Verlangen, zu wetteifern und zu siegen. Am häufigsten wird er von alethischen Soldaten gesucht und erlebt. Wer sich in der Hitze der Schlacht dem Thrill hingibt, ist ein Thrill Berserker.",
-    {t:"gegner", img:I + "s164-adversaries-thrill-berserker-tactics-01", id:"berserker", n:"Thrill Berserker", tier:1, rolle:"Rival", typ:"Mittelgroßer Humanoid",
+  { id: "berserker", t: "Mitreißungs-Berserker", p: 161, ico: G + "k8-berserker", b: [
+    "Die Mitreißung ist ein Phänomen, beschrieben als verzehrendes Verlangen, zu wetteifern und zu siegen. Am häufigsten wird er von alethischen Soldaten gesucht und erlebt. Wer sich in der Hitze der Schlacht der Mitreißung hingibt, ist ein Mitreißungs-Berserker.",
+    {t:"gegner", img:I + "s164-adversaries-thrill-berserker-tactics-01", id:"berserker", n:"Mitreißungs-Berserker", tier:1, rolle:"Rival", typ:"Mittelgroßer Humanoid",
       att:{str:2,spd:2,int:1,wil:3,awa:2,pre:2}, def:{phy:14,cog:14,spi:14},
       hp:"22 (18–26)", focus:5, inv:0, deflect:"2 (Brustpanzer)", move:"25 Fuß", senses:"10 Fuß (Sicht)",
       fk:{k:"Athletics +4, Heavy Weaponry +4, Light Weaponry +3", g:"Intimidation +5", s:"Leadership +3, Perception +4"}, lang:"je nach Kultur",
-      merk:[["Ansteckender Thrill","Würfelt ein Feind bei einer Angriffsprobe gegen den Berserker eine {KOMP}, erhält der Feind einen Bonus von +3 auf diesen W20-Wurf. Ob der Angriff trifft oder verfehlt: Befinden sich andere Charaktere im Umkreis von 5 Fuß um den Berserker, muss der Feind einen davon wählen. Der Angriff des Feindes streift auch den gewählten Charakter (ohne Focus auszugeben)."]],
+      merk:[["Ansteckender Mitreißung","Würfelt ein Feind bei einer Angriffsprobe gegen den Berserker eine {KOMP}, erhält der Feind einen Bonus von +3 auf diesen W20-Wurf. Ob der Angriff trifft oder verfehlt: Befinden sich andere Charaktere im Umkreis von 5 Fuß um den Berserker, muss der Feind einen davon wählen. Der Angriff des Feindes streift auch den gewählten Charakter (ohne Focus auszugeben)."]],
       akt:[
         ["Strike: Langschwert","A1","Angriff +4, Reichweite 5 Fuß, ein Ziel. **Graze:** 4 (1W8) Keen-Schaden. **Hit:** 8 (1W8 + 4) Keen-Schaden, und ist das Ziel Prone, nimmt es zusätzlich 4 (1W8) Schaden."],
         ["Strike: Dolch","A1","Angriff +3, Distanz 20/60 Fuß, ein Ziel. **Graze:** 2 (1W4) Keen-Schaden. **Hit:** 5 (1W4 + 3) Keen-Schaden."],
         ["Schildstoß (Kostet 1 Focus)","A1","Der Berserker macht eine Athletics-Probe gegen die körperliche Verteidigung eines großen oder kleineren Charakters im Umkreis von 5 Fuß und wirft ihn bei Erfolg Prone."],
-        ["Berserkerwut (Kostet 2 Focus)","FREI","Der Thrill wallt im Berserker auf. Sein nächster Strike zielt auf jeden Charakter im Umkreis von 5 Fuß und verursacht bei einem Hit zusätzlich 3 (1W6) Schaden."],
+        ["Berserkerwut (Kostet 2 Focus)","FREI","Die Mitreißung wallt im Berserker auf. Sein nächster Strike zielt auf jeden Charakter im Umkreis von 5 Fuß und verursacht bei einem Hit zusätzlich 3 (1W6) Schaden."],
         ["Ausfall (Kostet 1 Focus)","REAKT","Nachdem der Berserker von einem Feind im Umkreis von 5 Fuß angegriffen wurde, verursacht der Berserker dem Angreifer 4 (1W8) Keen-Schaden."]
       ]},
-    {t:"box", h:"Taktik: Thrill Berserker", b:["Ein Thrill Berserker stürzt sich in die Schlacht, unbeirrt von gewaltigen Feinden und sorgfältigen Befestigungen. Er kämpft mit beängstigender Wildheit und bahnt sich mit Berserkerwut und Schildstoß seinen Weg, gleich ob Freund oder Feind im Weg steht."]}
+    {t:"box", h:"Taktik: Mitreißungs-Berserker", b:["Ein Mitreißungs-Berserker stürzt sich in die Schlacht, unbeirrt von gewaltigen Feinden und sorgfältigen Befestigungen. Er kämpft mit beängstigender Wildheit und bahnt sich mit Berserkerwut und Schildstoß seinen Weg, gleich ob Freund oder Feind im Weg steht."]}
   ]},
   { id: "veth", t: "Veth", p: 162, ico: G + "k8-veth", b: [
     "Veth ist ein alethischer Mensch, der Ylts Aufstieg unter Pailiahs Jüngern miterlebte und schwor, bei der Beschaffung der Ehrenklinge zu helfen. Er glaubt unerschütterlich an Ylts Vision für die Zukunft der Eyes of Pala. Veth hat Jahre damit verbracht, einen Kampfstil zu verfeinern, der seine blitzschnellen Reflexe und seine Fähigkeit, Gegner zu lesen, nutzt, und macht ihn selbst in Unterzahl zu einem tödlichen Feind.",

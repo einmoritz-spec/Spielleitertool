@@ -1,9 +1,9 @@
 COS.abs("mb", "metallkuenste", [
   { id: "zink", t: "Zink", ico: "start/metall-zinc", b: [
-    {t:"mkopf", img:"zinc", a:["Entfacht die Gefühle anderer","Rioter · Mental · extern · Pulling"], f:["Speichert geistiges Tempo","Sparker · Kognitiv · rein"], paar:["messing","Messing","brass"]},
+    {t:"mkopf", img:"zinc", a:["Entfacht die Gefühle anderer","Aufwiegler · Mental · extern · Pulling"], f:["Speichert geistiges Tempo","Sparker · Kognitiv · rein"], paar:["messing","Messing","brass"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:210, b:[
-        "Rioter fachen ein Gefühl an, etwa Unbedachtheit auf einem Ball oder Vertrauen in Fremde; die Betroffenen halten es für ihr eigenes. Wie Soother können sie Gefühle nicht wahrnehmen, sondern müssen Menschen lesen.",
+        "Aufwiegler fachen ein Gefühl an, etwa Unbedachtheit auf einem Ball oder Vertrauen in Fremde; die Betroffenen halten es für ihr eigenes. Wie Besänftiger können sie Gefühle nicht wahrnehmen, sondern müssen Menschen lesen.",
         {t:"mkraft", n:"Burn Zinc", akt:"A2", d:"1 Runde · 1 Investitur oder mehr (bis Limit)", b:[
           "Wähle ein Gefühl und eine 10-Fuß-Fläche in Reichweite: Bis Ende deines nächsten Zugs ist es bei allen anderen dort angefacht.",
           "**Unbemerkt:** Allomantie gegen die Spiritual-Defense jedes Ziels; misslingt er, merkt es die Beeinflussung.",

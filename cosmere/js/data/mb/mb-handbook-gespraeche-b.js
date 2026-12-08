@@ -59,10 +59,10 @@ COS.abs("mb", "gespraeche", [
       ["Akua (spielt Delphette)","Oh-oh. Ich gebe 2 Focus aus. Delphette lächelt mit zusammengebissenen Zähnen und macht sich bereit, eine andere Taktik zu versuchen. Wer ist als Nächstes dran?"],
       ["Lucas (spielt Rastes)","Ich habe eine Idee! Du sagtest, Sylveen wirkte ein wenig nervös?"],
       ["SL","Oh, ganz sicher. Sie ist scharfsinnig genug zu merken, dass sie mehr preisgegeben hat, als sie wollte."],
-      ["Lucas (spielt Rastes)","Super! Das kann ich mit etwas dezentem Rioting noch verstärken. Hoffentlich macht das Delphette den Abschluss leichter."],
-      ["SL","Kein Problem. Aber hier sind Obligatoren, und einige davon könnten Sucher sein. Erhöhe die Einsätze und sieh, ob du dein Rioting vor Sylveen verbergen kannst."]
+      ["Lucas (spielt Rastes)","Super! Das kann ich mit etwas dezentem Aufwiegeln noch verstärken. Hoffentlich macht das Delphette den Abschluss leichter."],
+      ["SL","Kein Problem. Aber hier sind Obligatoren, und einige davon könnten Sucher sein. Erhöhe die Einsätze und sieh, ob du dein Aufwiegeln vor Sylveen verbergen kannst."]
     ]},
-    {t:"box", h:"Wurf", b:["Lucas gibt 1 Investitur aus, um Nervosität per Rioting zu schüren. Um das Rioting zu verbergen, würfelt er einen d20 zusammen mit dem Plot Die und erzielt eine 17 auf dem d20 und eine {KOMP} 4 auf dem Plot Die. Er addiert seinen Allomantie-Modifikator von +2 und die +4 vom Plot Die, insgesamt 23. Das ist höher als Sylveens Spiritual Defense, also bemerkt sie nicht, dass sie von emotionaler Allomantie beeinflusst wurde."]},
+    {t:"box", h:"Wurf", b:["Lucas gibt 1 Investitur aus, um Nervosität per Aufwiegeln zu schüren. Um das Aufwiegeln zu verbergen, würfelt er einen d20 zusammen mit dem Plot Die und erzielt eine 17 auf dem d20 und eine {KOMP} 4 auf dem Plot Die. Er addiert seinen Allomantie-Modifikator von +2 und die +4 vom Plot Die, insgesamt 23. Das ist höher als Sylveens Spiritual Defense, also bemerkt sie nicht, dass sie von emotionaler Allomantie beeinflusst wurde."]},
     {t:"glos", sp:1, x:[
       ["SL","Sylveen schwitzt jetzt richtig. Aber mit dieser Complication … ein Obligator scheint sich in eure Richtung zu bewegen."],
       ["Lucas (spielt Rastes)","Das ist mein Stichwort, mich rar zu machen. Rastes entschuldigt sich und steuert auf die Toilette zu."],
@@ -72,7 +72,7 @@ COS.abs("mb", "gespraeche", [
     ]},
     {t:"box", h:"Wurf", b:["Harper würfelt einen d20 und erzielt eine 14. Sie addiert ihren Lore-Modifikator von +5, insgesamt 19. Das ist höher als Sylveens Cognitive Defense (die der SL als DC festgelegt hat). Der SL beschließt, dass Sylveen an dieser Stelle nachgibt."]},
     {t:"glos", sp:1, x:[
-      ["SL","Dank Rastes’ Rioting ist Sylveen bereit, den Köder zu schlucken. Sie gibt keinen Focus aus, um dem Einfluss zu widerstehen, und sagt sogar zu, euch 500 Boxings zu zahlen, wenn die Information ihre Zeit wert ist. Ihr habt sie mit eurem Scheme eingefangen, und euer Gerücht über das Haus Teniert wird sich wie ein Lauffeuer verbreiten. Doch während ihr Sylveen die Einzelheiten erzählt, bemerkt ihr im Hintergrund vielleicht einen verärgert dreinblickenden Obligator, der nach Rastes sucht …"]
+      ["SL","Dank Rastes’ Aufwiegeln ist Sylveen bereit, den Köder zu schlucken. Sie gibt keinen Focus aus, um dem Einfluss zu widerstehen, und sagt sogar zu, euch 500 Boxings zu zahlen, wenn die Information ihre Zeit wert ist. Ihr habt sie mit eurem Scheme eingefangen, und euer Gerücht über das Haus Teniert wird sich wie ein Lauffeuer verbreiten. Doch während ihr Sylveen die Einzelheiten erzählt, bemerkt ihr im Hintergrund vielleicht einen verärgert dreinblickenden Obligator, der nach Rastes sucht …"]
     ]}
   ]}
 ]);

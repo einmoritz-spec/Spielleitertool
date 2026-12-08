@@ -1,6 +1,6 @@
 COS.abs("mb", "metallkuenste", [
   { id: "kupfer", t: "Kupfer", ico: "start/metall-copper", b: [
-    {t:"mkopf", img:"copper", a:["Verbirgt Invested Arts in der Nähe","Smoker / Coppercloud · Mental · intern · Pulling"], f:["Speichert Erinnerungen","Archivist · Kognitiv · rein"], paar:["bronze","Bronze","bronze"]},
+    {t:"mkopf", img:"copper", a:["Verbirgt Invested Arts in der Nähe","Raucher / Coppercloud · Mental · intern · Pulling"], f:["Speichert Erinnerungen","Archivist · Kognitiv · rein"], paar:["bronze","Bronze","bronze"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:190, b:[
         "Eine unsichtbare Wolke verbirgt jede Investitur darin vor Seekern, und wer Kupfer brennt, ist gegen emotionale Allomantie fast immun. Auf anderen Welten stört die Wolke noch mehr, etwa die Rhythmen der Sänger.",
@@ -10,11 +10,11 @@ COS.abs("mb", "metallkuenste", [
           "**Aufrechterhalten:** 1 Investitur als {FREI}."
         ]},
         {t:"box", h:"Copperclouds durchdringen", b:["Ab 6 Investitur wirkt ein Effekt durch die Wolke, auch ohne von ihr zu wissen. Ein Sucher mit 6 Investitur spürt die Wolke und alles Verborgene für den Rest der Szene. Die meisten kommen nie über Limit 5, merken aber, wenn ihre Kräfte seltsam ins Leere gehen."]},
-        "**Kreativ:** Kupfer an- und ausschalten, um Sucher und Soother zu entlarven; die Wolke so legen, dass ein Lockvogel außerhalb brennt und der Hinterhalt verborgen bleibt.",
+        "**Kreativ:** Kupfer an- und ausschalten, um Sucher und Besänftiger zu entlarven; die Wolke so legen, dass ein Lockvogel außerhalb brennt und der Hinterhalt verborgen bleibt.",
         {t:"mtal", h:"Talente", x:[
           {n:"Expanded Coppercloud", akt:"PASSIV", b:"Höchstradius +5 Fuß je Allomantie-Rang."},
           {n:"Reflexive Cover", akt:"REAKT", b:"Bevor jemand eine dir bekannte, durch Wolken blockierbare Fähigkeit nutzt, oder sobald du davon erfährst: 1 Focus, um Kupfer zu brennen."},
-          {n:"Efficient Smoker", akt:"PASSIV", vor:"Allomantie 2+", von:1, b:"Burn Copper hält doppelt so lange; Wolkengröße als {FREI} änderbar. Über beide Talente erreichbar."},
+          {n:"Efficient Raucher", akt:"PASSIV", vor:"Allomantie 2+", von:1, b:"Burn Copper hält doppelt so lange; Wolkengröße als {FREI} änderbar. Über beide Talente erreichbar."},
           {n:"Covert Coordination", akt:"SPEZ", vor:"Stealth 3+", von:1, b:"Bevor ein Verbündeter in deiner Wolke einen Stealth-Test oder einen Test mit höheren Stakes macht: 1 Focus für Vorteil."}
         ]}
       ]}

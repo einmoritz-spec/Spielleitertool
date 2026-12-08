@@ -4,7 +4,7 @@ COS.kap("mb", {
   abschnitte: [
     { id: "purpose", t: "Purpose und Obstacle", p: 281, ico: "gal/mb-handbook/ico-kelsier", b: [
       {t:"bild", src:"gal/mb-handbook/full/s285-broke-kelsier-but-he-survived-01", r:"r"},
-      "Deine Figur wächst nicht nur durch Stufenaufstiege, sondern auch durch persönliche Ziele. Wer sie abschließt, bekommt Belohnungen: mächtige Gegenstände, Beziehungen oder Fähigkeiten. Die Gruppe verfolgt vielleicht ein gemeinsames Vorhaben, aber jedes Ziel und seine Belohnung gehören zu deiner eigenen Geschichte: Eine Figur baut ein Feruchemisches Metalmind, eine andere sucht die Unterstützung eines Patrons in Elendel, eine dritte die Gunst des Ghostblood-Oberhaupts.",
+      "Deine Figur wächst nicht nur durch Stufenaufstiege, sondern auch durch persönliche Ziele. Wer sie abschließt, bekommt Belohnungen: mächtige Gegenstände, Beziehungen oder Fähigkeiten. Die Gruppe verfolgt vielleicht ein gemeinsames Vorhaben, aber jedes Ziel und seine Belohnung gehören zu deiner eigenen Geschichte: Eine Figur baut ein Feruchemisches Metalmind, eine andere sucht die Unterstützung eines Patrons in Elendel, eine dritte die Gunst des Geisterblüter-Oberhaupts.",
       "Hinter allen Zielen stehen zwei Kräfte: das **Purpose**, das dich antreibt, und das **Obstacle**, gegen das du kämpfst. Oft sind sie zwei Seiten einer Medaille: Wer sich aufopfert, um andere zu retten, vergisst sich selbst und brennt aus; wer die Wahrheit sucht, verachtet jene mit anderer Sicht. Beide führen nicht direkt zu Belohnungen, helfen dir aber, Ziele zu wählen, die dazu führen. Du legst sie in Schritt 7 der Charaktererschaffung fest.",
       {t:"spalten", x:[[
         {t:"h4", x:"Purpose"},
@@ -74,7 +74,7 @@ COS.kap("mb", {
       {t:"glos", sp:3, x:[
         ["Hired Muscle", "Die Werkzeuge der Macht ändern sich, ihre Währung nicht: Wer zahlen kann, lässt andere die Drecksarbeit machen. In Ära 1 waren das Hazekiller mit Holzschilden und Knüppeln, in Ära 2 verwegene Desperados mit tödlichen Gewehren. Profil: Auf Tier 1 der Garrisoner- oder Outlaw-Block. Ära 1 mit Holzschild und Knüppel, Ära 2 oft mit Revolver, Jagdgewehr und Messer."],
         ["Guide", "Jemand mit Spezialwissen über eine Region oder obskures Thema, in den Roughs und weit von der Infrastruktur oft überlebenswichtig. Er reist nicht immer mit, sondern tritt auf, wenn du ein passendes Problem hast. Profil: Auf Tier 1 der Commoner-Block mit zusätzlich 3 Skill-Rängen in Perception und Survival."],
-        ["Specialist", "Jeder Job hat besondere Anforderungen: Beim Raub gefährlicher Chemikalien aus einem von Seekern bewachten Tresor helfen Chemiker, Schlossknacker und Smoker. Profil: Auf Tier 1 der Commoner-, Outlaw- oder Rebel-Block mit 2 zusätzlichen Skill-Rängen in einem passenden Skill, eventuell mit einem Allomantie- oder Ferrochemie-Modul (siehe „Adversary Modules“, Kapitel 8 des Mistborn World Guide)."]
+        ["Specialist", "Jeder Job hat besondere Anforderungen: Beim Raub gefährlicher Chemikalien aus einem von Seekern bewachten Tresor helfen Chemiker, Schlossknacker und Raucher. Profil: Auf Tier 1 der Commoner-, Outlaw- oder Rebel-Block mit 2 zusätzlichen Skill-Rängen in einem passenden Skill, eventuell mit einem Allomantie- oder Ferrochemie-Modul (siehe „Adversary Modules“, Kapitel 8 des Mistborn World Guide)."]
       ]}
     ]}
   ]

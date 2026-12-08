@@ -49,7 +49,7 @@ var COS_SET = {
           ["Koalition der Monarchen","Coalition of Monarchs",124],["Jasnah","Jasnah",126],["Kaladin und Brücke Vier","Kaladin and Bridge Four",128],["Schallan","Shallan",130],
           ["Szeth","Szeth",131],["Renarin","Renarin",132],["Lift","Lift",133],["Venli","Venli",134],["Navani","Navani",135]]],
         ["organisationen","Organisationen","Organizations","sl-world-guide",136,[
-          ["Odiums Streitkräfte","Odium’s Forces",136],["Das Diagramm","The Diagram",139],["Ghostbloods","Ghostbloods",140],["Himmelsbrecher","Skybreakers",143],
+          ["Odiums Streitkräfte","Odium’s Forces",136],["Das Diagramm","The Diagram",139],["Geisterblüter","Ghostbloods",140],["Himmelsbrecher","Skybreakers",143],
           ["Söhne der Ehre","Sons of Honor",145],["Weltensänger","Worldsingers",146]]]
       ]},
       {id:"charaktere", t:"Charaktere", bild:"start/sl-charaktere", unter:[
@@ -102,7 +102,7 @@ var COS_SET = {
           ["Kampfszenen bauen","Building Combat Scenes",347],["Abenteuer","Adventures",350],["Kanon und Kontinuität","Canon and Continuity",358],["Der nächste Schritt","The Next Step",366]]],
         ["gegner","Gegner und Bestiarium","Adversaries and Bestiary","sl-world-guide",183,[
           ["Gegner einsetzen","Using Adversaries",183],["Wo man Gegnern begegnet","Where to Encounter Adversaries",184],["Werteblöcke lesen","Reading Stat Blocks",185],["Feuerer","Ardent",187],["Assassine","Assassin",188],["Axthund","Axehound",189],["Bandit","Bandit",190],["Hellherr","Brightlord",191],
-          ["Kluftteufel","Chasmfiend",192],["Chull","Chull",194],["Bürger","Citizen",195],["Kremlingschwarm","Cremling Swarm",197],["Kriminelle","Criminal",198],["Staubbringer","Dustbringer",200],["Die Verschmolzenen","The Fused",204],["Altered One","Altered One",204],["Deepest One","Deepest One",206],["Devastating One","Devastating One",208],["Flowing One","Flowing One",210],["Focused One","Focused One",212],["Heavenly One","Heavenly One",214],["Husked One","Husked One",216],["Magnified One","Magnified One",218],["Masked One","Masked One",220],["Ghostblood","Ghostblood",222],["Wache","Guard",224],["Khornak","Khornak",225],["Larkin","Larkin",226],["Midnight Essence","Midnight Essence",228],["Regal","Regal",230],["Ryshadium","Ryshadium",234],["Diener von Yelig-Nar","Servant of Yelig-Nar",236],["Sprengsel des Schadesmar","Shadesmar Spren",238],["Splitterträger","Shardbearer",240],["Shellmite","Shellmite",243],["Sänger","Singer",244],["Himmelsbrecher","Skybreaker",246],["Sleepless","Sleepless (Aimian)",250],["Soldat","Soldier",252],["Seelengießer-Gelehrter","Soulcaster Savant",256],["Knappe","Squire",258],["Thunderclast","Thunderclast",260],["Whitespine","Whitespine",262],["Yu-nerig","Yu-nerig",264]]],
+          ["Kluftteufel","Chasmfiend",192],["Chull","Chull",194],["Bürger","Citizen",195],["Kremlingschwarm","Cremling Swarm",197],["Kriminelle","Criminal",198],["Staubbringer","Dustbringer",200],["Die Verschmolzenen","The Fused",204],["Altered One","Altered One",204],["Deepest One","Deepest One",206],["Devastating One","Devastating One",208],["Flowing One","Flowing One",210],["Focused One","Focused One",212],["Heavenly One","Heavenly One",214],["Husked One","Husked One",216],["Magnified One","Magnified One",218],["Masked One","Masked One",220],["Geisterblüter","Ghostblood",222],["Wache","Guard",224],["Khornak","Khornak",225],["Larkin","Larkin",226],["Midnight Essence","Midnight Essence",228],["Regal","Regal",230],["Ryshadium","Ryshadium",234],["Diener von Yelig-Nar","Servant of Yelig-Nar",236],["Sprengsel des Schadesmar","Shadesmar Spren",238],["Splitterträger","Shardbearer",240],["Shellmite","Shellmite",243],["Sänger","Singer",244],["Himmelsbrecher","Skybreaker",246],["Sleepless","Sleepless (Aimian)",250],["Soldat","Soldier",252],["Seelengießer-Gelehrter","Soulcaster Savant",256],["Knappe","Squire",258],["Thunderclast","Thunderclast",260],["Whitespine","Whitespine",262],["Yu-nerig","Yu-nerig",264]]],
         ["massenkampf","Massenkämpfe","Mass Warfare","sl-handbook",351],
         ["kampagnen","Kampagnen","Structuring a Campaign","sl-handbook",355,[
           ["Eine Kampagne aufbauen","Structuring a Campaign",355],["Aufstieg vergeben","Awarding Advancement",355],["Start auf höherer Stufe","Starting at Higher Levels",357]]],
@@ -155,7 +155,7 @@ var COS_SET = {
           ["Elant Wager","Elend Venture",116],["Haus Cett","House Cett: Ashweather and Allrianne",118],["Haus Wager","House Venture: Straff and Zane",120],["Kelsier und seine Bande","Kelsier and His Crew",122],
           ["Die Kandra","The Kandra",125],["Marsch","Marsh",126],["Quellion","Quellion",127],["Sazed","Sazed",128],["Stahlministerium","Steel Ministry",129],["Tindwyl","Tindwyl",132],["Vin","Vin",133],["Yomen","Yomen",135]]],
         ["aera2","Ära 2","Allies and Organizations · Era 2","mb-world-guide",136,[
-          ["Elendel-Konstablerei","Elendel Constabulary",136],["Ghostbloods","Ghostbloods",138],["Die Malwish","The Malwish",140],["Marasi Colms","Marasi Colms",141],["MeLaan","MeLaan",143],
+          ["Elendel-Konstablerei","Elendel Constabulary",136],["Geisterblüter","Ghostbloods",138],["Die Malwish","The Malwish",140],["Marasi Colms","Marasi Colms",141],["MeLaan","MeLaan",143],
           ["Ranette","Ranette",144],["ReLuur","ReLuur",145],["Das Set","The Set",146],["Steris Ladrian","Steris Ladrian",149],["Waxillium Ladrian","Waxillium Ladrian",151],["Wayne","Wayne",152]]]
       ]},
       {id:"charaktere", t:"Charaktere", bild:"start/mb-charaktere", unter:[
@@ -234,6 +234,6 @@ var COS_SET = {
 /* Cosmere-weite Themen (klein unten auf der Cosmere-Startseite) */
 var COS_THEMEN = [
   {id:"cosmere", t:"Der Cosmere", quellen:[["sl-world-guide",2,"About the Cosmere"],["mb-world-guide",5,"About the Cosmere"]]},
-  {id:"ghostbloods", t:"Ghostbloods", quellen:[["sl-world-guide",140,"Ghostbloods"],["mb-world-guide",138,"Ghostbloods"]]},
+  {id:"ghostbloods", t:"Geisterblüter", quellen:[["sl-world-guide",140,"Geisterblüter"],["mb-world-guide",138,"Geisterblüter"]]},
   {id:"zwischen", t:"Zwischen den Welten", quellen:[["mb-handbook",374,"Using Content From Other Settings"]]}
 ];

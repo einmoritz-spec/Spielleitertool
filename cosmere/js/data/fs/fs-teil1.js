@@ -106,7 +106,7 @@ FS.reg("teil1", {
       q("a2w", "Wer hat die Nachricht gesandt?", [
         o("Die Kholins, eine ehrenhafte Alethi-Adelsfamilie mit dem König und seinen Beratern.", []),
         o("Die Thanadals, eine intrigante Alethi-Adelsfamilie.", []),
-        o("Die Ghostbloods, eine Geheimorganisation mit sehr findigen und vielseitigen Mitgliedern.", []),
+        o("Die Geisterblüter, eine Geheimorganisation mit sehr findigen und vielseitigen Mitgliedern.", []),
         o("Die Söhne der Ehre, eine Geheimorganisation, die die Vorin-Kirche wieder an die Macht bringen will.", [])
       ]),
       q("a2f", "Was wollen sie von dir?", [

@@ -1,9 +1,9 @@
 COS.abs("mb", "metallkuenste", [
   { id: "messing", t: "Messing", ico: "start/metall-brass", b: [
-    {t:"mkopf", img:"brass", a:["Dämpft die Gefühle anderer","Soother · Mental · extern · Pushing"], f:["Speichert Wärme","Firesoul · Kognitiv · Legierung"], paar:["zink","Zink","zinc"]},
+    {t:"mkopf", img:"brass", a:["Dämpft die Gefühle anderer","Besänftiger · Mental · extern · Pushing"], f:["Speichert Wärme","Firesoul · Kognitiv · Legierung"], paar:["zink","Zink","zinc"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:179, b:[
-        "Soother dämpfen gezielt ein Gefühl der Menschen um sie, etwa Wut in einer aufgebrachten Menge oder die Wachsamkeit eines Torwächters. Die Betroffenen halten ihr Handeln für eigene Entscheidungen. Gefühle wahrnehmen können Soother nicht; das bleibt Menschenkenntnis.",
+        "Besänftiger dämpfen gezielt ein Gefühl der Menschen um sie, etwa Wut in einer aufgebrachten Menge oder die Wachsamkeit eines Torwächters. Die Betroffenen halten ihr Handeln für eigene Entscheidungen. Gefühle wahrnehmen können Besänftiger nicht; das bleibt Menschenkenntnis.",
         {t:"mkraft", n:"Burn Brass", akt:"A2", d:"1 Runde · 1 Investitur oder mehr (bis Limit)", b:[
           "Wähle ein Gefühl und eine 10-Fuß-Fläche in Reichweite: Bis Ende deines nächsten Zugs ist es bei allen anderen dort gedämpft. Wie NSC reagieren, entscheidet die SL.",
           "**Unbemerkt:** Allomantie-Test gegen die Spiritual-Defense jedes Ziels. Misslingt er, merkt das Ziel die Beeinflussung und ahnt vielleicht die Quelle.",
@@ -31,7 +31,7 @@ COS.abs("mb", "metallkuenste", [
         {t:"mtal", h:"Talente", x:[
           {n:"Searing Palm", akt:"A2", b:"Beim Anzapfen: Grapple, Shove oder waffenloser Angriff; bei Erfolg, Treffer oder Graze zusätzlich 1 Metallic-Art-Würfel Energy-Schaden."},
           {n:"Thermal Conduction", akt:"SPEZ", vor:"Ferrochemie 2+", b:"Einmal pro Zug beim Anzapfen nach einer Berührung, auch über Metallwaffen: Energy-Schaden in Höhe deines Ferrochemie-Modifikators."},
-          {n:"Soothing Touch", akt:"SPEZ", vor:"Medicine 2+", von:1, b:"Beim Speichern oder Anzapfen: Ferrochemie-Ränge auf den Recovery-Würfel eines Verbündeten. Verzichtest du in einer Long Rest auf Erholung, verkürzt sich eine vorübergehende Injury eines Verbündeten um Tage = Ränge."},
+          {n:"Besänftigen Touch", akt:"SPEZ", vor:"Medicine 2+", von:1, b:"Beim Speichern oder Anzapfen: Ferrochemie-Ränge auf den Recovery-Würfel eines Verbündeten. Verzichtest du in einer Long Rest auf Erholung, verkürzt sich eine vorübergehende Injury eines Verbündeten um Tage = Ränge."},
           {n:"Numbing Chill", akt:"SPEZ", vor:"Ferrochemie 2+", von:1, b:"Beim Speichern ein Ziel berühren: 2 Focus oder {OPP}, und es ist bis Ende deines nächsten Zugs Diminished [Speed −2]."},
           {n:"Firesoul Adept", akt:"SPEZ", vor:"Ferrochemie 3+", von:2, b:"Bevor etwas geschieht, das Wärme beeinflusst: 1 Focus, um ohne Action Store oder Tap Warmth zu nutzen."},
           {n:"Living Furnace", akt:"SPEZ", von:3, b:"Tap Warmth mit mehreren Ladungen (bis Limit), nur bis Ende deines nächsten Zugs: Hitze in 10 Fuß × Ladungen; am Zugende nimmt jeder darin, auch du, Energy-Schaden = Ferrochemie-Modifikator."}

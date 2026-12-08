@@ -41,11 +41,11 @@ COS.abs("sl", "roshar", [
     {t:"bild", src:"welt/fauna", r:"v"},
     "Neben Menschen und Sängern beherbergt Roschar eine vielfältige Tierwelt. Zu den heimischen Krebstierarten kommen einige Wesen von anderen Welten, die sich an Roschars harte Bedingungen angepasst haben.",
     {t:"dinge", sp:2, x:[
-      {n:"Gemeinsame Merkmale", b:"Um Großstürme zu überstehen, haben die meisten heimischen Tiere Schalen oder Panzer. Diese Krebstiere bilden von Natur aus Gemhearts – je größer das Tier, desto größer der Edelstein in ihm. Gemhearts ermöglichen manchen Arten symbiotische Beziehungen mit Sprengsel. Große Gemhearts sind begehrt (und werden gejagt), denn Menschen nutzen sie als Geld und zum Seelengießen."},
+      {n:"Gemeinsame Merkmale", b:"Um Großstürme zu überstehen, haben die meisten heimischen Tiere Schalen oder Panzer. Diese Krebstiere bilden von Natur aus Edelsteinherzen – je größer das Tier, desto größer der Edelstein in ihm. Edelsteinherzen ermöglichen manchen Arten symbiotische Beziehungen mit Sprengsel. Große Edelsteinherzen sind begehrt (und werden gejagt), denn Menschen nutzen sie als Geld und zum Seelengießen."},
       {n:"Erwachendes Bewusstsein", b:"Die Tiere Roschars können ein eigenes Bewusstsein entwickeln, und mehrere Arten haben das bereits getan, darunter Santhidyn, Tai-na, Kluftteufel, Larkin und Ryshadium-Pferde. Cultivations Gegenwart auf Roschar hat dieses Potenzial verstärkt (siehe „Roschar’s Three Splitter“ in Kapitel 3)."}
     ]},
     {t:"h4", x:"Großschalentiere"},
-    "Roschars krebsartige Megafauna wird als Großschalentiere bezeichnet, Wasser- wie Landbewohner. Sie haben meist kleine Bestände und brauchen ein oder mehrere Verpuppungsstadien, um auszuwachsen. Wegen ihrer Größe tragen sie die größten Gemhearts, und Menschen haben manche Arten ausgerottet.",
+    "Roschars krebsartige Megafauna wird als Großschalentiere bezeichnet, Wasser- wie Landbewohner. Sie haben meist kleine Bestände und brauchen ein oder mehrere Verpuppungsstadien, um auszuwachsen. Wegen ihrer Größe tragen sie die größten Edelsteinherzen, und Menschen haben manche Arten ausgerottet.",
     "Großschalentiere können symbiotische Bindungen mit Lucksprengsel eingehen. Ohne diese Bindungen könnten sich die größten nicht bewegen und würden unter ihrem eigenen Gewicht zerquetscht.",
     {t:"glos", sp:2, x:[
       ["Kluftteufel","Eine der berüchtigtsten Großschalentiere: ein Raubtier, das in den Schluchten der Zerbrochene Ebene lebt."],
@@ -57,7 +57,7 @@ COS.abs("sl", "roshar", [
     {t:"h4", x:"Andere Schalentiere"},
       "Abgesehen von den Großschalentiere sind die meisten heimischen Tiere kleinere Arten mit harter Schale oder biegsamem Panzer.",
       "Zahllose winzige Aasfresser werden als **Kremlinge** zusammengefasst. Sie gelten als Plage und fressen alles von Pflanzen und Aas bis zu lebender Beute.",
-      "Viele größere Krebstiere sind domestiziert oder gelten sogar als Haustiere. **Chulle** sind große Schalentiere, die Karawanen ziehen und andere schwere Arbeit leisten. **Gumfrem** sind Weidetiere, die wegen ihrer Gemhearts gehalten werden, mit denen man Fleisch soulcastet.",
+      "Viele größere Krebstiere sind domestiziert oder gelten sogar als Haustiere. **Chulle** sind große Schalentiere, die Karawanen ziehen und andere schwere Arbeit leisten. **Gumfrem** sind Weidetiere, die wegen ihrer Edelsteinherzen gehalten werden, mit denen man Fleisch soulcastet.",
       "In den Regionen leben noch andere Wildtiere. **Whitespines** sind listige, tödliche und sehr bewegliche Raubtiere. **Axehinds** sind schlanke, vierbeinige Pflanzenfresser mit wenig Panzer; man jagt sie wegen ihres Fleisches, doch sie sind scheu und mit schnellen, kraftvollen Sprüngen schwer zu fangen.",
     {t:"h4", x:"Tiere ohne Schale"},
     "Selten im Vergleich zu den Krebstieren, gibt es doch einige heimische Arten ohne Schale oder Panzer, darunter verschiedene Wasserbewohner (etwa Süß- und Salzwasserfische) und mehrere Landtiere.",
@@ -139,7 +139,7 @@ COS.abs("sl", "roshar", [
     {t:"bild", src:"welt/singer-feuer", r:"r k"},
     "Sprengsel aus Odiums Investitur heißen Leersprengsel. Anders als die meisten Sprengsel behalten sie ihr Denkvermögen im Körperreich auch ohne Nahel-Bond. Manche dienen Odium als vernunftbegabte Agenten, andere ähneln Lesser Sprengsel und können sich mit Sängern binden und ihnen eine Form der Macht verleihen (siehe „Sänger Forms“ in Kapitel 2). Bestimmte Leersprengsel können sich unsichtbar machen, selbst für alle, die vernunftbegabte Sprengsel sonst sehen können.",
     {t:"glos", sp:2, x:[
-      ["Blightsprengsel","Kleine gelbe Miasma-Wölkchen. An das Gemheart eines Sänger gebunden, verleihen sie die Regal-Decayform."],
+      ["Blightsprengsel","Kleine gelbe Miasma-Wölkchen. An das Edelsteinherz eines Sänger gebunden, verleihen sie die Regal-Decayform."],
       ["Chaossprengsel","Meist unsichtbar, hinterlassen unter bestimmten Umständen aber Spuren roter Funken und Blitze."],
       ["Guidesprengsel","Ähneln Windsprengsel, sind aber gelb. Sie können auch winzige Menschengestalten annehmen, die auf Säulen gelben Lichts durch die Luft schreiten."],
       ["Hastesprengsel","Zerrissene violette Insektenflügel, vom Wind umhergewirbelt. Gebunden verleihen sie die Regal-Relayform."],

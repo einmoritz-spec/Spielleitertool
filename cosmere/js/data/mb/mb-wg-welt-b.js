@@ -17,9 +17,9 @@ COS.abs("mb", "scadrial", [
         {img:"tin", n:"Zinn", k:"Zinnauge (Zinnauge)", tg:["intern","ziehend"], b:"Schärft die Sinne des Allomanten."},
         {img:"pewter", n:"Weißblech", k:"Weißblecharm oder Thug (Schläger)", tg:["intern","stoßend"], b:"Steigert Kraft, Geschick und Ausdauer."}]},
       {h:"Mental", m:[
-        {img:"zinc", n:"Zink", k:"Rioter (Aufwiegler)", tg:["extern","ziehend"], b:"Entfacht die Gefühle anderer."},
-        {img:"brass", n:"Messing", k:"Soother (Besänftiger)", tg:["extern","stoßend"], b:"Dämpft die Gefühle anderer."},
-        {img:"copper", n:"Kupfer", k:"Smoker oder Coppercloud (Raucher)", tg:["intern","ziehend"], b:"Verbirgt Allomantie in einem Umkreis und schützt vor Zink und Messing."},
+        {img:"zinc", n:"Zink", k:"Aufwiegler (Aufwiegler)", tg:["extern","ziehend"], b:"Entfacht die Gefühle anderer."},
+        {img:"brass", n:"Messing", k:"Besänftiger (Besänftiger)", tg:["extern","stoßend"], b:"Dämpft die Gefühle anderer."},
+        {img:"copper", n:"Kupfer", k:"Raucher oder Coppercloud (Raucher)", tg:["intern","ziehend"], b:"Verbirgt Allomantie in einem Umkreis und schützt vor Zink und Messing."},
         {img:"bronze", n:"Bronze", k:"Sucher (Sucher)", tg:["intern","stoßend"], b:"Spürt den Einsatz von Allomantie auf, mit Übung sogar die Art des Metalls."}]},
       {h:"Zeitlich", m:[
         {img:"cadmium", n:"Cadmium", k:"Pulser", tg:["extern","ziehend"], era:2, b:"Schafft eine Blase verlangsamter Zeit um den Allomanten."},

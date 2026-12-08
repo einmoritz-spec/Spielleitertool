@@ -32,7 +32,7 @@ COS.kap("mb", { id: "gegner", buch: "mb-world-guide", en: "Adversaries", de: "Ge
       "Ein Agent des Sets hat von der Gruppe gehört und versucht, einen SC zu entführen.",
       "Eine entflohene hämalurgische Chimäre stürmt blutgierig in den Raum.",
       "Ein Detektiv der Konstablerei hält die SC an, um sie zu einer laufenden Ermittlung zu befragen.",
-      "Ein Ghostblood nimmt Kontakt auf und bietet einen Informationstausch an.",
+      "Ein Geisterblüter nimmt Kontakt auf und bietet einen Informationstausch an.",
       "Ein Hochstapler versucht, die SC um ihr Vermögen zu bringen.",
       "Ein Gesellschaftslöwe bietet eine Einladung zu einem Fest der feinen Gesellschaft – wenn es sich für ihn lohnt."
     ]},
@@ -100,7 +100,7 @@ COS.kap("mb", { id: "gegner", buch: "mb-world-guide", en: "Adversaries", de: "Ge
         ["Geschoss umlenken (Kostet 1 Investitur)","REAKT","Bevor ein Verbündeter in 160 Fuß mit einem Metallgeschoss angegriffen wird, das der Agent mit Burn Iron spürt, wird der Agent zum Ziel des Angriffs."],
         ["Reflexhaftes Bluten","REAKT","Bevor der Agent auf 0 Gesundheit fällt oder eine Verletzung erleidet, kann er Tap Health als {REAKT} nutzen. Dann fällt er nur auf 1 Gesundheit und/oder erleidet keine Verletzung und erhält die Wirkung von Tap Health. (Zapft er schon, erhält er nur die übliche Heilung pro Zug.)"]]},
     {t:"leute", x:[
-      {n:"Rangordnung", b:"Das Set hat sechs Führungsränge: Zyklus, Reihe, Anzug, Sequenz, Serie und der Schlüssel (siehe „Das Set“ in Kapitel 5). Der Werteblock passt zu ranghöheren Agenten; die Module am Ende des Kapitels sorgen für Abwechslung. Für niedere Ränge eignen sich Werteblöcke mit gewöhnlichen Fähigkeiten wie Ghostblood oder Gesellschaftslöwe, für angeheuerte Muskeln Schläger und Leibwächter."},
+      {n:"Rangordnung", b:"Das Set hat sechs Führungsränge: Zyklus, Reihe, Anzug, Sequenz, Serie und der Schlüssel (siehe „Das Set“ in Kapitel 5). Der Werteblock passt zu ranghöheren Agenten; die Module am Ende des Kapitels sorgen für Abwechslung. Für niedere Ränge eignen sich Werteblöcke mit gewöhnlichen Fähigkeiten wie Geisterblüter oder Gesellschaftslöwe, für angeheuerte Muskeln Schläger und Leibwächter."},
       {n:"Taktik", b:"Getrieben, Autonomy zu beeindrucken, ist der Agent kühn und furchtlos. Er fängt mit Geschoss umlenken Treffer für Verbündete ab und sinkt gern unter halbe Gesundheit, um Selbstvertrauen zu nutzen – Tap Health hält ihn am Leben. Mit Ironpull beherrscht er das Feld und wählt je nach Position Messer oder Revolver; stehen Feinde günstig beisammen, räumt eine Granate auf."}
     ]}
   ]},

@@ -55,7 +55,7 @@ COS.abs("mb", "gegner", [
     {t:"modul", id:"f-weissblech", m:"pewter", c:"#8a95a3", n:"Weißblech", k:"Brute", b:"Brutes speichern Muskelmasse und Kraft in ihrem Weißblechmind.", emp:"Leibwächter, Schläger, Gesetzeshüter",
       merk:[MM("Weißblechmind", "Kraft", "Brute")],
       akt:[["Tap Strength (Kostet 1 Ladung)","A1","Bis Szenenende Enhanced [Strength +2] und Vorteil auf Nicht-Angriffs-Proben mit Strength; bei Nahkampf-Waffenangriffen darf er den Metallkunst-Würfel statt seines Schadenswürfels nutzen."]]},
-    {t:"modul", id:"f-stahl", m:"steel", c:"#9cc3ea", n:"Stahl", k:"Steelrunner", b:"Steelrunner speichern körperliche Schnelligkeit in ihrem Stahlmind.", emp:"Ghostblood, Malwischer Pilot",
+    {t:"modul", id:"f-stahl", m:"steel", c:"#9cc3ea", n:"Stahl", k:"Steelrunner", b:"Steelrunner speichern körperliche Schnelligkeit in ihrem Stahlmind.", emp:"Geisterblüter, Malwischer Pilot",
       merk:[MM("Stahlmind", "Schnelligkeit", "Steelrunner"), ["Schnelle Reflexe", "**Tier 2+** " + RE]],
       akt:[["Tap Speed (Kostet 1 Ladung)","A1","Bis Szenenende Enhanced [Speed +2]; einmal pro Zug Move als {FREI}."]]},
     {t:"modul", id:"f-zinn", m:"tin", c:"#cfd8dc", n:"Zinn", k:"Windwhisperer", b:"Windwhisperer speichern ihre Sinne in ihrem Zinnmind.", emp:"Detektiv, Hochstapler, Gesellschaftslöwe",

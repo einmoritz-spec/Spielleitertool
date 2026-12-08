@@ -22,8 +22,8 @@ COS.abs("mb", "metallgeborene", [
     "Wenn du dich von den Mistborn-Romanen inspirieren lassen möchtest, bieten sich die folgenden ikonischen Nebelinge an – gib einem vorgeschlagenen Build dann durch eigenen Hintergrund und eigene Persönlichkeit eine persönliche Note.",
     {t:"raster", sp:2, x:[
       {t:"karte", n:"Edgard „Breeze“ Ladrian", k:"Messing-Allomantie", b:[
-        "Als wichtiges Mitglied von Kelsiers Diebescrew ist Breeze vielleicht der geschickteste Soother der Welt. Es heißt, seine Allomantische Berührung sei so subtil, dass selbst die aufmerksamsten Ziele seine Gefühlsmanipulation kaum bemerken. Breeze liest Menschen außergewöhnlich gut, und sein tiefes Verständnis ihrer Gefühle erlaubt ihm, nur die Emotionen zu Besänftigen, die sie nicht bemerken.",
-        "**Einen Soother-Berater bauen.** Wähle menschliche Abstammung und die Cultural-Expertisen High Society und Underworld. Beginne mit hohem Awareness und Willpower. Zusätzlich zum Allomantie-Skill-Rang aus Nebeling steckst du je 2 Ränge in Insight und Persuasion.",
+        "Als wichtiges Mitglied von Kelsiers Diebescrew ist Breeze vielleicht der geschickteste Besänftiger der Welt. Es heißt, seine Allomantische Berührung sei so subtil, dass selbst die aufmerksamsten Ziele seine Gefühlsmanipulation kaum bemerken. Breeze liest Menschen außergewöhnlich gut, und sein tiefes Verständnis ihrer Gefühle erlaubt ihm, nur die Emotionen zu Besänftigen, die sie nicht bemerken.",
+        "**Einen Besänftiger-Berater bauen.** Wähle menschliche Abstammung und die Cultural-Expertisen High Society und Underworld. Beginne mit hohem Awareness und Willpower. Zusätzlich zum Allomantie-Skill-Rang aus Nebeling steckst du je 2 Ränge in Insight und Persuasion.",
         "Wähle mit deinem Talent Nebeling Snap (Nebeling Key) Messing-Allomantie. Wähle dank deiner menschlichen Abstammung das Talent Rousing Presence (Envoy Key) im Envoy-Pfad. Wähle schließlich die Startausrüstung Noble.",
         "Priorisiere beim Levelaufstieg Talente der Messing-Allomantie. Erwäge außerdem das Nebeling-Talent Powerhouse sowie Talente aus den Envoy-Spezialisierungen Grifter, Mentor und Politico."
       ]},
@@ -88,7 +88,7 @@ COS.abs("mb", "metallgeborene", [
     ]},
     {t:"box", h:"Deine Nebeling-Kraft auswürfeln", b:[
       "Manche Spieler bestimmen die Allomantische Kraft ihres Charakters gern zufällig, wie im früheren Kasten „Deinen Metalborn-Pfad auswürfeln“ beschrieben. Würfle dazu auf der Tabelle Entdeckung einer Allomantie; ist dieses Metall in deiner Ära nicht verfügbar, würfle neu.",
-      {t:"tbl", w:1, h:"Entdeckung einer Allomantie", head:["W20","Kraft","Nebeling-Name","W20","Kraft","Nebeling-Name"], rows:[["1–2", "Eisen", "Lurcher", "13", "Chrom*", "Leecher"], ["3–4", "Stahl", "Münzwerfer", "14", "Nicrosil*", "Nicroburst"], ["5–6", "Zinn", "Zinnauge", "15", "Aluminium†", "Aluminum Gnat/Void"], ["7–8", "Pewter", "Pewterarm/Thug", "16", "Duralumin†", "Duralumin Gnat"], ["9", "Zink", "Rioter", "17", "Cadmium*", "Pulser"], ["10", "Messing", "Soother", "18", "Bendalloy*", "Slider"], ["11", "Kupfer", "Smoker/Coppercloud", "19", "Gold†", "Augur"], ["12", "Bronze", "Sucher", "20", "Elektrum†", "Oracle"]]},
+      {t:"tbl", w:1, h:"Entdeckung einer Allomantie", head:["W20","Kraft","Nebeling-Name","W20","Kraft","Nebeling-Name"], rows:[["1–2", "Eisen", "Lurcher", "13", "Chrom*", "Leecher"], ["3–4", "Stahl", "Münzwerfer", "14", "Nicrosil*", "Nicroburst"], ["5–6", "Zinn", "Zinnauge", "15", "Aluminium†", "Aluminum Gnat/Void"], ["7–8", "Pewter", "Pewterarm/Thug", "16", "Duralumin†", "Duralumin Gnat"], ["9", "Zink", "Aufwiegler", "17", "Cadmium*", "Pulser"], ["10", "Messing", "Besänftiger", "18", "Bendalloy*", "Slider"], ["11", "Kupfer", "Raucher/Kupferwolke", "19", "Gold†", "Augur"], ["12", "Bronze", "Sucher", "20", "Elektrum†", "Oracle"]]},
       "*Nur in Ära 2 verfügbar. †Nur gegen Ende von Ära 1 oder in Ära 2 verfügbar."
     ]}
   ]}

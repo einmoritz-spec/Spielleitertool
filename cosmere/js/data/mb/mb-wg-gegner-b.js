@@ -38,22 +38,22 @@ COS.abs("mb", "gegner", [
         ["Salve (Kostet 2 Focus)","REAKT","Trifft ein verbündeter Garnisonssoldat in 10 Fuß ein Ziel mit einem Fernangriff, kann dieser Soldat sofort einen Fernangriff gegen ein anderes Ziel in 5 Fuß um das erste ablegen."]]},
     {t:"leute", x:[{n:"Taktik", b:"Entschlossen und effizient: Garnisonssoldaten bündeln ihr Feuer auf einen starken Feind oder verteilen mit Salve den Schaden auf mehrere schwächere. Das Seitschwert erlaubt Stellungswechsel und Halten der Linie. Sie arbeiten im Verbund, lassen niemanden zurück und suchen gemeinsamen Sieg statt persönlichen Ruhm."}]}
   ]},
-  { id: "ghostblood", t: "Ghostblood {ERA2}", p: 231, ico: G + "ico-g8-ghostblood", b: [
-    {t:"figur", lage:"f", img:I + "s234-adversaries-ghostblood-tactics-01", k:"Tier 3 · Rival · Ära 2", auf:"Die Ghostbloods, im ganzen Cosmere zu finden, sind eine geheime scadrianische Organisation zum Schutz Scadrials (siehe „Ghostbloods“ in Kapitel 5). Ihre Mitglieder bringen eine erstaunliche Vielfalt an Fähigkeiten mit und dienen als Spione, Sprachkundige, Erfinder, Chemiker, Kämpfer und mehr.",
-      v:[["mb/figuren/aera2/ghostbloods","Ghostbloods"],["mb/figuren/aera1/kelsier","Kelsier"]]},
-    {t:"gegner", id:"ghostblood", n:"Ghostblood", tier:3, rolle:"Rival", typ:"Mittelgroßer Humanoid",
+  { id: "ghostblood", t: "Geisterblüter {ERA2}", p: 231, ico: G + "ico-g8-ghostblood", b: [
+    {t:"figur", lage:"f", img:I + "s234-adversaries-ghostblood-tactics-01", k:"Tier 3 · Rival · Ära 2", auf:"Die Geisterblüter, im ganzen Cosmere zu finden, sind eine geheime scadrianische Organisation zum Schutz Scadrials (siehe „Geisterblüter“ in Kapitel 5). Ihre Mitglieder bringen eine erstaunliche Vielfalt an Fähigkeiten mit und dienen als Spione, Sprachkundige, Erfinder, Chemiker, Kämpfer und mehr.",
+      v:[["mb/figuren/aera2/ghostbloods","Geisterblüter"],["mb/figuren/aera1/kelsier","Kelsier"]]},
+    {t:"gegner", id:"ghostblood", n:"Geisterblüter", tier:3, rolle:"Rival", typ:"Mittelgroßer Humanoid",
       att:{str:3,spd:5,int:2,wil:4,awa:3,pre:4}, def:{phy:18,cog:16,spi:17}, hp:"60 (48–72)", focus:6, inv:0, move:"40 Fuß", senses:"20 Fuß (Sicht)",
       fk:{k:"Agility +9, Light Weaponry +9, Stealth +8", g:"Deduction +6, Discipline +7, Intimidation +8", s:"Deception +8, Insight +7, Leadership +7, Perception +7"},
       merk:[["Gegen Gift gefeit","Vorteil auf Proben, Giftwirkungen zu widerstehen; eingehender Vital-Schaden sinkt um 2."],
         ["Spezialisierte Fähigkeiten","Vorteil auf Proben zu Infiltration und rosharanischen Fabrialen."],
-        ["Einen Schritt voraus","Ist der Ghostblood zu Szenenbeginn nicht Surprised, legt er eine Agility-Probe gegen die Spiritual-Verteidigung des wahrnehmbaren Feindes mit der höchsten ab. Bei Erfolg nutzt er {A2} vor der ersten Runde; bei Misserfolg oder ohne wahrnehmbaren Feind bewegt er sich vor der ersten Runde bis zu seiner Bewegungsrate (ohne Aktion)."]],
+        ["Einen Schritt voraus","Ist der Geisterblüter zu Szenenbeginn nicht Surprised, legt er eine Agility-Probe gegen die Spiritual-Verteidigung des wahrnehmbaren Feindes mit der höchsten ab. Bei Erfolg nutzt er {A2} vor der ersten Runde; bei Misserfolg oder ohne wahrnehmbaren Feind bewegt er sich vor der ersten Runde bis zu seiner Bewegungsrate (ohne Aktion)."]],
       akt:[["Strike: Aluminiummesser","A1","Angriff +9, Reichweite 5 Fuß oder Distanz 20/60 Fuß, 1W4 + 9 Keen-Schaden. Bei einem Treffer kann er 1 Focus ausgeben, damit das Ziel Afflicted [1W4 Vital] ist, bis es mindestens 1 Gesundheit zurückgewinnt."],
         ["Strike: Revolver (Aluminiumkugeln)","A1","Angriff +9, Distanz 20/80 Fuß, 1W6 + 9 Keen-Schaden. Pierce: Dieser Schaden wird nicht durch Deflect gesenkt. Loaded [6]: Nachladen als {A1}."],
         ["Schwäche ausnutzen","A3","Er nutzt einen seiner Strikes gegen ein Afflicted-Ziel mit Vorteil. Bei einem Treffer erleidet das Ziel zusätzlich 4W10 Vital-Schaden."],
-        ["Furchteinflößende Gegenwart (Kostet 1 Focus)","REAKT","Bevor ein beeinflussbarer Feind in 30 Fuß Focus ausgibt, erhöht der Ghostblood diese Kosten um 1."]]},
+        ["Furchteinflößende Gegenwart (Kostet 1 Focus)","REAKT","Bevor ein beeinflussbarer Feind in 30 Fuß Focus ausgibt, erhöht der Geisterblüter diese Kosten um 1."]]},
     {t:"leute", x:[
-      {n:"In einer Kampagne", b:"Um die Bandbreite der Mitglieder darzustellen, lassen sich Merkmale und Aktionen anpassen – die Spezialisierung auf rosharanische Fabriale etwa durch Kultur oder Technik einer anderen Welt ersetzen. Manche scadrianischen Ghostbloods beherrschen eine Metallkunst (siehe Gegner-Module), Ghostbloods anderer Welten nutzen vielleicht Module aus anderen Weltenbüchern des Cosmere RPG."},
-      {n:"Taktik", b:"Ein Ghostblood schmiedet kluge Pläne, die in dramatische Aktionen münden; seine Furchteinflößende Gegenwart macht ihn in jeder Szene gefährlich. Im Kampf ergreift er mit Einen Schritt voraus die Initiative, vergiftet mit dem Aluminiummesser und richtet dann mit Schwäche ausnutzen großen Schaden an."}
+      {n:"In einer Kampagne", b:"Um die Bandbreite der Mitglieder darzustellen, lassen sich Merkmale und Aktionen anpassen – die Spezialisierung auf rosharanische Fabriale etwa durch Kultur oder Technik einer anderen Welt ersetzen. Manche scadrianischen Geisterblüter beherrschen eine Metallkunst (siehe Gegner-Module), Geisterblüter anderer Welten nutzen vielleicht Module aus anderen Weltenbüchern des Cosmere RPG."},
+      {n:"Taktik", b:"Ein Geisterblüter schmiedet kluge Pläne, die in dramatische Aktionen münden; seine Furchteinflößende Gegenwart macht ihn in jeder Szene gefährlich. Im Kampf ergreift er mit Einen Schritt voraus die Initiative, vergiftet mit dem Aluminiummesser und richtet dann mit Schwäche ausnutzen großen Schaden an."}
     ]}
   ]},
   { id: "hazekiller", t: "Hazekiller", p: 232, ico: G + "ico-g8-hazekiller", b: [

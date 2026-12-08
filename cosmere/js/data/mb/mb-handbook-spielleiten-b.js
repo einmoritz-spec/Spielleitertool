@@ -101,7 +101,7 @@ COS.abs("mb", "spielleiten", [
       {n:"Hazekiller", b:"Feinde, die Metalborn-Fähigkeiten vorhersehen und kontern. Sie sollten taktisch handeln und Momente nutzen, in denen Metalborn knapp an Ressourcen sind."},
       {n:"Andere Metalborn", b:"Zusammenarbeitende Gruppen sind einprägsam: Chromium- und Nicrosil-Nebelinge offensiv, Bronze-Nebelinge defensiv, in Era 1 auch Mistborn oder Feruchemisten im Verbund."},
       {n:"Ressourcen entziehen", b:"Schnell und störend: Mit Complications stehlen Gegner Metallgeister oder zerstören Fläschchen. Das frustriert, also sparsam nutzen."},
-      {n:"Weißer Sand", b:"Meist tiefschwarz, wird er bei Kontakt mit Investitur weiß und verrät so manche Metalborn-Kräfte, besonders in angespannten Momenten. Fremdweltler und Ghostbloods haben möglicherweise Zugang."}
+      {n:"Weißer Sand", b:"Meist tiefschwarz, wird er bei Kontakt mit Investitur weiß und verrät so manche Metalborn-Kräfte, besonders in angespannten Momenten. Fremdweltler und Geisterblüter haben möglicherweise Zugang."}
     ]},
     "Setze diese Mittel hin und wieder ein, aber nicht ständig, sonst leidet der Spaß. Statt nur die Schwierigkeit zu erhöhen, gestalte Begegnungen, die sich nicht mit roher Gewalt lösen lassen: Intrigen, Rätsel und größere Verantwortung fordern die SC ebenfalls."
   ]}

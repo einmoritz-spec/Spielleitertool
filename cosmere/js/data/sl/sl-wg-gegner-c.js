@@ -1,7 +1,7 @@
 COS.abs("sl", "gegner", [
   { id: "fused", t: "Die Verschmolzenen", p: 204, b: [
     "Die Verschmolzenen sind die Seelen uralter Sänger, die die Körper lebender Sänger an sich reißen und während der Wüstwerdungen über Roschar wandeln. Die neun Brands der Verschmolzenen beherrschen jeweils eine Woge. Mit Leerlicht können sie sich selbst heilen – ähnlich wie Strahlende Ritter sich mit Sturmlicht heilen –, was sie zu mächtigen Gegnern macht.",
-    "Ihr Wirtskörper lässt sich auf übliche Weise töten, doch ihre Seele kann beim nächsten Ewigsturm einen neuen Wirt beanspruchen. Dazu übernehmen sie einen willigen Sänger, der sein Gemheart für ein Sprengsel geöffnet hat. Eine Verschmolzene-Seele endgültig zu besiegen gelingt nur mit Waffen oder Mitteln, die ein unsterbliches Wesen töten oder einsperren können, etwa dem Schwert Nightblood.",
+    "Ihr Wirtskörper lässt sich auf übliche Weise töten, doch ihre Seele kann beim nächsten Ewigsturm einen neuen Wirt beanspruchen. Dazu übernehmen sie einen willigen Sänger, der sein Edelsteinherz für ein Sprengsel geöffnet hat. Eine Verschmolzene-Seele endgültig zu besiegen gelingt nur mit Waffen oder Mitteln, die ein unsterbliches Wesen töten oder einsperren können, etwa dem Schwert Nightblood.",
     {t:"box", h:"Im Spiel", b:["Alle Verschmolzene im Bestiarium haben Regenerate als freie Aktion. Sie funktioniert auch bewusstlos oder wenn sonst keine Aktionen möglich sind, und sie kostet Investitur. Eine Opportunity gegen eine Verschmolzene sperrt meist genau diese Fähigkeiten."]}
   ]},
   { id: "altered", t: "Altered One", p: 204, b: [

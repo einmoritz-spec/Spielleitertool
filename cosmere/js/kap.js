@@ -517,11 +517,20 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     hrSel(d.querySelector(".hrl button"));
   };
   /* Geschichte: Übersicht als leuchtender Zeitstrahl, Daten kommen aus den Abschnitten selbst */
-  function zsDaten(a){
-    var img = "", txt = "", ms = [];
+  function zsDaten(a){ if(!window.__zsUsed || window.__zsK !== window.__kapK || window.__zsN !== location.hash){ window.__zsUsed = {}; window.__zsMemo = {}; window.__zsK = window.__kapK; window.__zsN = location.hash; }
+    if(window.__zsMemo[a.id]) return window.__zsMemo[a.id];
+    var img = "", txt = "", ms = [], kand = [];
+    (function such(arr){ if(!Array.isArray(arr)) return; arr.forEach(function(x){ if(!x || typeof x !== "object") return;
+      if(x.t === "bild" && x.src) kand.push(x.src); if(x.t === "figur" && x.img) kand.push(x.img); if(x.t === "band" && x.x) x.x.forEach(function(s){ kand.push(s); });
+      if(x.b) such(x.b); if(Array.isArray(x.x)) x.x.forEach(function(o){ if(o && o.img) kand.push(o.img); }); }); })(a.b);
+    img = bestesQuer(kand);
+    if((!img || !(function(m){ return m && m[0] / m[1] >= 1.2; })(masse(img))) && a.p && window.abschnittBilder){
+      var gb = abschnittBilder(window.__kapBuch, a.p, a.p + 3, "").filter(function(o){ return o.r >= 1.2 && o.w * o.h > 250000; }).map(function(o){ return o.gross.replace(/^img\//, "").replace(/\.webp$/, ""); });
+      var andere = JSON.stringify((window.__kapK.abschnitte || []).filter(function(x){ return x !== a; }));
+      if(gb.length){ var U0 = window.__zsUsed || {}; var DUP = window.COS_BILDDUP || {}, GA = {}; Object.keys(DUP).forEach(function(n){ if(andere.indexOf(n.split("/").pop()) >= 0 || U0[n]) GA[DUP[n]] = 1; });
+        gb = gb.filter(function(s){ var n = s.split("/").pop(), g = DUP[n]; return !U0[s] && andere.indexOf(n) < 0 && !(g && GA[g]); }); if(gb.length) img = bestesQuer(gb); } }
+    if(window.__zsUsed && img){ window.__zsUsed[img] = 1; var D0 = window.COS_BILDDUP || {}, g0 = D0[img.split("/").pop()] || D0[img]; if(g0) Object.keys(D0).forEach(function(n){ if(D0[n] === g0) window.__zsUsed[n] = 1; }); }
     (a.b || []).forEach(function(x){
-      if(x && x.t === "bild" && !img) img = x.src;
-      if(x && x.t === "figur" && x.img && !img) img = x.img;
       if(x && x.t === "figur" && x.auf && !txt) txt = x.auf;
       if(typeof x === "string" && x.length > 70 && !txt) txt = x;
       if(x && x.t === "h4") ms.push(x.x);
@@ -529,11 +538,14 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     if(!img && a.p && window.abschnittBilder){ var fb = abschnittBilder(window.__kapBuch, a.p, a.p + 2, ""); if(fb[0]) img = fb[0].gross.replace(/^img\//, "").replace(/\.webp$/, ""); }
     var era = (a.t.match(/\{ERA(\d)\}/) || [])[1];
     var satz = txt.replace(/^\*\*[^*]+\*\*\s*/, "").replace(/\*\*/g, "").match(/^.*?[.!?](?=\s|$)/);
-    return {id:a.id, t:a.t.replace(/ ?\{ERA\d\}/g, ""), img:img, txt:satz ? satz[0] : txt, ms:ms, era:era, p:a.p};
+    return (window.__zsMemo[a.id] = {id:a.id, t:a.t.replace(/ ?\{ERA\d\}/g, ""), img:img, txt:satz ? satz[0] : txt, ms:ms, era:era, p:a.p});
   }
+  /* aus mehreren Bildern eines Abschnitts das beste Querformat wählen (sonst das erste) */
+  function masse(s){ var M = window.COS_MASSE || {}; if(M[s]) return M[s]; var g = s.match(/^gal\/([^/]+)\/full\/(.+)$/); if(g){ var L = (window.COS_BILDER || {})[g[1]] || []; for(var i = 0; i < L.length; i++) if(L[i][0] === g[2]) return [L[i][1], L[i][2]]; } return null; }
+  function bestesQuer(K){ var U = window.__zsUsed || {}; var K2 = K.filter(function(s){ return !U[s]; }); if(K2.length) K = K2; if(!K.length) return ""; var best = "", bw = 0; K.forEach(function(s){ var m = masse(s); if(m && m[0] / m[1] >= 1.2 && m[0] * m[1] > bw){ bw = m[0] * m[1]; best = s; } }); return best || K[0]; }
   var ROEM = ["I","II","III","IV","V","VI","VII","VIII","IX","X"];
   function zeitstrahl(b){
-    var K = window.__kapK, L = K.abschnitte.filter(function(a){ return !a.voll; }).map(zsDaten);
+    var K = window.__kapK, L = K.abschnitte.filter(function(a){ return !a.voll; }).map(function(a){ return zsDaten(a); });
     var I = L[0], R = L.slice(1);
     var h = '<div class="zs"><div class="zsk" onclick="kapZu(\'' + I.id + '\')">' + (I.img ? '<div class="zskb" style="background-image:url(img/' + I.img + '.webp)"></div>' : "") +
       '<div class="zskt"><em>' + esc(b.en) + '</em><h1>' + esc(b.h) + '</h1><p>' + inl(I.txt) + '</p><span class="zsw">' + esc(I.t) + ' ›</span></div></div><div class="zsl"><i class="zsg"></i>';
@@ -550,7 +562,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var KO = K.id === "kosmologie", SP = /^schauplaetze/.test(K.id), OG = K.id === "organisationen";
     var b = document.body, mb = location.hash.indexOf("#mb/") === 0;
     b.classList.add("th", "gs"); if(KO) b.classList.add("ks"); if(SP) b.classList.add("rs2"); if(OG){ b.classList.add("dosb"); b.style.setProperty("--mcr", "214,170,100"); b.style.setProperty("--mcr2", "200,60,50"); } b.style.setProperty("--mcr", mb ? "214,120,82" : "226,197,138"); b.style.setProperty("--mcr2", mb ? "190,190,200" : "150,190,255");
-    var D = K.abschnitte.filter(function(a){ return !a.voll; }).map(zsDaten);
+    var D = K.abschnitte.filter(function(a){ return !a.voll; }).map(function(a){ return zsDaten(a); });
     if(document.querySelector(".ds")){ b.style.setProperty("--mta", "url(img/" + D[0].img + ".webp)"); return; }
     if(document.querySelector(".rf")){ b.style.setProperty("--mta", "url(img/" + D[0].img + ".webp)"); var io3 = new IntersectionObserver(function(E){ E.forEach(function(e){ if(e.isIntersecting) e.target.classList.add("da"); }); }, {rootMargin:"0px 0px -10% 0px"}); [].forEach.call(document.querySelectorAll(".rfp"), function(p){ io3.observe(p); }); return; }
     var sk = document.querySelector(".skk");
@@ -656,7 +668,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   };
   /* Kosmologie: Sternenkarte – Adonalsium in der Mitte, die Abschnitte kreisen als Himmelskörper */
   function sternkarte(b){
-    var K = window.__kapK, L = K.abschnitte.filter(function(a){ return !a.voll; }).map(zsDaten), Z = L[0], R = L.slice(1);
+    var K = window.__kapK, L = K.abschnitte.filter(function(a){ return !a.voll; }).map(function(a){ return zsDaten(a); }), Z = L[0], R = L.slice(1);
     window.__skL = L;
     var innen = R.slice(0, 3), aussen = R.slice(3);
     function ring(arr, cls){ return '<div class="skr ' + cls + '">' + arr.map(function(d, i){ var a = Math.round(360 * i / arr.length + (cls === "o" ? 30 : 0));
@@ -671,11 +683,12 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var c = r.querySelector(".skc"); c.classList.remove("wechsel"); void c.offsetWidth; c.classList.add("wechsel");
     c.querySelector(".skcb").style.backgroundImage = d.img ? "url(img/" + d.img + ".webp)" : "none";
     c.querySelector("b").innerHTML = (d.era ? '<span class="era e' + d.era + '">Ära ' + d.era + "</span> " : "") + inl(d.t); c.querySelector("p").innerHTML = inl(d.txt);
+    bildFit(c);
     c.querySelector(".skcz").onclick = function(){ kapZu(d.id); };
   };
   /* Schauplätze: Reiseführer mit Panorama-Postkarten */
   function reise(b){
-    var K = window.__kapK, L = K.abschnitte.filter(function(a){ return !a.voll; }).map(zsDaten), I = L[0], R = L.slice(1);
+    var K = window.__kapK, L = K.abschnitte.filter(function(a){ return !a.voll; }).map(function(a){ return zsDaten(a); }), I = L[0], R = L.slice(1);
     var h = '<div class="rf"><div class="rfk" onclick="kapZu(\'' + I.id + '\')"' + (I.img ? ' style="background-image:url(img/' + I.img + '.webp)"' : "") + '><div class="rfkt"><em>' + esc(b.en) + '</em><h1>' + esc(b.h) + '</h1><p>' + inl(I.txt) + '</p><span>' + inl(I.t) + ' ›</span></div></div><div class="rfl">';
     h += R.map(function(d, i){ return '<a class="rfp' + (i % 2 ? " r" : "") + '" onclick="kapZu(\'' + d.id + '\')"><span class="rfb"' + (d.img ? ' style="background-image:url(img/' + d.img + '.webp)"' : "") + '></span>' +
       '<span class="rft"><span class="rfs"><i>' + (d.era ? "Ära " + d.era : ("0" + (i + 1)).slice(-2)) + '</i></span><b>' + inl(d.t) + '</b><span class="rfx">' + inl(d.txt) + '</span>' + (d.ms.length ? '<span class="rfm">' + d.ms.slice(0, 6).map(function(m){ return "<i>" + inl(m) + "</i>"; }).join("") + "</span>" : "") + '<span class="rfw">Reiseziel ansehen ›</span></span></a>'; }).join("");
@@ -709,7 +722,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   var DOSA = {odium:"Odium|Fused|Voidbringer", diagramm:"Diagramm|Diagram|Taravangian", ghostbloods:"Ghostblood", himmelsbrecher:"Himmelsbrecher|Skybreaker", soehne:"Söhne der Ehre|Sons of Honor", weltensaenger:"Weltensänger|Worldsinger"};
   var DOSP = [[16,28,-5],[50,20,3],[84,30,-3],[22,74,4],[56,80,-4],[86,70,5],[50,50,0]];
   function dossier(b){
-    var K = window.__kapK, A = K.abschnitte.filter(function(a){ return !a.voll; }), L = A.map(zsDaten);
+    var K = window.__kapK, A = K.abschnitte.filter(function(a){ return !a.voll; }), L = A.map(function(a){ return zsDaten(a); });
     var E = []; A.forEach(function(a, i){ var t = JSON.stringify(a.b); A.forEach(function(c, j){ if(j <= i) return; var ri = new RegExp(DOSA[c.id] || c.t), rj = new RegExp(DOSA[a.id] || a.t), tj = JSON.stringify(c.b); if(ri.test(t) || rj.test(tj)) E.push([i, j]); }); });
     window.__dosE = E;
     var svg = '<svg class="dsf" viewBox="0 0 100 100" preserveAspectRatio="none">' + E.map(function(e){ var p = DOSP[e[0]] || DOSP[6], q = DOSP[e[1]] || DOSP[6], mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2 + 7;
@@ -725,6 +738,21 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var nb = {}; (window.__dosE || []).forEach(function(e){ if(e[0] === i) nb[e[1]] = 1; if(e[1] === i) nb[e[0]] = 1; });
     [].forEach.call(r.querySelectorAll(".dsf path"), function(p){ p.classList.toggle("on", +p.dataset.a === i || +p.dataset.b === i); });
     [].forEach.call(r.querySelectorAll(".dsp,.dsa"), function(p){ var j = +p.dataset.i; p.classList.toggle("on", j === i); p.classList.toggle("nb", !!nb[j]); });
+  };
+  /* Bilder in festen Rahmen: Hochformate nie oben abschneiden – ganz zeigen, Rest mit unscharfer Kopie füllen */
+  window.bildFit = function(root){
+    var SEL = ".zsb,.zskb,.gskb,.rfb,.skcb,.dsab,.dspb,.rfk,.skpb";
+    [].forEach.call((root || document).querySelectorAll(SEL), function(el){
+      var m = (el.style.backgroundImage || "").match(/url\(["']?([^"')]+)["']?\)/); if(!m) return;
+      if(el.dataset.fit === m[1]) return; el.dataset.fit = m[1];
+      var im = new Image(); im.onload = function(){
+        var r = el.getBoundingClientRect(), br = r.width / Math.max(1, r.height), ir = im.naturalWidth / im.naturalHeight;
+        el.classList.remove("bfit", "boben"); el.style.backgroundPosition = "";
+        if(ir >= br * .8) return;
+        if(ir >= 1.15 || el.matches(".skpb,.rfk")){ el.classList.add("boben"); return; }
+        el.style.setProperty("--bi", "url(" + m[1] + ")"); el.classList.add("bfit");
+      }; im.src = m[1];
+    });
   };
   window.rsOn = function(e){ [].forEach.call(e.parentNode.children, function(c){ c.classList.toggle("on", c === e); }); };
   window.rsBlitz = function(){ var h = document.querySelector(".rsh"); if(!h) return; h.classList.remove("blitz"); void h.offsetWidth; h.classList.add("blitz"); };

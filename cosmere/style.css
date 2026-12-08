@@ -2192,3 +2192,10 @@ body.dosb main.inhalt:before{filter:blur(40px) saturate(.9);opacity:.3}
 @media(max-width:900px){.dsw{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:30px 20px}.dsp{position:relative;left:auto!important;top:auto!important;margin:0;width:auto}.dsf{display:none}.dsk h1{font-size:38px}}
 .dst{z-index:2;top:6px;right:14px;background:rgba(233,220,192,.85)}
 .dsa .dsab{margin-top:8px}
+
+/* Hochformate in Querrahmen: ganz zeigen, Ränder mit unscharfer Kopie */
+.bfit{position:relative;isolation:isolate;overflow:hidden;background-image:none!important}
+.bfit:before{content:"";position:absolute;inset:-24px;z-index:-2;background:var(--bi) center/cover;filter:blur(22px) brightness(.5) saturate(1.1)}
+.bfit:after{content:"";position:absolute;inset:0;z-index:-1;background:var(--bi) center/contain no-repeat}
+.boben{background-position:center 12%!important}
+.rfp:hover .rfb.bfit{transform:none}

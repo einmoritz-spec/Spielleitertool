@@ -68,6 +68,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       case "sternkarte": return sternkarte(b);
       case "reise": return reise(b);
       case "unmade": return unmadeKreis(b);
+      case "dossier": return dossier(b);
       case "orden": return '<div class="kord">' + b.x.map(function(o){ return '<a class="ko' + (o.np ? " np" : "") + '" style="--c:' + o.c + '" onclick="kapZu(\'' + o.id + '\')"><span class="kob" style="background-image:url(img/orden/' + o.id + '-bild.webp)"></span><span class="koz" style="background-image:url(img/orden/' + o.id + '-zeichen.webp)"></span>' + (o.np ? "" : '<span class="kos" style="background-image:url(img/orden/' + o.id + '-spren.webp)"></span>') + (o.np ? '<span class="konp">' + esc(o.np) + "</span>" : "") + '<span class="kot"><b>' + esc(o.n) + "</b><span>" + esc(o.sp) + "</span><small>" + o.su.split(" · ").map(function(x){ return '<span class="nw">' + inl(x) + "</span>"; }).join(" · ") + "</small><i>" + inl(o.mo) + "</i></span></a>"; }).join("") + "</div>";
       case "wogen": if(b.verborgen) return ""; return '<div class="kwog">' + b.x.map(function(o){ return '<a class="kw" onclick="kapZu(\'' + o.id + '\')"><span class="kwb" style="background-image:url(img/wogen/' + o.id + '-bild.webp)"></span><img class="kwg" src="img/wogen/' + o.id + '.webp" alt=""><span class="kwt"><b>' + esc(o.n) + "</b><small>" + esc(o.att) + "</small><i>" + inl(o.kurz) + "</i><span>" + inl(o.or) + "</span></span></a>"; }).join("") + "</div>";
       case "dinge": return '<div class="kdg' + (b.art ? " " + b.art : "") + '" style="--sp:' + (b.sp || 3) + '">' + b.x.map(function(o){
@@ -545,11 +546,12 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     return h + "</div></div>";
   }
   window.geschichteThema = function(){
-    var K = window.__kapK; if(!K || !/^(geschichte|kosmologie|schauplaetze\d?)$/.test(K.id) || !/^#(sl|mb)\//.test(location.hash)) return;
-    var KO = K.id === "kosmologie", SP = /^schauplaetze/.test(K.id);
+    var K = window.__kapK; if(!K || !/^(geschichte|kosmologie|schauplaetze\d?|organisationen)$/.test(K.id) || !/^#(sl|mb)\//.test(location.hash)) return;
+    var KO = K.id === "kosmologie", SP = /^schauplaetze/.test(K.id), OG = K.id === "organisationen";
     var b = document.body, mb = location.hash.indexOf("#mb/") === 0;
-    b.classList.add("th", "gs"); if(KO) b.classList.add("ks"); if(SP) b.classList.add("rs2"); b.style.setProperty("--mcr", mb ? "214,120,82" : "226,197,138"); b.style.setProperty("--mcr2", mb ? "190,190,200" : "150,190,255");
+    b.classList.add("th", "gs"); if(KO) b.classList.add("ks"); if(SP) b.classList.add("rs2"); if(OG){ b.classList.add("dosb"); b.style.setProperty("--mcr", "214,170,100"); b.style.setProperty("--mcr2", "200,60,50"); } b.style.setProperty("--mcr", mb ? "214,120,82" : "226,197,138"); b.style.setProperty("--mcr2", mb ? "190,190,200" : "150,190,255");
     var D = K.abschnitte.filter(function(a){ return !a.voll; }).map(zsDaten);
+    if(document.querySelector(".ds")){ b.style.setProperty("--mta", "url(img/" + D[0].img + ".webp)"); return; }
     if(document.querySelector(".rf")){ b.style.setProperty("--mta", "url(img/" + D[0].img + ".webp)"); var io3 = new IntersectionObserver(function(E){ E.forEach(function(e){ if(e.isIntersecting) e.target.classList.add("da"); }); }, {rootMargin:"0px 0px -10% 0px"}); [].forEach.call(document.querySelectorAll(".rfp"), function(p){ io3.observe(p); }); return; }
     var sk = document.querySelector(".skk");
     if(sk){ b.style.setProperty("--mta", "url(img/" + D[0].img + ".webp)"); skSel(0); return; }
@@ -567,7 +569,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var s = document.querySelector(".ktext > .kab"), id = s && s.id.replace("kab-", ""), i = 0, d = D.filter(function(x, j){ if(x.id === id){ i = j; return 1; } })[0]; if(!d) return;
     if(d.img) b.style.setProperty("--mta", "url(img/" + d.img + ".webp)");
     var h2 = s.querySelector("h2"), pg = h2 && h2.querySelector(".pg"), k = document.createElement("div"); k.className = "gskopf";
-    k.innerHTML = (d.img ? '<div class="gskb" style="background-image:url(img/' + d.img + '.webp)"></div>' : "") + '<div class="gskt"><em>' + (KO ? "Kosmologie" : SP ? "Schauplatz" : i ? "Epoche " + ROEM[i - 1] : "Geschichte") + (d.era ? ' · <span class="era e' + d.era + '">Ära ' + d.era + "</span>" : "") + "</em><b>" + inl(d.t) + "</b></div>";
+    k.innerHTML = (d.img ? '<div class="gskb" style="background-image:url(img/' + d.img + '.webp)"></div>' : "") + '<div class="gskt"><em>' + (KO ? "Kosmologie" : SP ? "Schauplatz" : OG ? "Akte " + ("0" + (i + 1)).slice(-2) : i ? "Epoche " + ROEM[i - 1] : "Geschichte") + (d.era ? ' · <span class="era e' + d.era + '">Ära ' + d.era + "</span>" : "") + "</em><b>" + inl(d.t) + "</b></div>";
     if(pg){ var p = document.createElement("div"); p.className = "okp"; p.appendChild(pg); k.appendChild(p); }
     if(h2) h2.replaceWith(k); else s.prepend(k);
     if(d.img) [].forEach.call(s.querySelectorAll(".kfig img, .fghi img"), function(im){ if(im.getAttribute("src").indexOf(d.img + ".webp") < 0) return; var f = im.closest(".fghi"); if(f){ f.closest(".fgh").classList.add("ohne"); f.remove(); } else im.closest(".kfig").remove(); });
@@ -702,6 +704,27 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     p.querySelector("b").innerHTML = o ? inl(o.hl || "") : "Geister der Leere · Die Neun Schatten";
     p.querySelector(".umt").innerHTML = o ? (o.tg || []).filter(function(t){ return !/Relief/.test(t); }).map(function(t){ return "<span>" + inl(t) + "</span>"; }).join("") : "";
     p.querySelector(".umx").innerHTML = (o ? [].concat(o.b || []) : window.__umA).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("");
+  };
+  /* Organisationen: Ermittlungswand mit roten Fäden und Aktenmappen */
+  var DOSA = {odium:"Odium|Fused|Voidbringer", diagramm:"Diagramm|Diagram|Taravangian", ghostbloods:"Ghostblood", himmelsbrecher:"Himmelsbrecher|Skybreaker", soehne:"Söhne der Ehre|Sons of Honor", weltensaenger:"Weltensänger|Worldsinger"};
+  var DOSP = [[16,28,-5],[50,20,3],[84,30,-3],[22,74,4],[56,80,-4],[86,70,5],[50,50,0]];
+  function dossier(b){
+    var K = window.__kapK, A = K.abschnitte.filter(function(a){ return !a.voll; }), L = A.map(zsDaten);
+    var E = []; A.forEach(function(a, i){ var t = JSON.stringify(a.b); A.forEach(function(c, j){ if(j <= i) return; var ri = new RegExp(DOSA[c.id] || c.t), rj = new RegExp(DOSA[a.id] || a.t), tj = JSON.stringify(c.b); if(ri.test(t) || rj.test(tj)) E.push([i, j]); }); });
+    window.__dosE = E;
+    var svg = '<svg class="dsf" viewBox="0 0 100 100" preserveAspectRatio="none">' + E.map(function(e){ var p = DOSP[e[0]] || DOSP[6], q = DOSP[e[1]] || DOSP[6], mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2 + 7;
+      return '<path data-a="' + e[0] + '" data-b="' + e[1] + '" d="M' + p[0] + " " + (p[1] - 9) + " Q" + mx + " " + my + " " + q[0] + " " + (q[1] - 9) + '"/>'; }).join("") + "</svg>";
+    var h = '<div class="ds"><div class="dsk"><em>' + esc(b.en) + '</em><h1>' + esc(b.h) + '</h1><span>Akten Roshars · ' + L.length + ' Gruppierungen</span></div><div class="dsw">' + svg +
+      L.map(function(d, i){ var p = DOSP[i] || DOSP[6]; return '<a class="dsp" data-i="' + i + '" style="left:' + p[0] + "%;top:" + p[1] + "%;--r:" + p[2] + 'deg" onmouseenter="dosSel(' + i + ')" onmouseleave="dosSel(-1)" onclick="kapZu(\'' + d.id + '\')"><i class="dsn"></i><span class="dspb"' + (d.img ? ' style="background-image:url(img/' + d.img + '.webp)"' : "") + '></span><b>' + inl(d.t) + "</b></a>"; }).join("") + "</div>";
+    h += '<div class="dsm">' + L.map(function(d, i){ return '<a class="dsa" data-i="' + i + '" onmouseenter="dosSel(' + i + ')" onmouseleave="dosSel(-1)" onclick="kapZu(\'' + d.id + '\')"><span class="dsr">Akte ' + ("0" + (i + 1)).slice(-2) + '</span><span class="dst">Vertraulich</span>' +
+      (d.img ? '<span class="dsab" style="background-image:url(img/' + d.img + '.webp)"></span>' : "") + "<b>" + inl(d.t) + '</b><span class="dsx">' + inl(d.txt) + "</span>" + (d.ms.length ? '<span class="dsl">' + d.ms.slice(0, 6).map(function(m){ return "<i>" + inl(m) + "</i>"; }).join("") + "</span>" : "") + "</a>"; }).join("") + "</div></div>";
+    return h;
+  }
+  window.dosSel = function(i){
+    var r = document.querySelector(".ds"); if(!r) return; r.classList.toggle("wahl", i >= 0);
+    var nb = {}; (window.__dosE || []).forEach(function(e){ if(e[0] === i) nb[e[1]] = 1; if(e[1] === i) nb[e[0]] = 1; });
+    [].forEach.call(r.querySelectorAll(".dsf path"), function(p){ p.classList.toggle("on", +p.dataset.a === i || +p.dataset.b === i); });
+    [].forEach.call(r.querySelectorAll(".dsp,.dsa"), function(p){ var j = +p.dataset.i; p.classList.toggle("on", j === i); p.classList.toggle("nb", !!nb[j]); });
   };
   window.rsOn = function(e){ [].forEach.call(e.parentNode.children, function(c){ c.classList.toggle("on", c === e); }); };
   window.rsBlitz = function(){ var h = document.querySelector(".rsh"); if(!h) return; h.classList.remove("blitz"); void h.offsetWidth; h.classList.add("blitz"); };

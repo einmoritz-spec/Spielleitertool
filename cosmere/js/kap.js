@@ -18,7 +18,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   /* Bilder eines Abschnitts werden in den Text eingewoben: neben langen Absätzen (abwechselnd rechts/links), breite als Banner */
   function figH(o, cls){ return '<figure class="kib ' + cls + (o.tr ? " tr" : "") + '"><img loading="lazy" src="' + o.src + '" width="' + o.w + '" height="' + o.h + '" alt="" onclick="zoom(\'' + o.gross + '\')"></figure>'; }
   function mitBildern(arr, L){
-    arr = arr || []; if(!L || !L.length) return bl(arr);
+    arr = arr || []; if(!L || !L.length || arr.some(function(x){ return x && x.t === "unmade"; })) return bl(arr);
     var out = arr.map(blk), slots = [], vor = {}, seite = 0;
     arr.forEach(function(b, i){ if(typeof b === "string" && b.length > 220 && i + 1 < arr.length + 1) slots.push(i); });
     var rest = [];
@@ -67,6 +67,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       case "buehne": return buehne(b);
       case "sternkarte": return sternkarte(b);
       case "reise": return reise(b);
+      case "unmade": return unmadeKreis(b);
       case "orden": return '<div class="kord">' + b.x.map(function(o){ return '<a class="ko' + (o.np ? " np" : "") + '" style="--c:' + o.c + '" onclick="kapZu(\'' + o.id + '\')"><span class="kob" style="background-image:url(img/orden/' + o.id + '-bild.webp)"></span><span class="koz" style="background-image:url(img/orden/' + o.id + '-zeichen.webp)"></span>' + (o.np ? "" : '<span class="kos" style="background-image:url(img/orden/' + o.id + '-spren.webp)"></span>') + (o.np ? '<span class="konp">' + esc(o.np) + "</span>" : "") + '<span class="kot"><b>' + esc(o.n) + "</b><span>" + esc(o.sp) + "</span><small>" + o.su.split(" · ").map(function(x){ return '<span class="nw">' + inl(x) + "</span>"; }).join(" · ") + "</small><i>" + inl(o.mo) + "</i></span></a>"; }).join("") + "</div>";
       case "wogen": if(b.verborgen) return ""; return '<div class="kwog">' + b.x.map(function(o){ return '<a class="kw" onclick="kapZu(\'' + o.id + '\')"><span class="kwb" style="background-image:url(img/wogen/' + o.id + '-bild.webp)"></span><img class="kwg" src="img/wogen/' + o.id + '.webp" alt=""><span class="kwt"><b>' + esc(o.n) + "</b><small>" + esc(o.att) + "</small><i>" + inl(o.kurz) + "</i><span>" + inl(o.or) + "</span></span></a>"; }).join("") + "</div>";
       case "dinge": return '<div class="kdg' + (b.art ? " " + b.art : "") + '" style="--sp:' + (b.sp || 3) + '">' + b.x.map(function(o){
@@ -559,6 +560,10 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       var g = z.querySelector(".zsg"), l = z.querySelector(".zsl");
       window.onscroll = function(){ var r = l.getBoundingClientRect(), v = Math.min(1, Math.max(0, (innerHeight * .7 - r.top) / r.height)); g.style.height = (v * 100).toFixed(1) + "%"; };
       window.onscroll(); return; }
+    var um = document.querySelector(".umk");
+    if(um){ b.classList.add("um"); b.style.setProperty("--mcr", "214,60,52"); b.style.setProperty("--mcr2", "226,197,138"); b.style.setProperty("--mta", "url(img/welt/kos-u-5.webp)");
+      var sh = um.closest(".kab").querySelector("h2"); if(sh){ var pg0 = sh.querySelector(".pg"); if(pg0){ var o0 = document.createElement("div"); o0.className = "okp"; o0.appendChild(pg0); um.appendChild(o0); } sh.remove(); }
+      umSel(-1); var M0 = {}; D.forEach(function(x){ M0[x.id] = 1; }); seiteSchlank(M0); return; }
     var s = document.querySelector(".ktext > .kab"), id = s && s.id.replace("kab-", ""), i = 0, d = D.filter(function(x, j){ if(x.id === id){ i = j; return 1; } })[0]; if(!d) return;
     if(d.img) b.style.setProperty("--mta", "url(img/" + d.img + ".webp)");
     var h2 = s.querySelector("h2"), pg = h2 && h2.querySelector(".pg"), k = document.createElement("div"); k.className = "gskopf";
@@ -674,6 +679,30 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       '<span class="rft"><span class="rfs"><i>' + (d.era ? "Ära " + d.era : ("0" + (i + 1)).slice(-2)) + '</i></span><b>' + inl(d.t) + '</b><span class="rfx">' + inl(d.txt) + '</span>' + (d.ms.length ? '<span class="rfm">' + d.ms.slice(0, 6).map(function(m){ return "<i>" + inl(m) + "</i>"; }).join("") + "</span>" : "") + '<span class="rfw">Reiseziel ansehen ›</span></span></a>'; }).join("");
     return h + "</div></div>";
   }
+  /* Die Unmade: neun Reliefs im Kreis, verbunden durch Odiums neunzackigen Stern */
+  function unmadeKreis(b){
+    var L = b.x.map(function(o){ var n = parseInt(((o.tg || []).join(" ").match(/(\d)\. Relief/) || [])[1] || 0, 10); return Object.assign({nr:n}, o); }).sort(function(x, y){ return x.nr - y.nr; });
+    window.__umL = L; window.__umA = b.auf || []; window.__umLock = -1;
+    var R = 250, C = 310, P = L.map(function(o, i){ var a = (-90 + i * 40) * Math.PI / 180; return [C + R * Math.cos(a), C + R * Math.sin(a)]; });
+    var lin = ""; P.forEach(function(p, i){ var q = P[(i + 4) % 9]; lin += '<line data-a="' + i + '" data-b="' + ((i + 4) % 9) + '" x1="' + p[0].toFixed(1) + '" y1="' + p[1].toFixed(1) + '" x2="' + q[0].toFixed(1) + '" y2="' + q[1].toFixed(1) + '"/>'; });
+    var glut = ""; for(var g = 0; g < 18; g++) glut += '<i style="left:' + (20 + Math.random() * 60).toFixed(1) + "%;animation-delay:" + (-Math.random() * 9).toFixed(1) + "s;animation-duration:" + (6 + Math.random() * 6).toFixed(1) + 's"></i>';
+    return '<div class="umk"><div class="umc" onmouseleave="umSel(window.__umLock)"><div class="umglut">' + glut + '</div><svg class="ums" viewBox="0 0 620 620"><circle class="umr1" cx="310" cy="310" r="296"/><circle class="umr2" cx="310" cy="310" r="250"/><circle class="umr3" cx="310" cy="310" r="190"/>' + lin + "</svg>" +
+      '<a class="umz" onclick="window.__umLock=-1;umSel(-1)" onmouseenter="umSel(-1)"><span>Odium</span><b>Die Neun<br>Schatten</b></a>' +
+      L.map(function(o, i){ return '<a class="umm" data-i="' + i + '" style="left:' + (P[i][0] / 6.2).toFixed(2) + "%;top:" + (P[i][1] / 6.2).toFixed(2) + '%" onmouseenter="umSel(' + i + ')" onclick="window.__umLock=' + i + ';umSel(' + i + ')"><img src="img/' + o.img + '.webp" alt=""><span>' + inl(o.n) + "</span></a>"; }).join("") +
+      '</div><div class="umi"><em></em><h2></h2><b></b><div class="umt"></div><div class="umx"></div></div>' + (b.cap ? '<p class="umcap">' + inl(b.cap) + "</p>" : "") + "</div>";
+  }
+  window.umSel = function(i){
+    var r = document.querySelector(".umk"); if(!r) return; var o = i >= 0 ? window.__umL[i] : null;
+    r.classList.toggle("wahl", !!o);
+    [].forEach.call(r.querySelectorAll(".umm"), function(m){ m.classList.toggle("on", +m.dataset.i === i); });
+    [].forEach.call(r.querySelectorAll(".ums line"), function(l){ l.classList.toggle("on", +l.dataset.a === i || +l.dataset.b === i); });
+    var p = r.querySelector(".umi"); p.classList.remove("wechsel"); void p.offsetWidth; p.classList.add("wechsel");
+    p.querySelector("em").textContent = o ? (o.nr ? o.nr + ". Relief" : "Unmade") : "Splinter von Odium";
+    p.querySelector("h2").innerHTML = o ? inl(o.n) : "Die Unmade";
+    p.querySelector("b").innerHTML = o ? inl(o.hl || "") : "Geister der Leere · Die Neun Schatten";
+    p.querySelector(".umt").innerHTML = o ? (o.tg || []).filter(function(t){ return !/Relief/.test(t); }).map(function(t){ return "<span>" + inl(t) + "</span>"; }).join("") : "";
+    p.querySelector(".umx").innerHTML = (o ? [].concat(o.b || []) : window.__umA).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("");
+  };
   window.rsOn = function(e){ [].forEach.call(e.parentNode.children, function(c){ c.classList.toggle("on", c === e); }); };
   window.rsBlitz = function(){ var h = document.querySelector(".rsh"); if(!h) return; h.classList.remove("blitz"); void h.offsetWidth; h.classList.add("blitz"); };
   window.rosharThema = function(){

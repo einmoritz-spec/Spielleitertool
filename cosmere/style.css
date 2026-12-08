@@ -1921,3 +1921,7 @@ body.th .kap:not(.zu) .skap:not(.skmin){overflow:visible}
 body.th .kap:not(.zu) .skap:not(.skmin) .fold{right:-12px;top:12px;z-index:2;background:#121722 !important;width:24px;height:24px;padding:0;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(var(--mcr),.35);background:rgba(var(--mcr),.08);color:rgba(255,255,255,.75);font:600 15px/1 var(--titel);transition:background .2s,color .2s,box-shadow .2s}
 body.th .kap:not(.zu) .skap:not(.skmin) .fold:hover{background:rgb(40,46,60) !important;color:#fff;box-shadow:0 0 12px rgba(var(--mcr),.5)}
 body.th .skap:not(.skmin) a{padding:7px 9px;font-size:13px;border-radius:6px}
+/* ===== Aktiver Kopfzeilen-Reiter geht nahtlos in die Unterleiste über ===== */
+body.mb .ktabs a.on{background:rgba(60,58,62,.98)}
+body.th .ktabs a.on{position:relative;background:linear-gradient(rgba(var(--mcr),.10),rgba(var(--mcr),.16)),rgb(9,11,16);color:rgb(var(--mcr))!important;box-shadow:inset 1px 0 0 rgba(var(--mcr),.28),inset -1px 0 0 rgba(var(--mcr),.28)}
+body.th .unterleiste{background:linear-gradient(rgba(var(--mcr),.16),rgba(var(--mcr),.06)),rgb(9,11,16)!important}

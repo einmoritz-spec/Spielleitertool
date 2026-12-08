@@ -348,6 +348,8 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       var fuss = function(v){ return String(v || "").replace(/(\d+)\s*ft\./g, "$1 Fuß").replace(/\bfly\b/g, "Flug").replace(/\bswim\b/g, "Schwimmen").replace(/\s*\(.*$/, ""); };
       var de = function(s){ return String(s || "").replace(/Small Animal/g, "Kleines Tier").replace(/Medium Animal/g, "Mittelgroßes Tier").replace(/Large Animal/g, "Großes Tier").replace(/Special Companion/g, "Besonderer Gefährte").replace(/\baus dem\b/g, "aus"); };
       var walk = function(bs, sec){ (bs || []).forEach(function(x){ if(!x || typeof x !== "object") return;
+        if(x.t === "gegner"){ nr++; add(x.tier ? "Tier " + x.tier : "Besondere Gefährten", {n:x.n, el:"gg-" + x.id, sec:sec, nr:nr, img:x.img, kopf:[x.tier ? "Tier " + x.tier : "", x.k || {Minion:"Scherge", Rival:"Rivale", Boss:"Boss"}[x.rolle], x.typ].filter(Boolean).join(" · "),
+          w:[["Gesundheit", String(x.hp || "").split(" ")[0]], ["Bewegung", String(x.move || "").replace(/\s*\(.*$/, "")], ["Verteidigung", x.def ? [x.def.phy, x.def.cog, x.def.spi].join(" · ") : ""]]}); }
         if(x.t === "stat"){ nr++; add(x.tier ? "Tier " + x.tier : "Besondere Gefährten", {n:x.n, sec:sec, nr:nr, img:x.img, kopf:[x.tier ? "Tier " + x.tier : "", x.rolle, x.typ].filter(Boolean).join(" · "),
           w:[["Health", String(x.hp || "").split(" ")[0]], ["Bewegung", fuss(x.move)], ["Defense", x.def ? [x.def.phy, x.def.cog, x.def.spi].join(" · ") : ""]]}); }
         if(x.t === "dinge") x.x.forEach(function(o){ if(!o.hl || !/^(Tier \d|aus )/.test(o.hl)) return; var txt = JSON.stringify(o.b || ""), m = /^Tier (\d)/.exec(o.hl);
@@ -357,7 +359,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       K.abschnitte.forEach(function(a){ if(!a.voll) walk(a.b, a.id); });
       return '<div class="kueb" data-stil="feldbuch"><div class="kuh"><div class="kuht">' + inl(b.h) + "</div></div>" + ord.map(function(g){
         return '<div class="kugr"><h3>' + esc(g) + '</h3><div class="kftg">' + G[g].map(function(t){
-          return '<a class="kft' + (t.img ? "" : " ohne") + '" onclick="window.__kapEl=\'st-' + slug(t.n) + "';kapZu('" + t.sec + "')" + '"><span class="kftb">' + (t.img ? '<img src="img/' + t.img + '.webp" alt="">' : "<i>" + esc(String(t.n).charAt(0)) + "</i>") + '</span><span class="kftt"><em>Nr. ' + (t.nr < 10 ? "0" : "") + t.nr + "</em><b>" + esc(t.n) + "</b><small>" + esc(de(t.kopf)) + "</small>" +
+          return '<a class="kft' + (t.img ? "" : " ohne") + '" onclick="window.__kapEl=\'' + (t.el || "st-" + slug(t.n)) + "';kapZu('" + t.sec + "')" + '"><span class="kftb">' + (t.img ? '<img src="img/' + t.img + '.webp" alt="">' : "<i>" + esc(String(t.n).charAt(0)) + "</i>") + '</span><span class="kftt"><em>Nr. ' + (t.nr < 10 ? "0" : "") + t.nr + "</em><b>" + esc(t.n) + "</b><small>" + esc(de(t.kopf)) + "</small>" +
             (t.w.length ? '<span class="kftw">' + t.w.filter(function(w){ return w[1]; }).map(function(w){ return "<span><i>" + esc(w[0]) + "</i>" + esc(String(w[1]).trim()) + "</span>"; }).join("") + "</span>" : "") + "</span></a>"; }).join("") + "</div></div>"; }).join("") + "</div>";
     }
     if(b.gruppen){

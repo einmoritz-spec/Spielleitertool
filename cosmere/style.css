@@ -2199,3 +2199,4 @@ body.dosb main.inhalt:before{filter:blur(40px) saturate(.9);opacity:.3}
 .bfit:after{content:"";position:absolute;inset:0;z-index:-1;background:var(--bi) center/contain no-repeat}
 .boben{background-position:center 12%!important}
 .rfp:hover .rfb.bfit{transform:none}
+.kstatg:has(.gw){grid-template-columns:1fr}

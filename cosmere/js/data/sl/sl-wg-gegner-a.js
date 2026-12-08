@@ -1,4 +1,5 @@
 COS.kap("sl", { id: "gegner", buch: "sl-world-guide", en: "Adversaries and Bestiary", de: "Gegner und Bestiarium", p: 183, abschnitte: [
+  { id: "uebersicht", t: "Übersicht", voll:1, b: [{t:"bestiarium", h:"Bestiarium Roshars", en:"Adversaries and Bestiary"}]},
   { id: "einsetzen", t: "Gegner einsetzen", p: 183, b: [
     "Die Welt Roshar ist eine epische Bühne für heldenhafte Geschichten, für Erzählungen von bemerkenswerten Menschen, die Radiant werden, doch der Weg dorthin ist nicht leicht. So wie unsere Lieblingshelden – Kaladin, Shallan, Dalinar und andere – Not durchstanden, sollten es auch deine tun.",
     "Gegner bieten den Spielercharakteren eine Vielzahl furchterregender und faszinierender Herausforderungen. Manche Kämpfe werden mit schneller Klinge ausgetragen, andere mit scharfer Zunge. Selbst die mächtigsten Helden wissen, dass man Klugheit, Wildheit oder Einfallsreichtum eines Gegners nicht unterschätzen sollte. Dieses Kapitel gibt dem SL Werkzeuge an die Hand, um typische Freunde, Feinde und Bestien darzustellen – vom furchterregenden Chasmfiend bis zum niederen Cremling, vom stolzen Shardbearer bis zu den uralten Fused.",

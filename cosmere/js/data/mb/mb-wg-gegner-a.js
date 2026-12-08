@@ -1,6 +1,7 @@
 (function(){
 var I = "gal/mb-world-guide/full/", G = "gal/mb-world-guide/";
 COS.kap("mb", { id: "gegner", buch: "mb-world-guide", en: "Adversaries", de: "Gegner und Module", p: 213, abschnitte: [
+  { id: "uebersicht", t: "Übersicht", voll:1, b: [{t:"bestiarium", h:"Gegner Scadrials", en:"Adversaries"}]},
   { id: "einsetzen", t: "Gegner einsetzen", p: 213, ico: G + "ico-g8-einsetzen", b: [
     {t:"figur", lage:"q", img:I + "s215-ganzseitig-01", k:"Kapitel 8 · Gegner", auf:"Scadrial ist eine Bühne für Helden, die sich gegen die Reichen und Mächtigen erheben und Institutionen niederreißen, um etwas Besseres zu schaffen – während die Welt um sie zerfällt. Dieses Kapitel gibt der SL Werkzeuge, um Scadrials streitende Kräfte zu bevölkern: Schurken, die die Welt in den Ruin treiben wollen, aber auch Helden, die um ihr Leben und ihre Lieben kämpfen. Die Archetypen reichen von Dieben und Detektiven auf der Straße bis zu Nebelgeborenen und Hämalurgen mit außergewöhnlichen Investierten Künsten."},
     {t:"leute", x:[

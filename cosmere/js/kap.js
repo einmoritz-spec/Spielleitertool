@@ -63,6 +63,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       case "herolde": return '<div class="hrd"><div class="hrs"><div class="hrf"><img src="" alt=""></div><div class="hri"><em>Herold</em><h3></h3><b></b><div class="hrt"></div></div></div><div class="hrl">' +
           b.x.map(function(o, i){ return '<button type="button" class="' + (i ? "" : "on") + '" onmouseenter="hrSel(this)" onclick="hrSel(this)" onfocus="hrSel(this)" data-n="' + esc(o.n) + '" data-hl="' + esc(o.hl) + '" data-tg="' + esc(o.tg.join("|")) + '" data-img="' + o.img + '"><img loading="lazy" src="img/' + o.img + '.webp" alt=""><span>' + esc(o.n) + "</span></button>"; }).join("") + "</div></div>";
       case "zeitstrahl": return zeitstrahl(b);
+      case "bestiarium": return bestiarium(b);
       case "orden": return '<div class="kord">' + b.x.map(function(o){ return '<a class="ko' + (o.np ? " np" : "") + '" style="--c:' + o.c + '" onclick="kapZu(\'' + o.id + '\')"><span class="kob" style="background-image:url(img/orden/' + o.id + '-bild.webp)"></span><span class="koz" style="background-image:url(img/orden/' + o.id + '-zeichen.webp)"></span>' + (o.np ? "" : '<span class="kos" style="background-image:url(img/orden/' + o.id + '-spren.webp)"></span>') + (o.np ? '<span class="konp">' + esc(o.np) + "</span>" : "") + '<span class="kot"><b>' + esc(o.n) + "</b><span>" + esc(o.sp) + "</span><small>" + o.su.split(" · ").map(function(x){ return '<span class="nw">' + inl(x) + "</span>"; }).join(" · ") + "</small><i>" + inl(o.mo) + "</i></span></a>"; }).join("") + "</div>";
       case "wogen": if(b.verborgen) return ""; return '<div class="kwog">' + b.x.map(function(o){ return '<a class="kw" onclick="kapZu(\'' + o.id + '\')"><span class="kwb" style="background-image:url(img/wogen/' + o.id + '-bild.webp)"></span><img class="kwg" src="img/wogen/' + o.id + '.webp" alt=""><span class="kwt"><b>' + esc(o.n) + "</b><small>" + esc(o.att) + "</small><i>" + inl(o.kurz) + "</i><span>" + inl(o.or) + "</span></span></a>"; }).join("") + "</div>";
       case "dinge": return '<div class="kdg' + (b.art ? " " + b.art : "") + '" style="--sp:' + (b.sp || 3) + '">' + b.x.map(function(o){
@@ -559,6 +560,45 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var io2 = new IntersectionObserver(function(E){ E.forEach(function(e){ if(e.isIntersecting) e.target.classList.add("da"); }); }, {rootMargin:"0px 0px -25% 0px"});
     hs.forEach(function(x){ io2.observe(x); });
     var M = {}; D.forEach(function(x){ M[x.id] = 1; }); seiteSchlank(M);
+  };
+  /* Gegner: Bestiarium als filterbare Kartenwand, Daten aus den Werteblöcken */
+  function bestiarium(b){
+    var K = window.__kapK, G = [], regeln = [], ROL = {Minion:"Scherge", Rival:"Rivale", Boss:"Boss"};
+    K.abschnitte.forEach(function(a){ if(a.voll) return;
+      var img = a.ico || "", gg = [];
+      (function such(arr){ if(!Array.isArray(arr)) return; arr.forEach(function(x){ if(!x || typeof x !== "object") return;
+        if(x.t === "bild" && !img) img = x.src; if(x.t === "figur" && x.img && !img) img = x.img;
+        if(x.t === "gegner") gg.push(x); if(x.b && x.t !== "gegner") such(x.b); if(Array.isArray(x.x)) such(x.x); }); })(a.b);
+      if(a.ico && img === a.ico){ (a.b || []).forEach(function(x){ if(x && x.t === "figur" && x.img) img = x.img; if(x && x.t === "bild" && img === a.ico) img = x.src; }); }
+      if(!gg.length){ regeln.push(a); return; }
+      gg.forEach(function(x){ G.push({n:x.n, id:x.id, sec:a.id, img:x.img || img, tier:x.tier, rolle:x.rolle, typ:x.typ, hp:String(x.hp || "").replace(/ \(.*$/, ""), def:x.def || {}, era:(a.t.match(/\{ERA(\d)\}/) || [])[1]}); });
+    });
+    G.sort(function(x, y){ return x.tier - y.tier || String(x.n).localeCompare(y.n, "de"); });
+    var h = '<div class="bxt"><div class="bxtk"><div><em>' + esc(b.en) + '</em><h1>' + esc(b.h) + '</h1><span class="bxtz">' + G.length + ' Werteblöcke</span></div>' +
+      '<div class="bxtr">' + regeln.map(function(a){ return '<a onclick="kapZu(\'' + a.id + '\')">' + inl(a.t) + "</a>"; }).join("") + "</div></div>" +
+      '<div class="bxtf"><input type="search" placeholder="Gegner suchen …" oninput="bstFilter()"><span class="bxtc" data-k="tier">' + [1,2,3,4].map(function(t){ return '<button type="button" data-v="' + t + '" onclick="bstChip(this)">Tier ' + t + "</button>"; }).join("") +
+      '</span><span class="bxtc" data-k="rolle">' + ["Minion","Rival","Boss"].map(function(r){ return '<button type="button" class="r-' + r.toLowerCase() + '" data-v="' + r + '" onclick="bstChip(this)">' + ROL[r] + "</button>"; }).join("") + "</span></div>";
+    [1,2,3,4].forEach(function(t){ var L = G.filter(function(x){ return x.tier === t; }); if(!L.length) return;
+      h += '<div class="bxtg" data-tier="' + t + '"><h3><span>' + t + "</span>Tier " + t + '</h3><div class="bxtw">' + L.map(function(x){
+        return '<a class="bxk r-' + String(x.rolle).toLowerCase() + '" data-tier="' + x.tier + '" data-rolle="' + x.rolle + '" data-n="' + esc(String(x.n).toLowerCase() + " " + String(x.typ).toLowerCase()) + '" onclick="window.__kapEl=\'gg-' + x.id + "';kapZu('" + x.sec + "')" + '">' +
+          '<span class="bxkb">' + (x.img ? '<img loading="lazy" src="img/' + x.img + '.webp" alt="">' : '<i>' + esc(String(x.n).charAt(0)) + "</i>") + '<span class="bxkt">' + x.tier + "</span>" + (x.era ? '<span class="era e' + x.era + '">Ära ' + x.era + "</span>" : "") + "</span>" +
+          '<span class="bxkx"><em>' + ROL[x.rolle] + "</em><b>" + inl(x.n) + "</b><small>" + inl(x.typ) + '</small><span class="bxkw"><span><i>LP</i>' + esc(x.hp) + "</span><span><i>Kör</i>" + (x.def.phy || "–") + "</span><span><i>Kog</i>" + (x.def.cog || "–") + "</span><span><i>Spi</i>" + (x.def.spi || "–") + "</span></span></span></a>";
+      }).join("") + "</div></div>"; });
+    return h + "</div>";
+  }
+  window.bstChip = function(e){ var on = !e.classList.contains("on"); [].forEach.call(e.parentNode.children, function(c){ c.classList.remove("on"); }); if(on) e.classList.add("on"); bstFilter(); };
+  window.bstFilter = function(){
+    var r = document.querySelector(".bxt"); if(!r) return;
+    var q = r.querySelector("input").value.trim().toLowerCase(), F = {};
+    [].forEach.call(r.querySelectorAll(".bxtc"), function(c){ var o = c.querySelector(".on"); if(o) F[c.dataset.k] = o.dataset.v; });
+    [].forEach.call(r.querySelectorAll(".bxk"), function(k){ var ok = (!F.tier || k.dataset.tier === F.tier) && (!F.rolle || k.dataset.rolle === F.rolle) && (!q || k.dataset.n.indexOf(q) >= 0); k.classList.toggle("weg", !ok); });
+    [].forEach.call(r.querySelectorAll(".bxtg"), function(g){ g.classList.toggle("weg", !g.querySelector(".bxk:not(.weg)")); });
+  };
+  window.bestiariumThema = function(){
+    var r = document.querySelector(".bxt"); if(!r) return;
+    var b = document.body, mb = location.hash.indexOf("#mb/") === 0; b.classList.add("th", "bs");
+    b.style.setProperty("--mcr", mb ? "214,120,82" : "226,197,138"); b.style.setProperty("--mcr2", "200,70,60");
+    var i = r.querySelector(".bxk img"); if(i) b.style.setProperty("--mta", "url(" + i.getAttribute("src") + ")");
   };
   window.rsOn = function(e){ [].forEach.call(e.parentNode.children, function(c){ c.classList.toggle("on", c === e); }); };
   window.rsBlitz = function(){ var h = document.querySelector(".rsh"); if(!h) return; h.classList.remove("blitz"); void h.offsetWidth; h.classList.add("blitz"); };

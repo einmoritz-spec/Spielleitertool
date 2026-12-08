@@ -1974,4 +1974,47 @@ body.gs .gszl>.gskopf{margin-left:-44px}
 .zss+.zss{margin-top:-190px}
 @media(max-width:820px){.zss+.zss{margin-top:0}}
 
-body.gs .era{background:rgba(var(--mcr),.16)!important;color:rgb(var(--mcr))!important;border:1px solid rgba(var(--mcr),.55)!important;font:600 10.5px var(--titel)!important;letter-spacing:.1em!important;text-transform:uppercase;padding:2px 8px!important;border-radius:20px!important}
+body.gs .era,body.bs .era{background:rgba(var(--mcr),.16)!important;color:rgb(var(--mcr))!important;border:1px solid rgba(var(--mcr),.55)!important;font:600 10.5px var(--titel)!important;letter-spacing:.1em!important;text-transform:uppercase;padding:2px 8px!important;border-radius:20px!important}
+
+/* ===== Bestiarium ===== */
+body.bs main.inhalt:before{filter:blur(40px) saturate(1.2);opacity:.35}
+.bxt{--mi:150,160,175;--ri:110,160,240;--bo:225,80,70;margin-bottom:60px}
+.bxtk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:end;padding:10px 0 26px;border-bottom:1px solid rgba(var(--mcr),.25)}
+.bxtk em{display:block;font:600 12px var(--titel);font-style:normal;letter-spacing:.42em;text-transform:uppercase;color:rgba(var(--mcr),.9)}
+.bxtk h1{margin:10px 0 8px;font:700 58px/1 var(--titel);color:#f3efe4;text-shadow:0 0 44px rgba(var(--mcr),.4)}
+.bxtz{font:italic 18px var(--serif,Georgia);color:rgba(223,229,234,.6)}
+.bxtr{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.bxtr a{padding:8px 14px;border-radius:6px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);font:600 12px var(--titel);letter-spacing:.12em;text-transform:uppercase;color:rgba(223,229,234,.8);cursor:pointer;transition:all .2s}
+.bxtr a:hover{border-color:rgba(var(--mcr),.7);color:#fff;background:rgba(var(--mcr),.12)}
+.bxtf{position:sticky;top:calc(var(--TOP) + var(--UNTER));z-index:4;display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:0 -10px 10px;padding:16px 10px;background:linear-gradient(rgba(7,9,13,.96) 70%,rgba(7,9,13,0))}
+.bxtf input{flex:1;min-width:200px;max-width:340px;padding:10px 16px;border-radius:30px;border:1px solid rgba(var(--mcr),.35);background:rgba(255,255,255,.05);color:#fff;font:15px var(--serif,Georgia);outline:none}
+.bxtf input:focus{border-color:rgb(var(--mcr));box-shadow:0 0 0 3px rgba(var(--mcr),.15)}
+.bxtc{display:flex;gap:6px}
+.bxtc button{padding:8px 14px;border-radius:30px;border:1px solid rgba(255,255,255,.14);background:none;color:rgba(223,229,234,.75);font:600 11.5px var(--titel);letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:all .2s}
+.bxtc button:hover{color:#fff;border-color:rgba(255,255,255,.4)}
+.bxtc button.on{color:#0b0e15;background:rgb(var(--mcr));border-color:rgb(var(--mcr))}
+.bxtc button.r-minion.on{background:rgb(var(--mi));border-color:rgb(var(--mi))}.bxtc button.r-rival.on{background:rgb(var(--ri));border-color:rgb(var(--ri))}.bxtc button.r-boss.on{background:rgb(var(--bo));border-color:rgb(var(--bo));color:#fff}
+.bxtg{margin-top:30px}.bxtg.weg,.bxk.weg{display:none}
+.bxtg h3{display:flex;align-items:center;gap:14px;margin:0 0 18px;font:600 13px var(--titel);letter-spacing:.32em;text-transform:uppercase;color:rgba(var(--mcr),.9)}
+.bxtg h3 span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;font:700 16px var(--titel);letter-spacing:0;color:#0b0e15;background:radial-gradient(circle at 35% 30%,#fff5d8,rgb(var(--mcr)) 60%,rgba(var(--mcr),.6));box-shadow:0 0 16px rgba(var(--mcr),.5)}
+.bxtg h3:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(var(--mcr),.4),transparent)}
+.bxtw{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+.bxk{--rc:var(--ri);position:relative;display:flex;flex-direction:column;border-radius:10px;overflow:hidden;background:rgba(12,15,22,.85);box-shadow:0 0 0 1px rgba(var(--rc),.25),0 18px 40px -24px #000;cursor:pointer;transition:transform .3s,box-shadow .3s;color:inherit;text-decoration:none}
+.bxk.r-minion{--rc:var(--mi)}.bxk.r-boss{--rc:var(--bo)}
+.bxk:before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:rgb(var(--rc));z-index:2;box-shadow:0 0 14px rgba(var(--rc),.9)}
+.bxk:hover{transform:translateY(-6px);box-shadow:0 0 0 1px rgba(var(--rc),.8),0 0 34px -6px rgba(var(--rc),.6),0 26px 50px -24px #000}
+.bxkb{position:relative;display:block;height:190px;background:radial-gradient(ellipse at 50% 80%,rgba(var(--rc),.28),transparent 70%),linear-gradient(rgba(255,255,255,.03),rgba(0,0,0,.25));overflow:hidden}
+.bxkb img{position:absolute;inset:10px 10px 0;width:calc(100% - 20px);height:calc(100% - 10px);object-fit:contain;object-position:center bottom;filter:drop-shadow(0 10px 14px rgba(0,0,0,.7));transition:transform .5s}
+.bxk:hover .bxkb img{transform:scale(1.06)}
+.bxkb>i{position:absolute;inset:0;display:grid;place-items:center;font:700 70px var(--titel);font-style:normal;color:rgba(var(--rc),.4)}
+.bxkt{position:absolute;left:10px;top:12px;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;font:700 14px var(--titel);color:#0b0e15;background:radial-gradient(circle at 35% 30%,#fff5d8,rgb(var(--mcr)) 60%,rgba(var(--mcr),.6));box-shadow:0 2px 8px #000;z-index:1}
+.bxkb .era{position:absolute;right:10px;top:14px;z-index:1}
+.bxkx{display:flex;flex-direction:column;padding:12px 14px 14px;flex:1}
+.bxkx em{font:600 10.5px var(--titel);font-style:normal;letter-spacing:.26em;text-transform:uppercase;color:rgb(var(--rc))}
+.bxkx b{margin:3px 0 2px;font:700 19px/1.15 var(--titel);color:#f3efe4}
+.bxkx small{font:13px var(--serif,Georgia);color:rgba(223,229,234,.55)}
+.bxkw{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:4px;margin-top:auto;padding-top:12px}
+.bxkw span{display:flex;flex-direction:column;align-items:center;padding:5px 0;border-radius:5px;background:rgba(255,255,255,.05);font:700 15px var(--titel);color:#f3efe4}
+.bxkw span:first-child{background:rgba(200,60,50,.25)}
+.bxkw i{font:600 8.5px var(--titel);font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:rgba(223,229,234,.55)}
+@media(max-width:820px){.bxtk{grid-template-columns:1fr}.bxtr{justify-content:flex-start}.bxtk h1{font-size:38px}}

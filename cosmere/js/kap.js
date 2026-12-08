@@ -580,7 +580,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var ph = document.querySelector(".phk");
     if(ph){ b.classList.add("ph"); b.style.setProperty("--mcr", "226,197,138"); b.style.setProperty("--mcr2", "226,197,138"); b.style.setProperty("--mta", "url(img/welt/kos-h-jezrien.webp)");
       var ph2 = ph.closest(".kab").querySelector("h2"); if(ph2){ var pg1 = ph2.querySelector(".pg"); if(pg1){ var o1 = document.createElement("div"); o1.className = "okp"; o1.appendChild(pg1); ph.prepend(o1); } ph2.remove(); }
-      window.__phI = -1; phSel(0); var M1 = {}; D.forEach(function(x){ M1[x.id] = 1; }); seiteSchlank(M1); return; }
+      window.__phI = -1; var M1 = {}; D.forEach(function(x){ M1[x.id] = 1; }); seiteSchlank(M1); return; }
     var um = document.querySelector(".umk");
     if(um){ b.classList.add("um"); b.style.setProperty("--mcr", "214,60,52"); b.style.setProperty("--mcr2", "226,197,138"); b.style.setProperty("--mta", "url(img/welt/kos-u-5.webp)");
       var sh = um.closest(".kab").querySelector("h2"); if(sh){ var pg0 = sh.querySelector(".pg"); if(pg0){ var o0 = document.createElement("div"); o0.className = "okp"; o0.appendChild(pg0); um.appendChild(o0); } sh.remove(); }
@@ -702,22 +702,22 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       '<span class="rft"><span class="rfs"><i>' + (d.era ? "Ära " + d.era : ("0" + (i + 1)).slice(-2)) + '</i></span><b>' + inl(d.t) + '</b><span class="rfx">' + inl(d.txt) + '</span>' + (d.ms.length ? '<span class="rfm">' + d.ms.slice(0, 6).map(function(m){ return "<i>" + inl(m) + "</i>"; }).join("") + "</span>" : "") + '<span class="rfw">Reiseziel ansehen ›</span></span></a>'; }).join("");
     return h + "</div></div>";
   }
-  /* Herolde: zehn Portraitsäulen, darunter die Tafel des gewählten Herolds */
+  /* Herolde: Raster aus zehn Karten, die Tafel klappt unter der Reihe des gewählten Herolds auf */
   function pantheon(b){
-    window.__phL = b.x; window.__phA = b.auf || [];
-    var O = window.OTHEMA || {};
-    return '<div class="phk"><div class="pha">' + (b.auf || []).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("") + '</div><div class="phs">' + b.x.map(function(o, i){ var T = O[o.orden] || {};
-        return '<a class="phc" data-i="' + i + '" style="--oc:' + (T.c || "226,197,138") + '" onmouseenter="phSel(' + i + ',1)" onclick="phSel(' + i + ')"><span class="phb" style="background-image:url(img/' + o.img + '.webp)"></span><span class="phn">' + o.nr + '</span><span class="pht"><b>' + inl(o.n) + "</b><small>" + inl(o.titel) + "</small></span>" + (T.c ? '<img class="phg" src="img/orden/' + o.orden + '-glyphe.webp" alt="">' : "") + "</a>"; }).join("") +
-      '</div><div class="phd"><div class="phf"><img alt=""></div><div class="phi"><em></em><h2></h2><b class="phti"></b><div class="phw"></div><div class="phx"></div></div></div></div>';
+    window.__phL = b.x; var O = window.OTHEMA || {};
+    return '<div class="phk"><div class="pha">' + (b.auf || []).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("") + '</div><div class="pkg">' +
+      b.x.map(function(o, i){ var T = O[o.orden] || {};
+        return '<a class="pkc" data-i="' + i + '" style="order:' + (i * 2) + ";--oc:" + (T.c || "226,197,138") + '" onclick="phSel(' + i + ')"><span class="pkb" style="background-image:url(img/' + o.img + '.webp)"></span><span class="pkn">' + o.nr + '</span><img class="pkz" src="img/orden/' + o.orden + '-glyphe.webp" alt=""><span class="pkt"><b>' + inl(o.n) + "</b><i>" + inl(o.titel) + '</i><span class="pkm"><span>' + esc(T.de || "") + "</span><span>" + inl(o.ess) + "</span></span></span></a>"; }).join("") +
+      '<div class="pkd" hidden><button class="pkx" type="button" title="Schließen" onclick="phSel(-1)">×</button><div class="phi"><em></em><h2></h2><b class="phti"></b><div class="phw"></div><div class="phx"></div></div></div></div></div>';
   }
-  window.phSel = function(i, hover){
-    var r = document.querySelector(".phk"); if(!r) return; var o = window.__phL[i], T = (window.OTHEMA || {})[o.orden] || {};
-    if(hover && window.__phI === i) return;
-    window.__phI = i;
-    [].forEach.call(r.querySelectorAll(".phc"), function(m){ m.classList.toggle("on", +m.dataset.i === i); });
-    r.style.setProperty("--oc", T.c || "226,197,138");
-    var d = r.querySelector(".phd"); d.classList.remove("wechsel"); void d.offsetWidth; d.classList.add("wechsel");
-    d.querySelector(".phf img").src = "img/" + o.img + ".webp";
+  window.phSel = function(i){
+    var r = document.querySelector(".phk"); if(!r) return; var d = r.querySelector(".pkd"), C = r.querySelectorAll(".pkc");
+    if(i < 0 || window.__phI === i){ window.__phI = -1; d.hidden = true; [].forEach.call(C, function(m){ m.classList.remove("on"); }); return; }
+    window.__phI = i; var o = window.__phL[i], T = (window.OTHEMA || {})[o.orden] || {};
+    [].forEach.call(C, function(m){ m.classList.toggle("on", +m.dataset.i === i); });
+    var n = getComputedStyle(r.querySelector(".pkg")).gridTemplateColumns.split(" ").length, ende = Math.min(C.length - 1, Math.floor(i / n) * n + n - 1);
+    d.style.order = ende * 2 + 1; d.style.setProperty("--oc", T.c || "226,197,138"); d.style.setProperty("--pf", ((i % n) + .5) / n * 100 + "%");
+    d.hidden = false; d.style.animation = "none"; void d.offsetWidth; d.style.animation = "";
     d.querySelector("em").textContent = "Herold · " + o.nr;
     d.querySelector("h2").innerHTML = inl(o.n);
     d.querySelector(".phti").innerHTML = inl(o.titel);
@@ -726,6 +726,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       '<div class="phw1"><i>Essenz</i><span>' + inl(o.ess) + "</span></div>" +
       '<div class="phw1"><i>Eigenschaften</i><span>' + o.tg.map(inl).join(" · ") + "</span></div>";
     d.querySelector(".phx").innerHTML = [].concat(o.b || []).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("");
+    var y = d.getBoundingClientRect(); if(y.bottom > innerHeight) scrollBy({top: Math.min(y.top - 140, y.bottom - innerHeight + 30), behavior:"smooth"});
   };
   /* Die Ungemachten: neun Reliefs im Kreis, verbunden durch Odiums neunzackigen Stern */
   function unmadeKreis(b){

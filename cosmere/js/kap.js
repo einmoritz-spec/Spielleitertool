@@ -718,7 +718,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var n = getComputedStyle(r.querySelector(".pkg")).gridTemplateColumns.split(" ").length, ende = Math.min(C.length - 1, Math.floor(i / n) * n + n - 1);
     d.style.order = ende * 2 + 1; d.style.setProperty("--oc", T.c || "226,197,138"); d.style.setProperty("--pf", ((i % n) + .5) / n * 100 + "%");
     d.hidden = false; d.style.animation = "none"; void d.offsetWidth; d.style.animation = "";
-    d.querySelector("em").textContent = "Herold · " + o.nr;
+    d.querySelector("em").textContent = "Herold";
     d.querySelector("h2").innerHTML = inl(o.n);
     d.querySelector(".phti").innerHTML = inl(o.titel);
     d.querySelector(".phw").innerHTML =

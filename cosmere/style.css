@@ -2355,3 +2355,29 @@ body.mkp main.inhalt:after{background:radial-gradient(ellipse at 50% 0,rgba(var(
 .mkih em .era{display:inline-block;padding:2px 7px;border-radius:99px;font:600 9.5px/1.2 var(--titel);letter-spacing:.08em;background:#c9a24a;color:#111;border:0;vertical-align:1px}
 .mkm sup{right:auto;left:50%;top:-9px;transform:translateX(-50%);white-space:nowrap}
 .mki{align-self:center}
+/* Rad v2: zwei Ringe (extern außen, intern innen), Viertelnamen in den Ecken */
+.mkr{max-width:600px}
+.mkrs circle.mkra,.mkrs circle.mkri{fill:none;stroke:rgba(var(--ac),.38);stroke-width:1.2}
+.mkrs circle.mkri{stroke-dasharray:1 5;stroke-width:2;stroke-linecap:round}
+.mkrs circle.mkr4{fill:rgba(4,6,10,.85)!important}
+.mkrs .mkp{fill:none;stroke:rgba(var(--ac),.0);stroke-width:3;transition:stroke .4s}
+.mkrs .mkp.on{stroke:rgba(var(--mm),.95);filter:drop-shadow(0 0 5px rgba(var(--mm),.9))}
+.mkrl{font:600 9.5px var(--titel);letter-spacing:.3em;fill:rgba(var(--ac),.85);text-anchor:middle;paint-order:stroke;stroke:#0b0f16;stroke-width:8px}
+.mkql{position:absolute;font:600 12px/1 var(--titel);letter-spacing:.3em;text-transform:uppercase;color:rgb(var(--ac));padding:6px 0;border-bottom:1px solid rgba(var(--ac),.45);white-space:nowrap}
+.mkql.q0{right:0;top:0}.mkql.q1{right:0;bottom:0}.mkql.q2{left:0;bottom:0}.mkql.q3{left:0;top:0}
+.mkm{width:11.5%}
+.mkm.in{width:10%}
+.mkz{width:22%}
+.mkzb{width:100%;margin:0}
+.mkml{font-size:10px;color:#b7c1cc}
+.mkm sup{top:-11px}
+.mkt{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+.mkz{width:14%}
+.mkzb{box-shadow:0 0 0 2px rgba(255,255,255,.8),0 0 0 4px #07090d,0 0 0 5px rgba(var(--mm),.7),0 0 34px rgba(var(--mm),.55)}
+@keyframes mkPuls{50%{box-shadow:0 0 0 2px rgba(255,255,255,.8),0 0 0 4px #07090d,0 0 0 5px rgba(var(--mm),.9),0 0 54px rgba(var(--mm),.85)}}
+.mkrs circle.mkr4{display:none}
+.mkz{width:12%}
+.mkm{width:11%}.mkm.in{width:9.6%}
+.mkml{font-size:9.5px;letter-spacing:.12em}
+.mkml{z-index:3}
+.mkr{width:90%}.mkql.q0,.mkql.q1{right:-4%}.mkql.q2,.mkql.q3{left:-4%}.mkql.q0,.mkql.q3{top:-3%}.mkql.q1,.mkql.q2{bottom:-3%}

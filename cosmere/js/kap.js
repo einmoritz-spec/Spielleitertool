@@ -707,23 +707,22 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   var MKID = {iron:"eisen", steel:"stahl", tin:"zinn", pewter:"weissblech", zinc:"zink", brass:"messing", copper:"kupfer", bronze:"bronze", cadmium:"cadmium", bendalloy:"bendalloy", gold:"gold", electrum:"elektrum", chromium:"chrom", nicrosil:"nicrosil", aluminum:"aluminium", duralumin:"duralumin", atium:"atium"};
   var MKART = {allo:{c:"143,184,222", g:"Allomantie"}, ferro:{c:"214,158,98", g:"Ferrochemie"}, haem:{c:"200,58,52", g:"Hämalurgie"}};
   function metallkunst(b){
-    window.__mk = b; var R = 208, C = 300, L = [];
-    b.reihen.forEach(function(r, gi){ r.forEach(function(id, j){ var a = (-90 + gi * 90 + 11.25 + j * 22.5) * Math.PI / 180; L.push({id:id, g:gi, x:C + R * Math.cos(a), y:C + R * Math.sin(a), lx:C + 250 * Math.cos(a), ly:C + 250 * Math.sin(a), ca:Math.cos(a)}); }); });
-    var arcs = "", trenn = "";
-    for(var g = 0; g < 4; g++){ var a0 = (-90 + g * 90 + 6) * Math.PI / 180, a1 = (-90 + g * 90 + 84) * Math.PI / 180, r = 140;
-      arcs += '<path id="mkq' + g + '" d="M' + (C + r * Math.cos(a0)).toFixed(1) + " " + (C + r * Math.sin(a0)).toFixed(1) + " A" + r + " " + r + " 0 0 1 " + (C + r * Math.cos(a1)).toFixed(1) + " " + (C + r * Math.sin(a1)).toFixed(1) + '"/>';
-      var t = (-90 + g * 90) * Math.PI / 180; trenn += '<line x1="' + (C + 122 * Math.cos(t)).toFixed(1) + '" y1="' + (C + 122 * Math.sin(t)).toFixed(1) + '" x2="' + (C + 292 * Math.cos(t)).toFixed(1) + '" y2="' + (C + 292 * Math.sin(t)).toFixed(1) + '"/>'; }
-    var paar = ""; for(var p = 0; p < 16; p += 2){ var A0 = L[p], A1 = L[p + 1]; paar += '<line class="mkp" data-p="' + p + '" x1="' + A0.x.toFixed(1) + '" y1="' + A0.y.toFixed(1) + '" x2="' + A1.x.toFixed(1) + '" y2="' + A1.y.toFixed(1) + '"/>'; }
+    window.__mk = b; var C = 300, RA = 244, RI = 158, L = [];
+    b.reihen.forEach(function(r, gi){ r.forEach(function(id, j){ var aus = j < 2, R = aus ? RA : RI, w = (-90 + gi * 90 + (j % 2 ? 67.5 : 22.5)) * Math.PI / 180, lr = aus ? R + 52 : R - 56;
+      L.push({id:id, g:gi, x:C + R * Math.cos(w), y:C + R * Math.sin(w), lx:C + lr * Math.cos(w), ly:C + lr * Math.sin(w), ca:aus ? Math.cos(w) : 0, aus:aus}); }); });
+    var trenn = ""; for(var g = 0; g < 4; g++){ var t = (-90 + g * 90) * Math.PI / 180; trenn += '<line x1="' + (C + 78 * Math.cos(t)).toFixed(1) + '" y1="' + (C + 78 * Math.sin(t)).toFixed(1) + '" x2="' + (C + 292 * Math.cos(t)).toFixed(1) + '" y2="' + (C + 292 * Math.sin(t)).toFixed(1) + '"/>'; }
+    var paar = ""; for(var p = 0; p < 16; p += 2){ var A0 = L[p], A1 = L[p + 1], R0 = A0.aus ? RA : RI; paar += '<path class="mkp" data-p="' + p + '" d="M' + A0.x.toFixed(1) + " " + A0.y.toFixed(1) + " A" + R0 + " " + R0 + " 0 0 1 " + A1.x.toFixed(1) + " " + A1.y.toFixed(1) + '"/>'; }
     var nebel = ""; for(var n = 0; n < 14; n++) nebel += '<i style="top:' + (Math.random() * 90).toFixed(1) + "%;animation-delay:" + (-Math.random() * 40).toFixed(1) + "s;animation-duration:" + (28 + Math.random() * 24).toFixed(1) + "s;opacity:" + (.25 + Math.random() * .35).toFixed(2) + '"></i>';
     return '<div class="mkw" data-art="allo">' +
       '<div class="mkin">' + b.intro.map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("") + "</div>" +
       '<div class="mka">' + b.kuenste.map(function(k, i){ var s = String(k.text[0] || "").split(/(?<=\.)\s/)[0];
         return '<a class="mks' + (i ? "" : " on") + '" data-a="' + k.id + '" style="--ac:' + MKART[k.id].c + '" onclick="mkArt(\'' + k.id + '\',1)"><span class="mksb" style="background-image:url(img/' + k.img + '.webp)"></span><span class="mkst"><em>Metallkunst</em><b>' + inl(k.n) + "</b><small>" + inl(s) + "</small></span></a>"; }).join("") + "</div>" +
-      '<div class="mkt"><div class="mknebel">' + nebel + '</div><div class="mkr"><svg viewBox="0 0 600 600" class="mkrs"><defs>' + arcs + '</defs><circle class="mkr1" cx="300" cy="300" r="296"/><circle class="mkr2" cx="300" cy="300" r="282"/><circle class="mkr3" cx="300" cy="300" r="168"/><circle class="mkr4" cx="300" cy="300" r="122"/>' + trenn + paar +
-        [0, 1, 2, 3].map(function(g){ return '<text class="mkql"><textPath href="#mkq' + g + '" startOffset="50%" text-anchor="middle" data-g="' + g + '"></textPath></text>'; }).join("") + "</svg>" +
-        L.map(function(o, i){ var M = b.metalle[o.id]; return '<a class="mkm" data-i="' + i + '" data-id="' + o.id + '" style="left:' + (o.x / 6).toFixed(2) + "%;top:" + (o.y / 6).toFixed(2) + '%" onmouseenter="mkSel(\'' + o.id + '\')" onclick="mkSel(\'' + o.id + '\',1)"><span style="background-image:url(img/start/metall-' + o.id + '.webp)"></span>' + (M.era ? "<sup>Ära " + M.era + "</sup>" : "") + "</a>"; }).join("") +
-        L.map(function(o, i){ return '<b class="mkml' + (o.ca < -.35 ? " li" : o.ca > .35 ? " re" : "") + '" data-i="' + i + '" style="left:' + (o.lx / 6).toFixed(2) + "%;top:" + (o.ly / 6).toFixed(2) + '%">' + inl(b.metalle[o.id].n) + "</b>"; }).join("") +
-        '<div class="mkz"><span class="mkzb"></span><b></b><small></small></div></div>' +
+      '<div class="mkt"><div class="mknebel">' + nebel + '</div><div class="mkr">' + [0, 1, 2, 3].map(function(g){ return '<span class="mkql q' + g + '" data-g="' + g + '"></span>'; }).join("") +
+        '<svg viewBox="0 0 600 600" class="mkrs"><circle class="mkr1" cx="300" cy="300" r="296"/><circle class="mkra" cx="300" cy="300" r="' + RA + '"/><circle class="mkri" cx="300" cy="300" r="' + RI + '"/><circle class="mkr4" cx="300" cy="300" r="78"/>' + trenn + paar +
+        '<text class="mkrl" x="300" y="' + (300 - RA + 4) + '">EXTERN</text><text class="mkrl" x="300" y="' + (300 - RI + 4) + '">INTERN</text></svg>' +
+        L.map(function(o, i){ var M = b.metalle[o.id]; return '<a class="mkm' + (o.aus ? "" : " in") + '" data-i="' + i + '" data-id="' + o.id + '" style="left:' + (o.x / 6).toFixed(2) + "%;top:" + (o.y / 6).toFixed(2) + '%" onmouseenter="mkSel(\'' + o.id + '\')" onclick="mkSel(\'' + o.id + '\',1)"><span style="background-image:url(img/start/metall-' + o.id + '.webp)"></span>' + (M.era ? "<sup>Ära " + M.era + "</sup>" : "") + "</a>"; }).join("") +
+        L.map(function(o, i){ return '<b class="mkml' + (o.ca < -.3 ? " li" : o.ca > .3 ? " re" : "") + '" data-i="' + i + '" style="left:' + (o.lx / 6).toFixed(2) + "%;top:" + (o.ly / 6).toFixed(2) + '%">' + inl(b.metalle[o.id].n) + "</b>"; }).join("") +
+        '<div class="mkz"><span class="mkzb"></span></div></div>' +
       '<div class="mki"><div class="mkig"></div><div class="mkih"><em></em><h2></h2><a class="mkil">Zur Metallseite →</a></div><div class="mkiz"></div></div></div>' +
       '<div class="mkk"></div>' +
       '<div class="mkg"><div class="mkgh"><em>Jenseits der Tafel</em><h3>Gottmetalle</h3><p>' + inl(b.gott.text) + '</p></div><div class="mkgl">' + b.gott.x.map(function(o){ var id = /^Atium/.test(o.n) ? "atium" : ""; 
@@ -733,7 +732,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var r = document.querySelector(".mkw"), b = window.__mk; if(!r) return; r.dataset.art = a; r.style.setProperty("--ac", MKART[a].c);
     [].forEach.call(r.querySelectorAll(".mks"), function(s){ s.classList.toggle("on", s.dataset.a === a); });
     var G = {}; b.reihen.forEach(function(rr, gi){ var M = b.metalle[rr[0]][a] || b.metalle[rr[0]].allo; G[gi] = M.gruppe; });
-    [].forEach.call(r.querySelectorAll(".mkql textPath"), function(t){ t.textContent = G[t.dataset.g]; });
+    [].forEach.call(r.querySelectorAll(".mkql"), function(t){ t.textContent = G[t.dataset.g]; });
     [].forEach.call(r.querySelectorAll(".mkm"), function(m){ var M = b.metalle[m.dataset.id]; m.title = (M[a] && M[a].k) || ""; });
     var k = b.kuenste.filter(function(x){ return x.id === a; })[0], kk = r.querySelector(".mkk");
     kk.innerHTML = '<div class="mkkh" style="background-image:url(img/' + k.img + '.webp)"><div><em>Metallkunst</em><h3>' + inl(k.n) + "</h3></div></div>" +
@@ -751,7 +750,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var i = +r.querySelector('.mkm[data-id="' + id + '"]').dataset.i, p = i - i % 2;
     [].forEach.call(r.querySelectorAll(".mkp"), function(l){ l.classList.toggle("on", +l.dataset.p === p); });
     r.style.setProperty("--mm", T.c || "200,200,210");
-    var z = r.querySelector(".mkz"); z.querySelector(".mkzb").style.backgroundImage = "url(img/start/metall-" + id + ".webp)"; z.querySelector("b").innerHTML = inl(M.n); z.querySelector("small").innerHTML = M[a] && M[a].k ? inl(M[a].k) : "";
+    var z = r.querySelector(".mkz"); z.querySelector(".mkzb").style.backgroundImage = "url(img/start/metall-" + id + ".webp)";
     var I = r.querySelector(".mki"); I.classList.remove("wechsel"); void I.offsetWidth; I.classList.add("wechsel");
     I.querySelector(".mkig").style.backgroundImage = "url(" + (a === "ferro" ? T.f : T.a) + ")";
     I.querySelector("em").innerHTML = (M.allo.tg || []).map(inl).join(" · ") + (M.era ? ' · <span class="era e' + M.era + '">Ära ' + M.era + "</span>" : "");

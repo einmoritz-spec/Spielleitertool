@@ -2598,3 +2598,10 @@ body.ot .okt>b.lang{font-size:clamp(34px,3.6vw,48px);letter-spacing:.08em}
 @media (max-width:800px){.spz-lb2{grid-template-columns:1fr}.spz-lbi{height:300px}}
 .spz-lbi img{max-width:none!important;max-height:none!important;width:100%!important;height:100%!important;margin:0!important;border-radius:0!important;box-shadow:none!important}
 .spz-lb2>div{max-width:none;padding:0}.spz-lb2>.spz-lbt{padding:30px 34px}
+
+/* ===== Design-Durchgang: Galerie-Raster, Anhänge, Banner ===== */
+.bilderzeile.ohne .bz{gap:14px}
+.bilderzeile.ohne .bz img{flex:var(--r,1.4) 1 calc(var(--r,1.4)*230px);height:auto;aspect-ratio:var(--r,1.4);max-width:calc(var(--r,1.4)*480px);object-fit:cover;border-radius:8px}
+.bilderzeile.ohne .bz img.tr{object-fit:contain;border-radius:0}
+.ktext .kfig.r + h4 + .ktbl{clear:none}
+.kfig.v.auftakt img{max-height:340px}

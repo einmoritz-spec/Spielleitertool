@@ -25,7 +25,7 @@ html.ohne-kopf .kopf{transform:translateY(-100%)}
 .kn[data-tip]:hover::after{content:attr(data-tip);position:absolute;top:calc(100% + 4px);right:0;white-space:nowrap;font-size:10.5px;color:rgba(255,255,255,.55);letter-spacing:.02em;pointer-events:none}
 
 /* ---------- Hero ---------- */
-.hero{position:relative;height:max(78vh,600px);overflow:hidden;isolation:isolate;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+.hero{position:relative;height:max(600px,min(78vh,56vw));overflow:hidden;isolation:isolate;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
 .hero-bilder{position:absolute;inset:0;z-index:-2;background:#111}
 .hero-bilder img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.6s ease}
 .hero-bilder img.an{opacity:1;animation:kb 9s ease-out forwards}
@@ -94,23 +94,21 @@ html.ohne-kopf .kopf{transform:translateY(-100%)}
 .karte .unter a{display:inline-flex;align-items:center;height:26px;padding:0 11px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.02em;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:background .15s,border-color .15s,color .15s}
 .karte .unter a:hover,.karte .unter a:focus-visible{background:var(--acc);border-color:var(--acc);color:#111;outline:none}
 .karte .linie{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--acc);transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.2,.7,.2,1);z-index:3;box-shadow:0 0 18px var(--acc)}
-.karte:hover,.karte:focus-within{box-shadow:0 26px 60px -20px rgba(0,0,0,.9),0 0 0 1px color-mix(in srgb,var(--acc) 45%,transparent)}
-.karte:hover .bild,.karte:focus-within .bild{transform:scale(1.06)}
-.karte:hover::before,.karte:focus-within::before{background:linear-gradient(180deg,rgba(0,0,0,.05) 20%,rgba(0,0,0,.45) 55%,rgba(0,0,0,.92) 100%)}
-.karte:hover .linie,.karte:focus-within .linie{transform:scaleX(1)}
-.karte:hover .logo,.karte:focus-within .logo{transform:translateY(-2px)}
-.karte:hover .tag,.karte:focus-within .tag{max-height:24px;opacity:1;margin-top:10px}
-.karte:hover .unter,.karte:focus-within .unter{max-height:120px;opacity:1;margin-top:12px}
-.karte.viele:hover::before,.karte.viele:focus-within::before{background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.88))}
-.karte.viele:hover .logo,.karte.viele:focus-within .logo{transform:scale(.72)}
-.karte.viele:hover .tag,.karte.viele:focus-within .tag{display:none}
+@media (hover:hover){
+  .karte:hover,.karte:focus-within{box-shadow:0 26px 60px -20px rgba(0,0,0,.9),0 0 0 1px color-mix(in srgb,var(--acc) 45%,transparent)}
+  .karte:hover .bild,.karte:focus-within .bild{transform:scale(1.06)}
+  .karte:hover::before,.karte:focus-within::before{background:linear-gradient(180deg,rgba(0,0,0,.05) 20%,rgba(0,0,0,.45) 55%,rgba(0,0,0,.92) 100%)}
+  .karte:hover .linie,.karte:focus-within .linie{transform:scaleX(1)}
+  .karte:hover .logo,.karte:focus-within .logo{transform:translateY(-2px)}
+  .karte:hover .tag,.karte:focus-within .tag{max-height:24px;opacity:1;margin-top:10px}
+  .karte:hover .unter,.karte:focus-within .unter{max-height:120px;opacity:1;margin-top:12px}
+  .karte.viele:hover::before,.karte.viele:focus-within::before{background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.88))}
+  .karte.viele:hover .logo,.karte.viele:focus-within .logo{transform:scale(.72)}
+  .karte.viele:hover .tag,.karte.viele:focus-within .tag{display:none}
+}
 .karte.viele .unter{max-width:86%}
 .karte.zuletzt .merk{position:absolute;top:14px;left:14px;z-index:2;height:24px;padding:0 10px;display:flex;align-items:center;gap:6px;border-radius:999px;font-size:10.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#111;background:var(--acc)}
 .karte.weg{display:none}
-@media (hover:none){
-  .karte .unter{max-height:120px;opacity:1;margin-top:12px}
-  .karte::before{background:linear-gradient(180deg,rgba(0,0,0,0) 25%,rgba(0,0,0,.5) 58%,rgba(0,0,0,.9) 100%)}
-}
 .leer{display:none;margin:80px 0;text-align:center;color:var(--dim);font-size:15px}
 .leer.an{display:block}
 .gruppe.weg{display:none}
@@ -130,3 +128,58 @@ html.filter .kopf{background:rgba(8,8,11,.78);-webkit-backdrop-filter:blur(18px)
 html.filter .welten{padding-top:150px;min-height:100vh}
 
 @media (prefers-reduced-motion:reduce){.hero-bilder img.an{animation:none}.karte{transition:none}}
+
+/* ---------- Touch-Geräte (Handy/Tablet): Desktop-Ansicht mit 1280 px, Bedienelemente passend vergrößert ---------- */
+html.touch .karte .unter{max-height:none;opacity:1;margin-top:calc(12px*var(--s))}
+html.touch .karte::before{background:linear-gradient(180deg,rgba(0,0,0,0) 25%,rgba(0,0,0,.5) 58%,rgba(0,0,0,.9) 100%)}
+html.touch .karte.viele::before{background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.85))}
+html.touch .karte .tag{display:none}
+html.touch .karte .logo{height:calc(var(--lh)*min(var(--s),1.6))!important}
+html.touch .karte .fuss{left:calc(22px*var(--s));right:calc(22px*var(--s));bottom:calc(20px*var(--s))}
+html.touch .karte .unter{gap:calc(6px*var(--s))}
+html.touch .karte .unter a{height:calc(26px*var(--s));padding:0 calc(11px*var(--s));font-size:calc(12px*var(--s))}
+html.touch .karte.zuletzt .merk{top:calc(14px*var(--s));left:calc(14px*var(--s));height:calc(24px*var(--s));padding:0 calc(10px*var(--s));font-size:calc(10.5px*var(--s))}
+html.touch .raster{gap:calc(20px*min(var(--s),1.5))}
+html.touch .gruppe{margin-top:calc(64px*min(var(--s),1.6))}
+html.touch .gruppe-kopf{margin-bottom:calc(22px*var(--s))}
+html.touch .gruppe-kopf h2{font-size:calc(22px*var(--s))}
+html.touch .gruppe-kopf span{font-size:calc(12px*var(--s))}
+html.touch .kopf{height:calc(64px*var(--s));padding:0 calc(40px*min(var(--s),1.5))}
+html.touch .kn{width:calc(40px*var(--s));height:calc(40px*var(--s))}
+html.touch .kn svg{width:calc(21px*var(--s));height:calc(21px*var(--s))}
+html.touch .marke{font-size:calc(15px*var(--s));gap:calc(11px*var(--s))}
+html.touch .marke i{width:calc(9px*var(--s));height:calc(9px*var(--s))}
+html.touch .hero-kicker{font-size:calc(12px*var(--s));margin-bottom:calc(18px*var(--s))}
+html.touch .hero-titel{font-size:min(calc(92px*var(--s)),128px)}
+html.touch .hero-zeile{margin-top:calc(34px*min(var(--s),1.8))}
+html.touch .weiter{height:calc(58px*var(--s));padding:0 calc(22px*var(--s)) 0 calc(24px*var(--s));gap:calc(16px*var(--s))}
+html.touch .weiter small{font-size:calc(11px*var(--s))}
+html.touch .weiter img{height:calc(26px*var(--s));max-width:none}
+html.touch .weiter b{font-size:calc(17px*var(--s))!important}
+html.touch .weiter svg{width:calc(18px*var(--s));height:calc(18px*var(--s))}
+html.touch .alle{height:calc(58px*var(--s));padding:0 calc(26px*var(--s));font-size:calc(14px*var(--s))}
+html.touch .hero-quelle,html.touch .hero-punkte,html.touch .hero-pfeil{display:none}
+html.touch .hero-inhalt{bottom:calc(70px*min(var(--s),1.6))}
+html.touch .suche{top:calc(84px*var(--s))}
+html.touch .suche-feld{width:min(calc(560px*var(--s)),1180px);height:calc(62px*var(--s));padding:0 calc(20px*var(--s));gap:calc(14px*var(--s));border-radius:calc(16px*var(--s))}
+html.touch .suche-feld input{font-size:calc(18px*var(--s))}
+html.touch .suche-feld svg{width:calc(20px*var(--s));height:calc(20px*var(--s))}
+html.touch .suche-feld kbd{display:none}
+html.touch.filter .welten{padding-top:calc(150px*var(--s))}
+/* Handy hochkant: weniger Spalten, dafür größere Kacheln */
+html.schmal .raster.n{grid-template-columns:repeat(2,1fr)}
+html.schmal .raster.y{grid-template-columns:1fr}
+html.schmal .raster.n .karte{aspect-ratio:4/3}
+html.schmal .karte.w{grid-column:1/-1;aspect-ratio:2.05/1}
+html.schmal .karte .logo{height:calc(var(--lh)*1.9)!important}
+html.schmal .raster.p .karte .logo{height:calc(var(--lh)*1.35)!important;max-width:88%}
+/* Untersettings auf Touch-Geräten als eine wischbare Zeile, damit das Logo nie verdrängt wird */
+html.touch .karte .unter{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:calc(24px*var(--s));max-width:none}
+html.touch .karte .unter::-webkit-scrollbar{display:none}
+html.touch .karte .unter a{flex:none;white-space:nowrap}
+html.touch .karte .fuss{right:0}
+html.touch .karte.viele .unter{max-width:none}
+html.schmal .hero{height:62vh}
+html.schmal .raster.p{grid-template-columns:1fr 1fr}
+html.schmal .raster.p .karte:first-child{grid-column:1/-1;aspect-ratio:16/11}
+html.schmal .raster.p .karte{aspect-ratio:4/5}

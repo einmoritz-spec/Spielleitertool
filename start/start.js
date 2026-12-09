@@ -3,6 +3,18 @@
   "use strict";
   var D = document, H = D.documentElement, G = window.HUB_GRUPPEN || [], HERO = window.HUB_HERO || [];
   var DATEI = location.protocol === "file:";
+  /* Touch-Geräte: Seite läuft mit 1280 px Breite; Bedienelemente nach echter Bildschirmbreite vergrößern */
+  var HOVER = window.matchMedia && matchMedia("(hover:hover)").matches;
+  function anpassen(){
+    var touch = !HOVER && window.matchMedia && matchMedia("(pointer:coarse)").matches;
+    H.classList.toggle("touch", touch);
+    if(!touch){ H.classList.remove("schmal"); H.style.removeProperty("--s"); return; }
+    var a = screen.width, b = screen.height, quer = (screen.orientation && /landscape/.test(screen.orientation.type)) || Math.abs(window.orientation || 0) === 90;
+    var echt = quer ? Math.max(a, b) : Math.min(a, b), f = 1280 / Math.max(320, echt);
+    H.style.setProperty("--s", Math.max(1, Math.min(2.9, f * .85)).toFixed(2));
+    H.classList.toggle("schmal", f > 2.2);
+  }
+  anpassen(); window.addEventListener("orientationchange", function(){ setTimeout(anpassen, 120); }); window.addEventListener("resize", anpassen);
   var MODE_KEY = "gm_tool_mode_v1";
 
   /* Ziel-Adresse relativ zur Übersicht; bei file:// den Ordner auf index.html auflösen */
@@ -39,7 +51,7 @@
         '<img class="bild" src="img/' + s.id + '.webp" alt="" decoding="async">' +
         (hier ? '<span class="merk">Zuletzt</span>' : '') +
         '<a class="ziel" href="' + ziel(s.href) + '" data-mode="' + s.id + '" aria-label="' + esc(s.name) + '"></a>' +
-        '<div class="fuss"><img class="logo' + (s.orig ? ' orig' : '') + '" src="../' + s.logo + '" alt="' + esc(s.name) + '" style="height:' + s.lh + 'px">' +
+        '<div class="fuss"><img class="logo' + (s.orig ? ' orig' : '') + '" src="../' + s.logo + '" alt="' + esc(s.name) + '" style="height:' + s.lh + 'px;--lh:' + s.lh + 'px">' +
         '<div class="tag">' + esc(s.tag) + '</div>' +
         (s.subs ? '<div class="unter">' + s.subs.map(function(u){ return '<a href="' + ziel(u[1]) + '" data-mode="' + (u[2] || s.id) + '">' + esc(u[0]) + '</a>'; }).join("") + '</div>' : '') +
         '</div><i class="linie"></i></div>';
@@ -69,7 +81,7 @@
     if(id){ neu.style.backgroundImage = "url(img/" + id + ".webp)"; neu.classList.add("an"); }
     alt.classList.remove("an");
   }
-  KARTEN.forEach(function(k){
+  if(HOVER) KARTEN.forEach(function(k){
     k.addEventListener("mouseenter", function(){ schimmer(k.dataset.id); });
     k.addEventListener("focusin", function(){ schimmer(k.dataset.id); });
   });

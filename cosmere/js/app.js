@@ -151,7 +151,7 @@ function render(){
 var EIGEN = false; try{ EIGEN = localStorage.getItem("cos_eigen") === "1"; }catch(e){}
 var SOLO = /(^|[?&])solo(=|&|$)/.test(location.search) || (/(^|[?&])teil(=|&|$)/.test(location.search) && !EIGEN);
 if(!SOLO){ try{ localStorage.setItem("cos_eigen", "1"); }catch(e){} }
-if(SOLO) document.documentElement.classList.add("solo");
+if(SOLO){ document.documentElement.classList.add("solo"); var vpm = document.querySelector("meta[name=viewport]"); if(vpm) vpm.setAttribute("content", "width=device-width, initial-scale=1, viewport-fit=cover"); }
 function teilZiel(){ var L = ["#kmb", ".phk", ".spz", ".mkw", ".umk", ".axl", "section.kvoll"]; for(var i = 0; i < L.length; i++){ var z = APP.querySelector(L[i]); if(z) return z; } return null; }
 function soloNach(){
   var alt = document.getElementById("teilKnopf"); if(alt) alt.remove();

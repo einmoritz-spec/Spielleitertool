@@ -2659,3 +2659,63 @@ html.solo .hsr{padding-top:40px}
 html.solo .kmbv{display:none!important}
 html.solo .phk{min-height:calc(100vh - 70px);display:flex;flex-direction:column;justify-content:center}
 .teilk em{right:0;top:calc(100% + 4px);transform:none}
+/* ===== Geteilte Einzelansicht auf dem Handy ===== */
+html.solo body{overflow-x:hidden}
+@media(max-width:760px){
+html.solo main.inhalt{padding:18px 14px 40px}
+/* Überschriften der Übersichten */
+html.solo .kuht{font-size:34px;letter-spacing:.1em}
+html.solo .kuh{margin:4px 0 24px}
+/* Herolde: zwei Reihen à fünf */
+html.solo .phk{min-height:0;justify-content:flex-start}
+html.solo .hsr{grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 8px;padding-top:16px}
+html.solo .hst b{font-size:8.5px;letter-spacing:.04em;margin-top:8px}
+html.solo .hst i{display:none}
+html.solo .hst:hover,html.solo .hst.on{transform:translateY(-5px)}
+html.solo .phk .pkd{grid-template-columns:1fr;padding:22px 18px 16px;row-gap:16px}
+html.solo .phb{max-width:240px;margin:0 auto}
+html.solo .phk .phw{grid-template-columns:1fr 1fr;margin-right:0}
+html.solo .phx{columns:1}
+/* Ungemachte */
+html.solo .umm{width:64px;margin:-32px 0 0 -32px;gap:4px}
+html.solo .umm img{width:64px;height:64px}
+html.solo .umm span{font-size:8px;letter-spacing:.06em}
+html.solo .umz{width:112px;height:112px;margin:-56px 0 0 -56px}
+html.solo .umz b{font-size:13px}
+html.solo .umz span{font-size:8px;letter-spacing:.3em}
+/* Metallrad (Vollbild) */
+html.solo .kmb.voll{padding:56px 6px 10px}
+html.solo .kmb.voll .kmbr{width:96vw}
+html.solo .kmb.voll .kmbc b{font-size:8.5px;margin-top:3px}
+html.solo .kmb.voll .kmbq{font-size:10px}
+/* Metallkünste Scadrial */
+html.solo .mkin{columns:1}
+html.solo .mka{grid-template-columns:1fr!important}
+html.solo .mks{height:150px}
+html.solo .mkst b{font-size:26px}
+html.solo .mkr{width:100%}
+html.solo .mkml{font-size:7.5px;letter-spacing:.06em}
+/* Raster der Übersichten */
+html.solo .kug,html.solo .kug.orden,html.solo .kug.wogen,html.solo .kug.geborene,html.solo .kug.fuenf{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}
+html.solo .kug.pfade{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}
+html.solo .kug.zwei,html.solo .kug.drei{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+html.solo .kug.kulturen{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 8px}
+html.solo .kug.kulturen .kuf.fig{height:200px}
+html.solo .kug.kulturen .kuf.fig img{max-height:200px}
+html.solo .kutx b{font-size:15px;letter-spacing:.06em;overflow-wrap:anywhere}
+html.solo .kug.kulturen .kutx b{font-size:12px}
+html.solo .kutx small{font-size:9px;letter-spacing:.12em}
+/* Nationen/Regionen: Karte und Liste */
+html.solo .rkp,html.solo .kvoll .rkp,html.solo .kvoll .rkp.hoch{grid-template-columns:1fr!important}
+html.solo .rkl{columns:1!important;display:block!important}
+html.solo .rkpin span,html.solo .rkpin b{font-size:8px!important;padding:2px 5px!important;letter-spacing:.04em}
+html.solo .rkpin i{width:16px!important;height:16px!important}
+/* Tiergefährten */
+html.solo [data-stil=feldbuch] .kuht{font-size:40px}
+html.solo .kftg{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px}
+}
+@media(max-width:760px){
+html.solo .kug.kulturen .kutx b{font-size:10.5px;letter-spacing:.02em;overflow-wrap:normal}
+html.solo .kftg{grid-template-columns:1fr!important}
+}
+html.solo,html.solo body{overflow-x:clip}

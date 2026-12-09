@@ -846,7 +846,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     if(i < 0 || window.__phI === i){ window.__phI = -1; d.hidden = true; r.classList.remove("hat"); [].forEach.call(C, function(m){ m.classList.remove("on"); }); return; }
     window.__phI = i; var o = window.__phL[i], T = (window.OTHEMA || {})[o.orden] || {};
     r.classList.add("hat"); [].forEach.call(C, function(m){ m.classList.toggle("on", +m.dataset.i === i); });
-    d.style.setProperty("--oc", T.c || "226,197,138"); d.style.setProperty("--pf", (i + .5) / C.length * 100 + "%");
+    d.style.setProperty("--oc", T.c || "226,197,138"); var nS = getComputedStyle(r.querySelector(".hsr")).gridTemplateColumns.split(" ").length || C.length; d.style.setProperty("--pf", ((i % nS) + .5) / nS * 100 + "%");
     d.querySelector(".phb").src = "img/" + o.img + ".webp";
     d.hidden = false; d.style.animation = "none"; void d.offsetWidth; d.style.animation = "";
     d.querySelector("em").textContent = "Herold";

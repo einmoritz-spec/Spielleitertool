@@ -109,8 +109,9 @@
   /* ---------- Ansicht ---------- */
   function vp(){ var v = $("atv"); return {w:v.clientWidth, h:v.clientHeight}; }
   function frei(){ var v = vp(); return {w:v.w - (A.pan ? PANB : 0), h:v.h - (A.tl ? TLH : 0)}; }
-  function s0(){ var k = K(), f = frei(); return Math.min((f.w - 40) / k.w, (f.h - 40) / k.h); }
-  function smin(){ return s0() * 0.8; }
+  function sC(){ var k = K(), f = frei(); return Math.min((f.w - 40) / k.w, (f.h - 40) / k.h); }
+  function s0(){ var k = K(), f = frei(); return document.documentElement.classList.contains("mob") ? Math.min((f.h - 30) / k.h, sC() * 2.4) : sC(); }
+  function smin(){ return sC() * 0.8; }
   function smax(){ return Math.max(s0() * 2.5, Math.min(s0() * 7, 1.5)); }
   function fit(sofort){ var k = K(), f = frei(), s = s0(); ziel(s, (f.w - k.w * s) / 2, (f.h - k.h * s) / 2, sofort); }
   function klemm(s, tx, ty){

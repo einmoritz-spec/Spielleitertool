@@ -310,7 +310,13 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   };
   function mrPos(){ var r = document.getElementById("kmb"); if(!r) return; var art = r.classList.contains("f") ? "f" : "a";
     __MR.m.forEach(function(m){ var p = m[art], e = r.querySelector('.kmbc[data-id="' + m.id + '"]'); if(!p){ e.style.left = "50%"; e.style.top = "50%"; return; } var a = (p[0] - 90) * Math.PI / 180; e.style.left = (50 + p[1] * Math.cos(a)).toFixed(2) + "%"; e.style.top = (50 + p[1] * Math.sin(a)).toFixed(2) + "%"; });
-    [].forEach.call(r.querySelectorAll(".kmbq"), function(q){ q.textContent = q.dataset[art]; }); }
+    [].forEach.call(r.querySelectorAll(".kmbq"), function(q){ q.textContent = q.dataset[art]; });
+    if(document.documentElement.classList.contains("mob")){ r.classList.add("mob");
+      __MR.m.forEach(function(m){ var p = m[art], e = r.querySelector('.kmbc[data-id="' + m.id + '"]'); e.style.left = e.style.top = "";
+        if(!p){ e.style.order = 900; return; } var w = ((p[0] % 360) + 360) % 360, q = Math.floor(((w + (art === "f" ? 45 : 90)) % 360) / 90);
+        e.style.order = q * 100 + 1 + Math.round(((w + (art === "f" ? 45 : 90)) % 90)); });
+      [].forEach.call(r.querySelectorAll(".kmbq"), function(q, i){ q.style.order = i * 100; }); } }
+  document.addEventListener("click", function(e){ var c = e.target.closest && e.target.closest(".kmb.mob .kmbc"); if(!c || window.__mrTap === c.dataset.id) return; window.__mrTap = c.dataset.id; e.preventDefault(); e.stopPropagation(); mradH(c.dataset.id); }, true);
   window.mradArt = function(art){ var r = document.getElementById("kmb"); r.classList.remove("a", "f"); r.classList.add(art); [].forEach.call(r.querySelectorAll(".kmbt span"), function(s, i){ s.classList.toggle("on", (i ? "f" : "a") === art); }); mrPos(); mradL(); };
   window.mradH = function(id){ var bt = document.body, MT = (window.MTHEMA || {})[id]; if(bt.classList.contains("ov") && MT){ bt.style.setProperty("--mta", "url(" + MT.a + ")"); bt.style.setProperty("--mcr", MT.c); } var r = document.getElementById("kmb"), m = __MR.m.filter(function(x){ return x.id === id; })[0], f = r.classList.contains("f");
     r.classList.add("hov"); [].forEach.call(r.querySelectorAll(".kmbc"), function(e){ e.classList.toggle("on", e.dataset.id === id); e.classList.toggle("pair", e.dataset.id === m.paar); });
@@ -730,6 +736,9 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       '<div class="mkg"><div class="mkgh"><em>Jenseits der Tafel</em><h3>Gottmetalle</h3><p>' + inl(b.gott.text) + '</p></div><div class="mkgl">' + b.gott.x.map(function(o){ var id = /^Atium/.test(o.n) ? "atium" : ""; 
           return '<div class="mkgc' + (id ? " bild" : "") + '">' + (id ? '<span class="mkgb" style="background-image:url(img/start/metall-atium.webp)"></span>' : '<span class="mkgb leer g' + (/^Lerasium/.test(o.n) ? "l" : /^Malatium/.test(o.n) ? "m" : "h") + '"></span>') + '<div class="mkgt"><small>' + inl(o.hl || "") + "</small><b>" + inl(o.n) + "</b><p>" + inl(o.b) + "</p>" + (id ? '<p class="mkgh2"><i>Hämalurgie</i> ' + inl(b.gott.haem) + "</p>" : "") + "</div></div>"; }).join("") + "</div></div></div>";
   }
+  window.mkMob = function(){ var r = document.querySelector(".mkw"); if(!r || !document.documentElement.classList.contains("mob") || r.classList.contains("mob")) return; r.classList.add("mob");
+    [].forEach.call(r.querySelectorAll(".mkml"), function(l){ var m = r.querySelector('.mkm[data-i="' + l.dataset.i + '"]'); var g = Math.floor(+l.dataset.i / 4); m.style.order = g * 10 + 1 + (+l.dataset.i % 4); m.appendChild(l); });
+    [].forEach.call(r.querySelectorAll(".mkql"), function(q){ q.style.order = +q.dataset.g * 10; }); };
   window.mkArt = function(a, klick){
     var r = document.querySelector(".mkw"), b = window.__mk; if(!r) return; r.dataset.art = a; r.style.setProperty("--ac", MKART[a].c);
     [].forEach.call(r.querySelectorAll(".mks"), function(s){ s.classList.toggle("on", s.dataset.a === a); });
@@ -765,7 +774,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var sz = document.querySelector(".spz"); if(sz){ b.classList.add("th", "spzb"); b.style.setProperty("--mcr", "140,170,230"); b.style.setProperty("--mcr2", "190,160,240"); b.style.setProperty("--mta", "url(img/gal/sl-world-guide/full/s181-shadesmar-shadesmar-01.webp)"); var h2s = sz.closest(".kab") && sz.closest(".kab").querySelector("h2"); if(h2s){ var pgs = h2s.querySelector(".pg"); if(pgs){ var os = document.createElement("div"); os.className = "okp"; os.appendChild(pgs); sz.prepend(os); } h2s.remove(); } }
     if(mk){ b.classList.add("th", "mkp"); b.style.setProperty("--mcr", "143,184,222"); b.style.setProperty("--mcr2", "226,197,138"); b.style.setProperty("--mta", "url(img/gal/mb-world-guide/full/s012-pursuer-01.webp)");
       var mh = mk.closest(".kab") && mk.closest(".kab").querySelector("h2"); if(mh){ var pg2 = mh.querySelector(".pg"); if(pg2){ var o2 = document.createElement("div"); o2.className = "okp"; o2.appendChild(pg2); mk.prepend(o2); } mh.remove(); }
-      window.__mkId = "steel"; mkArt("allo"); }
+      window.__mkId = "steel"; mkMob(); mkArt("allo"); }
   };
   var SPSCH = {dustbringers:"asche", skybreakers:"gross", windrunners:"ehren", elsecallers:"tinten", lightweavers:"kryptiker", willshapers:"licht", truthwatchers:"dunst", stonewards:"gipfel"};
   /* Sprengsel-Seite (Roschar): dunkles Gesamtlayout mit Kopf, Sprungleiste, Strahlenden-Raster, niederen Sprengseln mit Filter, Einzigartigen, Leer- und verdorbenen Sprengseln */

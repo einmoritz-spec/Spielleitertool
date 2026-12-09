@@ -2719,3 +2719,42 @@ html.solo .kug.kulturen .kutx b{font-size:10.5px;letter-spacing:.02em;overflow-w
 html.solo .kftg{grid-template-columns:1fr!important}
 }
 html.solo,html.solo body{overflow-x:clip}
+/* ===== Handy-Einzelansicht: Metallrad als Raster nach Gruppen ===== */
+html.mob .kmb.voll{display:block;overflow-y:auto;padding:60px 14px 30px}
+html.mob .kmb.mob .kmbt{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:5}
+html.mob .kmb.mob .kmbr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 10px;width:100%;aspect-ratio:auto;max-width:none}
+html.mob .kmb.mob .kmbr svg{display:none}
+html.mob .kmb.mob .kmbq{position:static!important;transform:none!important;writing-mode:horizontal-tb!important;grid-column:1/-1;margin:14px 0 -4px;font-size:12px!important;letter-spacing:.3em;display:flex;align-items:center;gap:10px}
+html.mob .kmb.mob .kmbq:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(226,197,138,.5),transparent)}
+html.mob .kmb.mob .kmbc{position:relative!important;left:auto!important;top:auto!important;transform:none;width:auto!important;padding-bottom:18px}
+html.mob .kmb.mob .kmbc b{display:block!important;font-size:9.5px!important;letter-spacing:.05em;margin-top:7px!important}
+html.mob .kmb.mob .kmbc[data-id="atium"]{grid-column:2/4}
+html.mob .kmb.mob .kmbc[data-id="atium"] i{width:60%;margin:0 auto}
+html.mob .kmb.mob .kmbm{position:fixed;left:10px;right:10px;bottom:10px;top:auto;width:auto;aspect-ratio:auto;transform:none;border-radius:16px;padding:16px 18px;background:rgba(14,13,16,.96);border:1px solid rgba(226,197,138,.35);box-shadow:0 -10px 40px rgba(0,0,0,.7);opacity:0;pointer-events:none;transition:opacity .3s}
+html.mob .kmb.mob.hov .kmbm{opacity:1;pointer-events:auto}
+html.mob .kmb.mob .kmbi{width:100%}
+html.mob .kmb.mob .kmbi h3{font-size:24px}
+html.mob .kmb.mob .kmbi p{font-size:14px}
+html.mob .kmb.mob.hov .kmbc{opacity:.45}
+/* Allomantie-Tafel (Scadrial) */
+html.mob .mkw.mob .mkt{padding:18px 12px}
+html.mob .mkw.mob .mkr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 10px;width:100%!important;aspect-ratio:auto;max-width:none}
+html.mob .mkw.mob .mkrs,html.mob .mkw.mob .mkz{display:none}
+html.mob .mkw.mob .mkql{position:static!important;grid-column:1/-1;margin:10px 0 -2px;font-size:11px;letter-spacing:.28em;display:flex;align-items:center;gap:10px}
+html.mob .mkw.mob .mkql:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(var(--ac),.5),transparent)}
+html.mob .mkw.mob .mkm{position:relative!important;left:auto!important;top:auto!important;transform:none!important;width:auto!important;aspect-ratio:auto;display:flex;flex-direction:column;align-items:center}
+html.mob .mkw.mob .mkm>span{position:relative;inset:auto;display:block;width:100%;aspect-ratio:1}
+html.mob .mkw.mob .mkm .mkml{position:static!important;transform:none!important;margin-top:7px;font-size:9.5px!important;letter-spacing:.05em}
+/* Ungemachte: 3×3 Medaillons */
+html.mob .umc{aspect-ratio:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 8px;max-width:none}
+html.mob .umc .ums,html.mob .umc .umglut{display:none}
+html.mob .umc .umz{position:static;grid-column:1/-1;width:auto;height:auto;margin:0 0 6px;border-radius:0;background:none;box-shadow:none}
+html.mob .umc .umz b{font-size:22px}
+html.mob .umm{position:static!important;margin:0!important;width:auto!important;transform:none}
+html.mob .umm img{width:92px!important;height:92px!important}
+html.mob .umm span{font-size:9.5px!important;letter-spacing:.06em;white-space:normal;text-align:center}
+html.mob .umm:hover,html.mob .umm.on{transform:scale(1.06)}
+html.mob .mkw.mob .mkt{grid-template-columns:1fr}
+html.mob .mkw.mob .mkm .mkml{opacity:1!important;visibility:visible!important;color:#cfd6df;display:block}
+html.mob .umc .umz{border:0!important;box-shadow:none!important;outline:0;padding:10px 0 4px;overflow:visible}
+html.mob .umc .umz:before,html.mob .umc .umz:after{display:none}

@@ -5,22 +5,22 @@ COS.abs("sl", "spielleiten", [
     "Beim Rollenspiel auf Roschar sind es oft die kleinen Details, die am stärksten in die Welt eintauchen lassen. SL und Spielende können etwa erzählen, wie Sänger-Charaktere im Rhythmus summen, wenn sie Emotionen ausdrücken wollen (siehe „Sänger-Ancestry“ in Kapitel 2), beschreiben, wie die Flora vor der Annäherung eines Charakters zurückweicht, und die Sprengsel schildern, die rund um die Charaktere erscheinen.",
     {t:"h4", x:"Sprengsel"},
     "Sprengsel sind auf Roschar nahezu allgegenwärtig und können bei starken Gefühlsausbrüchen oder neben den natürlichen Elementen der Welt erscheinen. Kapitel 5 beschreibt die Strahlenden-Sprengsel, doch die Tabelle „Sprengsel-Arten“ listet gebräuchliche „niedere Sprengsel“ auf, die du in deine Erzählung streuen kannst.",
-    {t:"tbl", h:"Sprengsel-Arten: Emotion Sprengsel", head:["Sprengsel","Beschreibung"], rows:[
+    {t:"tbl", h:"Sprengsel-Arten: Emotionssprengsel", head:["Sprengsel","Beschreibung"], rows:[
       ["Wutsprengsel","Ein roter Pool, der um die Füße einer Person aufsprudelt."],
-      ["Anticipationsprengsel","Rote Bänder, die aus dem Boden sprießen und in der Luft peitschen."],
-      ["Kreationssprengsel","Silbrige Sprengsel, die sich zu den Formen von Gegenständen formen, die sie kürzlich gesehen haben."],
-      ["Exhaustionsprengsel","Fontänen aus braunem Staub, die in die Luft schießen."],
-      ["Fearsprengsel","Violette Klumpen, die sich an den Füßen einer Person aus dem Boden winden."],
-      ["Glorysprengsel","Goldene Lichtkugeln, die in der Luft kreisen."],
-      ["Joysprengsel","Blaue Blätter, die um eine Person herumwirbeln."],
-      ["Painsprengsel","Orangefarbene, sich windende Hände, die aus dem Boden greifen."],
+      ["Erwartungssprengsel","Rote Bänder, die aus dem Boden sprießen und in der Luft peitschen."],
+      ["Schöpfungssprengsel","Silbrige Sprengsel, die sich zu den Formen von Gegenständen formen, die sie kürzlich gesehen haben."],
+      ["Erschöpfungssprengsel","Fontänen aus braunem Staub, die in die Luft schießen."],
+      ["Angstsprengsel","Violette Klumpen, die sich an den Füßen einer Person aus dem Boden winden."],
+      ["Ruhmsprengsel","Goldene Lichtkugeln, die in der Luft kreisen."],
+      ["Freudensprengsel","Blaue Blätter, die um eine Person herumwirbeln."],
+      ["Schmerzsprengsel","Orangefarbene, sich windende Hände, die aus dem Boden greifen."],
       ["Schamsprengsel","Rote und weiße Blütenblätter, die langsam herabfallen."]
     ]},
-    {t:"tbl", h:"Sprengsel-Arten: Nature Sprengsel", head:["Sprengsel","Beschreibung"], rows:[
+    {t:"tbl", h:"Sprengsel-Arten: Natursprengsel", head:["Sprengsel","Beschreibung"], rows:[
       ["Decaysprengsel","Seepockenartige Gebilde, die an verfallenden Gegenständen haften."],
-      ["Flamesprengsel","Tanzende menschenähnliche Gestalten aus leuchtendem Licht innerhalb von Feuer."],
-      ["Lifesprengsel","Leuchtende grüne Pünktchen, die um Pflanzenleben schweben."],
-      ["Rainsprengsel","Blaue Kerzen mit einem einzelnen Auge, wo die Flamme sein sollte."],
+      ["Flammensprengsel","Tanzende menschenähnliche Gestalten aus leuchtendem Licht innerhalb von Feuer."],
+      ["Lebenssprengsel","Leuchtende grüne Pünktchen, die um Pflanzenleben schweben."],
+      ["Regensprengsel","Blaue Kerzen mit einem einzelnen Auge, wo die Flamme sein sollte."],
       ["Verwesungssprengsel","Winzige rote insektenartige Flecken auf infiziertem oder verwesendem Fleisch."],
       ["Windsprengsel","Lichtbänder, die im Wind tanzen und möglicherweise ihre Gestalt ändern."]
     ]},

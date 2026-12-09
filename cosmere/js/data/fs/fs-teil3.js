@@ -41,7 +41,7 @@ FS.reg("teil3", {
   ],
   tree: [
     {k:"h", x:"Ein neuer Tag beginnt"},
-    vl("Im Morgengrauen tritt Velin, der Hauptmann der verbliebenen Kholin-Karawanensoldaten, an euch heran und überblickt die zerrupften Reste der Karawane. Staubbraune Exhaustionsprengsel winden sich in Spiralen um ihn.\n\n„Die meisten sind in schlechter Verfassung“, knurrt er und deutet auf die Überlebenden. „Und es wird eine Woche dauern, die Felsbrocken wegzuschaffen. Wir brauchen Hilfe.“ Er mustert euch abschätzend.\n\n„Andere Kholin-Truppen sind auf dem Weg zu den Zerbrochenen Ebenen. Würdet ihr sie finden und Hilfe zu uns zurückschicken?“"),
+    vl("Im Morgengrauen tritt Velin, der Hauptmann der verbliebenen Kholin-Karawanensoldaten, an euch heran und überblickt die zerrupften Reste der Karawane. Staubbraune Erschöpfungssprengsel winden sich in Spiralen um ihn.\n\n„Die meisten sind in schlechter Verfassung“, knurrt er und deutet auf die Überlebenden. „Und es wird eine Woche dauern, die Felsbrocken wegzuschaffen. Wir brauchen Hilfe.“ Er mustert euch abschätzend.\n\n„Andere Kholin-Truppen sind auf dem Weg zu den Zerbrochenen Ebenen. Würdet ihr sie finden und Hilfe zu uns zurückschicken?“"),
     {k:"npc", id:"velin"},
     q("v1", "Nehmt ihr Velins Auftrag an?", [
       o("Ja, wir nehmen den Auftrag an.", [{g:"Hilfe zur Karawane schicken"}], [
@@ -88,7 +88,7 @@ FS.reg("teil3", {
     ]),
 
     {k:"h", x:"Ein Fremder am Weg"},
-    vl("Ihr schultert eure Rucksäcke und klettert über Felsbrocken, während sich die rosa und violetten Ranken des Fingermoos in ihre Gehäuse zurückziehen, wenn ihr nach Halt sucht. Velin winkt euch aus der Schlucht zum Abschied. Gegen Mittag habt ihr die Karawane weit hinter euch gelassen.\n\nDer Tag zieht sich lang hin, während ihr durch die karge Landschaft wandert. Kleine Steinknospen – hartschalige Pflanzen – säumen die Wagenspur, und spielerische, durchscheinende Windsprengsel huschen zwischen wogenden Gräsern. Als am ersten Reisetag die Nacht hereinbricht, hört ihr einen Warnschrei, gefolgt von einem unheilvollen Trumpen.\n\nEin lockiger Mann in grauer Robe stolpert ins Blickfeld. Orangefarbene Painsprengsel wie langfingrige Hände kriechen an ihm hinauf zu seinem Arm, den er an die Brust drückt. Als er eure Gruppe sieht, erhellt Hoffnung sein Gesicht. „Hilfe!“, ruft er und taumelt.\n\nHinter ihm preschen mehrere wilde Axthunde – sechsbeinige Kreaturen – mit erschreckender Geschwindigkeit heran."),
+    vl("Ihr schultert eure Rucksäcke und klettert über Felsbrocken, während sich die rosa und violetten Ranken des Fingermoos in ihre Gehäuse zurückziehen, wenn ihr nach Halt sucht. Velin winkt euch aus der Schlucht zum Abschied. Gegen Mittag habt ihr die Karawane weit hinter euch gelassen.\n\nDer Tag zieht sich lang hin, während ihr durch die karge Landschaft wandert. Kleine Steinknospen – hartschalige Pflanzen – säumen die Wagenspur, und spielerische, durchscheinende Windsprengsel huschen zwischen wogenden Gräsern. Als am ersten Reisetag die Nacht hereinbricht, hört ihr einen Warnschrei, gefolgt von einem unheilvollen Trumpen.\n\nEin lockiger Mann in grauer Robe stolpert ins Blickfeld. Orangefarbene Schmerzsprengsel wie langfingrige Hände kriechen an ihm hinauf zu seinem Arm, den er an die Brust drückt. Als er eure Gruppe sieht, erhellt Hoffnung sein Gesicht. „Hilfe!“, ruft er und taumelt.\n\nHinter ihm preschen mehrere wilde Axthunde – sechsbeinige Kreaturen – mit erschreckender Geschwindigkeit heran."),
     {k:"npc", id:"taszo"},
     {k:"h", x:"Einen Kampf leiten"},
     b([

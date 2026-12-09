@@ -1,9 +1,9 @@
 COS.abs("sl", "endeavors", [
   { id: "beispiel", t: "Beispiel", p: 334, b: [
     {t:"bild", src:"regeln/endeavors-beispiel", r:"v"},
-    "Dieses Spielbeispiel zeigt den Fluss eines Endeavors. Lisiril, Jhesh und Aj wurden angeheuert, einen Saphir zurückzuholen, der aus dem Devotary of Insight in Kholinar gestohlen wurde und in dem ein Awesprengsel gefangen ist.",
+    "Dieses Spielbeispiel zeigt den Fluss eines Endeavors. Lisiril, Jhesh und Aj wurden angeheuert, einen Saphir zurückzuholen, der aus dem Devotary of Insight in Kholinar gestohlen wurde und in dem ein Ehrfurchtssprengsel gefangen ist.",
     {t:"dl", x:[
-      ["Spielleitung (SL)","Tilb, der Feuerer, reicht euch eine Karte. „Die Impossible Falls sind hier, an diesem Windblade. Die Diebe haben in einer Höhle in der Nähe ein Versteck. Ich habe sie mit diesem Glyph markiert. Beeilt euch. Wenn ihr nicht in zwei Stunden zurück seid, bemerkt die leitende Feuerer, dass der Saphir fehlt. Wenn sie merkt, dass ich früher mit den Dieben befreundet war, glaubt sie, ich steckte mit drin.“ Dieses Endeavor ist nun eine Mission. Ihr habt zwei Stunden Spielzeit, um den Awesprengsel-Saphir ins Devotary of Insight zurückzubringen. Wollt ihr weitere Ziele hinzufügen?"],
+      ["Spielleitung (SL)","Tilb, der Feuerer, reicht euch eine Karte. „Die Impossible Falls sind hier, an diesem Windblade. Die Diebe haben in einer Höhle in der Nähe ein Versteck. Ich habe sie mit diesem Glyph markiert. Beeilt euch. Wenn ihr nicht in zwei Stunden zurück seid, bemerkt die leitende Feuerer, dass der Saphir fehlt. Wenn sie merkt, dass ich früher mit den Dieben befreundet war, glaubt sie, ich steckte mit drin.“ Dieses Endeavor ist nun eine Mission. Ihr habt zwei Stunden Spielzeit, um den Ehrfurchtssprengsel-Saphir ins Devotary of Insight zurückzubringen. Wollt ihr weitere Ziele hinzufügen?"],
       ["Taylor (spielt Jhesh)","Vielleicht können wir die Diebe ein für alle Mal stoppen. Was, wenn wir in ihrem Versteck Beweise sammeln und sie den Wachen geben?"],
       ["Mia (spielt Lisiril)","Wenn wir die Wachen einschalten, eröffnen sie eine Ermittlung, und Tilb könnte hineingezogen werden."],
       ["Rico (spielt Aj)","Ich habe eine Idee! Lisiril könnte den Dieben drohen, ihnen mit ihrem Seelengießer wehzutun, falls sie je wieder bei den Ardentia stehlen."],
@@ -39,7 +39,7 @@ COS.abs("sl", "endeavors", [
     {t:"box", h:"Wurf", b:["Rico würfelt zwei d20 und erzielt eine 18 und eine 11. Wegen des Disadvantage wählt die SL die 11, da sie das niedrigere Ergebnis ist. Rico addiert seinen Intimidation-Modifikator von +5 auf diesen d20-Wurf, insgesamt 16. Das ist höher als die Cognitive Defense der Diebe (die die SL als DC festgelegt hat)."]},
     {t:"dl", x:[
       ["SL","Deine Worte lassen die Diebe innehalten. Sie beginnen zu streiten, ob der Diebstahl aus der Kirche des Allmächtigen ihnen Unglück gebracht hat. Die Zeit läuft aber ab. Was tun Jhesh und Lisiril?"],
-      ["Taylor (spielt Jhesh)","Ich nutze Stoneshape, um herauszufinden, wo der Awesprengsel-Saphir in der Wand versteckt ist."],
+      ["Taylor (spielt Jhesh)","Ich nutze Stoneshape, um herauszufinden, wo der Ehrfurchtssprengsel-Saphir in der Wand versteckt ist."],
       ["SL","Teste diesmal Kohäsion und erhöhe die Einsätze!"]
     ]},
     {t:"box", h:"Wurf", b:["Taylor vermerkt, dass 1 Investitur ausgegeben wurde. Taylor würfelt einen d20 zusammen mit dem Plot Die und erzielt eine natürliche 20 mit einer Leere auf dem Plot Die. Taylor addiert den Kohäsion-Modifikator von +5 auf den d20-Wurf, insgesamt 25. Das ist höher als der von der SL festgelegte DC – und dank der natürlichen 20 gibt es eine Opportunity!"]},

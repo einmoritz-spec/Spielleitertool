@@ -64,7 +64,7 @@ COS.kap("sl", {
         "Wenn du dieses Talent erwirbst, beginnst du mit zwei Sänger-Formen, Dullform und Mateform:",
         {t:"dl", x:[
           ["Dullform.","Deine Form ist nicht spezialisiert, da dein gebundenes Sprengsel dir keine Form verleiht. In den meisten menschlichen Gesellschaften kannst du als „Parscher“ unbemerkt durchgehen, erhältst aber keine weiteren Vorteile von deiner Form."],
-          ["Mateform.","Du hast dich mit einem lifesprengsel verbunden, und deine Form ist auf Fortpflanzung spezialisiert."]
+          ["Mateform.","Du hast dich mit einem Lebenssprengsel verbunden, und deine Form ist auf Fortpflanzung spezialisiert."]
         ]},
         "Während eines Großsturms kannst du im Freien dieses Talent aktivieren, entweder um dich in Dullform zu verwandeln oder um ein Sprengsel in dein Gemherz aufzunehmen und dich in Mateform oder eine beliebige Form zu verwandeln, die du im Sänger-Talentbaum freigeschaltet hast. Die Art des gebundenen Sprengsel bestimmt deine neue Form. In den meisten Fällen kannst du das für diese Form nötige Sprengsel automatisch finden und binden. Entscheidet die SL jedoch, dass die aktuellen Umstände es schwer machen, das Sprengsel zu finden, musst du dafür eventuell Rollenspiel betreiben oder einen Test bestehen.",
         "Solange du in einer Form bist, erhältst du zeitweilig ihre Aktionen, Werte-Steigerungen und anderen Effekte (auch wenn dies deine Werte zeitweilig über das Maximum hebt); diese Effekte halten nur an, bis du durch erneute Nutzung dieses Talents eine andere Form annimmst. Du kannst immer nur in einer Form sein."
@@ -73,7 +73,7 @@ COS.kap("sl", {
         "Du erhältst zwei neue Sänger-Formen – Artform und Nimbleform –, in die du dich mit deinem Change Form verwandeln kannst.",
         {t:"h4", x:"Artform"},
         "Artform ist auf kreativen Ausdruck spezialisiert. Du erhältst ein geschärftes Bewusstsein für die Rhythmen, Farben und anderen Aspekte der Welt um dich. Hast du einen Chitinpanzer, ist er rein kosmetisch und steht für radikale Selbstentfaltung.",
-        "Du hast dich mit einem Kreationssprengsel verbunden. In dieser Form steigt deine Awareness um 1, und du erhältst Nutz-Expertises in Painting und Music.",
+        "Du hast dich mit einem Schöpfungssprengsel verbunden. In dieser Form steigt deine Awareness um 1, und du erhältst Nutz-Expertises in Painting und Music.",
         "Außerdem erhältst du einen Vorteil bei Crafting-Tests und bei Tests rund ums Unterhalten, etwa Singen und Tanzen.",
         {t:"h4", x:"Nimbleform"},
         "Nimbleform ist auf körperliche und geistige Beweglichkeit spezialisiert. Dein schützender Chitinpanzer ist minimal; stattdessen hast du einen größeren Bewegungsspielraum und mehr geistige Konzentration.",
@@ -83,11 +83,11 @@ COS.kap("sl", {
         "Du erhältst zwei neue Sänger-Formen – Warform und Workform –, in die du dich mit deinem Change Form verwandeln kannst.",
         {t:"h4", x:"Warform"},
         "Warform ist auf den Kampf spezialisiert und steigert deine Kraft und Ausdauer. Dein Körper ist groß und von einem wilden Chitinpanzer bedeckt, der dich wie eine Rüstung schützt. Abneigungen, die du sonst gegen Gewalt, Schmerz und Tod haben magst, werden in Warform etwas schwächer.",
-        "Du hast dich mit einem painsprengsel verbunden. In dieser Form steigen deine Strength um 1 und dein Deflect-Wert um 1. Dieser Deflect wird nicht mit Rüstung kombiniert; trägst du also Rüstung über deinem Chitinpanzer, wähle, welchen Wert du verwendest.",
+        "Du hast dich mit einem Schmerzsprengsel verbunden. In dieser Form steigen deine Strength um 1 und dein Deflect-Wert um 1. Dieser Deflect wird nicht mit Rüstung kombiniert; trägst du also Rüstung über deinem Chitinpanzer, wähle, welchen Wert du verwendest.",
         "Außerdem kannst du dich beim Bewegen waagerecht bis zu deiner Bewegungsrate oder senkrecht bis zur Hälfte deiner Bewegungsrate springen, ohne einen Athletics-Test zu bestehen.",
         {t:"h4", x:"Workform"},
         "Workform ist auf Arbeit spezialisiert. Diese Form hilft dir, Aufgaben zu Ende zu bringen, und verleiht dir Entschlossenheit und Ausdauer. Du hast einen robusten Körper mit bescheidenen Panzerwülsten.",
-        "Du hast dich mit einem gravitationsprengsel verbunden. In dieser Form steigt deine Willpower um 1, und du ignorierst die Wirkung der Condition Exhausted.",
+        "Du hast dich mit einem Gravitationssprengsel verbunden. In dieser Form steigt deine Willpower um 1, und du ignorierst die Wirkung der Condition Exhausted.",
         "Außerdem kannst du dich leicht als „Parscher“ tarnen und in den meisten menschlichen Gesellschaften unbemerkt durchgehen, auch wenn Menschen die Unterschiede deiner Form bemerken könnten, wenn du bei etwas Verdächtigem ertappt wirst."
       ]},
       {t:"talent", n:"Forms of Wisdom", akt:"PASSIV", vor:"Voraussetzung: Key Talent Change Form", b:[
@@ -98,7 +98,7 @@ COS.kap("sl", {
         "Außerdem musst du keinen Focus ausgeben, um die Reaktion Aid zu nutzen.",
         {t:"h4", x:"Scholarform"},
         "Scholarform ist auf Gelehrsamkeit spezialisiert und verbessert deine Denkprozesse und dein Gedächtnis. Du wirst geduldiger und analytischer, neigst aber vielleicht auch mehr zu Ehrgeiz. Du hast lange Haarsträhnen und einen gepolsterten Unterkörper, der für sitzende Arbeit geeignet ist.",
-        "Du hast dich mit einem logicsprengsel verbunden. In dieser Form steigt dein Intellect um 1.",
+        "Du hast dich mit einem Logiksprengsel verbunden. In dieser Form steigt dein Intellect um 1.",
         "Wenn du diese Form annimmst, wähle außerdem eine kulturelle oder Nutz-Expertise, die du noch nicht hast, und einen kognitiven Skill, der kein Wogen-Skill ist. Du erhältst zeitweilig diese Expertise und zeitweilig einen zusätzlichen Rang in diesem Skill.",
         "Erhältst du das Talent Erudition aus dem Scholar-Pfad, zählen die Expertise und der Skill-Rang aus deiner Scholarform als von Erudition gewährt; wenn Erudition dir erlaubt, Expertises und Skills neu zuzuweisen, kommen auch Expertise und Skill deiner Scholarform dafür infrage. Du kannst nicht denselben Skill für Scholarform und Erudition wählen."
       ]},

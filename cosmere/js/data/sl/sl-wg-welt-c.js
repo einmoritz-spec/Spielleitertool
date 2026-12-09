@@ -18,18 +18,18 @@ COS.abs("sl", "roshar", [
       {n:"Tension", sub:"Woge der Starrheit", gl:"wogen/tension", bg:"wogen/tension-bild", tg:["{O:stonewards} Steinwächter","{O:bondsmiths} Bindeschmiede"], b:"Die Steifheit eines Stoffs lässt sich verändern, um schützende Barrieren oder biegsame Gegenstände zu schmieden."}
     ]},
     {t:"spalten", x:[[
-      {t:"h4", x:"Nahel-Bonds"},
-      "Die Strahlenden Ritter erhalten Zugang zu den Wogen durch Nahel-Bonds – persönliche Beziehungen zu Strahlenden-Sprengsel. Ein Mensch oder Sänger kann einen Strahlenden-Sprengsel anziehen, indem er Charakterzüge und Verhaltensweisen zeigt, die dieser Sprengsel-Art gefallen. Die Bindung stärkt beide: die Person, die Zugang zu zwei Wogen erhält, und das Sprengsel, der seine Identität und Erinnerungen im Körperreich bewahren kann.",
-      "Ein Nahel-Bond bringt beide Seiten dazu, einander herauszufordern und zusammenzuarbeiten, um sich einzeln und als Paar zu verbessern. Mit jedem Ideal, das der Strahlende schwört, wird die Bindung stärker. Ob ein Strahlender einen Eid schwören darf, hängt meist von seiner persönlichen Entwicklung und seinem Bemühen ab, das Vertrauen seines Sprengsels zu gewinnen. Wer seine Ideale und sein Sprengsel verrät, kann die Bindung beschädigen oder zerreißen.",
+      {t:"h4", x:"Nahel-Bands"},
+      "Die Strahlenden Ritter erhalten Zugang zu den Wogen durch Nahel-Bands – persönliche Beziehungen zu Strahlenden-Sprengsel. Ein Mensch oder Sänger kann einen Strahlenden-Sprengsel anziehen, indem er Charakterzüge und Verhaltensweisen zeigt, die dieser Sprengsel-Art gefallen. Die Bindung stärkt beide: die Person, die Zugang zu zwei Wogen erhält, und das Sprengsel, der seine Identität und Erinnerungen im Körperreich bewahren kann.",
+      "Ein Nahel-Band bringt beide Seiten dazu, einander herauszufordern und zusammenzuarbeiten, um sich einzeln und als Paar zu verbessern. Mit jedem Ideal, das der Strahlende schwört, wird die Bindung stärker. Ob ein Strahlender einen Eid schwören darf, hängt meist von seiner persönlichen Entwicklung und seinem Bemühen ab, das Vertrauen seines Sprengsels zu gewinnen. Wer seine Ideale und sein Sprengsel verrät, kann die Bindung beschädigen oder zerreißen.",
       {t:"h4", x:"Splitterrüstung"},
-      "Die undurchdringliche Rüstung namens Splitterrüstung wird von Lesser Sprengsel gebildet, die von einem Strahlenden des Vierten Ideals angezogen werden. Wie Splitterklingen kann Splitterrüstung lebendig oder tot sein; tote Plate braucht aufgeladene Edelsteine als Antrieb. Mehr unter „Splitterträger“ in Kapitel 8."
+      "Die undurchdringliche Rüstung namens Splitterrüstung wird von niedere Sprengsel gebildet, die von einem Strahlenden des Vierten Ideals angezogen werden. Wie Splitterklingen kann Splitterrüstung lebendig oder tot sein; tote Plate braucht aufgeladene Edelsteine als Antrieb. Mehr unter „Splitterträger“ in Kapitel 8."
     ],[
       {t:"h4", x:"Splitterklingen"},
       "Splitterklingen sind legendäre Waffen, die Splinter der Macht eines Splitter enthalten. Sie sind etwa sechs Fuß lang, aber sehr leicht, und schneiden mühelos und präzise durch alles Unbelebte. Gegen Lebewesen schneiden sie nicht durch den Körper, können aber die spirituelle Connection zu einem Körperteil durchtrennen. Herkunft und Fähigkeiten hängen von ihrer Art ab:",
       {t:"glos", sp:1, x:[
         ["Ehrenklingen","Gehörten ursprünglich je einem der zehn Herolde. Jede lässt sich als Splitterklinge nutzen und gewährt Zugang zu zwei Wogen, ungebunden an Strahlenden-Eide."],
         ["Strahlenden-Splitterklingen","Ab dem Dritten Ideal kann ein Strahlender sein Sprengsel im Körperreich als Splitterklinge beschwören. Diese *lebendigen* Klingen passen Form und Größe an und werden zu jeder gewünschten Nahkampfwaffe."],
-        ["Tote Splitterklingen","Die Körper von Deadeye-Sprengsel, die starben, weil ein Strahlender seine Eide brach. Sie können Form und Größe nicht ändern, aber noch eine einfache Bindung mit ihrem Träger eingehen, der sie beschwören und entlassen kann."]
+        ["Tote Splitterklingen","Die Körper von Totauge-Sprengsel, die starben, weil ein Strahlender seine Eide brach. Sie können Form und Größe nicht ändern, aber noch eine einfache Bindung mit ihrem Träger eingehen, der sie beschwören und entlassen kann."]
       ]},
       "Mehr zu Splitterklingen unter „Splitterträger“ in Kapitel 8."
     ]]}
@@ -47,7 +47,7 @@ COS.abs("sl", "roshar", [
     {t:"h4", x:"Andere Fabriale"},
     "Mehrere neu erfundene Fabriale passen in keine der üblichen Kategorien:",
     {t:"glos", sp:3, x:[
-      ["Uhren","Zeitmesser-Fabriale, angetrieben von einem in Rauchstein gefangenen Logicsprengsel."],
+      ["Uhren","Zeitmesser-Fabriale, angetrieben von einem in Rauchstein gefangenen Logiksprengsel."],
       ["Attractors","Ziehen mit Eisenrahmen bestimmte Stoffe wie Feuchtigkeit oder Rauch an."],
       ["Repellers","Stoßen mit Stahlrahmen bestimmte Materialien wie Holz oder Stein ab."]
     ]},

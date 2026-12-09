@@ -83,7 +83,7 @@ COS.abs("sl", "radianten", [
       "Du erhältst das Ziel „Speak the Fourth Ideal“. Nachdem du dieses Ziel erreicht hast, erhältst du die folgende Belohnung:",
       {t:"ul", x:[
         "Du wirst bis zum Ende dieser Szene Empowered.",
-        "Du kannst einen Schwarm Lifesprengsel als Strahlenden Splitterrüstung herbeirufen (siehe Kapitel 7)."
+        "Du kannst einen Schwarm Lebenssprengsel als Strahlenden Splitterrüstung herbeirufen (siehe Kapitel 7)."
       ]}
     ]},
     {t:"talent", n:"Invested", akt:"PASSIV", vor:"Voraussetzung: Talent Grattänzer’s Grace", fl:"Du lernst, größere Mengen Sturmlicht in dir zu halten und zu führen.", b:[

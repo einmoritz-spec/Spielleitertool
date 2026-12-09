@@ -18,7 +18,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   /* Bilder eines Abschnitts werden in den Text eingewoben: neben langen Absätzen (abwechselnd rechts/links), breite als Banner */
   function figH(o, cls){ return '<figure class="kib ' + cls + (o.tr ? " tr" : "") + '"><img loading="lazy" src="' + o.src + '" width="' + o.w + '" height="' + o.h + '" alt="" onclick="zoom(\'' + o.gross + '\')"></figure>'; }
   function mitBildern(arr, L){
-    arr = arr || []; if(!L || !L.length || arr.some(function(x){ return x && (x.t === "unmade" || x.t === "pantheon" || x.t === "metallkunst"); })) return bl(arr);
+    arr = arr || []; if(!L || !L.length || arr.some(function(x){ return x && (x.t === "unmade" || x.t === "pantheon" || x.t === "metallkunst" || x.t === "sprengselreigen" || x.t === "sprengselseite"); })) return bl(arr);
     var out = arr.map(blk), slots = [], vor = {}, seite = 0;
     arr.forEach(function(b, i){ if(typeof b === "string" && b.length > 220 && i + 1 < arr.length + 1) slots.push(i); });
     var rest = [];
@@ -79,7 +79,9 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
             (o.w ? '<dl class="kdw">' + o.w.map(function(r){ return "<dt>" + inl(r[0]) + "</dt><dd>" + inl(r[1]) + "</dd>"; }).join("") + "</dl>" : "") +
             (o.tg ? '<div class="kltg">' + o.tg.map(function(t){ return "<span>" + inl(t) + "</span>"; }).join("") + "</div>" : "") +
             (o.b == null ? "" : typeof o.b === "string" ? "<p>" + inl(o.b) + "</p>" : bl(o.b)) + "</div></div>"; }).join("") + "</div>";
-      case "glos": return '<div class="kgl" style="--sp:' + (b.sp || 2) + '">' + b.x.map(function(r){ return '<div class="kgi"><b>' + inl(r[0]) + "</b><p>" + inl(r[1]) + "</p></div>"; }).join("") + "</div>";
+      case "glos": return '<div class="kgl" style="--sp:' + (b.sp || 2) + '">' + b.x.map(function(r){ return '<div class="kgi' + (r[2] ? " mitb" : "") + '">' + (r[2] ? '<i class="kgb"><img src="img/' + r[2] + '.webp" alt="" loading="lazy"></i>' : "") + "<b>" + inl(r[0]) + "</b><p>" + inl(r[1]) + "</p></div>"; }).join("") + "</div>";
+      case "sprengselreigen": return sprengselReigen(b);
+      case "sprengselseite": return sprengselSeite(b);
       case "kacheln": return '<div class="kkg' + (b.art ? " " + b.art : "") + '" style="--sp:' + (b.sp || b.x.length) + '">' + b.x.map(function(o){ return '<div class="kki">' + (o.img ? '<img src="img/' + o.img + '.webp" alt="">' : "") + (o.n != null ? '<span class="kkn">' + inl(String(o.n)) + "</span>" : "") + (o.k ? '<span class="kkk">' + inl(o.k) + "</span>" : "") + (o.b ? "<p>" + inl(o.b) + "</p>" : "") + "</div>"; }).join("") + "</div>";
       case "steckbrief": return '<div class="ksb' + (b.img ? "" : " ohne") + '">' + (b.img ? '<div class="ksbi" style="background-image:url(img/' + b.img + '.webp);background-position:' + (b.pos || "50% 40%") + '"></div>' : "") + '<div class="ksbt">' + (b.k ? '<div class="ksbk">' + inl(b.k) + "</div>" : "") + (b.auf ? '<p class="ksba">' + inl(b.auf) + "</p>" : "") + (b.f ? '<div class="ksbf">' + b.f.map(function(x){ return "<div><small>" + inl(x[0]) + "</small><span>" + inl(x[1]) + "</span></div>"; }).join("") + "</div>" : "") + "</div></div>";
       case "figur":
@@ -422,9 +424,9 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var h2 = s.querySelector("h2"), pg = h2 && h2.querySelector(".pg-link, .pg");
     var k = document.createElement("div"); k.className = "okopf";
     k.innerHTML = '<i class="okb" style="background-image:url(img/orden/' + id + '-bild.webp)"></i>' +
-      '<div class="okt"><img class="okg" src="img/orden/' + id + '-glyphe.webp" alt=""><b>' + esc(O.de || d.n) + "</b>" +
+      '<div class="okt"><img class="okg" src="img/orden/' + id + '-glyphe.webp" alt=""><b' + ((O.de || d.n).length > 12 ? ' class="lang"' : "") + '>' + esc(O.de || d.n) + "</b>" +
       '<p class="okm">' + inl(d.mo) + "</p>" +
-      '<div class="okk"><div class="okc"><img src="img/orden/' + id + '-spren.webp" alt="" onerror="this.remove()"><em>Sprengsel</em><b>' + esc(d.sp) + '</b></div><div class="okc w"><em>Wogen</em><b>' + inl(d.su) + "</b></div></div></div>" +
+      '<div class="okk"><div class="okc' + (SPSCH[id] ? " sch" : "") + '"' + (SPSCH[id] ? ' onclick="go(\'sl/welt/roshar/spren\')" title="Sprengsel"' : "") + '><img src="img/orden/' + id + '-spren.webp" alt="" onerror="this.remove()">' + (SPSCH[id] ? '<img class="oks" src="img/sprengsel/' + SPSCH[id] + '.webp" alt="">' : "") + '<em>Sprengsel</em><b>' + esc(d.sp) + '</b></div><div class="okc w"><em>Wogen</em><b>' + inl(d.su) + "</b></div></div></div>" +
       (O.banner ? '<img class="okf" src="img/start/' + O.banner + '.webp" alt="">' : "");
     if(pg){ var p = document.createElement("div"); p.className = "okp"; p.appendChild(pg); k.appendChild(p); }
     if(h2) h2.after(k); else s.prepend(k);
@@ -760,9 +762,76 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       return '<div class="mkiz1' + (k === a ? " on" : "") + '" style="--ac:' + MKART[k].c + '" onclick="mkArt(\'' + k + '\')"><i>' + MKART[k].g + (x.gruppe ? " · " + inl(x.gruppe) : "") + "</i>" + (x.k ? "<b>" + inl(x.k) + "</b>" : "") + "<p>" + inl(x.b) + "</p></div>"; }).join("");
   };
   window.mkThema = function(){ var mk = document.querySelector(".mkw"), b = document.body;
+    var sz = document.querySelector(".spz"); if(sz){ b.classList.add("th", "spzb"); b.style.setProperty("--mcr", "140,170,230"); b.style.setProperty("--mcr2", "190,160,240"); b.style.setProperty("--mta", "url(img/gal/sl-world-guide/full/s181-shadesmar-shadesmar-01.webp)"); var h2s = sz.closest(".kab") && sz.closest(".kab").querySelector("h2"); if(h2s){ var pgs = h2s.querySelector(".pg"); if(pgs){ var os = document.createElement("div"); os.className = "okp"; os.appendChild(pgs); sz.prepend(os); } h2s.remove(); } }
     if(mk){ b.classList.add("th", "mkp"); b.style.setProperty("--mcr", "143,184,222"); b.style.setProperty("--mcr2", "226,197,138"); b.style.setProperty("--mta", "url(img/gal/mb-world-guide/full/s012-pursuer-01.webp)");
       var mh = mk.closest(".kab") && mk.closest(".kab").querySelector("h2"); if(mh){ var pg2 = mh.querySelector(".pg"); if(pg2){ var o2 = document.createElement("div"); o2.className = "okp"; o2.appendChild(pg2); mk.prepend(o2); } mh.remove(); }
       window.__mkId = "steel"; mkArt("allo"); }
+  };
+  var SPSCH = {dustbringers:"asche", skybreakers:"gross", windrunners:"ehren", elsecallers:"tinten", lightweavers:"kryptiker", willshapers:"licht", truthwatchers:"dunst", stonewards:"gipfel"};
+  /* Sprengsel-Seite (Roschar): dunkles Gesamtlayout mit Kopf, Sprungleiste, Strahlenden-Raster, niederen Sprengseln mit Filter, Einzigartigen, Leer- und verderbten Sprengseln */
+  var SPF = {Wut:"214,58,52", Erwartung:"222,70,70", "Schönheit":"230,190,90", "Erschöpfung":"150,110,70", Angst:"150,90,200", Ruhm:"235,190,70", Freuden:"90,150,230", Schmerz:"240,140,60", Scham:"235,150,170", Schock:"240,225,140", "Kälte":"170,215,240", Decay:"190,175,140", Flammen:"245,140,50", Lebens:"130,220,90", "Glücks":"235,235,245", Regen:"80,160,240", Verwesungs:"200,60,60", Sternen:"220,225,255", Wind:"120,210,235"};
+  function spFarbe(n){ for(var k in SPF) if(n.indexOf(k) === 0) return SPF[k]; return "160,170,200"; }
+  function sprengselSeite(b){
+    window.__srL = b.strahlend.x; var O = window.OTHEMA || {}, P = function(a){ return [].concat(a || []).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join(""); };
+    var kap = function(id, em, h, inner){ return '<section class="spz-k" id="spz-' + id + '"><header class="spz-h"><em>' + em + "</em><h3>" + h + "</h3></header>" + inner + "</section>"; };
+    var arten = [["strahlend", "Strahlenden-Sprengsel", "sprengsel/ehren"], ["nieder", "Niedere Sprengsel", "sprengsel/leben"], ["einzig", "Einzigartige Sprengsel", ""], ["leer", "Leersprengsel", ""], ["verderbt", "Verderbte Sprengsel", ""]];
+    var lesser = [];
+    b.nieder.emo.x.forEach(function(r){ lesser.push({n:r[0], t:r[1], img:r[2], g:"emo"}); });
+    b.nieder.natur.x.forEach(function(r){ lesser.push({n:r[0], t:r[1], img:r[2], g:"natur"}); });
+    lesser.sort(function(a, c){ return (c.img ? 1 : 0) - (a.img ? 1 : 0); });
+    var h = '<div class="spz">';
+    /* Kopf */
+    h += '<div class="spz-kopf"><div class="spz-kt">' + P(b.intro) + '<div class="spz-mm">' + P(b.merkmale) + '</div></div><div class="spz-kb"><span class="spz-glow"></span><img src="img/sprengsel/wind.webp" alt=""></div></div>';
+    /* Sprungleiste */
+    h += '<nav class="spz-nav"><p>' + inl(b.arten) + '</p><div>' + arten.map(function(a){ return '<a onclick="document.getElementById(\'spz-' + a[0] + '\').scrollIntoView({behavior:\'smooth\',block:\'start\'})">' + (a[2] ? '<img src="img/' + a[2] + '.webp" alt="">' : '<i class="spz-ni ' + a[0] + '"></i>') + "<span>" + a[1] + "</span></a>"; }).join("") + "</div></nav>";
+    /* Strahlenden-Sprengsel */
+    h += kap("strahlend", "Gebunden an die Orden", "Strahlenden-Sprengsel", '<div class="spz-tx">' + P(b.strahlend.txt) + '</div><div class="srk spz-r"><div class="srg">' +
+      b.strahlend.x.map(function(o, i){ var T = O[o.orden] || {};
+        return '<a class="src' + (o.maske ? " maske" : "") + '" data-i="' + i + '" style="order:' + (i * 2) + ";--oc:" + (T.c || "120,150,200") + '" onclick="srSel(' + i + ')"><span class="srh"></span><span class="srbild"><img class="srf" src="img/' + (o.simg || o.img) + '.webp" alt=""></span>' +
+          '<span class="srov"><span class="srm"><img src="img/' + o.img + '.webp" alt=""></span><small>' + inl(String(o.schadesmar || o.koerper).replace(/^In Schadesmar\s*/, "").replace(/^./, function(c){ return c.toUpperCase(); })) + "</small></span>" +
+          '<span class="srn"><img src="img/orden/' + o.orden + '-glyphe.webp" alt=""><b>' + inl(o.n) + "</b><small>" + esc(T.de || "") + "</small></span></a>"; }).join("") +
+      '<a class="src srbs" style="order:' + (b.strahlend.x.length * 2) + '" onclick="document.getElementById(\'spz-einzig\').scrollIntoView({behavior:\'smooth\'})"><span class="srbsi"><img src="img/orden/bondsmiths-glyphe.webp" alt=""></span><span class="srn"><b>Bindeschmiede</b><small>Sturmvater · Zwilling · Nachtschauerin</small></span></a>' +
+      '<div class="srd" hidden><button class="srx" type="button" title="Schließen" onclick="srSel(-1)">×</button><div class="srdf"><img alt=""></div><div class="srdt"><em>Strahlenden-Sprengsel</em><h3></h3><a class="srdo"></a><div class="srdz"><div class="srdk"><span class="srdm"><img alt=""></span><i>Im Körperreich</i><p></p></div><div class="srds"><i>In Schadesmar</i><p></p></div></div></div></div></div></div>');
+    /* Niedere Sprengsel */
+    h += kap("nieder", "Gefühle und Naturerscheinungen", "Niedere Sprengsel", '<div class="spz-tx">' + P(b.nieder.txt) + '</div><div class="spz-filter"><a class="on" data-f="alle" onclick="spFilter(this)">Alle</a><a data-f="emo" onclick="spFilter(this)">Emotionssprengsel</a><a data-f="natur" onclick="spFilter(this)">Natursprengsel</a></div>' +
+      '<div class="spz-lg"><div class="spz-blatt"><img src="img/' + b.nieder.blatt.src + '.webp" alt=""><small>' + inl(b.nieder.blatt.x || "") + '</small></div>' +
+      lesser.map(function(r){ var c = spFarbe(r.n); return '<div class="spz-l ' + r.g + (r.img ? " mitb" : "") + '" style="--sc:' + c + '">' + (r.img ? '<span class="spz-lb"><img src="img/' + r.img + '.webp" alt=""></span>' : '<i class="spz-dot"></i>') + '<div class="spz-lt"><em>' + (r.g === "emo" ? "Emotion" : "Natur") + "</em><b>" + inl(r.n) + "</b><p>" + inl(r.t) + "</p></div></div>"; }).join("") + "</div>" +
+      '<div class="spz-gt"><p><b>Emotionssprengsel</b> ' + inl(b.nieder.emo.txt) + '</p><p><b>Natursprengsel</b> ' + inl(b.nieder.natur.txt) + "</p></div>");
+    /* Einzigartige */
+    h += kap("einzig", "Nur einmal auf Roschar", "Einzigartige Sprengsel", '<div class="spz-tx">' + P(b.einzig.txt) + '</div><div class="spz-ez">' + b.einzig.x.map(function(o, i){ var cl = /Sturmvater/.test(o.n) ? "sv" : /Nachtschauerin/.test(o.n) ? "ns" : "zw";
+        return '<div class="spz-e ' + cl + '">' + (o.img ? '<span class="spz-eb" style="background-image:url(img/' + o.img + '.webp)"></span>' : '<span class="spz-eb"></span>') + (cl === "sv" ? '<i class="spz-blitz"></i>' : "") + '<div class="spz-et"><em>Bindeschmied-Sprengsel</em><b>' + inl(o.n) + "</b><p>" + inl(o.b) + "</p></div></div>"; }).join("") + '</div><p class="spz-nach">' + inl(b.einzig.nach) + "</p>");
+    /* Leersprengsel */
+    h += kap("leer", "Aus Odiums Investitur", "Leersprengsel", '<div class="spz-lb2" style="background-image:url(img/' + b.leer.img + '.webp)"><div>' + P(b.leer.txt) + '</div></div><div class="spz-vg">' + b.leer.x.map(function(r){ return '<div class="spz-v"><b>' + inl(r[0]) + "</b><p>" + inl(r[1]) + "</p></div>"; }).join("") + "</div>");
+    /* Verderbte */
+    h += '<section class="spz-k spz-vd" id="spz-verderbt"><header class="spz-h"><em>Sja-anats Werk</em><h3>' + inl(b.verderbt.h) + "</h3></header>" + P(b.verderbt.b) + "</section>";
+    return h + "</div>";
+  }
+  window.spFilter = function(a){ var r = a.closest(".spz-k"); [].forEach.call(r.querySelectorAll(".spz-filter a"), function(x){ x.classList.toggle("on", x === a); }); r.querySelector(".spz-lg").dataset.f = a.dataset.f; };
+  /* Strahlenden-Sprengsel: Reigen der Schadesmar-Gestalten, Tafel mit beiden Erscheinungsformen */
+  function sprengselReigen(b){
+    window.__srL = b.x; var O = window.OTHEMA || {};
+    return '<div class="srk"><div class="srg">' + b.x.map(function(o, i){ var T = O[o.orden] || {};
+        return '<a class="src' + (o.simg ? "" : " ohne") + '" data-i="' + i + '" style="order:' + (i * 2) + ";--oc:" + (T.c || "120,150,200") + '" onclick="srSel(' + i + ')"><span class="srh"></span><img class="srf" src="img/' + (o.simg || o.img) + '.webp" alt="" loading="lazy">' +
+          (o.simg ? '<span class="srm"><img src="img/' + o.img + '.webp" alt=""></span>' : "") +
+          '<span class="srn"><img src="img/orden/' + o.orden + '-glyphe.webp" alt=""><b>' + inl(o.n) + "</b><small>" + esc(T.de || "") + "</small></span></a>"; }).join("") +
+      '<div class="srd" hidden><button class="srx" type="button" title="Schließen" onclick="srSel(-1)">×</button><div class="srdf"><img alt=""></div><div class="srdt"><em>Strahlenden-Sprengsel</em><h3></h3><a class="srdo"></a><div class="srdz"><div class="srdk"><span class="srdm"><img alt=""></span><i>Im Körperreich</i><p></p></div><div class="srds"><i>In Schadesmar</i><p></p></div></div></div></div></div></div>';
+  }
+  window.srSel = function(i){
+    var r = document.querySelector(".srk"); if(!r) return; var d = r.querySelector(".srd"), C = r.querySelectorAll(".src");
+    if(i < 0 || window.__srI === i){ window.__srI = -1; d.hidden = true; [].forEach.call(C, function(m){ m.classList.remove("on"); }); return; }
+    window.__srI = i; var o = window.__srL[i], T = (window.OTHEMA || {})[o.orden] || {};
+    [].forEach.call(C, function(m){ m.classList.toggle("on", +m.dataset.i === i); });
+    var n = getComputedStyle(r.querySelector(".srg")).gridTemplateColumns.split(" ").length, ende = Math.min(C.length - 1, Math.floor(i / n) * n + n - 1);
+    d.style.order = ende * 2 + 1; d.style.setProperty("--oc", T.c || "120,150,200"); d.style.setProperty("--pf", ((i % n) + .5) / n * 100 + "%");
+    d.hidden = false; d.style.animation = "none"; void d.offsetWidth; d.style.animation = "";
+    d.querySelector(".srdf img").src = "img/" + (o.simg || o.img) + ".webp"; d.classList.toggle("maske", !!o.maske);
+    d.querySelector("h3").innerHTML = inl(o.n);
+    var od = d.querySelector(".srdo"); od.innerHTML = '<img src="img/orden/' + o.orden + '-glyphe.webp" alt="">' + esc(T.de || "") + " →"; od.onclick = function(){ go("sl/charaktere/radianten/" + o.orden); };
+    d.querySelector(".srdm img").src = "img/" + o.img + ".webp";
+    d.querySelector(".srdk p").innerHTML = inl(o.koerper.replace(/^Im Körperreich\s*/, "").replace(/^./, function(c){ return c.toUpperCase(); }));
+    d.querySelector(".srds").style.display = o.schadesmar ? "" : "none";
+    d.querySelector(".srds p").innerHTML = inl(o.schadesmar.replace(/^In Schadesmar\s*/, "").replace(/^./, function(c){ return c.toUpperCase(); }));
+    var y = d.getBoundingClientRect(); if(y.bottom > innerHeight) scrollBy({top: Math.min(y.top - 140, y.bottom - innerHeight + 30), behavior:"smooth"});
   };
   /* Herolde: Raster aus zehn Karten, die Tafel klappt unter der Reihe des gewählten Herolds auf */
   function pantheon(b){

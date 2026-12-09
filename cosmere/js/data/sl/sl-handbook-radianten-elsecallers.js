@@ -1,7 +1,7 @@
 COS.abs("sl", "radianten", [
   { id: "elsecallers", ico: "orden/elsecallers-glyphe", t: "Aufscheiner", p: 148, b: [
     "*Mit einem donnernden Krachen durchbricht ein Felsbrocken die Außenmauer. Dahinter glühen rote Augen durch den Staub. Dann erscheint eine Aufscheiner wie aus dem Nichts neben dem Schutt. Mit einem Aufflackern von Sturmlicht verfestigt sie den Staub zu Stein und verschließt die Bresche wieder. Schön ist das nicht, aber es verschafft ihnen Zeit.*",
-    "*Eine Aufscheiner richtet ihren Blick auf das kognitive Reich, während ihre Tintensprengsel-Partnerin auf ihrer Schulter Wache hält. Dort, hinter dieser Mauer: ein Deadeye! Mit einem warnenden Ruf an ihre Gefährten berührt sie die Holztür und verwandelt sie in eine kurze Kaskade aus Wasser, dann tritt sie hindurch, um den verräterischen Splitterträger zu ergreifen.*",
+    "*Eine Aufscheiner richtet ihren Blick auf das kognitive Reich, während ihre Tintensprengsel-Partnerin auf ihrer Schulter Wache hält. Dort, hinter dieser Mauer: ein Totauge! Mit einem warnenden Ruf an ihre Gefährten berührt sie die Holztür und verwandelt sie in eine kurze Kaskade aus Wasser, dann tritt sie hindurch, um den verräterischen Splitterträger zu ergreifen.*",
     "*Ein Aufscheiner kauert mit dem Rücken zur Morgendämmerung, balanciert anmutig und liest im Licht der aufgehenden Sonne ein Buch über azische Militärstrategie. Äußerst effizient, Körper und Geist gleichzeitig zu trainieren.*",
     "Aufscheiner haben die stärkste Verbindung zum kognitiven Reich aller Strahlenden Orden. Sie nutzen die Wogen Transformation und Transportation, um ihre Feinde zu überlisten und auszumanövrieren und dabei ihre Umgebung in Waffen zu verwandeln. Transformation erlaubt es einem Aufscheiner, mit dem kognitiven Aspekt von Objekten zu sprechen, ihnen Sturmlicht anzubieten und sie womöglich zu überzeugen, ein anderes Material zu werden. Transportation erzeugt unterdessen vorübergehende persönliche Perpendicularities – Durchgänge zwischen dem Physical und dem kognitiven Reich –, die dem Aufscheiner erlauben, nach Schadesmar zu blicken und strategisch hindurchzureisen.",
     {t:"h", x:"Aufscheiner-Philosophie"},
@@ -75,7 +75,7 @@ COS.abs("sl", "radianten", [
       "Du erhältst das Ziel „Speak the Fourth Ideal“. Nachdem du dieses Ziel erreicht hast, erhältst du die folgende Belohnung:",
       {t:"ul", x:[
         "Du wirst bis zum Ende dieser Szene Empowered.",
-        "Du kannst einen Schwarm Logicsprengsel als Strahlenden Splitterrüstung herbeirufen (siehe Kapitel 7)."
+        "Du kannst einen Schwarm Logiksprengsel als Strahlenden Splitterrüstung herbeirufen (siehe Kapitel 7)."
       ]}
     ]},
     {t:"talent", n:"Invested", akt:"PASSIV", vor:"Voraussetzung: Talent Aufscheiner’s Perspicacity", fl:"Du lernst, größere Mengen Sturmlicht in dir zu halten und zu führen.", b:[

@@ -40,7 +40,7 @@ FS.reg("teil2", {
       o("Die verbliebenen Kholin-Karawanensoldaten auffordern, sich um dich zu sammeln?", ["P:Leader","P:Warrior","I:Tenacity","I:Protection"])
     ]),
     p("Haben alle Spieler beschrieben, wie ihre Charaktere reagieren, lies vor:"),
-    vl("Der gepanzerte Krieger springt erneut, die Splitterklinge gen Himmel gerichtet, und seine Splitterrüstung treibt ihn zu seinem Ziel: einer grob gezimmerten Mauer auf der Klippe am nördlichen Rand der Schlucht. Er schlägt in einem bösen Bogen nach unten und durchtrennt die Holzwand mit einem einzigen Streich. Ein tiefes Grollen wird rasch zum Getöse, als riesige Steine in die Schlucht stürzen.\n\n„Lauft!“, ruft jemand. Gnadenlos zermalmen die Felsen die letzten Verteidiger der Karawane. Painsprengsel schießen aus dem Boden und heften sich an jeden Kholin-Karawanensoldaten, der der brutalen Falle nicht erlegen ist."),
+    vl("Der gepanzerte Krieger springt erneut, die Splitterklinge gen Himmel gerichtet, und seine Splitterrüstung treibt ihn zu seinem Ziel: einer grob gezimmerten Mauer auf der Klippe am nördlichen Rand der Schlucht. Er schlägt in einem bösen Bogen nach unten und durchtrennt die Holzwand mit einem einzigen Streich. Ein tiefes Grollen wird rasch zum Getöse, als riesige Steine in die Schlucht stürzen.\n\n„Lauft!“, ruft jemand. Gnadenlos zermalmen die Felsen die letzten Verteidiger der Karawane. Schmerzsprengsel schießen aus dem Boden und heften sich an jeden Kholin-Karawanensoldaten, der der brutalen Falle nicht erlegen ist."),
     q("r2", "Was tust du?", [
       o("Einen gestürzten Händler aus der Gefahrenzone ziehen?", ["I:Remembrance"]),
       o("Dich aufs Entkommen konzentrieren, trotz der vielen Verletzten um dich?", ["A:Willpower"]),

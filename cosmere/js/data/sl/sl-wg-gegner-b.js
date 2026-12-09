@@ -172,7 +172,7 @@ COS.abs("sl", "gegner", [
     {t:"box", h:"Taktik: Staubbringer", b:[
       "Ein Staubbringer des **Zweiten Ideals** zieht eine Schneise der Zerstörung in den Nahkampf und wieder hinaus: Er gleitet heran, schlägt mit dem Seitschwert zu und löst sich wieder. Gegen Gruppen setzt er vor allem Flammenstoß ein, Zersetzende Berührung schwächt robustere Feinde. Er verwüstet ein Gebiet und ist schwer zu stellen – dafür sorgt Erodierende Flucht.",
       "Nach dem nächsten Eid wird ein Staubbringer des **Dritten Ideals** stärker, besser im Wogenbinden und kann eine Splitterklinge führen.",
-      "Als vollwertiger Strahlender Ritter des **Vierten Ideals** ist er noch mächtiger und hat einen Schwarm Gravitationsprengsel, den er als Splitterrüstung beschwören kann."
+      "Als vollwertiger Strahlender Ritter des **Vierten Ideals** ist er noch mächtiger und hat einen Schwarm Gravitationssprengsel, den er als Splitterrüstung beschwören kann."
     ]}
   ]}
 ]);

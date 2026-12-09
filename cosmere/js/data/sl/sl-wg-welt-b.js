@@ -249,14 +249,14 @@ COS.abs("sl", "roshar", [
      {
       "n": "Der Sturmvater",
       "b": "Den Lauscher als Rider of Storms bekannt, ein Splinter von Ehr. Er gebietet über die Großstürme und soll in der Stille des Centerbeat zu Menschen gesprochen haben. Er ist meist im Körperreich gegenwärtig und erscheint als riesiges Gesicht, das sich über die Wolken eines Großsturms spannt.",
-      "img": ""
+      "img": "sprengsel/sturmvater"
      }
     ],
     "nach": "Mehr über Nachtschauerin und Sturmvater steht unter „Roschar’s Three Splitter“ in Kapitel 3."
    },
    "leer": {
     "txt": "Sprengsel aus Odiums Investitur heißen Leersprengsel. Anders als die meisten Sprengsel behalten sie ihr Denkvermögen im Körperreich auch ohne Nahel-Band. Manche dienen Odium als vernunftbegabte Agenten, andere ähneln niederen Sprengsel und können sich mit Sängern binden und ihnen eine Form der Macht verleihen (siehe „Sänger Forms“ in Kapitel 2). Bestimmte Leersprengsel können sich unsichtbar machen, selbst für alle, die vernunftbegabte Sprengsel sonst sehen können.",
-    "img": "gal/sl-world-guide/full/s013-world-stormlight-01",
+    "img": "sprengsel/leer-krieger", "kristall": "sprengsel/leer-kristall",
     "x": [
      [
       "Blightsprengsel",

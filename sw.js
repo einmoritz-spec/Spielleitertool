@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1700sq";
+const VERSION = "v1701sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -45,7 +45,7 @@ const FILES = [
   "cosmere/img/orden/willshapers-spren.webp",
   "cosmere/img/orden/willshapers-zeichen.webp",
   "cosmere/img/orden/windrunners-bild.webp",
-  "cosmere/img/orden/windrunners-spren.webp", "cosmere/img/sprengsel/angst.webp", "cosmere/img/sprengsel/asche.webp", "cosmere/img/sprengsel/dunst.webp", "cosmere/img/sprengsel/ehren.webp", "cosmere/img/sprengsel/erwartung.webp", "cosmere/img/sprengsel/gipfel.webp", "cosmere/img/sprengsel/gross.webp", "cosmere/img/sprengsel/kryptiker.webp", "cosmere/img/sprengsel/leben.webp", "cosmere/img/sprengsel/licht.webp", "cosmere/img/sprengsel/ruhm.webp", "cosmere/img/sprengsel/tinten.webp", "cosmere/img/sprengsel/wind.webp",
+  "cosmere/img/orden/windrunners-spren.webp", "cosmere/img/sprengsel/leer-kristall.webp", "cosmere/img/sprengsel/leer-krieger.webp", "cosmere/img/sprengsel/sturmvater.webp", "cosmere/img/sprengsel/angst.webp", "cosmere/img/sprengsel/asche.webp", "cosmere/img/sprengsel/dunst.webp", "cosmere/img/sprengsel/ehren.webp", "cosmere/img/sprengsel/erwartung.webp", "cosmere/img/sprengsel/gipfel.webp", "cosmere/img/sprengsel/gross.webp", "cosmere/img/sprengsel/kryptiker.webp", "cosmere/img/sprengsel/leben.webp", "cosmere/img/sprengsel/licht.webp", "cosmere/img/sprengsel/ruhm.webp", "cosmere/img/sprengsel/tinten.webp", "cosmere/img/sprengsel/wind.webp",
   "cosmere/img/orden/windrunners-zeichen.webp",
   "cosmere/img/wogen/abrasion-bild.webp",
   "cosmere/img/wogen/abrasion.webp",

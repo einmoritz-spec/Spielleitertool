@@ -774,7 +774,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   function sprengselSeite(b){
     window.__srL = b.strahlend.x; var O = window.OTHEMA || {}, P = function(a){ return [].concat(a || []).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join(""); };
     var kap = function(id, em, h, inner){ return '<section class="spz-k" id="spz-' + id + '"><header class="spz-h"><em>' + em + "</em><h3>" + h + "</h3></header>" + inner + "</section>"; };
-    var arten = [["strahlend", "Strahlenden-Sprengsel", "sprengsel/ehren"], ["nieder", "Niedere Sprengsel", "sprengsel/leben"], ["einzig", "Einzigartige Sprengsel", ""], ["leer", "Leersprengsel", ""], ["verderbt", "Verderbte Sprengsel", ""]];
+    var arten = [["strahlend", "Strahlenden-Sprengsel", "sprengsel/ehren"], ["nieder", "Niedere Sprengsel", "sprengsel/leben"], ["einzig", "Einzigartige Sprengsel", "sprengsel/sturmvater"], ["leer", "Leersprengsel", "sprengsel/leer-kristall"], ["verderbt", "Verderbte Sprengsel", ""]];
     var lesser = [];
     b.nieder.emo.x.forEach(function(r){ lesser.push({n:r[0], t:r[1], img:r[2], k:r[3], g:"emo"}); });
     b.nieder.natur.x.forEach(function(r){ lesser.push({n:r[0], t:r[1], img:r[2], k:r[3], g:"natur"}); });
@@ -794,14 +794,14 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       '<div class="srd" hidden><button class="srx" type="button" title="Schließen" onclick="srSel(-1)">×</button><div class="srdf"><img alt=""></div><div class="srdt"><em>Strahlenden-Sprengsel</em><h3></h3><a class="srdo"></a><div class="srdz"><div class="srdk"><span class="srdm"><img alt=""></span><i>Im Körperreich</i><p></p></div><div class="srds"><i>In Schadesmar</i><p></p></div></div></div></div></div></div>');
     /* Niedere Sprengsel */
     h += kap("nieder", "Gefühle und Naturerscheinungen", "Niedere Sprengsel", '<div class="spz-tx">' + P(b.nieder.txt) + '</div><div class="spz-filter"><a class="on" data-f="alle" onclick="spFilter(this)">Alle</a><a data-f="emo" onclick="spFilter(this)">Emotionssprengsel</a><a data-f="natur" onclick="spFilter(this)">Natursprengsel</a></div>' +
-      '<div class="spz-lg"><div class="spz-blatt"><img src="img/' + b.nieder.blatt.src + '.webp" alt=""><small>' + inl(b.nieder.blatt.x || "") + '</small></div>' +
+      '<div class="spz-lg">' +
       lesser.map(function(r){ var c = spFarbe(r.n); return '<div class="spz-l ' + r.g + (r.img || r.k ? " mitb" : "") + (r.img && r.k ? " zwei" : "") + '" style="--sc:' + c + '">' + (r.img || r.k ? '<span class="spz-lb">' + (r.img ? '<img class="sch" src="img/' + r.img + '.webp" alt="">' : "") + (r.k ? '<img class="kr" src="img/' + r.k + '.webp" alt="">' : "") + (r.img && r.k ? '<i class="spz-rl"><span>Schadesmar</span><span>Körperreich</span></i>' : '<i class="spz-rl"><span>' + (r.img ? "Schadesmar" : "Körperreich") + "</span></i>") + "</span>" : '<i class="spz-dot"></i>') + '<div class="spz-lt"><em>' + (r.g === "emo" ? "Emotion" : "Natur") + "</em><b>" + inl(r.n) + "</b><p>" + inl(r.t) + "</p></div></div>"; }).join("") + "</div>" +
       '<div class="spz-gt"><p><b>Emotionssprengsel</b> ' + inl(b.nieder.emo.txt) + '</p><p><b>Natursprengsel</b> ' + inl(b.nieder.natur.txt) + "</p></div>");
     /* Einzigartige */
     h += kap("einzig", "Nur einmal auf Roschar", "Einzigartige Sprengsel", '<div class="spz-tx">' + P(b.einzig.txt) + '</div><div class="spz-ez">' + b.einzig.x.map(function(o, i){ var cl = /Sturmvater/.test(o.n) ? "sv" : /Nachtschauerin/.test(o.n) ? "ns" : "zw";
         return '<div class="spz-e ' + cl + '">' + (o.img ? '<span class="spz-eb" style="background-image:url(img/' + o.img + '.webp)"></span>' : '<span class="spz-eb"></span>') + (cl === "sv" ? '<i class="spz-blitz"></i>' : "") + '<div class="spz-et"><em>Bindeschmied-Sprengsel</em><b>' + inl(o.n) + "</b><p>" + inl(o.b) + "</p></div></div>"; }).join("") + '</div><p class="spz-nach">' + inl(b.einzig.nach) + "</p>");
     /* Leersprengsel */
-    h += kap("leer", "Aus Odiums Investitur", "Leersprengsel", '<div class="spz-lb2" style="background-image:url(img/' + b.leer.img + '.webp)"><div>' + P(b.leer.txt) + '</div></div><div class="spz-vg">' + b.leer.x.map(function(r){ return '<div class="spz-v"><b>' + inl(r[0]) + "</b><p>" + inl(r[1]) + "</p></div>"; }).join("") + "</div>");
+    h += kap("leer", "Aus Odiums Investitur", "Leersprengsel", '<div class="spz-lb2"><div class="spz-lbt">' + P(b.leer.txt) + '</div><div class="spz-lbi"><img src="img/' + b.leer.img + '.webp" alt=""></div>' + (b.leer.kristall ? '<img class="spz-kri" src="img/' + b.leer.kristall + '.webp" alt="">' : "") + '</div><div class="spz-vg">' + b.leer.x.map(function(r){ return '<div class="spz-v"><b>' + inl(r[0]) + "</b><p>" + inl(r[1]) + "</p></div>"; }).join("") + "</div>");
     /* Verderbte */
     h += '<section class="spz-k spz-vd" id="spz-verderbt"><header class="spz-h"><em>Sja-anats Werk</em><h3>' + inl(b.verderbt.h) + "</h3></header>" + P(b.verderbt.b) + "</section>";
     return h + "</div>";

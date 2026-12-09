@@ -1,5 +1,5 @@
 COS.abs("mb", "metallkuenste", [
-  { id: "messing", t: "Messing", ico: "start/metall-brass", b: [
+  { id: "messing", t: "Messing", ico: "muenzen/brass", b: [
     {t:"mkopf", img:"brass", a:["Dämpft die Gefühle anderer","Besänftiger · Mental · extern · Pushing"], f:["Speichert Wärme","Firesoul · Kognitiv · Legierung"], paar:["zink","Zink","zinc"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:179, b:[

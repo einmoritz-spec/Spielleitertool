@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1711sq";
+const VERSION = "v1712sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -45,7 +45,7 @@ const FILES = [
   "cosmere/img/orden/willshapers-spren.webp",
   "cosmere/img/orden/willshapers-zeichen.webp",
   "cosmere/img/orden/windrunners-bild.webp",
-  "cosmere/img/orden/windrunners-spren.webp", "cosmere/img/sprengsel/leer-kristall.webp", "cosmere/img/sprengsel/leer-krieger.webp", "cosmere/img/sprengsel/sturmvater.webp", "cosmere/img/sprengsel/angst.webp", "cosmere/img/sprengsel/asche.webp", "cosmere/img/sprengsel/dunst.webp", "cosmere/img/sprengsel/ehren.webp", "cosmere/img/sprengsel/erwartung.webp", "cosmere/img/sprengsel/gipfel.webp", "cosmere/img/sprengsel/gross.webp", "cosmere/img/sprengsel/kryptiker.webp", "cosmere/img/sprengsel/leben.webp", "cosmere/img/sprengsel/licht.webp", "cosmere/img/sprengsel/ruhm.webp", "cosmere/img/sprengsel/tinten.webp", "cosmere/img/sprengsel/wind.webp", "cosmere/img/herolde/statue-01.webp", "cosmere/img/herolde/statue-02.webp", "cosmere/img/herolde/statue-03.webp", "cosmere/img/herolde/statue-04.webp", "cosmere/img/herolde/statue-05.webp", "cosmere/img/herolde/statue-06.webp", "cosmere/img/herolde/statue-07.webp", "cosmere/img/herolde/statue-08.webp", "cosmere/img/herolde/statue-09.webp", "cosmere/img/herolde/statue-10.webp",
+  "cosmere/img/orden/windrunners-spren.webp", "cosmere/img/sprengsel/leer-kristall.webp", "cosmere/img/sprengsel/leer-krieger.webp", "cosmere/img/sprengsel/sturmvater.webp", "cosmere/img/sprengsel/angst.webp", "cosmere/img/sprengsel/asche.webp", "cosmere/img/sprengsel/dunst.webp", "cosmere/img/sprengsel/ehren.webp", "cosmere/img/sprengsel/erwartung.webp", "cosmere/img/sprengsel/gipfel.webp", "cosmere/img/sprengsel/gross.webp", "cosmere/img/sprengsel/kryptiker.webp", "cosmere/img/sprengsel/leben.webp", "cosmere/img/sprengsel/licht.webp", "cosmere/img/sprengsel/ruhm.webp", "cosmere/img/sprengsel/tinten.webp", "cosmere/img/sprengsel/wind.webp", "cosmere/img/herolde/statue-01.webp", "cosmere/img/herolde/statue-02.webp", "cosmere/img/herolde/statue-03.webp", "cosmere/img/herolde/statue-04.webp", "cosmere/img/herolde/statue-05.webp", "cosmere/img/herolde/statue-06.webp", "cosmere/img/herolde/statue-07.webp", "cosmere/img/herolde/statue-08.webp", "cosmere/img/herolde/statue-09.webp", "cosmere/img/herolde/statue-10.webp", "cosmere/img/muenzen/aluminum.webp", "cosmere/img/muenzen/atium.webp", "cosmere/img/muenzen/bendalloy.webp", "cosmere/img/muenzen/brass.webp", "cosmere/img/muenzen/bronze.webp", "cosmere/img/muenzen/cadmium.webp", "cosmere/img/muenzen/chromium.webp", "cosmere/img/muenzen/copper.webp", "cosmere/img/muenzen/duralumin.webp", "cosmere/img/muenzen/electrum.webp", "cosmere/img/muenzen/gold.webp", "cosmere/img/muenzen/iron.webp", "cosmere/img/muenzen/nicrosil.webp", "cosmere/img/muenzen/pewter.webp", "cosmere/img/muenzen/steel.webp", "cosmere/img/muenzen/tin.webp", "cosmere/img/muenzen/zinc.webp",
   "cosmere/img/orden/windrunners-zeichen.webp",
   "cosmere/img/wogen/abrasion-bild.webp",
   "cosmere/img/wogen/abrasion.webp",

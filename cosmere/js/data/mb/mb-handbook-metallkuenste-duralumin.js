@@ -1,5 +1,5 @@
 COS.abs("mb", "metallkuenste", [
-  { id: "duralumin", t: "Duralumin {ERA2}", ico: "start/metall-duralumin", b: [
+  { id: "duralumin", t: "Duralumin {ERA2}", ico: "muenzen/duralumin", b: [
     {t:"mkopf", img:"duralumin", a:["Entlädt deine eigenen Invested-Effekte schlagartig","Duralumin Gnat · Verstärkung · intern · Pushing"], f:["Speichert spirituelle Connection","Connector · Spirituell · Legierung"], paar:["aluminium","Aluminium","aluminum"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:192, b:[

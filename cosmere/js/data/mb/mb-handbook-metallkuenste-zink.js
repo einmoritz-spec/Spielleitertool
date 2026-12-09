@@ -1,5 +1,5 @@
 COS.abs("mb", "metallkuenste", [
-  { id: "zink", t: "Zink", ico: "start/metall-zinc", b: [
+  { id: "zink", t: "Zink", ico: "muenzen/zinc", b: [
     {t:"mkopf", img:"zinc", a:["Entfacht die Gefühle anderer","Aufwiegler · Mental · extern · Pulling"], f:["Speichert geistiges Tempo","Sparker · Kognitiv · rein"], paar:["messing","Messing","brass"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:210, b:[

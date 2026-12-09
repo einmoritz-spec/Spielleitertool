@@ -1,5 +1,5 @@
 COS.abs("mb", "metallkuenste", [
-  { id: "bronze", t: "Bronze", ico: "start/metall-bronze", b: [
+  { id: "bronze", t: "Bronze", ico: "muenzen/bronze", b: [
     {t:"mkopf", img:"bronze", a:["Spürt den Einsatz von Invested Arts auf","Sucher · Mental · intern · Pushing"], f:["Speichert Wachheit","Sentry · Kognitiv · Legierung"], paar:["kupfer","Kupfer","copper"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:182, b:[

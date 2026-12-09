@@ -1,5 +1,5 @@
 COS.abs("mb", "metallkuenste", [
-  { id: "nicrosil", t: "Nicrosil {ERA2}", ico: "start/metall-nicrosil", b: [
+  { id: "nicrosil", t: "Nicrosil {ERA2}", ico: "muenzen/nicrosil", b: [
     {t:"mkopf", img:"nicrosil", a:["Entlädt die Invested-Effekte anderer schlagartig","Nicroburst · Verstärkung · extern · Pushing"], f:["Speichert Invested-Fähigkeiten","Soulbearer · Spirituell · Legierung"], paar:["chrom","Chrom","chromium"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:201, b:[

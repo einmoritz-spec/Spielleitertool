@@ -1,5 +1,5 @@
 COS.abs("mb", "metallkuenste", [
-  { id: "bendalloy", t: "Bendalloy {ERA2}", ico: "start/metall-bendalloy", b: [
+  { id: "bendalloy", t: "Bendalloy {ERA2}", ico: "muenzen/bendalloy", b: [
     {t:"mkopf", img:"bendalloy", a:["Erzeugt eine Blase beschleunigter Zeit","Slider · Zeitlich · extern · Pushing"], f:["Speichert Nahrung","Subsumer · Hybrid · Legierung"], paar:["cadmium","Cadmium","cadmium"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:176, b:[

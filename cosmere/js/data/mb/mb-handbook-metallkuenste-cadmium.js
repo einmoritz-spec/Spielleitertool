@@ -1,5 +1,5 @@
 COS.abs("mb", "metallkuenste", [
-  { id: "cadmium", t: "Cadmium {ERA2}", ico: "start/metall-cadmium", b: [
+  { id: "cadmium", t: "Cadmium {ERA2}", ico: "muenzen/cadmium", b: [
     {t:"mkopf", img:"cadmium", a:["Erzeugt eine Blase verlangsamter Zeit","Pulser · Zeitlich · extern · Pulling"], f:["Speichert Atem","Gasper · Hybrid · rein"], paar:["bendalloy","Bendalloy","bendalloy"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:185, b:[

@@ -1,5 +1,5 @@
 COS.abs("mb", "metallkuenste", [
-  { id: "elektrum", t: "Elektrum {ERA2}", ico: "start/metall-electrum", b: [
+  { id: "elektrum", t: "Elektrum {ERA2}", ico: "muenzen/electrum", b: [
     {t:"mkopf", img:"electrum", a:["Zeigt deine unmittelbar möglichen Zukünfte","Oracle · Zeitlich · intern · Pushing"], f:["Speichert Entschlossenheit","Pinnacle · Hybrid · Legierung"], paar:["gold","Gold","gold"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:194, b:[

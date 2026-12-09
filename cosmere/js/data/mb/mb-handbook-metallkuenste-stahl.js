@@ -1,5 +1,5 @@
 COS.abs("mb", "metallkuenste", [
-  { id: "stahl", t: "Stahl", ico: "start/metall-steel", b: [
+  { id: "stahl", t: "Stahl", ico: "muenzen/steel", b: [
     {t:"mkopf", img:"steel", a:["Stößt Metall in der Nähe weg","Münzwerfer · Physisch · extern · Pushing"], f:["Speichert körperliches Tempo","Steelrunner · Physisch · Legierung"], paar:["eisen","Eisen","iron"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:205, b:[

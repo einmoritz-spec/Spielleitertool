@@ -1,5 +1,5 @@
 COS.abs("mb", "metallkuenste", [
-  { id: "chrom", t: "Chrom {ERA2}", ico: "start/metall-chromium", b: [
+  { id: "chrom", t: "Chrom {ERA2}", ico: "muenzen/chromium", b: [
     {t:"mkopf", img:"chromium", a:["Löscht die Investitur-Reserven anderer","Leecher · Verstärkung · extern · Pulling"], f:["Speichert spirituelles Fortune","Spinner · Spirituell · rein"], paar:["nicrosil","Nicrosil","nicrosil"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:188, b:[

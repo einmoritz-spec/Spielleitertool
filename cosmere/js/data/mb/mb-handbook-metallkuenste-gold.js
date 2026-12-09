@@ -1,5 +1,5 @@
 COS.abs("mb", "metallkuenste", [
-  { id: "gold", t: "Gold", ico: "start/metall-gold", b: [
+  { id: "gold", t: "Gold", ico: "muenzen/gold", b: [
     {t:"mkopf", img:"gold", a:["Zeigt dein früheres und alternatives Ich","Augur · Zeitlich · intern · Pulling"], f:["Speichert Gesundheit","Bloodmaker · Hybrid · rein"], paar:["elektrum","Elektrum","electrum"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:196, b:[

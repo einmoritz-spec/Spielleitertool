@@ -1,5 +1,5 @@
 COS.abs("mb", "metallkuenste", [
-  { id: "zinn", t: "Zinn", ico: "start/metall-tin", b: [
+  { id: "zinn", t: "Zinn", ico: "muenzen/tin", b: [
     {t:"mkopf", img:"tin", a:["Schärft deine Sinne","Zinnauge · Physisch · intern · Pulling"], f:["Speichert Sinne","Windwhisperer · Physisch · rein"], paar:["weissblech","Weißblech","pewter"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:208, b:[

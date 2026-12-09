@@ -1,5 +1,5 @@
 COS.abs("mb", "metallkuenste", [
-  { id: "weissblech", t: "Weißblech", ico: "start/metall-pewter", b: [
+  { id: "weissblech", t: "Weißblech", ico: "muenzen/pewter", b: [
     {t:"mkopf", img:"pewter", a:["Steigert deine körperlichen Fähigkeiten","Weißblecharm / Thug · Physisch · intern · Pushing"], f:["Speichert Kraft","Brute · Physisch · Legierung"], paar:["zinn","Zinn","tin"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:203, b:[

@@ -1,5 +1,5 @@
 COS.abs("mb", "metallkuenste", [
-  { id: "atium", t: "Atium {ERA1}", ico: "start/metall-atium", b: [
+  { id: "atium", t: "Atium {ERA1}", ico: "muenzen/atium", b: [
     {t:"mkopf", img:"atium", a:["Zeigt die unmittelbaren Zukünfte anderer","Seer · Gottmetall"], f:["Speichert Jugend","Timewinder · Gottmetall"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:173, b:[

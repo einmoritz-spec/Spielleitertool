@@ -1,5 +1,5 @@
 COS.abs("mb", "metallkuenste", [
-  { id: "aluminium", t: "Aluminium {ERA2}", ico: "start/metall-aluminum", b: [
+  { id: "aluminium", t: "Aluminium {ERA2}", ico: "muenzen/aluminum", b: [
     {t:"mkopf", img:"aluminum", a:["Löscht deine eigene Investitur-Reserve","Aluminum Gnat / Void · Verstärkung · intern · Pulling"], f:["Speichert spirituelle Identity","Trueself · Spirituell · rein"], paar:["duralumin","Duralumin","duralumin"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:172, b:[

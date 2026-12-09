@@ -2758,3 +2758,13 @@ html.mob .mkw.mob .mkt{grid-template-columns:1fr}
 html.mob .mkw.mob .mkm .mkml{opacity:1!important;visibility:visible!important;color:#cfd6df;display:block}
 html.mob .umc .umz{border:0!important;box-shadow:none!important;outline:0;padding:10px 0 4px;overflow:visible}
 html.mob .umc .umz:before,html.mob .umc .umz:after{display:none}
+.umkopf{display:none}
+html.mob .umkopf{display:block;grid-column:1/-1;margin:0 0 4px}
+html.mob .umkopf em{display:block;font:600 11px var(--titel);font-style:normal;letter-spacing:.4em;text-transform:uppercase;color:rgba(255,130,100,.9)}
+html.mob .umkopf h2{margin:6px 0 0;padding:0;border:0;font:700 34px/1 var(--titel);letter-spacing:.03em;text-transform:uppercase;color:#f3e6dc;text-shadow:0 0 30px rgba(255,60,40,.5)}
+html.mob .umc .umz{display:none}
+html.mob .umk:not(.wahl) .umi em,html.mob .umk:not(.wahl) .umi h2,html.mob .umi b:empty{display:none}
+html.mob .umk{gap:20px}
+.umi b:empty{display:none}
+.mkm span{background-size:cover}
+.mkzb{background-size:cover!important}

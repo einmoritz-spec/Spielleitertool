@@ -1,5 +1,5 @@
 COS.abs("mb", "metallkuenste", [
-  { id: "kupfer", t: "Kupfer", ico: "start/metall-copper", b: [
+  { id: "kupfer", t: "Kupfer", ico: "muenzen/copper", b: [
     {t:"mkopf", img:"copper", a:["Verbirgt Invested Arts in der Nähe","Raucher / Coppercloud · Mental · intern · Pulling"], f:["Speichert Erinnerungen","Archivist · Kognitiv · rein"], paar:["bronze","Bronze","bronze"]},
     {t:"spalten", x:[[
       {t:"mart", art:"a", p:190, b:[

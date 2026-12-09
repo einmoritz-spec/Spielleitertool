@@ -776,9 +776,9 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     var kap = function(id, em, h, inner){ return '<section class="spz-k" id="spz-' + id + '"><header class="spz-h"><em>' + em + "</em><h3>" + h + "</h3></header>" + inner + "</section>"; };
     var arten = [["strahlend", "Strahlenden-Sprengsel", "sprengsel/ehren"], ["nieder", "Niedere Sprengsel", "sprengsel/leben"], ["einzig", "Einzigartige Sprengsel", ""], ["leer", "Leersprengsel", ""], ["verderbt", "Verderbte Sprengsel", ""]];
     var lesser = [];
-    b.nieder.emo.x.forEach(function(r){ lesser.push({n:r[0], t:r[1], img:r[2], g:"emo"}); });
-    b.nieder.natur.x.forEach(function(r){ lesser.push({n:r[0], t:r[1], img:r[2], g:"natur"}); });
-    lesser.sort(function(a, c){ return (c.img ? 1 : 0) - (a.img ? 1 : 0); });
+    b.nieder.emo.x.forEach(function(r){ lesser.push({n:r[0], t:r[1], img:r[2], k:r[3], g:"emo"}); });
+    b.nieder.natur.x.forEach(function(r){ lesser.push({n:r[0], t:r[1], img:r[2], k:r[3], g:"natur"}); });
+    lesser.sort(function(a, c){ return ((c.img ? 2 : 0) + (c.k ? 1 : 0)) - ((a.img ? 2 : 0) + (a.k ? 1 : 0)); });
     var h = '<div class="spz">';
     /* Kopf */
     h += '<div class="spz-kopf"><div class="spz-kt">' + P(b.intro) + '<div class="spz-mm">' + P(b.merkmale) + '</div></div><div class="spz-kb"><span class="spz-glow"></span><img src="img/sprengsel/wind.webp" alt=""></div></div>';
@@ -795,7 +795,7 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
     /* Niedere Sprengsel */
     h += kap("nieder", "Gefühle und Naturerscheinungen", "Niedere Sprengsel", '<div class="spz-tx">' + P(b.nieder.txt) + '</div><div class="spz-filter"><a class="on" data-f="alle" onclick="spFilter(this)">Alle</a><a data-f="emo" onclick="spFilter(this)">Emotionssprengsel</a><a data-f="natur" onclick="spFilter(this)">Natursprengsel</a></div>' +
       '<div class="spz-lg"><div class="spz-blatt"><img src="img/' + b.nieder.blatt.src + '.webp" alt=""><small>' + inl(b.nieder.blatt.x || "") + '</small></div>' +
-      lesser.map(function(r){ var c = spFarbe(r.n); return '<div class="spz-l ' + r.g + (r.img ? " mitb" : "") + '" style="--sc:' + c + '">' + (r.img ? '<span class="spz-lb"><img src="img/' + r.img + '.webp" alt=""></span>' : '<i class="spz-dot"></i>') + '<div class="spz-lt"><em>' + (r.g === "emo" ? "Emotion" : "Natur") + "</em><b>" + inl(r.n) + "</b><p>" + inl(r.t) + "</p></div></div>"; }).join("") + "</div>" +
+      lesser.map(function(r){ var c = spFarbe(r.n); return '<div class="spz-l ' + r.g + (r.img || r.k ? " mitb" : "") + (r.img && r.k ? " zwei" : "") + '" style="--sc:' + c + '">' + (r.img || r.k ? '<span class="spz-lb">' + (r.img ? '<img class="sch" src="img/' + r.img + '.webp" alt="">' : "") + (r.k ? '<img class="kr" src="img/' + r.k + '.webp" alt="">' : "") + (r.img && r.k ? '<i class="spz-rl"><span>Schadesmar</span><span>Körperreich</span></i>' : '<i class="spz-rl"><span>' + (r.img ? "Schadesmar" : "Körperreich") + "</span></i>") + "</span>" : '<i class="spz-dot"></i>') + '<div class="spz-lt"><em>' + (r.g === "emo" ? "Emotion" : "Natur") + "</em><b>" + inl(r.n) + "</b><p>" + inl(r.t) + "</p></div></div>"; }).join("") + "</div>" +
       '<div class="spz-gt"><p><b>Emotionssprengsel</b> ' + inl(b.nieder.emo.txt) + '</p><p><b>Natursprengsel</b> ' + inl(b.nieder.natur.txt) + "</p></div>");
     /* Einzigartige */
     h += kap("einzig", "Nur einmal auf Roschar", "Einzigartige Sprengsel", '<div class="spz-tx">' + P(b.einzig.txt) + '</div><div class="spz-ez">' + b.einzig.x.map(function(o, i){ var cl = /Sturmvater/.test(o.n) ? "sv" : /Nachtschauerin/.test(o.n) ? "ns" : "zw";

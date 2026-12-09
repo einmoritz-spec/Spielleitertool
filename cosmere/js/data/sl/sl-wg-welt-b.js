@@ -178,38 +178,20 @@ COS.abs("sl", "roshar", [
     "emo": {
      "txt": "Emotionssprengsel werden von starken Gefühlen wie Wut, Angst und Freude angezogen. In Menschenmengen sind sie jedoch selten, selbst wenn die Gefühle hochkochen.",
      "x": [
-      [
-       "Wutsprengsel",
-       "Lachen kochenden Blutes zu Füßen eines Wütenden.",
-       "welt/gg-angerspren"
-      ],
-      [
-       "Erwartungssprengsel",
-       "Rote Bänder, die neben Wartenden aus dem Boden steigen.",
-       "sprengsel/erwartung"
-      ],
-      [
-       "Schönheitssprengsel",
-       "Goldenes Funkeln bei jemandem, der von der Schönheit einer Person oder Sache – womöglich der eigenen – ergriffen ist."
-      ],
+      ["Wutsprengsel", "Lachen kochenden Blutes zu Füßen eines Wütenden.", "welt/gg-angerspren", "gal/sl-welcome/full/s011-angstspren-angerspren-01"],
+      ["Erwartungssprengsel", "Rote Bänder, die neben Wartenden aus dem Boden steigen.", "sprengsel/erwartung", "gal/sl-welcome/full/s011-angstspren-anticipationspren-01"],
+      ["Schönheitssprengsel", "Goldenes Funkeln bei jemandem, der von der Schönheit einer Person oder Sache – womöglich der eigenen – ergriffen ist.", null, "gal/sl-welcome/full/s011-angstspren-01"],
       [
        "Erschöpfungssprengsel",
        "Braune Staubfontänen neben Erschöpften."
       ],
-      [
-       "Angstsprengsel",
-       "Kleine Kleckse violetten Schleims rund um eine verängstigte Person.",
-       "sprengsel/angst"
-      ],
+      ["Angstsprengsel", "Kleine Kleckse violetten Schleims rund um eine verängstigte Person.", "sprengsel/angst", "gal/sl-welcome/full/s011-angstspren-emotion-spren-01"],
       [
        "Ruhmsprengsel",
        "Durchscheinende goldene Kugeln um jemanden, der einen großen Triumph erlebt.",
        "sprengsel/ruhm"
       ],
-      [
-       "Freudensprengsel",
-       "Erscheinen selten, manchmal als blaue Blätter, die um einen Jubelnden kreisen."
-      ],
+      ["Freudensprengsel", "Erscheinen selten, manchmal als blaue Blätter, die um einen Jubelnden kreisen.", null, "gal/sl-welcome/full/s011-angstspren-joyspren-01"],
       [
        "Schmerzsprengsel",
        "Schwärmen um Verletzte, als orange Hände, die nach der Wunde greifen."
@@ -218,10 +200,7 @@ COS.abs("sl", "roshar", [
        "Schamsprengsel",
        "Rote und weiße Blütenblätter, die neben einer beschämten Person zu Boden fallen."
       ],
-      [
-       "Schocksprengsel",
-       "Blassgelbe Dreiecke, die um eine erschrockene Person wie Glas zerspringen."
-      ]
+      ["Schocksprengsel", "Blassgelbe Dreiecke, die um eine erschrockene Person wie Glas zerspringen.", null, "gal/sl-welcome/full/s011-angstspren-shockspren-01"]
      ]
     },
     "natur": {
@@ -239,32 +218,18 @@ COS.abs("sl", "roshar", [
        "Flammensprengsel",
        "Kleine Lichtgestalten, deren Größe, Form und Helligkeit im Feuer wechseln."
       ],
-      [
-       "Lebenssprengsel",
-       "Leuchtend grüne Pünktchen um Pflanzen, besonders nach einem Großsturm.",
-       "sprengsel/leben"
-      ],
-      [
-       "Glückssprengsel",
-       "Erscheinen um Himmelsaale und Großschalentiere und sehen aus wie kleine weiße Pfeilspitzen."
-      ],
+      ["Lebenssprengsel", "Leuchtend grüne Pünktchen um Pflanzen, besonders nach einem Großsturm.", "sprengsel/leben", "gal/sl-welcome/full/s010-human-settlements-lifespren-01"],
+      ["Glückssprengsel", "Erscheinen um Himmelsaale und Großschalentiere und sehen aus wie kleine weiße Pfeilspitzen.", null, "gal/sl-welcome/full/s010-human-settlements-spren-01"],
       [
        "Regensprengsel",
        "Am häufigsten im Weeping, als leuchtend blaue Kerzen mit einem Auge obenauf."
       ],
-      [
-       "Verwesungssprengsel",
-       "Rote, durchscheinende Insekten an entzündeten Wunden und verwesenden Leichen."
-      ],
+      ["Verwesungssprengsel", "Rote, durchscheinende Insekten an entzündeten Wunden und verwesenden Leichen.", null, "gal/sl-welcome/full/s010-human-settlements-rotspren-01"],
       [
        "Sternensprengsel",
        "Selten gesehen; nachts als Lichtpünktchen, die einander jagen."
       ],
-      [
-       "Windsprengsel",
-       "Meist Lichtbänder, die auf dem Wind reiten, doch sie können ihre Gestalt ändern.",
-       "sprengsel/wind"
-      ]
+      ["Windsprengsel", "Meist Lichtbänder, die auf dem Wind reiten, doch sie können ihre Gestalt ändern.", "sprengsel/wind", "gal/sl-welcome/full/s010-human-settlements-spren-03"]
      ]
     }
    },

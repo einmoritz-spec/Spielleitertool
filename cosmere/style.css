@@ -2605,3 +2605,11 @@ body.ot .okt>b.lang{font-size:clamp(34px,3.6vw,48px);letter-spacing:.08em}
 .bilderzeile.ohne .bz img.tr{object-fit:contain;border-radius:0}
 .ktext .kfig.r + h4 + .ktbl{clear:none}
 .kfig.v.auftakt img{max-height:340px}
+
+/* Herkunft: Figuren frei, ohne Rahmen */
+.kuf.fig{aspect-ratio:auto;height:auto;border:none;box-shadow:none;background:none;border-radius:0;display:flex;align-items:flex-end;justify-content:center;height:330px}
+.kuf.fig:after{display:none}
+.kuf.fig img{position:static;transform:none;height:auto;width:auto;max-width:100%;max-height:330px;filter:drop-shadow(0 10px 14px rgba(0,0,0,.65))}
+.kut:hover .kuf.fig{box-shadow:none;transform:translateY(-6px)}
+.kut:hover .kuf.fig img{filter:drop-shadow(0 10px 14px rgba(0,0,0,.65)) drop-shadow(0 0 16px rgba(var(--tc),.55))}
+.kug.kulturen .kuf.leer{border:none;box-shadow:none;background:radial-gradient(ellipse at 50% 60%,rgba(226,197,138,.16),transparent 70%);height:330px;aspect-ratio:auto}

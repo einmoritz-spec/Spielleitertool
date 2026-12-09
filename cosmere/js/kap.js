@@ -367,14 +367,14 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
             (t.w.length ? '<span class="kftw">' + t.w.filter(function(w){ return w[1]; }).map(function(w){ return "<span><i>" + esc(w[0]) + "</i>" + esc(String(w[1]).trim()) + "</span>"; }).join("") + "</span>" : "") + "</span></a>"; }).join("") + "</div></div>"; }).join("") + "</div>";
     }
     if(b.gruppen){
-      var kach = function(t){ var ziel = t.ziel, el = t.el || "";
+      var kach = function(t, g){ var ziel = t.ziel, el = t.el || "", fr = g && g.frei;
         if(t.kul){ K.abschnitte.forEach(function(a){ if(JSON.stringify(a.b).indexOf('"id":"' + t.kul + '"') >= 0) ziel = a.id; }); el = "kul-" + t.kul; }
         if(t.kar) el = "kar-" + t.kar;
         return '<a class="kut' + (t.img ? "" : " leer") + '" style="--tc:' + (t.c || "226,197,138") + ";--tc2:" + (t.c || "226,197,138") + '" onclick="window.__kapEl=\'' + el + "';kapZu('" + ziel + "')" + '">' +
-          (t.img ? '<span class="kuf" style="background-image:url(img/' + t.img + '.webp)"></span>' : '<span class="kuf leer"><i>' + esc(String(t.n).charAt(0)) + "</i></span>") +
+          (t.img ? (fr ? '<span class="kuf fig"><img src="img/' + t.img + '.webp" alt=""></span>' : '<span class="kuf" style="background-image:url(img/' + t.img + '.webp)"></span>') : '<span class="kuf leer"><i>' + esc(String(t.n).charAt(0)) + "</i></span>") +
           '<span class="kutx"><b>' + esc(t.n) + "</b><small>" + inl(t.k || "") + "</small></span></a>"; };
       return '<div class="kueb" data-c="' + (b.c || "226,197,138") + '" data-bg="' + (b.bg || "") + '"><div class="kuh"><div class="kuht">' + inl(b.h) + "</div>" + (b.x ? "<p>" + inl(b.x) + "</p>" : "") + "</div>" +
-        b.gruppen.map(function(g){ return '<div class="kugr">' + (g.h ? "<h3>" + inl(g.h) + "</h3>" : "") + '<div class="kug ' + (g.art || "") + '">' + g.x.map(kach).join("") + "</div></div>"; }).join("") + "</div>";
+        b.gruppen.map(function(g){ return '<div class="kugr">' + (g.h ? "<h3>" + inl(g.h) + "</h3>" : "") + '<div class="kug ' + (g.art || "") + '">' + g.x.map(function(t){ return kach(t, g); }).join("") + "</div></div>"; }).join("") + "</div>";
     }
     return '<div class="kueb" data-c="' + (b.c || "226,197,138") + '" data-bg="' + (b.bg || "") + '">' + (b.h ? '<div class="kuh"><div class="kuht">' + inl(b.h) + "</div>" + (b.x && typeof b.x === "string" ? "<p>" + inl(b.x) + "</p>" : "") + "</div>" : "") +
       (L.length ? '<div class="kug ' + b.art + (L.length === 1 ? " einzeln" : "") + '">' + L.map(function(t){

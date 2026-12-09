@@ -88,7 +88,7 @@ COS.abs("sl", "roshar", [
     "Sprengsel gibt es auf Roschar in riesiger Zahl, und sie unterscheiden sich stark in Aussehen, Eigenschaften und Intelligenz. Viele erscheinen instinktiv im Körperreich, als Reaktion auf Gefühle oder Naturerscheinungen. Andere können ihre Gestalt ändern, Stimmen nachahmen und wählen, wer sie sehen kann. Strahlenden-Sprengsel sind intelligent und bilden im kognitiven Reich eigene Gesellschaften.",
     "Sprengsel empfinden Schmerz, sind aber schwer zu töten. Bricht ein Strahlender mit starker Sprengsel-Bindung seine Eide (siehe „Strahlende Ritter“ in Kapitel 4), wird sein gebundener Sprengsel tief traumatisiert und zum *Totauge*. Endgültig töten lassen sich Sprengsel mit Anti-Light (siehe „Wissenschaft und Technik“)."
    ],
-   "arten": "Sprengsel lassen sich in mehrere Gruppen einteilen: niedere Sprengsel, Strahlenden-Sprengsel, einzigartige Sprengsel, Leersprengsel und verderbte Sprengsel.",
+   "arten": "Sprengsel lassen sich in mehrere Gruppen einteilen: niedere Sprengsel, Strahlenden-Sprengsel, einzigartige Sprengsel, Leersprengsel und verdorbene Sprengsel.",
    "strahlend": {
     "txt": "Strahlenden-Sprengsel sind vernunftbegabt und verkörpern höhere Begriffe wie Ehre oder Wahrheit. Betreten sie den Körperreich, verlieren sie Erinnerungen und Denkvermögen, es sei denn, sie gehen ein Nahel-Band ein und bleiben in der Nähe ihres Wogenbinder. In Schadesmar haben sie menschenähnliche Gestalt, im Körperreich ist ihr Aussehen schlichter. Ihre Gesellschaften beschreibt „Schadesmar Sprengsel“ in Kapitel 7, die Strahlenden-Orden Kapitel 5 des Sturmlicht-Handbuch.",
     "x": [
@@ -294,7 +294,7 @@ COS.abs("sl", "roshar", [
    },
    "verderbt": {
     "t": "box",
-    "h": "Verderbte Sprengsel",
+    "h": "Verdorbene Sprengsel",
     "b": [
      "Sja-anat, eine der Ungemachten (siehe „Die Ungemachten“ in Kapitel 3), kann Sprengsel verderben. Verdirbt – oder, wie sie es lieber nennt, *erleuchtet* – sie ein Sprengsel, nimmt er ein drastischeres, übersteigertes Aussehen an. Erleuchtete Schamsprengsel etwa sehen aus wie Glasscherben, und die Hände erleuchteter Schmerzsprengsel werden lang und monströs.",
      "Früher verdarb Sja-anat nur niedere Sprengsel, doch inzwischen kann sie auch Strahlenden-Sprengsel verderben. Ein erleuchteter Strahlenden-Sprengsel, der ein Nahel-Band eingeht, verleiht womöglich andere Wogeneffekte als andere Strahlenden-Sprengsel."

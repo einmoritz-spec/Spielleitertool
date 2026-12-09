@@ -768,13 +768,13 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
       window.__mkId = "steel"; mkArt("allo"); }
   };
   var SPSCH = {dustbringers:"asche", skybreakers:"gross", windrunners:"ehren", elsecallers:"tinten", lightweavers:"kryptiker", willshapers:"licht", truthwatchers:"dunst", stonewards:"gipfel"};
-  /* Sprengsel-Seite (Roschar): dunkles Gesamtlayout mit Kopf, Sprungleiste, Strahlenden-Raster, niederen Sprengseln mit Filter, Einzigartigen, Leer- und verderbten Sprengseln */
+  /* Sprengsel-Seite (Roschar): dunkles Gesamtlayout mit Kopf, Sprungleiste, Strahlenden-Raster, niederen Sprengseln mit Filter, Einzigartigen, Leer- und verdorbenen Sprengseln */
   var SPF = {Wut:"214,58,52", Erwartung:"222,70,70", "Schönheit":"230,190,90", "Erschöpfung":"150,110,70", Angst:"150,90,200", Ruhm:"235,190,70", Freuden:"90,150,230", Schmerz:"240,140,60", Scham:"235,150,170", Schock:"240,225,140", "Kälte":"170,215,240", Decay:"190,175,140", Flammen:"245,140,50", Lebens:"130,220,90", "Glücks":"235,235,245", Regen:"80,160,240", Verwesungs:"200,60,60", Sternen:"220,225,255", Wind:"120,210,235"};
   function spFarbe(n){ for(var k in SPF) if(n.indexOf(k) === 0) return SPF[k]; return "160,170,200"; }
   function sprengselSeite(b){
     window.__srL = b.strahlend.x; var O = window.OTHEMA || {}, P = function(a){ return [].concat(a || []).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join(""); };
     var kap = function(id, em, h, inner){ return '<section class="spz-k" id="spz-' + id + '"><header class="spz-h"><em>' + em + "</em><h3>" + h + "</h3></header>" + inner + "</section>"; };
-    var arten = [["strahlend", "Strahlenden-Sprengsel", "sprengsel/ehren"], ["nieder", "Niedere Sprengsel", "sprengsel/leben"], ["einzig", "Einzigartige Sprengsel", "sprengsel/sturmvater"], ["leer", "Leersprengsel", "sprengsel/leer-kristall"], ["verderbt", "Verderbte Sprengsel", ""]];
+    var arten = [["strahlend", "Strahlenden-Sprengsel", "sprengsel/ehren"], ["nieder", "Niedere Sprengsel", "sprengsel/leben"], ["einzig", "Einzigartige Sprengsel", "sprengsel/sturmvater"], ["leer", "Leersprengsel", "sprengsel/leer-kristall"], ["verderbt", "Verdorbene Sprengsel", ""]];
     var lesser = [];
     b.nieder.emo.x.forEach(function(r){ lesser.push({n:r[0], t:r[1], img:r[2], k:r[3], g:"emo"}); });
     b.nieder.natur.x.forEach(function(r){ lesser.push({n:r[0], t:r[1], img:r[2], k:r[3], g:"natur"}); });

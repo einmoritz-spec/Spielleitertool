@@ -2639,3 +2639,6 @@ body.ot .okt>b.lang{font-size:clamp(34px,3.6vw,48px);letter-spacing:.08em}
 .phk .phi{grid-template-columns:1fr}
 .phk .phi h2{white-space:nowrap}
 .phk .phw{grid-column:1;grid-row:auto;margin:18px 0 0;grid-template-columns:repeat(3,auto);justify-content:start}
+
+.phk .pkd{grid-template-columns:340px minmax(0,1fr)}
+.phb{border-radius:0;box-shadow:none;filter:drop-shadow(0 0 1px rgba(var(--oc),.9)) drop-shadow(0 18px 30px rgba(0,0,0,.7)) drop-shadow(0 0 26px rgba(var(--oc),.25))}

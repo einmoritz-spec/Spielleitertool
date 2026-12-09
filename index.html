@@ -1,7 +1,12 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-<script>try{ var m=localStorage.getItem("gm_tool_mode_v1"), P={locallegends:"locallegends/",paynetown:"nights/",otherscape:"otherscape/",shadows:"cityofmist/",cityofmist:"cityofmist/",etr:"etr/",vaesen:"vaesen/",tftl:"tftl/",wildsea:"wildsea/",triangle:"triangle/",compass:"compass/",dragonbane:"dragonbane/",heart:"heart/",household:"household/",moerkborg:"moerkborg/",savageworlds:"savageworlds/",slugblaster:"slugblaster/",slayers:"slayers/",spire:"spire/",pico:"pico/"}; if(P[m]){ window.LS_SKIP=1; location.replace(P[m]); } }catch(e){}</script>
+<script>try{ var m=localStorage.getItem("gm_tool_mode_v1"), F=location.protocol==="file:", P={locallegends:"locallegends/",paynetown:"nights/",otherscape:"otherscape/",shadows:"cityofmist/",cityofmist:"cityofmist/",etr:"etr/",vaesen:"vaesen/",tftl:"tftl/",wildsea:"wildsea/",triangle:"triangle/",compass:"compass/",dragonbane:"dragonbane/",heart:"heart/",household:"household/",hh_garten:"household/#g",moerkborg:"moerkborg/",savageworlds:"savageworlds/",slugblaster:"slugblaster/",sb_oolroob:"slugblaster/#oolroob",slayers:"slayers/",spire:"spire/",pico:"pico/",cosmere:"cosmere/",intotheodd:"intotheodd/",cairn:"cairn/",mausritter:"mausritter/",discworld:"discworld/",daggerheart:"daggerheart/",demondog:"demondog/",bork:"bork/",dukk:"dukk/",orc:"orc/",star:"star/",fisk:"fisk/",cyborg:"cyborg/",bloodborg:"blood/",ronin:"ronin/",vastgrimm:"vast/",depths:"depths/",porkinthevoid:"pork/"};
+  /* Übersichtsseite: nur beim allerersten Öffnen, nie beim Neuladen (F5) */
+  var nv=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0], neu=!nv||nv.type==="navigate";
+  function hin(z){ window.LS_SKIP=1; if(F) z=z.replace(/\/(#|$)/,"/index.html$1"); location.replace(z); }
+  if(!localStorage.getItem("gm_hub_v1") && neu && !location.hash) hin("start/");
+  else if(P[m]) hin(P[m]); }catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=1280, viewport-fit=cover">
 <script src="shared/ladeschirm.js"></script>

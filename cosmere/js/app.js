@@ -143,6 +143,31 @@ function render(){
   if(v === "sl" && !h[1]) streifenInit();
   if(r.bogen && window.COS_BOGEN) COS_BOGEN[v].nach();
   document.title = v === "sl" ? "Stormlight" : v === "mb" ? "Mistborn" : "Cosmere";
+  soloNach();
+}
+/* ---------- Einzelansicht teilen: große Übersichten als eigener, sauberer Link (?solo) ---------- */
+var SOLO = /(^|[?&])solo(=|&|$)/.test(location.search);
+if(SOLO) document.documentElement.classList.add("solo");
+function teilZiel(){ var L = ["#kmb", ".phk", ".spz", ".mkw", ".umk", ".axl", "section.kvoll"]; for(var i = 0; i < L.length; i++){ var z = APP.querySelector(L[i]); if(z) return z; } return null; }
+function soloNach(){
+  var alt = document.getElementById("teilKnopf"); if(alt) alt.remove();
+  var z = teilZiel(); if(!z) return;
+  if(SOLO){
+    for(var e = z; e && e !== APP && e.parentNode; e = e.parentNode) [].forEach.call(e.parentNode.children, function(x){ if(x !== e) x.classList.add("soloweg"); });
+    [].forEach.call(document.querySelectorAll(".kap"), function(k){ k.classList.add("zu"); });
+    if(z.id === "kmb" && window.mradVoll) z.classList.add("voll"), document.body.classList.add("mrvoll");
+    return;
+  }
+  var b = document.createElement("button"); b.id = "teilKnopf"; b.className = "teilk"; b.setAttribute("aria-label", "Ansicht teilen");
+  b.innerHTML = '<svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.7l7.4-4.3M8.3 13.3l7.4 4.3"/></svg><em>Ansicht teilen</em>';
+  b.onclick = teilAnsicht; document.body.appendChild(b);
+}
+function teilAnsicht(){
+  var url = location.href.split("#")[0].split("?")[0] + "?solo" + location.hash.replace(/\/s\/.*/, "");
+  var t = function(x){ var d = document.createElement("div"); d.className = "teiltoast"; d.textContent = x; document.body.appendChild(d); setTimeout(function(){ d.remove(); }, 2400); };
+  if(navigator.share && matchMedia("(pointer:coarse)").matches){ navigator.share({title:document.title, url:url}).catch(function(){}); return; }
+  if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function(){ t("Link kopiert"); }, function(){ prompt("Link zum Teilen:", url); });
+  else prompt("Link zum Teilen:", url);
 }
 function cosHome(){ var v = (location.hash || "#start").slice(1).split("/")[0]; go(v === "sl" || v === "mb" ? v : "start"); }
 function kopf(v, r){

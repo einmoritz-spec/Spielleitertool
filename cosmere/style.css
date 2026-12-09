@@ -2642,3 +2642,20 @@ body.ot .okt>b.lang{font-size:clamp(34px,3.6vw,48px);letter-spacing:.08em}
 
 .phk .pkd{grid-template-columns:340px minmax(0,1fr)}
 .phb{border-radius:0;box-shadow:none;filter:drop-shadow(0 0 1px rgba(var(--oc),.9)) drop-shadow(0 18px 30px rgba(0,0,0,.7)) drop-shadow(0 0 26px rgba(var(--oc),.25))}
+
+/* Einzelansicht teilen */
+.teilk{position:fixed;z-index:70;top:calc(var(--TOP) + 52px);right:14px;width:34px;height:34px;display:grid;place-items:center;border:0;border-radius:50%;background:rgba(10,12,18,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);cursor:pointer;color:#e8e2d4;opacity:.7;transition:opacity .2s,background .2s}
+.teilk:hover{opacity:1;background:rgba(10,12,18,.75)}
+.teilk svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7}
+.teilk em{position:absolute;right:calc(100% + 6px);top:50%;transform:translateY(-50%);white-space:nowrap;font:normal 11px Inter,system-ui,sans-serif;color:rgba(230,230,230,.75);background:rgba(10,12,18,.55);padding:3px 7px;border-radius:4px;opacity:0;pointer-events:none;transition:opacity .2s}
+.teilk:hover em{opacity:1}
+body.atlasm .teilk{top:calc(var(--TOP) + 58px);right:62px}
+.teiltoast{position:fixed;z-index:3000;left:50%;bottom:30px;transform:translateX(-50%);padding:9px 16px;border-radius:8px;background:rgba(10,12,18,.88);color:#eee;font:13px Inter,system-ui,sans-serif}
+html.solo .topbar,html.solo .unterleiste,html.solo .teilk,html.solo .soloweg,html.solo .kap .skap,html.solo .okp,html.solo .pg{display:none!important}
+html.solo main.inhalt{padding-top:34px}
+html.solo body{--TOP:0px}
+html.solo .phk .pha{display:none}
+html.solo .hsr{padding-top:40px}
+html.solo .kmbv{display:none!important}
+html.solo .phk{min-height:calc(100vh - 70px);display:flex;flex-direction:column;justify-content:center}
+.teilk em{right:0;top:calc(100% + 4px);transform:none}

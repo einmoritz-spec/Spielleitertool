@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1708sq";
+const VERSION = "v1709sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -9672,6 +9672,7 @@ function schluessel(req){
   const u = new URL(req.url);
   u.hash = "";
   if (u.pathname.endsWith("/")) u.pathname += "index.html";
+  if (u.pathname.endsWith(".html")) u.search = "";
   return u.href;
 }
 self.addEventListener("install", e => {

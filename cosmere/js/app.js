@@ -146,12 +146,18 @@ function render(){
   soloNach();
 }
 /* ---------- Einzelansicht teilen: große Übersichten als eigener, sauberer Link (?solo) ---------- */
-var SOLO = /(^|[?&])solo(=|&|$)/.test(location.search);
+/* ?solo = immer Einzelansicht (Knopf). ?teil = steht auf Übersichten automatisch in der Adresse: wer das Tool auf diesem Gerät
+   schon normal benutzt hat, sieht die volle Seite, ein Empfänger des geteilten Links nur die Übersicht. */
+var EIGEN = false; try{ EIGEN = localStorage.getItem("cos_eigen") === "1"; }catch(e){}
+var SOLO = /(^|[?&])solo(=|&|$)/.test(location.search) || (/(^|[?&])teil(=|&|$)/.test(location.search) && !EIGEN);
+if(!SOLO){ try{ localStorage.setItem("cos_eigen", "1"); }catch(e){} }
 if(SOLO) document.documentElement.classList.add("solo");
 function teilZiel(){ var L = ["#kmb", ".phk", ".spz", ".mkw", ".umk", ".axl", "section.kvoll"]; for(var i = 0; i < L.length; i++){ var z = APP.querySelector(L[i]); if(z) return z; } return null; }
 function soloNach(){
   var alt = document.getElementById("teilKnopf"); if(alt) alt.remove();
-  var z = teilZiel(); if(!z) return;
+  var z = teilZiel();
+  if(!SOLO && history.replaceState){ var q = z ? "?teil" : "", u = location.pathname + q + location.hash; if(location.search !== q) history.replaceState(history.state, "", u); }
+  if(!z) return;
   if(SOLO){
     for(var e = z; e && e !== APP && e.parentNode; e = e.parentNode) [].forEach.call(e.parentNode.children, function(x){ if(x !== e) x.classList.add("soloweg"); });
     [].forEach.call(document.querySelectorAll(".kap"), function(k){ k.classList.add("zu"); });

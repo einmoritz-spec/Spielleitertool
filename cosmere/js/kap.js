@@ -836,18 +836,18 @@ COS.abs = function(set, id, arr){ var k = (COS.K[set] || {})[id]; if(k) k.abschn
   /* Herolde: Raster aus zehn Karten, die Tafel klappt unter der Reihe des gewählten Herolds auf */
   function pantheon(b){
     window.__phL = b.x; var O = window.OTHEMA || {};
-    return '<div class="phk"><div class="pha">' + (b.auf || []).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("") + '</div><div class="pkg">' +
+    return '<div class="phk"><div class="pha">' + (b.auf || []).map(function(t){ return "<p>" + inl(t) + "</p>"; }).join("") + '</div><div class="hsr">' +
       b.x.map(function(o, i){ var T = O[o.orden] || {};
-        return '<a class="pkc" data-i="' + i + '" style="order:' + (i * 2) + ";--oc:" + (T.c || "226,197,138") + '" onclick="phSel(' + i + ')"><span class="pkb" style="background-image:url(img/' + o.img + '.webp)"></span><img class="pkz" src="img/orden/' + o.orden + '-glyphe.webp" alt=""><span class="pkt"><b>' + inl(o.n) + "</b><i>" + inl(o.titel) + '</i><span class="pkm"><span>' + esc(T.de || "") + "</span><span>" + inl(o.ess) + "</span></span></span></a>"; }).join("") +
-      '<div class="pkd" hidden><button class="pkx" type="button" title="Schließen" onclick="phSel(-1)">×</button><div class="phi"><em></em><h2></h2><b class="phti"></b><div class="phw"></div><div class="phx"></div></div></div></div></div>';
+        return '<a class="hst" data-i="' + i + '" style="--oc:' + (T.c || "226,197,138") + '" onclick="phSel(' + i + ')"><span class="hsn"><span class="hsl"></span><img class="hsb" src="img/herolde/statue-' + (i < 9 ? "0" : "") + (i + 1) + '.webp" alt=""><img class="hsg" src="img/orden/' + o.orden + '-glyphe.webp" alt=""></span><b>' + inl(o.n) + "</b><i>" + inl(o.titel) + "</i></a>"; }).join("") +
+      '</div><div class="pkd" hidden><button class="pkx" type="button" title="Schließen" onclick="phSel(-1)">×</button><img class="phb" alt="" onclick="zoom(this.src)"><div class="phi"><em></em><h2></h2><b class="phti"></b><div class="phw"></div><div class="phx"></div></div></div></div>';
   }
   window.phSel = function(i){
-    var r = document.querySelector(".phk"); if(!r) return; var d = r.querySelector(".pkd"), C = r.querySelectorAll(".pkc");
-    if(i < 0 || window.__phI === i){ window.__phI = -1; d.hidden = true; [].forEach.call(C, function(m){ m.classList.remove("on"); }); return; }
+    var r = document.querySelector(".phk"); if(!r) return; var d = r.querySelector(".pkd"), C = r.querySelectorAll(".hst");
+    if(i < 0 || window.__phI === i){ window.__phI = -1; d.hidden = true; r.classList.remove("hat"); [].forEach.call(C, function(m){ m.classList.remove("on"); }); return; }
     window.__phI = i; var o = window.__phL[i], T = (window.OTHEMA || {})[o.orden] || {};
-    [].forEach.call(C, function(m){ m.classList.toggle("on", +m.dataset.i === i); });
-    var n = getComputedStyle(r.querySelector(".pkg")).gridTemplateColumns.split(" ").length, ende = Math.min(C.length - 1, Math.floor(i / n) * n + n - 1);
-    d.style.order = ende * 2 + 1; d.style.setProperty("--oc", T.c || "226,197,138"); d.style.setProperty("--pf", ((i % n) + .5) / n * 100 + "%");
+    r.classList.add("hat"); [].forEach.call(C, function(m){ m.classList.toggle("on", +m.dataset.i === i); });
+    d.style.setProperty("--oc", T.c || "226,197,138"); d.style.setProperty("--pf", (i + .5) / C.length * 100 + "%");
+    d.querySelector(".phb").src = "img/" + o.img + ".webp";
     d.hidden = false; d.style.animation = "none"; void d.offsetWidth; d.style.animation = "";
     d.querySelector("em").textContent = "Herold";
     d.querySelector("h2").innerHTML = inl(o.n);

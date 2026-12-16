@@ -62,7 +62,8 @@ html.ohne-kopf .kopf{transform:translateY(-100%)}
 
 /* ---------- Hintergrund-Schimmer (folgt der überfahrenen Kachel) ---------- */
 .ambient{position:fixed;inset:0;z-index:-5;pointer-events:none}
-.ambient i{position:absolute;inset:-80px;background-size:cover;background-position:center;filter:blur(70px) saturate(1.4);opacity:0;transition:opacity 1s ease}
+/* Unschärfe ist in img/schimmer/ eingebacken – ein Live-Weichzeichner über den ganzen Bildschirm ließ jedes Überfahren ruckeln */
+.ambient i{position:absolute;inset:-80px;background-size:cover;background-position:center;opacity:0;transition:opacity 1s ease;will-change:opacity}
 .ambient i.an{opacity:.2}
 
 /* ---------- Systeme ---------- */

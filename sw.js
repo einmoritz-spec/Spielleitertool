@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1715sq";
+const VERSION = "v1716sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -57,6 +57,30 @@ const FILES = [
   "start/img/triangle.webp",
   "start/img/vaesen.webp",
   "start/img/wake.webp",
+  "start/img/schimmer/cairn.webp",
+  "start/img/schimmer/cityofmist.webp",
+  "start/img/schimmer/compass.webp",
+  "start/img/schimmer/cosmere.webp",
+  "start/img/schimmer/daggerheart.webp",
+  "start/img/schimmer/discworld.webp",
+  "start/img/schimmer/dragonbane.webp",
+  "start/img/schimmer/etr.webp",
+  "start/img/schimmer/heart.webp",
+  "start/img/schimmer/household.webp",
+  "start/img/schimmer/intotheodd.webp",
+  "start/img/schimmer/mausritter.webp",
+  "start/img/schimmer/moerkborg.webp",
+  "start/img/schimmer/otherscape.webp",
+  "start/img/schimmer/pico.webp",
+  "start/img/schimmer/savageworlds.webp",
+  "start/img/schimmer/slayers.webp",
+  "start/img/schimmer/slugblaster.webp",
+  "start/img/schimmer/spire.webp",
+  "start/img/schimmer/tftl.webp",
+  "start/img/schimmer/triangle.webp",
+  "start/img/schimmer/vaesen.webp",
+  "start/img/schimmer/wake.webp",
+  "start/img/schimmer/wildsea.webp",
   "start/img/wildsea.webp",
   "cosmere/index.html",
   "cosmere/style.css",

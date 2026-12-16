@@ -78,7 +78,7 @@
   function schimmer(id){
     if(id === ambId) return; ambId = id;
     var neu = amb[ambI = 1 - ambI], alt = amb[1 - ambI];
-    if(id){ neu.style.backgroundImage = "url(img/" + id + ".webp)"; neu.classList.add("an"); }
+    if(id){ neu.style.backgroundImage = "url(img/schimmer/" + id + ".webp)"; neu.classList.add("an"); }
     alt.classList.remove("an");
   }
   if(HOVER) KARTEN.forEach(function(k){

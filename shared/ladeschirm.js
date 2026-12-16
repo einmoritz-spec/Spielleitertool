@@ -63,10 +63,11 @@
   };
   var C = T[S]; if(!C) return;
 
-  /* Beim ersten Öffnen eines Systems mindestens 1 s zeigen, danach nur kurz. */
+  /* Beim ersten Öffnen eines Systems mindestens 1 s zeigen (Animation),
+     danach keine feste Wartezeit mehr: ausblenden, sobald die Seite bereit ist. */
   var KEY = "ls_besucht_v1", besucht = {};
   try{ besucht = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; }catch(e){}
-  var MIN = besucht[S] ? 400 : 1000;
+  var MIN = besucht[S] ? 0 : 1000;
 
   /* ---- Stile ---- */
   function seq(sel, k, step){ var s = ""; for(var i = 0; i < k; i++) s += "#ls " + sel + ":nth-child(" + (i + 1) + "){animation-delay:" + (i * step).toFixed(2) + "s}"; return s; }

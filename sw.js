@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jeder Änderung an index.html die Version erhöhen,
 // damit installierte Apps die neue Fassung laden.
-const VERSION = "v1717sq";
+const VERSION = "v1718sq";
 // Ein dauerhafter Cache über alle Versionen: Dateien werden nicht bei jeder neuen
 // Version komplett neu geladen, sondern einzeln im Hintergrund abgeglichen.
 const CACHE = "erzaehler-tafel-dateien";
@@ -1858,6 +1858,7 @@ const FILES = [
   "tftl/index.html",
   "tftl/sys.js",
   "tftl/style.css",
+  "tftl/img/raster-maske.png",
   "tftl/js/app.js",
   "tftl/js/data/bereiche.js",
   "tftl/js/data/start.js",

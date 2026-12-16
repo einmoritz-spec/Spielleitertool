@@ -1,5 +1,5 @@
 /* ============================================================
-   DATEN — identisch zur "Wake of the Oldways Erzähler-Tafel":
+   DATEN — identisch zur "Wake of the Oldways Spielleitertool":
    120 Theme Kits (Core Book S. 92–130) + 30 Tropes (S. 82–91),
    vollständig ins Deutsche übersetzt. Siehe DOKUMENTATION.md des
    Haupttools für Herkunft/Extraktionsmethode dieser Daten.
@@ -468,7 +468,7 @@ function renderMain(){
    THEMENBUCH-FRAGEN VIEW — das eigentliche Kernstück der App:
    "Fragen zum Vorlesen" zur Charaktererstellung aus den drei
    Themebooks (Origin inkl. Companion/Magic/Possessions, Adventure,
-   Greatness). Struktur/Inhalt identisch zur "Erzähler-Tafel"
+   Greatness). Struktur/Inhalt identisch zur "Spielleitertool"
    (THEMEBOOK_QUESTIONS), hier als eigener, primärer Reiter statt
    als Overlay-Fenster.
    ============================================================ */

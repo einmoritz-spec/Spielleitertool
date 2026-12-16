@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Erzähler-Tafel",
-  "short_name": "Erzähler-Tafel",
-  "description": "Spielleiter-Tafel für Legend in the Mist und City of Mist",
+  "name": "Spielleitertool",
+  "short_name": "Spielleitertool",
+  "description": "Spielleitertool für Pen-and-Paper-Rollenspiele",
   "lang": "de",
   "start_url": "./",
   "scope": "./",

@@ -1,4 +1,4 @@
-/* Übersichtsseite der Erzähler-Tafel */
+/* Übersichtsseite der Spielleitertool */
 (function(){
   "use strict";
   var D = document, H = D.documentElement, G = window.HUB_GRUPPEN || [], HERO = window.HUB_HERO || [];

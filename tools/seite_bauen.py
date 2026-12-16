@@ -40,19 +40,19 @@ def kopieren(quelle, ziel):
 
 
 WEITER = """<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="robots" content="noindex">
-<title>Erzähler-Tafel</title><style>html{background:#0d1014}</style>
+<title>Spielleitertool</title><style>html{background:#0d1014}</style>
 <script>location.replace({ziel} + location.search + location.hash);</script></head><body></body></html>
 """
 
 FEHLT = """<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="robots" content="noindex">
-<title>Erzähler-Tafel</title><style>html{background:#0d1014;color:#cfd6de;font:16px system-ui,sans-serif}body{display:grid;place-items:center;min-height:100vh;margin:0}a{color:#8fb4ff}</style>
+<title>Spielleitertool</title><style>html{background:#0d1014;color:#cfd6de;font:16px system-ui,sans-serif}body{display:grid;place-items:center;min-height:100vh;margin:0}a{color:#8fb4ff}</style>
 <script>
 (function(){
   var ORT = __ORT__, HIER = __HIER__;
   var p = location.pathname, m = p.match(/^\\/([^\\/]+)\\/([^\\/]+)(\\/.*)?$/);
   if(m && m[1] === HIER){ var r = ORT[m[2]]; if(r && r !== HIER){ location.replace("/" + r + "/" + m[2] + (m[3] || "") + location.search + location.hash); } }
 })();
-</script></head><body><p>Seite nicht gefunden. <a href="/__HAUPT__/">Zur Erzähler-Tafel</a></p></body></html>
+</script></head><body><p>Seite nicht gefunden. <a href="/__HAUPT__/">Zum Spielleitertool</a></p></body></html>
 """
 
 
@@ -103,7 +103,7 @@ def main():
         if fremd:
             print("WARNUNG: Ordner gehören laut repos.json nicht nach %s: %s" % (name, ", ".join(fremd)))
         stand = sha(o.haupt) + "-" + sha(o.teil)
-        # Startadresse des Teil-Repos führt zur Erzähler-Tafel
+        # Startadresse des Teil-Repos führt zur Spielleitertool
         with open(os.path.join(o.out, "index.html"), "w", encoding="utf-8") as f:
             f.write(WEITER.replace("{ziel}", json.dumps("/" + haupt_name + "/")))
 

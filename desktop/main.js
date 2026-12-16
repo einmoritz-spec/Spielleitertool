@@ -1,4 +1,4 @@
-/* Erzähler-Tafel – Desktop-Hülle (Electron). Liefert die Web-App aus dem Ordner "www" über einen lokalen Server
+/* Spielleitertool – Desktop-Hülle (Electron). Liefert die Web-App aus dem Ordner "www" über einen lokalen Server
    (127.0.0.1, fester Port, damit gespeicherte Daten im Browserspeicher zwischen Starts erhalten bleiben). Kein Internet nötig. */
 const { app, BrowserWindow, shell } = require("electron");
 const http = require("http"), fs = require("fs"), path = require("path");
@@ -6,6 +6,8 @@ const http = require("http"), fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "www");
 const HAUPT = "Spielleitertool"; /* Website liegt wie auf GitHub Pages unter /Spielleitertool/, /Spielleitertool-2/ … */
 const PORT = 47821;
+/* Datenordner bleibt beim alten Namen, auch wenn die App jetzt "Spielleitertool" heißt – sonst wären gespeicherte Notizen, PDFs und Bögen weg. */
+app.setPath("userData", path.join(app.getPath("appData"), "Erzähler-Tafel"));
 const MIME = { ".html":"text/html; charset=utf-8", ".js":"text/javascript; charset=utf-8", ".mjs":"text/javascript; charset=utf-8", ".css":"text/css; charset=utf-8",
   ".json":"application/json; charset=utf-8", ".webmanifest":"application/manifest+json", ".svg":"image/svg+xml", ".png":"image/png", ".jpg":"image/jpeg", ".jpeg":"image/jpeg",
   ".webp":"image/webp", ".gif":"image/gif", ".ico":"image/x-icon", ".woff":"font/woff", ".woff2":"font/woff2", ".ttf":"font/ttf", ".otf":"font/otf", ".pdf":"application/pdf",
@@ -51,7 +53,7 @@ else {
     /* Alte Service-Worker/Caches früherer Versionen verwerfen, damit nach einem Update nie veraltete Dateien laufen */
     try { await require("electron").session.defaultSession.clearStorageData({ storages: ["serviceworkers", "cachestorage"] }); await require("electron").session.defaultSession.clearCache(); } catch(e){}
     const port = await startServer(), origin = "http://127.0.0.1:" + port;
-    win = new BrowserWindow({ width: 1440, height: 900, minWidth: 420, minHeight: 500, backgroundColor: "#0d1014", title: "Erzähler-Tafel", autoHideMenuBar: true, fullscreen: true,
+    win = new BrowserWindow({ width: 1440, height: 900, minWidth: 420, minHeight: 500, backgroundColor: "#0d1014", title: "Spielleitertool", autoHideMenuBar: true, fullscreen: true,
       icon: path.join(ROOT, HAUPT, "icons", "icon-512.png"), webPreferences: { contextIsolation: true, spellcheck: false } });
     win.webContents.setWindowOpenHandler(({ url }) => {
       if(url.startsWith(origin)) return { action: "allow" };

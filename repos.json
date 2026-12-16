@@ -1,0 +1,12 @@
+{
+  "_hinweis": "Welcher System-Ordner in welchem Repo liegt. Neue Systeme hier eintragen (Repo mit dem meisten Platz). Alles, was hier nicht steht, liegt im Haupt-Repo.",
+  "haupt": "Spielleitertool",
+  "gemeinsam": ["assets", "bookviewer", "css", "creator", "icons", "js", "shared", "toolmenu.js", "manifest.webmanifest", "sw.js", ".nojekyll"],
+  "systeme": {
+    "Spielleitertool": ["legend", "cityofmist", "locallegends", "nights", "otherscape", "discworld", "etr", "mausritter", "slayers", "start"],
+    "Spielleitertool-2": ["cosmere", "daggerheart"],
+    "Spielleitertool-3": ["household", "triangle"],
+    "Spielleitertool-4": ["vaesen", "dragonbane", "savageworlds", "tftl", "compass", "wildsea", "spire", "heart", "intotheodd", "cairn", "slugblaster", "pico",
+                          "moerkborg", "cyborg", "ronin", "bork", "orc", "fisk", "star", "blood", "dukk", "vast", "pork", "depths", "demondog"]
+  }
+}

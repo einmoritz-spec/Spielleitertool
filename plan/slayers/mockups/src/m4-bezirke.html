@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="sl.css">
+<style>
+body{background:var(--nacht)}
+.wrap{padding:34px 40px 50px}
+h3{font:700 13px var(--etikett);letter-spacing:.16em;color:#7f8db3;margin:0 0 14px;display:flex;align-items:center;gap:14px}
+h3::after{content:"";flex:1;height:1px;background:#2c3659}
+.g{display:grid;grid-template-columns:repeat(7,1fr);gap:16px;margin-bottom:38px}
+.g.alm{grid-template-columns:repeat(5,1fr)}
+.p{cursor:pointer}
+.p .b{aspect-ratio:.72;overflow:hidden;position:relative;background:#000}
+.g.alm .p .b{aspect-ratio:1.4}
+.p img{width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block;transition:transform .3s}
+.p:hover img{transform:scale(1.04)}
+.p .n{font:700 13px var(--etikett);letter-spacing:.1em;color:#e8ecf6;margin-top:9px;display:flex;align-items:center;gap:8px}
+.p .n::before{content:"";width:14px;height:4px;background:var(--c);transform:skewX(-25deg)}
+.p .a{font:400 13.5px/1.35 var(--text);color:#8995b5;margin-top:3px}
+.p.hl .b{outline:3px solid var(--c);outline-offset:3px}
+</style></head>
+<body data-reiter="Die Stadt" data-unter="Die Stadt|Die Stadt erschaffen|Bezirke|Stadtplan" data-unter-on="Bezirke">
+<div class="wrap">
+<h3>GRUNDBUCH</h3>
+<div class="g">
+  <div class="p" style="--c:#58bea0"><div class="b"><img src="img/bz-slayers-row.webp"></div><div class="n">SLAYER’S ROW</div><div class="a">Wo die meisten Slayer zwischen zwei Aufträgen landen.</div></div>
+  <div class="p" style="--c:#f9be3e"><div class="b"><img src="img/bz-wych-wood.webp"></div><div class="n">WYCH WOOD</div><div class="a">Inoffizieller Bezirk der Hexer, Psioniker und Okkultisten.</div></div>
+  <div class="p" style="--c:#ef7022"><div class="b"><img src="img/bz-librarium.webp"></div><div class="n">LIBRARIUM</div><div class="a">Uralte Bibliotheken in engen, verwinkelten Gassen.</div></div>
+  <div class="p" style="--c:#d7df22"><div class="b"><img src="img/bz-underground.webp"></div><div class="n">UNDERGROUND</div><div class="a">Unter dem Pflaster: Schwarzmärkte und alte Technik.</div></div>
+  <div class="p" style="--c:#4eadbc"><div class="b"><img src="img/bz-chromatic-bazaar.webp"></div><div class="n">CHROMATIC BAZAAR</div><div class="a">Bunte Kanäle, alles Alchemistische zu kaufen.</div></div>
+  <div class="p" style="--c:#be1e2d"><div class="b"><img src="img/bz-agora.webp"></div><div class="n">AGORA</div><div class="a">Kolosseum, Amphitheater und heiße Bäder.</div></div>
+  <div class="p" style="--c:#f7954b"><div class="b"><img src="img/bz-wharf.webp"></div><div class="n">THE WHARF</div><div class="a">Ein Meer aus schwimmenden Plattformen.</div></div>
+</div>
+<h3>ALMANACH</h3>
+<div class="g alm">
+  <div class="p" style="--c:#cc7e2c"><div class="b"><img src="img/bz-ancients-arch.webp"></div><div class="n">ANCIENT’S ARCH</div><div class="a">Josh Hittie</div></div>
+  <div class="p" style="--c:#edc22f"><div class="b"><img src="img/bz-boca-de-lobo.webp"></div><div class="n">BOCA DE LOBO</div><div class="a">Luna Petra G.</div></div>
+  <div class="p" style="--c:#66cdee"><div class="b"><img src="img/bz-the-canvas.webp"></div><div class="n">THE CANVAS</div><div class="a">J. R. Zambrano</div></div>
+  <div class="p" style="--c:#bcdfb8"><div class="b"><img src="img/bz-gaspardly-hollow.webp"></div><div class="n">GASPARDLY HOLLOW</div><div class="a">Jessica Marcrum</div></div>
+  <div class="p" style="--c:#9dbc6c"><div class="b"><img src="img/bz-the-graveway.webp"></div><div class="n">THE GRAVEWAY</div><div class="a">Logan Dean</div></div>
+  <div class="p hl" style="--c:#f2693d"><div class="b"><img src="img/bz-janus.webp"></div><div class="n">JANUS</div><div class="a">Angela Lemus-Mogrovejo</div></div>
+  <div class="p" style="--c:#eb4624"><div class="b"><img src="img/bz-little-khoi.webp"></div><div class="n">LITTLE KHÔI</div><div class="a">Kevin Thien Vu Long Nguyen</div></div>
+  <div class="p" style="--c:#cec334"><div class="b"><img src="img/bz-the-orchard.webp"></div><div class="n">THE ORCHARD</div><div class="a">Juno Baker</div></div>
+  <div class="p" style="--c:#7561ab"><div class="b"><img src="img/bz-third-inochian.webp"></div><div class="n">THE THIRD INOCHIAN</div><div class="a">Jay Dragon</div></div>
+  <div class="p" style="--c:#38bdaf"><div class="b"><img src="img/bz-vihara-jagat.webp"></div><div class="n">VIHARA JAGAT</div><div class="a">Charu Patel</div></div>
+</div>
+</div>
+<div class="ann" style="left:520px;top:40px"><b>1</b>Die Stadt hat drei Unterpunkte und den Stadtplan (Entwurf 6).</div>
+<div class="ann" style="left:60px;top:330px"><b>2</b>Bezirke als Plakate – die Titelbilder aus dem Buch mit Original-Schriftzug, ungeschnitten oben. Jeder Bezirk hat seine eigene Akzentfarbe aus dem Buch (Strich vor dem Namen).</div>
+<div class="ann" style="left:700px;top:600px"><b>3</b>Almanach: die 10 Bezirke der Zusatzautor:innen in eigenem Block, mit Autor:in statt Kurzbeschreibung (die Kurzbeschreibungen beim Grundbuch sind Buchsätze, gekürzt nur im Entwurf).</div>
+<script src="sl.js"></script></body></html>

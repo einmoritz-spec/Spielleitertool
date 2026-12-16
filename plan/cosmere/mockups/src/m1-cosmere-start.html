@@ -1,0 +1,55 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="cos.css">
+<style>
+body{background:#07080d;min-height:900px;position:relative;overflow:hidden}
+.himmel{position:absolute;inset:0;background:url(img/cos-sterne.jpg) center 70%/cover;opacity:.9}
+.himmel::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 38%,rgba(7,8,13,0) 0,rgba(7,8,13,.55) 70%),linear-gradient(180deg,rgba(7,8,13,.2),rgba(7,8,13,0) 40%,rgba(7,8,13,.35))}
+.titel{position:absolute;top:62px;left:0;right:0;display:flex;justify-content:center}
+.titel img{width:430px;filter:drop-shadow(0 4px 18px rgba(0,0,0,.6))}
+.tore{position:absolute;top:205px;left:0;right:0;display:flex;justify-content:center;gap:120px}
+.tor{position:relative;height:545px;cursor:pointer;transition:transform .4s}
+.tor .grund{position:absolute;inset:1.2% 1.5%;border-radius:2px}
+.tor .bild{position:absolute;border-radius:50%;overflow:hidden;background-size:cover;background-position:center}
+.tor .rahmen{position:relative;height:100%;display:block}
+.tor .name{position:absolute;z-index:3;left:0;right:0;text-align:center;font-family:Penumbra,PenumbraSans,Plantin,serif;color:var(--gold);letter-spacing:.06em;font-size:31px}
+.tor .welt{position:absolute;z-index:3;left:0;right:0;text-align:center;font-family:Laski;font-weight:600;font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;color:#d8cfbd}
+.sl .grund{background:radial-gradient(ellipse at 50% 30%,#1c2a4a,#101729 70%)}
+.mb .grund{background:url(img/mb-graphit.jpg) center/cover;inset:5.9% 7.9% 3.9% 7.9%}
+.mb .bild.oben{z-index:2}
+.sl.hover{transform:translateY(-8px)}
+.sl.hover .rahmen{filter:drop-shadow(0 0 18px rgba(197,158,87,.45))}
+.sl.hover .bild{box-shadow:0 0 0 2px rgba(226,197,138,.5) inset}
+.fuss{position:absolute;bottom:34px;left:0;right:0;display:flex;justify-content:center;gap:46px}
+.fuss a{font-family:Laski;font-weight:600;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#bfb39b;text-decoration:none;display:flex;align-items:center;gap:10px}
+.fuss a::before{content:"";width:5px;height:5px;transform:rotate(45deg);border:1px solid var(--gold)}
+.stern{position:absolute;left:50%;top:420px;transform:translateX(-50%);width:1px;height:110px;background:linear-gradient(transparent,var(--gold),transparent);opacity:.6}
+</style></head><body>
+<div class="himmel"></div>
+<header class="kopf"><div class="knoepfe"></div></header>
+<div class="titel"><img src="img/cosmere-rpg-logo.png"></div>
+<div class="stern"></div>
+<div class="tore">
+  <div class="tor sl hover" style="width:389px">
+    <div class="grund"></div>
+    <div class="bild" style="left:17.7%;top:13.2%;width:64.6%;height:48.2%;background-image:url(img/sl-medaillon.jpg)"></div>
+    <img class="rahmen" src="img/stormlight-rahmen.png">
+    <div class="name" style="top:72%">STORMLIGHT</div>
+    <div class="welt" style="top:84.5%">Roshar</div>
+  </div>
+  <div class="tor mb" style="width:454px;height:588px;margin-top:-30px">
+    <div class="grund"></div>
+    <div class="bild" style="left:20.5%;top:16.2%;width:59%;height:45.6%;background-image:url(img/mb-medaillon.jpg)"></div>
+    <img class="rahmen" src="img/mistborn-rahmen.png">
+    <div class="bild oben" style="left:21.1%;top:16.75%;width:57.6%;height:44.5%;background-image:url(img/mb-medaillon.jpg)"></div>
+    <img src="img/mistborn-emblem.png" style="position:absolute;z-index:3;left:43.4%;top:55.6%;width:13.2%">
+    <div class="name" style="top:69.5%">MISTBORN</div>
+    <div class="welt" style="top:83%">Scadrial</div>
+  </div>
+</div>
+<div class="fuss"><a>Der Cosmere</a><a>Ghostbloods</a><a>Zwischen den Welten</a></div>
+
+<div class="note" data-n="1" style="top:70px;left:40px">Kopfzeile durchsichtig über dem Sternenhimmel; Logo + Dropdown oben links erscheinen am PC erst beim Überfahren</div>
+<div class="note" data-n="2" style="top:150px;right:70px">Echtes Cosmere-RPG-Logo, als Vektor aus dem Buch gelöst</div>
+<div class="note" data-n="3" style="top:330px;left:110px;max-width:230px">Zwei „Tore“ = die Art-déco-Rahmen der Buchcover (Vektor, gestochen scharf), darin das Cover-Medaillon. Hover hebt das Tor an und lässt das Gold leuchten; Klick betritt das Untersetting</div>
+<div class="note" data-n="4" style="top:600px;right:70px;max-width:230px">Schriftzüge in der Original-Titelschrift der Bücher (Penumbra), mit ergänzten Umlauten</div>
+<div class="note" data-n="5" style="bottom:70px;left:420px">Cosmere-weite Inhalte klein unten: Adonalsium & Splitter, die Ghostbloods (in beiden Welten), Inhalte zwischen Settings</div>
+<script src="icons.js"></script></body></html>

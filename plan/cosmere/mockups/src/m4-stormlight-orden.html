@@ -1,0 +1,89 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="cos.css">
+<style>
+body{background:var(--papier-sl) url(img/sl-papier.jpg) center top/1440px auto;color:var(--tinte-sl);position:relative}
+.kopfbox{background:var(--navy)}
+.kopf .logo img{height:32px}
+.reiter a.an{background:var(--navy2)}
+.unter{background:var(--navy2)}
+main{padding:30px 70px 60px}
+.banner{display:grid;grid-template-columns:repeat(10,1fr);gap:16px;align-items:end;padding-bottom:18px;border-bottom:1px solid rgba(22,35,63,.18)}
+.bn{text-align:center;cursor:pointer;transition:transform .25s}
+.bn img{width:100%;height:128px;object-fit:contain;filter:drop-shadow(0 4px 6px rgba(0,0,0,.18))}
+.bn span{display:block;margin-top:8px;font-family:Laski;font-weight:600;font-size:12px;letter-spacing:.06em;color:#3a4a6b}
+.bn.an{transform:translateY(-8px)}
+.bn.an span{color:var(--tinte-sl)}
+.bn.an::after{content:"";display:block;height:2px;background:var(--gold);margin:8px 18px 0}
+.bn.aus{opacity:.38;filter:grayscale(.6)}
+.detail{display:grid;grid-template-columns:370px 1fr 300px;gap:40px;margin-top:30px}
+.bild{height:760px;background:url(img/sl-windlaeufer-ideal.jpg) center 30%/cover;box-shadow:0 10px 30px rgba(18,26,46,.25)}
+h1{font-family:Penumbra,PenumbraSans,Plantin,serif;font-weight:normal;font-size:50px;letter-spacing:.04em;color:var(--tinte-sl);line-height:1;display:flex;align-items:baseline;gap:14px}
+h1 small{font-family:Laski;font-size:12px;letter-spacing:.04em;color:#8792a8}
+.motto{font-family:Plantin;font-style:italic;font-size:22px;color:var(--sl-blau);margin:10px 0 20px}
+.fakten{display:flex;gap:0;border-top:1px solid rgba(197,158,87,.7);border-bottom:1px solid rgba(197,158,87,.7);margin-bottom:22px}
+.fakten div{flex:1;padding:10px 16px;font-family:Laski;font-size:13px;color:#2b3958}
+.fakten div+div{border-left:1px solid rgba(197,158,87,.5)}
+.fakten b{display:block;font-family:Laski;font-weight:700;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-dunkel);margin-bottom:3px}
+p.lead{font-size:16.5px;line-height:1.6;margin-bottom:22px}
+.ideale{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ideal{background:rgba(255,255,255,.62);border:1px solid rgba(22,35,63,.14);border-top:3px solid var(--navy3);padding:14px 16px 12px}
+.ideal h4{font-family:Penumbra,PenumbraSans,Plantin,serif;font-weight:normal;font-size:17px;letter-spacing:.04em;color:var(--navy3)}
+.ideal q{display:block;font-style:italic;font-size:15.5px;margin:6px 0 8px;color:#1d2c4c;quotes:"„" "“"}
+.ideal ul{font-family:Laski;font-size:13px;line-height:1.5;color:#3a4763;padding-left:16px}
+.ideal li+li{margin-top:4px}
+.seite .spren{background:#fff;border:1px solid rgba(22,35,63,.16);border-top:3px solid var(--gold);padding:18px;text-align:center}
+.seite .spren img{width:100%;height:220px;object-fit:contain}
+.seite .spren h4{font-family:Penumbra,PenumbraSans,Plantin,serif;font-weight:normal;font-size:20px;color:var(--navy3);margin-top:10px;letter-spacing:.04em}
+.seite .spren p{font-family:Laski;font-size:12.5px;color:#aeb9cf;margin-top:4px}
+.seite .pfade{margin-top:18px;border:1px solid rgba(22,35,63,.16);background:rgba(255,255,255,.55);padding:14px 16px}
+.seite .pfade h5{font-family:Laski;font-weight:700;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-dunkel);margin-bottom:8px}
+.seite .pfade div{display:flex;justify-content:space-between;font-family:Laski;font-size:13.5px;padding:5px 0;border-top:1px dotted rgba(22,35,63,.2)}
+.seite .pfade div span{color:#6b7690}
+.seite .wogen{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.seite .wogen a{background:var(--navy2);color:var(--gold-hell);text-align:center;padding:12px 6px;font-family:Penumbra,PenumbraSans,Plantin,serif;font-size:15px;letter-spacing:.04em;text-decoration:none}
+</style></head><body>
+<div class="kopfbox">
+<header class="kopf fest"><div class="logo"><img src="img/stormlight-emblem.png"><span class="wm">STORMLIGHT</span><span class="pfeil"></span></div>
+<nav class="reiter"><a>Welt</a><a>Figuren</a><a class="an">Charaktere</a><a>Regeln</a><a>Spielleitung</a></nav><div class="knoepfe"></div></header>
+<nav class="unter"><a>Erschaffung</a><a>Herkunft</a><a>Werte</a><a>Heroische Pfade</a><a class="an">Radiantenpfade</a><a>Wogen</a><a>Gegenstände</a><a>Ziele & Belohnungen</a><a>Tiergefährten</a><a>Charakterbogen</a></nav>
+</div>
+<main>
+  <div class="banner">
+    <div class="bn"><img src="img/banner-staubbringer.png"><span>Staubbringer</span></div>
+    <div class="bn"><img src="img/banner-kantentaenzer.png"><span>Kantentänzer</span></div>
+    <div class="bn"><img src="img/banner-elsrufer.png"><span>Elsrufer</span></div>
+    <div class="bn"><img src="img/banner-lichtweber.png"><span>Lichtweber</span></div>
+    <div class="bn"><img src="img/banner-himmelsbrecher.png"><span>Himmelsbrecher</span></div>
+    <div class="bn"><img src="img/banner-steinwaechter.png"><span>Steinwächter</span></div>
+    <div class="bn"><img src="img/banner-wahrheitsbeobachter.png"><span>Wahrheitswächter</span></div>
+    <div class="bn"><img src="img/banner-willensformer.png"><span>Willensformer</span></div>
+    <div class="bn an"><img src="img/banner-windlaeufer.png"><span>Windläufer</span></div>
+    <div class="bn aus"><img src="img/banner-bindeschmiede.png"><span>Bindeschmiede</span></div>
+  </div>
+  <div class="detail">
+    <div class="bild"></div>
+    <div>
+      <h1>Windläufer <small>S. 198</small></h1>
+      <div class="motto">„Ich werde beschützen.“</div>
+      <div class="fakten"><div><b>Wogen</b>Adhäsion · Gravitation</div><div><b>Sprengsel</b>Ehrensprengsel</div><div><b>Rolle</b>Späher und Spezialkräfte der Strahlenden</div></div>
+      <p class="lead">Denkt man heute an den Inbegriff eines Strahlenden Ritters, sieht man meist einen Windläufer vor sich: eine Heldin, die durch den Himmel jagt und nichts unversucht lässt, um andere in Sicherheit zu bringen. Die Windläufer sind die Späher und Spezialkräfte der Strahlenden Ritter und gebieten über die Wogen der Adhäsion und der Gravitation. Mit der ersten schaffen sie mächtige Bindungen zwischen Dingen – etwa indem sie Kleidung oder Waffe eines Gegners am Boden festkleben. Mit der zweiten gleiten sie über das Schlachtfeld und ändern nach Belieben, in welche Richtung die Schwerkraft an ihnen zieht.</p>
+      <div class="ideale">
+        <div class="ideal"><h4>Erstes Ideal</h4><q>Leben vor Tod. Kraft vor Schwäche. Reise vor Ziel.</q><ul><li>Für alle Orden gleich – siehe „Ideale schwören“.</li></ul></div>
+        <div class="ideal"><h4>Zweites Ideal</h4><q>Ich werde jene beschützen, die sich nicht selbst schützen können.</q><ul><li>Verteidige Unbeteiligte, besonders unter großem Risiko für dich oder deinen Auftrag.</li><li>Achte wachsam auf alle, die Schutz und Halt brauchen – gerade auf jene, die es selbst nicht erkennen.</li></ul></div>
+        <div class="ideal"><h4>Drittes Ideal</h4><q>Ich werde sogar jene beschützen, die ich hasse …</q><ul><li>Stelle dich deinen Vorurteilen und Schwächen, besonders im Hinblick auf dein Hindernis.</li><li>Zeige, dass du andere trotz deiner Schwächen beschützt.</li></ul></div>
+        <div class="ideal"><h4>Viertes Ideal</h4><q>Für jeden Windläufer anders – es verlangt immer, Scheitern anzunehmen.</q><ul><li>Scheitere daran, jemanden zu beschützen, den du liebst – und ergründe, woran es lag.</li></ul></div>
+      </div>
+    </div>
+    <div class="seite">
+      <div class="spren"><img src="img/sl-ehrenspren.jpg"><h4>Ehrensprengsel</h4><p>S. 200</p></div>
+      <div class="pfade"><h5>Empfohlene heroische Pfade</h5>
+        <div>Agent <span>Spion</span></div><div>Gesandter <span>Mentor</span></div><div>Jäger <span>Bogenschütze</span></div><div>Anführer <span>Champion, Offizier</span></div><div>Krieger <span>Duellant, Soldat</span></div></div>
+      <div class="wogen"><a>Adhäsion</a><a>Gravitation</a></div>
+    </div>
+  </div>
+</main>
+<div class="note" data-n="1" style="top:62px;left:300px;max-width:300px">Bereiche als Reiter, aktiver Reiter geht farblich in die Unterleiste über; aktiver Unterpunkt mit Goldlinie am unteren Rand</div>
+<div class="note" data-n="2" style="top:150px;right:40px;max-width:250px">Die zehn Ordensbanner aus dem Buch als Auswahl; Bindeschmiede ausgegraut (für Spielercharaktere nicht wählbar)</div>
+<div class="note" data-n="3" style="top:560px;left:110px;max-width:220px">Ideal-Illustration des Ordens ungeschnitten hochkant</div>
+<div class="note" data-n="4" style="top:690px;left:740px;max-width:260px">Ideale als Karten; Text aus dem Handbook übersetzt (nichts erfunden). Seitenzahl einmal dezent hinter dem Titel</div>
+<div class="note" data-n="5" style="top:470px;right:30px;max-width:230px">Sprengsel, empfohlene Pfade und Wogen in der Seitenspalte; Klick auf eine Woge öffnet sie als Pop-up</div>
+<script src="icons.js"></script></body></html>

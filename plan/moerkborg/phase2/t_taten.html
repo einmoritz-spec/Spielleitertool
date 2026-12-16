@@ -1,0 +1,53 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../moerkborg/style.css"><style>
+@font-face{font-family:SMono;src:url(../phase1/src/fonts/space-mono-latin-400-normal.woff2)}
+@font-face{font-family:SMono;font-weight:700;src:url(../phase1/src/fonts/space-mono-latin-700-normal.woff2)}
+@font-face{font-family:Frank;src:url(../phase1/src/fonts/libre-franklin-latin-400-normal.woff2)}
+@font-face{font-family:Frank;font-weight:700;src:url(../phase1/src/fonts/libre-franklin-latin-700-normal.woff2)}
+@font-face{font-family:Frank;font-weight:800;src:url(../phase1/src/fonts/libre-franklin-latin-800-normal.woff2)}
+@font-face{font-family:Magu;src:url(../phase1/src/fonts/unifrakturmaguntia-latin-400-normal.woff2)}
+@font-face{font-family:Dirt;src:url(../phase1/src/fonts/rubik-dirt-latin-400-normal.woff2)}
+body{overflow-x:hidden;background:var(--creme)}
+nav.sub{display:flex;flex-wrap:wrap;padding:0 22px;background:var(--creme);border-bottom:2px solid var(--schwarz)}
+nav.sub button{padding:9px 14px;font:500 13px/1.2 var(--grotesk);letter-spacing:.06em;text-transform:uppercase;color:#3a3a32;position:relative}
+nav.sub button.on{background:var(--schwarz);color:var(--gelb)}
+.qz{display:inline-block;font:700 8.5px/1 var(--grotesk);letter-spacing:.12em;text-transform:uppercase;padding:2px 4px 1px;margin-left:6px;vertical-align:2px;border:1px solid currentColor;opacity:.75}
+.qz.h{color:#b59a00;background:#fff36a;border-color:#fff36a;opacity:1;color:#111}
+.qz.f{background:#cfe3ee;border-color:#cfe3ee;color:#111;opacity:1}
+.pg{font:400 11px var(--grotesk);color:#9a988b;margin-left:8px;text-decoration:underline dotted}
+.ann{position:absolute;z-index:50;background:var(--pink);color:#fff;font:700 13px/1.3 var(--grotesk);padding:6px 10px;max-width:270px;box-shadow:0 0 0 2px #000}
+.ann b{display:inline-block;background:#000;color:var(--gelb);padding:0 6px;margin-right:6px}
+
+.lay{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 104px)}
+.sl{background:var(--gelb);padding:0;display:flex;flex-direction:column}
+.sl a{display:block;padding:7px 12px;font:600 12.5px/1.25 var(--grotesk);color:#111;border-bottom:1px solid rgba(0,0,0,.08)}
+.sl a.on{background:#111;color:var(--gelb)}
+.sl a .qz{font-size:7.5px;padding:1px 3px 0;margin-left:5px;opacity:1}
+.sl a.on .qz{background:#fff36a;color:#111}
+
+.fw{color:#111;background:#fff;padding:24px 30px 40px}
+.fkopf{display:flex;gap:28px;align-items:flex-end;border-bottom:3px solid #111;padding-bottom:14px;margin-bottom:6px}
+.fkopf h1{margin:0;font:800 74px/.8 Frank,sans-serif;letter-spacing:-.04em;text-transform:uppercase;transform:scaleY(1.25);transform-origin:bottom}
+.fkopf p{margin:0;font:400 26px/1.05 "MB Fraktur",serif;max-width:360px}
+.fkopf .reg{font:400 12.5px/1.5 SMono,monospace;max-width:520px;margin-left:auto}
+.fg{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.ft{padding:14px 18px 16px;border-bottom:1px solid #111;border-right:1px solid #ccc}
+.ft:nth-child(3n){border-right:0}
+.ft h4{margin:0 0 6px;font:700 17px/1.15 Frank,sans-serif;letter-spacing:-.01em}
+.ft h4 span{font-weight:800}
+.fl{margin:0 0 8px;font:400 14.5px/1.4 var(--text)}
+.rg{margin:0 0 6px;font:italic 400 12.5px/1.45 SMono,monospace;position:relative;padding-left:30px}
+.rg i{position:absolute;left:0;font-style:normal;letter-spacing:-.2em;color:#444}
+.wtab{display:flex;gap:2px;margin:12px 0 14px;font:700 11px SMono,monospace}
+.wtab b{padding:4px 8px;border:1.5px solid #111}.wtab b.on{background:#ffe500}
+</style></head><body><div class="topbar"><button class="brand"><span class="logo"></span></button><nav class="ktabs"></nav><div class="sp"></div>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><circle cx="12.5" cy="11" r="2.3"/><path d="M8.8 18c.6-2.2 2-3.3 3.7-3.3s3.1 1.1 3.7 3.3"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5.5C6.5 4 9.5 4 12 6c2.5-2 5.5-2 8-.5V19c-2.5-1.5-5.5-1.5-8 .5-2.5-2-5.5-2-8-.5z"/><path d="M12 6v13.5"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div><nav class="reiter"><button class="">Die sterbende Welt</button><button class="">Die Regeln</button><button class="on">Die Verdammten</button><span class="sp"></span></nav><div class="lay"><aside class="sl"><a class="">Charakter erschaffen</a><a class="">Waffen & Rüstung</a><a class="">Ausrüstung</a><a class="">Gezahnter Deserteur</a><a class="">Gossengeborener Abschaum</a><a class="">Esoterischer Einsiedler</a><a class="">Elendes Königtum</a><a class="">Ketzerischer Priester</a><a class="">Okkulter Kräutermeister</a><a class="">Gotteslästerlicher Singvogel<span class='qz h'>Heretic</span></a><a class="">Häutender Vikar<span class='qz h'>Heretic</span></a><a class="">Verfluchter Hautwandler<span class='qz f'>Feretory</span></a><a class="">Prophet des toten Gottes<span class='qz f'>Feretory</span></a><a class="">Verlorener Philosoph<span class='qz f'>Feretory</span></a><a class="on">Unheroische Taten<span class='qz h'>Heretic</span></a><a class="">Sternzeichen</a><a class="">Krankheiten & Heilmittel</a><a class="">Unheilige Wiederkehr</a></aside><main class="fw">
+<div class="fkopf"><h1>Unheroische<br>Taten</h1><p>Würfle W66 oder erlange eine Tat als erzählerische Errungenschaft.<a class="pg">S. 4–9</a></p>
+<div class="reg">Wenn du besser wirst und keine optionale Klasse nutzt, kannst du stattdessen eine Tat würfeln. Du kannst auch eine zusätzliche Tat erhalten, wenn du eine Fähigkeit von 3 oder mehr verbesserst (höchstens 3).</div></div>
+<div class="wtab"><b class="on">11–16</b><b>21–26</b><b>31–36</b><b>41–46</b><b>51–56</b><b>61–66</b></div>
+<div class="fg"><div class="ft"><h4><span>14.</span> Blutige Knöchel</h4><p class="fl">Jahre des Faustkampfs haben deine Hände in tödliche Keulen verwandelt. Sie sind schwer von den Narben Schuldiger und Unschuldiger.</p><p class="rg"><i>⟶</i>Deine waffenlosen Angriffe verursachen W6 Schaden und ignorieren leichte Rüstung. Diese Tat kannst du ein zweites Mal wählen (W8, ignoriert mittlere Rüstung) und ein drittes Mal (W10, ignoriert jede Rüstung).</p><p class="rg"><i>⟶</i>Patzt du bei einem waffenlosen Angriff, brichst du dir die Hand und erleidest den Schaden selbst.</p></div><div class="ft"><h4><span>15.</span> Blutpakt</h4><p class="fl">Es ist eine grausame Welt, um ganz allein darin zu sein, aber du hast einen Weg gefunden, diesem Schicksal zu entgehen.</p><p class="rg"><i>⟶</i>Schließe einen Blutpakt mit einem willigen Teilnehmer. Ihr könnt euch über jede Entfernung durch Gedanken verständigen. Das vergeht nie. Was einer erlebt, erlebt auch der andere – auch Verletzung und Tod.</p></div><div class="ft"><h4><span>16.</span> Blutrausch</h4><p class="fl">Der Rausch des Kampfes macht süchtig. Du jagst ständig diesem Hoch nach. Töten oder getötet werden.</p><p class="rg"><i>⟶</i>Tötet ein Angriff eine Kreatur, musst du dich bewegen und eine weitere angreifen (auch Verbündete) und addierst W6 Schaden je erschlagener Kreatur. Dein Ansturm endet, wenn du nicht tötest; erschöpft fällst du zu Boden und verlierst deinen nächsten Zug.</p></div><div class="ft"><h4><span>21.</span> Knochenschnitzer</h4><p class="fl">Du hältst nichts davon, Dinge verkommen zu lassen, auch nicht die Gefallenen.</p><p class="rg"><i>⟶</i>Aus menschlichen Leichen fertigst du Ausrüstung von seltsam hoher Güte: eine W6-Waffe aus den Knochen 1 Leiche, einen Schild aus 5, leichte Rüstung aus 10.</p></div><div class="ft"><h4><span>22.</span> Schlachter</h4><p class="fl">Du hast schon Vieh und Geflügel in kleine Stücke gehackt. Menschen sind nicht so anders.</p><p class="rg"><i>⟶</i>Stirbt ein Verbündeter neben dir, teste Geschicklichkeit SG12 für eine rasche, lebensrettende Operation – er ist dann stattdessen gebrochen. Stirbt er doch, machst du aus der Leiche W4 Rationen.</p></div><div class="ft"><h4><span>34.</span> Unheilsbote</h4><p class="fl">Du spürst einen dunklen Segen durch deine Adern strömen. Du hast dich der schwarzen Scheibe verschrieben, die die Sonne verdecken wird.</p><p class="rg"><i>⟶</i>Du erhältst maximal 4 Omen statt 2. Solange du lebst, würfelt die SL jeden Tag zwei Elendswürfel.</p></div></div></main></div>
+<div class="ann" style="left:820px;top:128px"><b>i</b>W66 als Raster, Taten als Karten in Heretic-Typo (Grotesk-Titel, Serifen-Text, kursive Mono-Regel mit langem Pfeil).</div></body></html>

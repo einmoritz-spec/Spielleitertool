@@ -1,0 +1,67 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="cos.css">
+<style>
+body{background:var(--navy);color:#dfe4ee;position:relative}
+.held{position:relative;height:560px;background:url(img/sl-sturm.jpg) 50% 38%/cover;overflow:hidden}
+.held::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,26,46,.35) 0,rgba(18,26,46,0) 22%,rgba(18,26,46,0) 55%,var(--navy) 100%),linear-gradient(90deg,rgba(18,26,46,.75) 0,rgba(18,26,46,0) 45%)}
+.marke{position:absolute;left:84px;bottom:74px;z-index:2;display:flex;align-items:center;gap:26px}
+.marke img{width:108px;filter:drop-shadow(0 4px 14px rgba(0,0,0,.6))}
+.marke .wm{font-family:Penumbra,PenumbraSans,Plantin,serif;font-size:74px;letter-spacing:.06em;color:var(--gold);line-height:1;text-shadow:0 3px 18px rgba(0,0,0,.6)}
+.marke .unterzeile{display:flex;align-items:center;gap:14px;margin-top:12px;font-family:Laski;font-weight:600;font-size:13px;letter-spacing:.36em;color:#d9cfb8}
+.marke .unterzeile::before{content:"";width:46px;height:1px;background:var(--gold)}
+section{padding:0 84px}
+.kz{display:flex;align-items:center;gap:16px;font-family:Laski;font-weight:600;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin:46px 0 22px}
+.kz::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(197,158,87,.6),transparent)}
+.bereiche{display:grid;grid-template-columns:repeat(5,1fr);gap:26px}
+.ber{cursor:pointer}
+.ber .bogen{position:relative;height:300px;border-radius:999px 999px 0 0;background-size:cover;background-position:center;outline:1px solid var(--gold);outline-offset:6px}
+.ber .bogen::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(180deg,transparent 55%,rgba(18,26,46,.7))}
+.ber h3{font-family:Penumbra,PenumbraSans,Plantin,serif;font-weight:normal;color:var(--gold);font-size:25px;letter-spacing:.05em;margin:22px 0 10px;text-align:center}
+.ber ul{list-style:none;font-family:Laski;font-size:13px;line-height:1.75;color:#b7c1d6;text-align:center}
+.ber.hover .bogen{outline-color:var(--gold-hell);filter:brightness(1.12)}
+.ber.hover h3{color:var(--gold-hell)}
+.gruppen{display:flex;gap:0;margin-bottom:10px;font-family:Laski;font-weight:600;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#9fb0cf}
+.gruppen div{border-top:1px solid rgba(197,158,87,.5);padding-top:8px}
+.streifen{display:flex;height:400px;margin-bottom:70px}
+.st{position:relative;flex:1;background-size:cover;background-position:center;overflow:hidden;cursor:pointer}
+.st::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,26,46,.1),rgba(18,26,46,.25) 50%,rgba(10,15,28,.92))}
+.st .t{position:absolute;z-index:2;left:0;right:0;bottom:22px;padding:0 6px;text-align:center;font-family:Penumbra,PenumbraSans,Plantin,serif;color:var(--gold-hell);font-size:11.5px;letter-spacing:.02em;line-height:1.25}
+.st.offen{flex:4.2}
+.st.offen .t{text-align:left;left:30px;bottom:30px;font-size:34px}
+.st.offen .art{position:absolute;z-index:2;left:30px;bottom:76px;font-family:Laski;font-weight:600;font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;color:#d9cfb8}
+.st.offen .kap{position:absolute;z-index:2;left:30px;right:30px;bottom:-1px;display:none}
+.st + .st{box-shadow:-1px 0 0 rgba(0,0,0,.35)}
+.st.zweig::before{content:"";position:absolute;z-index:3;right:-9px;top:50%;width:18px;height:18px;transform:rotate(45deg);background:var(--navy);border:1px solid var(--gold)}
+</style></head><body>
+<div class="held">
+  <header class="kopf"><div class="knoepfe"></div></header>
+  <div class="marke"><img src="img/stormlight-emblem.png"><div><div class="wm">STORMLIGHT</div><div class="unterzeile">ROSHAR</div></div></div>
+</div>
+<section>
+  <div class="kz">Bereiche</div>
+  <div class="bereiche">
+    <div class="ber"><div class="bogen" style="background-image:url(img/sl-welt.jpg)"></div><h3>Welt</h3><ul><li>Einstieg</li><li>Roshar</li><li>Nationen & Kulturen</li><li>Kosmologie & Religion</li><li>Geschichte</li><li>Schauplätze · Shadesmar</li><li>Karte</li></ul></div>
+    <div class="ber"><div class="bogen" style="background-image:url(img/sl-figuren.jpg)"></div><h3>Figuren</h3><ul><li>Koalition der Monarchen</li><li>Kaladin & Brücke Vier</li><li>Jasnah · Shallan · Navani</li><li>Szeth · Lift · Venli</li><li>Odiums Kräfte</li><li>Ghostbloods · Diagramm</li></ul></div>
+    <div class="ber hover"><div class="bogen" style="background-image:url(img/sl-charaktere.jpg)"></div><h3>Charaktere</h3><ul><li>Erschaffung · Herkunft</li><li>Werte</li><li>Heroische Pfade</li><li>Radiantenpfade · Wogen</li><li>Gegenstände & Fabriale</li><li>Ziele & Belohnungen</li><li>Charakterbogen</li></ul></div>
+    <div class="ber"><div class="bogen" style="background-image:url(img/sl-regeln.jpg)"></div><h3>Regeln</h3><ul><li>Grundlagen</li><li>Abenteuern</li><li>Kampf</li><li>Gespräche</li><li>Unternehmungen</li><li>Zustände</li></ul></div>
+    <div class="ber"><div class="bogen" style="background-image:url(img/sl-spielleitung.jpg)"></div><h3>Spielleitung</h3><ul><li>Spielleiten</li><li>Gegner & Bestiarium</li><li>Massenkämpfe</li><li>Kampagnen</li><li>Sicherheit</li></ul></div>
+  </div>
+  <div class="kz" style="margin-top:58px">Abenteuer</div>
+  <div class="gruppen"><div style="width:44%">Kampagne</div><div style="width:2%;border:0"></div><div style="width:54%">Szenarien</div></div>
+  <div class="streifen">
+    <div class="st zweig" style="background-image:url(img/sl-firststep.jpg)"><div class="t">The First Step</div></div>
+    <div class="st offen" style="background-image:url(img/sl-stonewalkers.jpg);background-position:50% 30%"><div class="art">Kampagne · 7 Kapitel</div><div class="t">Stonewalkers</div></div>
+    <div style="width:22px"></div>
+    <div class="st" style="background-image:url(img/scen-a-spark-in-the-supplies.jpg)"><div class="t">A Spark in the Supplies</div></div>
+    <div class="st" style="background-image:url(img/scen-great-herdazian-hog-heist.jpg);background-position:50% 20%"><div class="t">The Great Herdazian Hog Heist</div></div>
+    <div class="st" style="background-image:url(img/scen-reverent-light.jpg)"><div class="t">Reverent Light</div></div>
+    <div class="st" style="background-image:url(img/scen-stolen-masterpiece.jpg)"><div class="t">The Stolen Masterpiece</div></div>
+    <div class="st" style="background-image:url(img/scen-found-in-the-dark.jpg)"><div class="t">Found in the Dark</div></div>
+    <div class="st" style="background-image:url(img/scen-back-from-the-dead.jpg)"><div class="t">Back from the Dead</div></div>
+    <div class="st" style="background-image:url(img/scen-cost-of-redemption.jpg)"><div class="t">The Cost of Redemption</div></div>
+  </div>
+</section>
+<div class="note" data-n="1" style="top:70px;left:30px">Kopfzeile durchsichtig; keine Reiter auf der Startseite. Logo + Dropdown (Cosmere › Stormlight/Mistborn) erscheinen beim Überfahren</div>
+<div class="note" data-n="2" style="top:250px;left:610px;max-width:300px">Titelbild: Hochsturm-Doppelseite aus dem Handbook; Emblem + Schriftzug als Vektor/Originalschrift</div>
+<div class="note" data-n="3" style="top:640px;left:560px;max-width:320px">Fünf Bereiche = später die Reiter der Kopfzeile. Rundbogen-Fenster mit Goldlinie wie die Buchcover; Unterpunkte als ruhige Liste</div>
+<div class="note" data-n="4" style="top:1150px;left:200px;max-width:330px">Abenteuer als lückenloser Hover-Bildstreifen (wie Otherscape): Hover klappt auf. The First Step → Stonewalkers als Kampagnenstrang verbunden, daneben die 7 One-Shots</div>
+<script src="icons.js"></script></body></html>

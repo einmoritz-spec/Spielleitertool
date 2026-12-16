@@ -1,0 +1,91 @@
+
+=== S. 281 (PDF 284) ===
+Appendix B
+
+Stat Block Index
+
+This book contains the following stat blocks, listed here in alphabetical order.
+A
+
+advisor: 217
+agent of the Set: 219
+avatar of Trell: 221
+
+B
+
+bodyguard: 222
+
+C
+
+commoner: 223
+con artist: 224
+constable: 256
+
+D
+
+detective: 225
+
+E
+
+enforcer: 226
+
+F
+
+fanatic: 227
+Feruchemist: 229
+
+G
+
+garrisoner: 230
+Ghostblood: 231
+
+H
+
+hazekiller: 232
+hazekiller elite: 233
+Hemalurgic chimera: 234
+Hemalurgic chimera pack
+
+leader: 235
+
+I
+
+informant: 236
+Ironeyes: 239
+
+K
+
+kandra defender: 240
+kandra spy: 241
+koloss ancient: 245
+koloss neophyte: 244
+koloss veteran: 244
+koloss-blooded officer: 246
+
+L
+
+lawkeeper: 257
+
+M
+
+Malwish pilot: 247
+mastermind: 249
+merchant: 250
+Mistborn assassin: 252
+Mistborn courtier: 253
+mistwraith: 254
+
+O
+
+obligator: 255
+outlaw: 258
+outlaw boss: 259
+
+R
+
+rebel: 260
+
+S
+
+socialite: 261
+Steel Inquisitor: 263

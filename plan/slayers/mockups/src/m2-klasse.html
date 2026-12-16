@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="sl.css">
+<style>
+body{background:var(--salbei-h)}
+.kl{display:grid;grid-template-columns:600px 1fr;gap:0 44px;padding:0 44px 40px 0}
+.figur{position:relative;height:720px}
+.figur img{position:absolute;left:-10px;top:18px;width:640px}
+.figur .tag{position:absolute;left:40px;top:44px;background:var(--sand);padding:10px 46px 6px 26px;clip-path:polygon(0 8%,100% 0,92% 100%,3% 92%);font:400 64px/1 var(--titel);color:var(--tinte)}
+.figur .intro{position:absolute;left:44px;top:178px;width:268px;color:#fff;font:700 15px/1.48 var(--text);hyphens:auto}
+.figur .start{position:absolute;left:60px;top:500px;width:250px}
+.figur .start h3{font:400 24px var(--titel);letter-spacing:.01em}
+.figur .start div{font:400 14px/1.75 var(--etikett);letter-spacing:.06em;color:#3c3a36}
+.figur .start b{font-weight:700;color:var(--tinte)}
+.rechts{padding-top:34px}
+.akt{margin-bottom:22px}
+.akt h4{font:400 15px var(--etikett);letter-spacing:.08em;margin-bottom:6px;color:#45524a}
+.akt h4 b{font-weight:700;color:var(--tinte)}
+.akt p{margin:0;padding-left:16px;font-size:16px;line-height:1.5}
+.akt p .ref{color:#6f846f}
+.halt{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0 0 16px}
+.halt div{border-top:3px solid var(--salbei);padding:8px 2px 0;font-size:15px;line-height:1.4}
+.halt div b{display:block;font:400 22px/1 var(--titel);margin-bottom:4px}
+.fort{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.panel{padding:16px 20px 18px;clip-path:polygon(0 3%,100% 0,99% 97%,1% 100%)}
+.panel.basis{background:var(--salbei);color:#fff}
+.panel.exp{background:var(--sand);clip-path:polygon(1% 0,100% 3%,100% 100%,0 98%)}
+.panel h4{font:400 15px var(--etikett);letter-spacing:.1em;margin-bottom:8px}
+.panel ul.dr li{font-size:14.5px;line-height:1.4;margin:6px 0}
+.panel ul.dr li b{font:700 13px var(--etikett);letter-spacing:.06em}
+.panel.basis ul.dr li::before{border-left-color:#fff}
+.panel.exp ul.dr li::before{border-left-color:var(--tinte)}
+.szr{position:absolute;right:44px;top:120px;font:400 12px var(--etikett);letter-spacing:.06em;color:#8a9a8a}
+</style></head>
+<body data-reiter="Klassen" data-unter="Klinge|Revolverheld|Arkanist|Taktiker|Charakterbögen" data-unter-on="Klinge">
+<div class="kl">
+  <div class="figur">
+    <img src="img/kl-klinge.webp">
+    <div class="tag">Klinge</div>
+    <div class="intro">Klingen sind erfahrene Kämpfer, die sich mit anmutiger Tödlichkeit ihren Weg über das Schlachtfeld bahnen. Mit beinahe übernatürlicher Geschwindigkeit treffen sie ihre Feinde wieder und wieder und zerfetzen sie, bevor diese überhaupt reagieren können. Klingen wechseln ihre Kampfhaltung im Handumdrehen, um sich dem ständig wandelnden Kampf anzupassen.</div>
+    <div class="start"><h3>Startwerte</h3><div>LP: <b>10</b><br>TEMPO: <b>W8</b><br>WAFFENWÜRFEL: <b>1W6</b><br>SCHADEN PRO TREFFER: <b>2</b></div></div>
+  </div>
+  <div class="rechts">
+    <div class="akt"><h4>BEREIT-AKTION – <b>HALTUNG EINNEHMEN</b><a class="sz">S. 18</a></h4><p>Wähle eine deiner Haltungen (Fluss, Parade oder Gemetzel), in der du den Kampf beginnst.</p></div>
+    <div class="akt"><h4>ANGRIFFSAKTION – <b>KOMBO</b></h4><p>Eine Klinge schlägt nicht nur einmal zu, sondern trifft ihren Feind mit tausend Schnitten, bevor er auch nur reagieren kann. Wähle ein Monster in Nahkampf-Reichweite und würfle deine Waffenwürfel. Jeder Treffer löst eine Kombo aus, und du würfelst einen weiteren Würfel. Du setzt die Kombo fort, bis du keinen Treffer mehr erzielst. Verursache Schaden für die Gesamtzahl der Treffer.</p></div>
+    <div class="akt"><h4>SCHNELLAKTION – <b>HALTUNG</b><a class="sz">S. 19</a></h4><p>Klingen nutzen im Kampf Kampfhaltungen, die ihnen stets einen Vorteil verschaffen. Wechsle deine Kampfhaltung. Die Wirkung gilt, bis du mit einer weiteren Schnellaktion die Haltung wechselst.</p>
+      <div class="halt"><div><b>Fluss</b>Nachdem du ein Monster getötet hast, darfst du eine freie Bewegung ausführen.</div><div><b>Parade</b>Monster brauchen eine 5+, um dich zu treffen, statt einer 4+.</div><div><b>Gemetzel</b>+1 Schaden pro Treffer, aber Monster verursachen +1 Schaden pro Treffer.</div></div></div>
+    <div class="fort">
+      <div class="panel basis"><h4>BASIS-FORTSCHRITTE</h4><ul class="dr">
+        <li><b>SCHARFSINN:</b> Der erste Wurf deines Angriffs hat immer Vorteil.</li>
+        <li><b>STANDFEST:</b> Wiederhole die erste 1, die du bei einem Angriff würfelst.</li>
+        <li><b>VERTEIDIGER:</b> Parade gilt auch für Verbündete in Nahkampf-Reichweite zu dir.</li>
+        <li><b>KILLER:</b> Erhöhe beide Effekte von Gemetzel um +1.</li>
+        <li><b>QUECKSILBER:</b> Erhöhe dein Tempo auf W10 und würfle es immer mit Vorteil.</li>
+        <li><b>ZÄH:</b> Erhöhe beim Aufstieg deine LP immer um 4, statt 1W4 zu würfeln.</li>
+        <li><b>VERACHTUNG:</b> Greift dich ein Monster an, hat dein nächster Angriff gegen es Vorteil.</li></ul></div>
+      <div class="panel exp"><h4>EXPERTEN-FORTSCHRITTE</h4><ul class="dr">
+        <li><b>HIEB TRIFFT SCHNITT:</b> Erhöhe deine Waffenwürfel auf 2W6.</li>
+        <li><b>TÖDLICHES QUECKSILBER:</b> Tötest du in der Haltung Fluss ein Monster, darfst du einen freien Angriff gegen ein Monster ausführen, zu dem du dich bewegst.</li>
+        <li><b>GESCHLIFFENE KLINGE:</b> Du triffst beim Angriff mit 3+ statt 4+.</li>
+        <li><b>GIB IHM DEN REST:</b> Hat ein Monster nur noch die Hälfte seiner LP oder weniger, haben deine Angriffe gegen es Vorteil.</li>
+        <li><b>EFFIZIENTER SLAYER:</b> Würfelst du einen Angriff mit Vorteil, verursachen Treffer +1 Schaden.</li></ul></div>
+    </div>
+  </div>
+</div>
+<div class="ann" style="left:380px;top:40px"><b>1</b>Unterleiste: die vier Klassen + Charakterbögen. Die Klassen-Seite ist die Doppelseite aus dem Buch auf einem Bildschirm.</div>
+<div class="ann" style="left:330px;top:640px"><b>2</b>Figur mit Salbei-Fläche und Sand-Splittern ungeschnitten aus dem Buch, Titel im Sand-Schild, Einleitung und Startwerte direkt auf dem Bild – wie S. 18.</div>
+<div class="ann" style="left:1060px;top:300px"><b>3</b>Aktionen mit „BEREIT-AKTION – <i>Name</i>“ wie im Buch; die drei Haltungen nebeneinander statt untereinander.</div>
+<div class="ann" style="left:760px;top:600px"><b>4</b>Fortschritte als schräg geschnittene Farbflächen (Salbei = Basis, Sand = Experte) mit den gedrehten Dreiecken aus dem Buch.</div>
+<script src="sl.js"></script></body></html>

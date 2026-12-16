@@ -1,0 +1,258 @@
+
+=== S. -2 (PDF 1) ===
+5
+
+8
+
+7
+
+9
+
+world guide
+
+Mistborn
+
+®
+
+A Lore Companion and Art Book for
+Brandon Sanderson’s Mistborn Saga
+world guide
+
+=== S. -1 (PDF 2) ===
+Cosmere Rolep
+ame
+
+mistborn®
+world Guide
+
+=== S. 0 (PDF 3) ===
+Cosmere Rolep
+ame
+
+The Cosmere® RPG was created by Brotherwise Games and Dragonsteel Entertainment.
+
+Executive Producer: Brandon Sanderson
+Producers: Isaac Stewart and Dan Wells
+Creative Director: Johnny O’Neal
+
+World Guide Lead Designers: Meric Moir and Lydia Suen
+Adversary Design Lead: Imogen Gingell
+Designers: ace baldwin, Andrew Fischer, Imogen Gingell,
+
+Sen H.H.S., Laura Hirsbrunner, Ross Leiser, Amber Litke,
+Sadie Lowry, Jessica Marcrum, and Matthew Wiens
+Editors: Laura Hirsbrunner and Eli Scovill
+Continuity Editor: Karen Ahlstrom
+Worldsingers: David Behrens, Joshua Harkey, Eric Lake,
+
+Ben Marrow, Ian McNatt, and Evgeni “Argent” Kirilov
+Sensitivity Coordinator: Basil Wright
+Sensitivity Consultants: Em Carlson, Daniel Delgado,
+
+Basheer Ghouse, and quinn b. rodriguez
+Accessibility Consultant: Chris Hopper
+Proofreaders: Jodi T. Black, James Kauffman, and
+
+J. Russell Schneider
+Brand and Marketing: Adam Horne, Matt Molandes,
+
+and Jillian Schumacher
+
+Cosmere RPG Lead Team
+
+Lead Designers: Andrew Fischer and Lydia Suen
+Lead Writer: Meric Moir
+Lead Editor: Laura Hirsbrunner
+Lead Graphic Designer: Gordon McAlpin
+Project Lead: Lyla McBeath Fujiwara
+
+Art Directors: Matthew DeMino and Ben McSweeney
+Graphic Designer: Gordon McAlpin
+Concept Artist: Marie Seeberger
+Cover Illustrator: Svetlana Kostina
+
+Interior Illustrators: Ivana Abbate, Archie Adiartama, David
+
+Alunan, Anthony Avon, Cristi Balanescu, Marco Bernardini,
+Tristan Bideau, Valeria Casale, Guilherme Castro, Joshua
+
+Chia, Daniel Correia, Humble Squid Creatives, Carson
+Daniel, Matt DeMino, Maria Dimova, Pedro Carlos Dutra,
+Polar Engine, Micah Epstein, Siraj Fakhri, Logan Feliciano,
+Dave Frasheski, Ana Grigorieva, Huu Ha, Antti Hakosaari,
+Austin Hartell, Florian Heackh, White Horn, Vladimir
+Ishelin, Jordan Kerbow, Svetlana Kostina, Romain Kurdi,
+Peng Lu, Howard Lyon, Erel Matita, Gordon McAlpin,
+Miranda Meeks, Sydney Mills, Victor Minguez, Artur
+Mósca, Wilson Nugraha, Kevin O’Neill, Gal Or, Vlad Ovoy,
+Kimberly Pantoni, Petar Penev, Klaus Pillon, Andrea
+Piparo, Steve Prescott, Chriss Rallis, Saeed Ramez, Alief
+Rusdiatama, Sami Rytkönen, Deandra Scicluna, Marie
+Seeberger, Cynthia Sheppard, Kevin Sidharta, Ernanda
+Souza, Anna Steinbauer, Isaac Stewart, Darko Stojanovic,
+Sonderflex Studio, Fernanda Suarez, Brian Taylor, Lucas
+Torquato, Leon Tuckker, Randy Vargas, Nino Vecia, Anna
+
+Verhoog, Mahardika Wahyu, Zuzanna Wuzyk, Botanica Xu,
+and Kieran Yanner
+Dragonsteel Art Team: Shawn Boyles, Rachael Lynn
+
+Buchanan, Anna Earley, Hayley Lazo, Jennifer Neal,
+Ben McSweeney, and Priscilla Spencer
+
+© 2026 by Brotherwise Games, LLC. Based on The Mistborn® Saga
+novels by Brandon Sanderson, copyright © 2006, 2007, 2008, 2011,
+2015, 2016, 2022 by Dragonsteel Entertainment, LLC, and used with
+the express permission of Dragonsteel Entertainment, LLC.
+
+Plotweaver™ Game System © 2025 Brotherwise Games, LLC.
+
+ISBN: 978-1-966528-07-4
+First Printing (v1.02)
+Printed in China
+[Symbole ohne Zeile: {REAKT} {FREI}]
+
+=== S. 1 (PDF 4) ===
+Introduction. . . . . . . . . . . . . . . . . . . . . . . . 3
+Using This Book. . . . . . . . . . . . . . . . . . . . . . . 4
+About the Cosmere. . . . . . . . . . . . . . . . . . . . 5
+Chapter 1: The World. . . . . . . . . . . . . . . . 7
+Eras of Scadrial . . . . . . . . . . . . . . . . . . . . . . . 7
+Cultures on Scadrial. . . . . . . . . . . . . . . . . . . 8
+The Mists. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+
+Metallic Arts. . . . . . . . . . . . . . . . . . . . . . . . . . 9
+Before the Empire . . . . . . . . . . . . . . . . . . 20
+The Lord Ruler’s World . . . . . . . . . . . . . . . 20
+
+Harmony’s World . . . . . . . . . . . . . . . . . . . 27
+Science and Technology. . . . . . . . . . . . . 29
+Chapter 2: Regions and Cultures. . . 33
+People of Scadrial. . . . . . . . . . . . . . . . . . . 33
+Lands of Scadrial
+in Era 1. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+Central Dominance . . . . . . . . . . . . . . . . . 40
+Eastern Dominance . . . . . . . . . . . . . . . . . 45
+Northern Dominance . . . . . . . . . . . . . . . . 47
+Southern Dominance . . . . . . . . . . . . . . . 49
+Western Dominance . . . . . . . . . . . . . . . . 50
+Outer Dominances . . . . . . . . . . . . . . . . . . 52
+Terris Dominance . . . . . . . . . . . . . . . . . . . 54
+
+Lands of Scadrial
+in Era 2. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 57
+Elendel Basin . . . . . . . . . . . . . . . . . . . . . . . 60
+Terris Enclaves . . . . . . . . . . . . . . . . . . . . . . . 67
+The Roughs . . . . . . . . . . . . . . . . . . . . . . . . . 70
+
+Southern Scadrial . . . . . . . . . . . . . . . . . . . . 74
+Chapter 3: Cosmology and Religion.77
+Adonalsium. . . . . . . . . . . . . . . . . . . . . . . . . 77
+Scadrian System. . . . . . . . . . . . . . . . . . . . 78
+Other Worlds . . . . . . . . . . . . . . . . . . . . . . . 80
+Scadrial’s Shards. . . . . . . . . . . . . . . . . . . . 82
+The Lord Ruler . . . . . . . . . . . . . . . . . . . . . . 88
+
+Steel Inquisitors . . . . . . . . . . . . . . . . . . . . 90
+Major Religions. . . . . . . . . . . . . . . . . . . . . . . 92
+Chapter 4: History of Scadrial. . . . . 99
+False History. . . . . . . . . . . . . . . . . . . . . . . . 99
+Classical Scadrial. . . . . . . . . . . . . . . . . . . . 99
+Era 1: The World of Ash. . . . . . . . . . . . . 102
+Era 2: After the Catacendre. . . . . . . . . 109
+
+Chapter 5: Allies and
+Organizations . . . . . . . . . . . . . . . . . . . 115
+Using This Chapter. . . . . . . . . . . . . . . . . 115
+Elend Venture . . . . . . . . . . . . . . . . . . . . . 116
+House Cett: Ashweather and
+Allrianne . . . . . . . . . . . . . . . . . . . . . . . . . . . 118
+House Venture: Straff and Zane . . . . . 120
+Kelsier and His Crew . . . . . . . . . . . . . . . 122
+The Kandra  . . . . . . . . . . . . . . . . . . . . . . . . 125
+
+Marsh  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 126
+Quellion . . . . . . . . . . . . . . . . . . . . . . . . . . . 127
+Sazed . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 128
+Steel Ministry . . . . . . . . . . . . . . . . . . . . . . 129
+Tindwyl . . . . . . . . . . . . . . . . . . . . . . . . . . . . 132
+
+Vin . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 133
+Yomen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 135
+
+Elendel Constabulary . . . . . . . . . . . . . . 136
+Ghostbloods . . . . . . . . . . . . . . . . . . . . . . 138
+The Malwish . . . . . . . . . . . . . . . . . . . . . . . 140
+
+Marasi Colms . . . . . . . . . . . . . . . . . . . . . . 141
+MeLaan  . . . . . . . . . . . . . . . . . . . . . . . . . . . 143
+Ranette . . . . . . . . . . . . . . . . . . . . . . . . . . . 144
+ReLuur  . . . . . . . . . . . . . . . . . . . . . . . . . . . . 145
+The Set . . . . . . . . . . . . . . . . . . . . . . . . . . . . 146
+
+Steris Ladrian . . . . . . . . . . . . . . . . . . . . . . 149
+Waxillium Ladrian . . . . . . . . . . . . . . . . . . 151
+Wayne . . . . . . . . . . . . . . . . . . . . . . . . . . . . 152
+Chapter 6: Points of Interest
+in Era 1. . . . . . . . . . . . . . . . . . . . . . . . . . 155
+Using These Locations . . . . . . . . . . . . . 155
+Crescent Wastelands. . . . . . . . . . . . . . . 158
+Luthadel. . . . . . . . . . . . . . . . . . . . . . . . . . . 162
+Pits of Hathsin. . . . . . . . . . . . . . . . . . . . . 170
+Terris Dominance. . . . . . . . . . . . . . . . . . . 174
+
+Chapter 7: Points of Interest
+in Era 2. . . . . . . . . . . . . . . . . . . . . . . . . . 181
+Using These Locations . . . . . . . . . . . . . 181
+Bilming. . . . . . . . . . . . . . . . . . . . . . . . . . . . 184
+Conrad Delta . . . . . . . . . . . . . . . . . . . . . . 189
+Elendel . . . . . . . . . . . . . . . . . . . . . . . . . . . . 192
+New Seran. . . . . . . . . . . . . . . . . . . . . . . . . 201
+The Northern Roughs. . . . . . . . . . . . . . . 207
+
+Chapter 8: Adversaries. . . . . . . . . . . 213
+Using Adversaries. . . . . . . . . . . . . . . . . . 213
+Advisor. . . . . . . . . . . . . . . . . . . . . . . . . . . . 217
+Agent of the Set . . . . . . . . . . . . . . . . . . . 218
+Avatar of Trell . . . . . . . . . . . . . . . . . . . . . . 220
+Bodyguard. . . . . . . . . . . . . . . . . . . . . . . . . 222
+Commoner. . . . . . . . . . . . . . . . . . . . . . . . 223
+Con Artist. . . . . . . . . . . . . . . . . . . . . . . . . . 224
+Detective. . . . . . . . . . . . . . . . . . . . . . . . . . 225
+Enforcer. . . . . . . . . . . . . . . . . . . . . . . . . . . 226
+Fanatic . . . . . . . . . . . . . . . . . . . . . . . . . . . . 227
+Feruchemist . . . . . . . . . . . . . . . . . . . . . . . 228
+Garrisoner. . . . . . . . . . . . . . . . . . . . . . . . . 230
+Ghostblood . . . . . . . . . . . . . . . . . . . . . . . 231
+Hazekiller. . . . . . . . . . . . . . . . . . . . . . . . . . 232
+Hemalurgic Chimera . . . . . . . . . . . . . . . 234
+Informant. . . . . . . . . . . . . . . . . . . . . . . . . . 236
+Ironeyes. . . . . . . . . . . . . . . . . . . . . . . . . . . 238
+Kandra . . . . . . . . . . . . . . . . . . . . . . . . . . . . 240
+Koloss. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 242
+Koloss-Blooded Officer . . . . . . . . . . . . . 246
+Malwish Pilot . . . . . . . . . . . . . . . . . . . . . . 247
+Mastermind . . . . . . . . . . . . . . . . . . . . . . . 248
+Merchant. . . . . . . . . . . . . . . . . . . . . . . . . . 250
+Mistborn . . . . . . . . . . . . . . . . . . . . . . . . . . 251
+Mistwraith. . . . . . . . . . . . . . . . . . . . . . . . . 254
+Obligator . . . . . . . . . . . . . . . . . . . . . . . . . . 255
+Officers of the Law . . . . . . . . . . . . . . . . . 256
+Outlaws . . . . . . . . . . . . . . . . . . . . . . . . . . . 258
+Rebel. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 260
+Socialite. . . . . . . . . . . . . . . . . . . . . . . . . . . 261
+Steel Inquisitor . . . . . . . . . . . . . . . . . . . . . 262
+Adversary Modules. . . . . . . . . . . . . . . . . 264
+Ancestry Modules. . . . . . . . . . . . . . . . . . . . 265
+Allomancy Modules. . . . . . . . . . . . . . . . . . 266
+Feruchemy Modules. . . . . . . . . . . . . . . . . 272
+Hemalurgic Spike Modules. . . . . . . . . . . 277
+Appendix A: Pronunciation Guide. . 279
+Appendix B: Stat Block Index. . . . . . 281
+Appendix C: Index of Terms. . . . . . . . 282
+Acknowledgments. . . . . . . . . . . . . . . . 285
+
+Table of Contents
+
+=== S. 2 (PDF 5) ===
+

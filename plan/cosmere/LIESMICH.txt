@@ -1,0 +1,39 @@
+COSMERE RPG – BILDER AUS DEN BUCH-PDFS
+======================================
+
+Ordner
+  stormlight/01_the-first-step          The First Step (Einstiegsabenteuer)
+  stormlight/02_welcome-to-roshar       Welcome to Roshar (Setting-Heft)
+  stormlight/03_stormlight-handbook     Stormlight Handbook (Regeln)
+  stormlight/04_stormlight-world-guide  Stormlight World Guide (Setting)
+  stormlight/05_stonewalkers            Stonewalkers (Kampagne)
+  stormlight/06_stormlight-scenarios    Stormlight Scenarios (One-Shots)
+  mistborn/01_mistborn-handbook         Mistborn Handbook (Regeln)
+  mistborn/02_mistborn-world-guide      Mistborn World Guide (Setting)
+  mistborn/03_mistborn-legacy           Mistborn: Legacy (Kampagne)
+
+Je Buch
+  (Hauptordner)  Illustrationen, Figuren, Karten, Gegenstände, Handouts
+  _cover/        Vorder- und Rückseite, so wie gedruckt (gerendert)
+  _design/       Seitentexturen, Farbspritzer, Nebel-Ornamente, Rahmen, Logos –
+                 Material für das Design im Tool, keine Motive
+  _inventar.json Metadaten je Bild (Seite, Kapitel, Position auf der Seite …)
+
+Dateinamen
+  <buch>_S<pdf-seite>[-<zweite seite>]_[doppelseite|ganzseitig]_<kapitel>_<motiv/überschrift>_<nr>.<jpg|png>
+  Beispiel: sl-first-step_S021_part-1-alethi-ambush_brightlady-ralanat_01.jpg
+  - S-Nummer = PDF-Seite (nicht die gedruckte Seitenzahl)
+  - Motiv = Bildunterschrift oder nächste Überschrift im Buch (Englisch, wie im PDF)
+  - .png = freigestellt mit Transparenz, .jpg = rechteckiges Bild
+  - doppelseite = über beide Seiten laufendes Bild, zu einem Bild zusammengesetzt
+  - skizze = Graustufen-Zeichnung
+
+BILDINVENTAR.csv
+  Alle Bilder in einer Tabelle (Excel: Trennzeichen Semikolon) – zum Suchen nach
+  Seite, Kapitel, Überschrift, Künstler:in, Größe, Transparenz.
+
+Hinweise
+  - Wiederholte und doppelt eingebettete Bilder sind nur einmal enthalten
+    (Spalte auch_auf_pdf_seiten nennt die weiteren Fundstellen).
+  - Stormlight Scenarios ist im PDF komplett gerastert (keine einzelnen Bilder);
+    die Motive dort sind von Hand aus den 300-dpi-Seiten zugeschnitten.

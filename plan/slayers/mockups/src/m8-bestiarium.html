@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="sl.css">
+<style>
+body{background:var(--papier)}
+.unter .rechts span{font:400 12px var(--etikett);letter-spacing:.08em;color:#6a7795;padding:5px 10px}
+.unter .rechts span.on{background:var(--schiefer);color:#fff;clip-path:polygon(5px 0,100% 0,calc(100% - 5px) 100%,0 100%)}
+.unter .rechts i{font:normal 400 12px var(--etikett);color:#8a96b3;letter-spacing:.08em;padding:5px 4px}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:34px;padding:30px 40px 50px}
+.spalten{columns:3;column-gap:22px}
+.spalten .mk{margin-bottom:22px}
+.mk.zu{cursor:pointer}
+.mk .ak{font-size:14.5px}
+.reg{position:sticky;top:20px;align-self:start}
+.reg h3{font:400 34px var(--titel);margin-bottom:2px}
+.reg .such{display:flex;align-items:center;gap:8px;border-bottom:2px solid var(--tinte);padding:6px 0;margin:10px 0 14px;font:400 15px var(--text);color:#8a93a8}
+.reg ul{list-style:none;margin:0;padding:0;columns:2;column-gap:16px}
+.reg li{font:400 11.5px/2.15 var(--etikett);letter-spacing:.05em;text-transform:uppercase;color:#3e4f77;display:flex;justify-content:space-between;break-inside:avoid}
+.reg li span{color:#9aa6c2}
+.reg li.on{font-weight:700;color:var(--tinte)}
+.bild{margin-top:20px;background:var(--nacht);clip-path:polygon(0 4%,100% 0,100% 100%,0 96%)}
+.bild img{width:100%;display:block}
+</style></head>
+<body data-reiter="Bestiarium" data-unter="Bestiarium|Aus den Jagden" data-unter-on="Bestiarium" data-unter-rechts="<i>ORDNEN</i><span class='on'>A–Z</span><span>LP</span><span>TEMPO</span>">
+<div class="wrap">
+  <div class="spalten">
+    <div class="mk"><div class="kz"><span class="name">Gassentroll</span><span class="wt">LP<b>17</b>TEMPO<b>4</b></span></div>
+      <p>Stadttrolle haben Haut wie Stein und beschützen das Netz aus Gassen, aus dem jeder Bezirk besteht. Ältere Trolle sind größer, gemeiner und verlangen mehr, um ihre Straßen zu betreten.</p>
+      <span class="lb">PASSIV</span><div class="ak"><b>Wegzoll:</b> Würfelt ein Slayer bei Straße mehr als die aktuellen LP des Trolls, hört er auf zu kämpfen und verhandelt stattdessen.</div><div class="ak"><b>Wut:</b> Erleidet der Gassentroll auf einmal mehr als 3 Schaden, steigt sein Tempo um 1.</div>
+      <span class="lb">AKTIONEN: 3 <small>+ BEWEGUNG</small></span><div class="ak"><b>Keule:</b> 2W8. Nahkampf. 2 Schaden pro Treffer.</div><div class="ak"><b>Brüllen:</b> 1W6. Alle Slayer auf Nah haben in ihrem nächsten Zug 1 Aktion weniger.</div><div class="ak"><b>Tor:</b> Errichte eine 5 m hohe Steinmauer zwischen zwei beliebigen Wänden in Sichtweite.</div><a class="sz" style="margin-left:12px">S. 74</a></div>
+    <div class="mk"><div class="kz"><span class="name">Bandit</span><span class="wt">LP<b>3</b>TEMPO<b>3</b></span></div>
+      <p>Kaum mehr als Lumpen am Leib und kleine Klingen in der Hand – gefährlich in großer Zahl.</p>
+      <span class="lb">AKTIONEN: 1 <small>+ BEWEGUNG</small></span><div class="ak"><b>Schlitzen:</b> 1W6. Nahkampf. 1 Schaden pro Treffer, +1, wenn er von hinten angreift.</div><div class="ak"><b>Unfair kämpfen:</b> 1W6. Nahkampf. Angriffe gegen den Slayer haben bis zum Ende seines nächsten Zuges Vorteil.</div>
+      <span class="lb">REAKTION</span><div class="ak"><b>Verzweiflung:</b> Fällt er auf 1 LP, schlitzt er sofort einen Slayer in Nahkampf-Reichweite.</div></div>
+    <div class="mk"><div class="kz"><span class="name">Knochenpriester</span><span class="wt">LP<b>9</b>TEMPO<b>5</b></span></div>
+      <p>Nach einem Pakt mit den Mächten des Jenseits sprechen diese „Priester“ für ihre Anhänger: die Knochen unter unseren Füßen.</p>
+      <span class="lb">AKTIONEN: 2 <small>+ BEWEGUNG</small></span><div class="ak"><b>Beschwören:</b> Erweckt ein Skelett aus dem Boden. Es darf diese Runde am Ende der Zugreihenfolge handeln.</div><div class="ak"><b>Gliederschmerz:</b> Nah. Alle Aktionen des Ziels in seinem nächsten Zug haben Nachteil.</div><div class="ak"><b>Zersplittern:</b> Nah. Ein Skelett explodiert und verursacht Schaden in Höhe seiner LP bei allen in Nahkampf-Reichweite.</div></div>
+    <div class="mk"><div class="kz"><span class="name">Uhrwerkmörder</span><span class="wt">LP<b>10</b>TEMPO<b>8</b></span></div>
+      <p>Ein Automat in Menschengestalt aus Metall und surrenden Motoren, meist als Auftragsmörder im Dienst seines Erbauers.</p>
+      <span class="lb">PASSIV</span><div class="ak"><b>Sprungfeder:</b> Darf pro Zug zwei Bewegungen statt einer ausführen.</div>
+      <span class="lb">AKTIONEN: 2 <small>+ BEWEGUNG</small></span><div class="ak"><b>Aufziehen:</b> Nächster Zug ohne Aktionen, Reaktionen und Bewegung. Danach 3 Aktionen pro Zug für den Rest des Kampfes.</div><div class="ak"><b>Schrapnell:</b> 2W6. Nah. 2 Schaden pro Treffer beim Slayer und allen in seiner Nahkampf-Reichweite.</div><div class="ak"><b>Aufschlitzen:</b> 1W8. Nahkampf. 2 Schaden pro Treffer, 3, wenn der Slayer höchstens die Hälfte seiner LP hat.</div>
+      <span class="lb">REAKTION</span><div class="ak"><b>Anpassen:</b> Nachdem er Schaden erlitten hat, hat der nächste Angriff gegen ihn Nachteil.</div></div>
+    <div class="mk"><div class="kz"><span class="name">Blinkhund</span><span class="wt">LP<b>7</b>TEMPO<b>6</b></span></div>
+      <p>In wallenden Rauch gehüllt, können sich diese Dämonen – und alle, die sie berühren – über das ganze Schlachtfeld teleportieren.</p>
+      <span class="lb">PASSIV</span><div class="ak"><b>Blinzeln:</b> Erleidet er Schaden, bewegt er sich zum Angreifer und kratzt ihn.</div>
+      <span class="lb">AKTIONEN: 1 <small>+ BEWEGUNG</small></span><div class="ak"><b>Klaue:</b> 1W6. Nahkampf. 1 Schaden pro Treffer.</div><div class="ak"><b>Ziehen:</b> 1W6. Nahkampf. Blinkhund und Slayer teleportieren an einen Ort auf Nah oder Fern.</div></div>
+    <div class="mk"><div class="kz"><span class="name">Kriecher</span><span class="wt">LP<b>5</b>TEMPO<b>3</b></span></div>
+      <p>Eine rasch wachsende Pflanze in Menschengestalt, die Stein zersetzt und jeden erwürgt, den sie in die „Hände“ bekommt.</p>
+      <span class="lb">PASSIV</span><div class="ak"><b>Füttere mich:</b> Hat er einem Slayer Schaden zugefügt, greift er diesen Slayer immer mit Vorteil an.</div>
+      <span class="lb">AKTIONEN: 1 <small>+ BEWEGUNG</small></span><div class="ak"><b>Umschlingen:</b> 1W8. Nah. Der Slayer hat in seinem nächsten Zug 1 Aktion weniger.</div><div class="ak"><b>Gift:</b> 1W6. Nahkampf. 1 Schaden pro Treffer. Der Slayer verliert für den Rest des Kampfes 1 LP bei jedem verfehlten Angriff.</div>
+      <span class="lb">REAKTION</span><div class="ak"><b>Erwürgen:</b> Wird ein Slayer im Nahkampf von Umschlingen getroffen, Gift-Angriff gegen ihn.</div></div>
+  </div>
+  <aside class="reg">
+    <h3>Bestiarium</h3>
+    <div class="such">⌕ Monster suchen …</div>
+    <ul><li class="on">Gassentroll<span>17·4</span></li><li>Bandit<span>3·3</span></li><li>Banditenanführer<span>6·4</span></li><li>Blinkhund<span>7·6</span></li><li>Knochenpriester<span>9·5</span></li><li>Uhrwerkmörder<span>10·8</span></li><li>Leichenriese<span>12·2</span></li><li>Kriecher<span>5·3</span></li><li>Unheilsprophet<span>6·5</span></li><li>Dryade<span>3·3</span></li><li>Flammenhand<span>9·4</span></li><li>Gargoyle<span>10·4</span></li><li>Geist<span>6·3</span></li><li>Ghul<span>7·6</span></li><li>Riesenspinne<span>10·4</span></li><li>Goblin<span>3·4</span></li><li>Harlekin<span>4·7</span></li><li>Inquisitor<span>6·4</span></li><li>Pesthund<span>5·6</span></li><li>Psioniker<span>5·5</span></li><li>Puppe<span>2·0</span></li><li>Puppenspieler<span>9·5</span></li><li>Runenbestie<span>16·3</span></li><li>Skelett<span>3·2</span></li><li>Strohmann<span>5·3</span></li><li>Zeitarkanist<span>7·8</span></li><li>Vampir<span>11·7</span></li><li>Wight<span>10·5</span></li><li>Gespenstermagier<span>12·3</span></li><li>Lindwurm<span>19·5</span></li></ul>
+    <div class="bild"><img src="img/sl-art3.webp"></div>
+  </aside>
+</div>
+<div class="ann" style="left:380px;top:40px"><b>1</b>Unterleiste: Bestiarium (S. 74–89) und Monster aus den Jagden; rechts Ordnen nach Name, LP oder Tempo.</div>
+<div class="ann" style="left:200px;top:470px"><b>2</b>Monsterkarten genau wie im Buch: schwarzes Namensschild in Chinese Rocks, LP/Tempo-Kasten oben rechts, Etiketten PASSIV / AKTIONEN / REAKTION. Raster in drei Spalten (Mauerwerk).</div>
+<div class="ann" style="left:880px;top:300px"><b>3</b>Register aller 30 Monster mit LP·Tempo, Suche. Klick springt zur Karte; die Illustrationen der Bestiariums-Seiten stehen darunter.</div>
+<script src="sl.js"></script></body></html>

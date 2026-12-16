@@ -1,0 +1,52 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../moerkborg/style.css"><style>
+@font-face{font-family:SMono;src:url(../phase1/src/fonts/space-mono-latin-400-normal.woff2)}
+@font-face{font-family:SMono;font-weight:700;src:url(../phase1/src/fonts/space-mono-latin-700-normal.woff2)}
+@font-face{font-family:Frank;src:url(../phase1/src/fonts/libre-franklin-latin-400-normal.woff2)}
+@font-face{font-family:Frank;font-weight:700;src:url(../phase1/src/fonts/libre-franklin-latin-700-normal.woff2)}
+@font-face{font-family:Frank;font-weight:800;src:url(../phase1/src/fonts/libre-franklin-latin-800-normal.woff2)}
+@font-face{font-family:Magu;src:url(../phase1/src/fonts/unifrakturmaguntia-latin-400-normal.woff2)}
+@font-face{font-family:Dirt;src:url(../phase1/src/fonts/rubik-dirt-latin-400-normal.woff2)}
+body{overflow-x:hidden;background:var(--creme)}
+nav.sub{display:flex;flex-wrap:wrap;padding:0 22px;background:var(--creme);border-bottom:2px solid var(--schwarz)}
+nav.sub button{padding:9px 14px;font:500 13px/1.2 var(--grotesk);letter-spacing:.06em;text-transform:uppercase;color:#3a3a32;position:relative}
+nav.sub button.on{background:var(--schwarz);color:var(--gelb)}
+.qz{display:inline-block;font:700 8.5px/1 var(--grotesk);letter-spacing:.12em;text-transform:uppercase;padding:2px 4px 1px;margin-left:6px;vertical-align:2px;border:1px solid currentColor;opacity:.75}
+.qz.h{color:#b59a00;background:#fff36a;border-color:#fff36a;opacity:1;color:#111}
+.qz.f{background:#cfe3ee;border-color:#cfe3ee;color:#111;opacity:1}
+.pg{font:400 11px var(--grotesk);color:#9a988b;margin-left:8px;text-decoration:underline dotted}
+.ann{position:absolute;z-index:50;background:var(--pink);color:#fff;font:700 13px/1.3 var(--grotesk);padding:6px 10px;max-width:270px;box-shadow:0 0 0 2px #000}
+.ann b{display:inline-block;background:#000;color:var(--gelb);padding:0 6px;margin-right:6px}
+
+.gl-w{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(380px,1fr);gap:0;background:#ece8dc;min-height:calc(100vh - 150px)}
+.gk{position:sticky;top:0;align-self:start;padding:18px}
+.gkarte{position:relative;container-type:inline-size;aspect-ratio:2/1.418;background:url(src/img/friedhof_l.png) left/50% 100% no-repeat,url(src/img/friedhof_r.png) right/50% 100% no-repeat;box-shadow:0 2px 10px rgba(0,0,0,.2)}
+.gl{position:absolute;transform:translate(-50%,-50%);background:#111;color:#fff;font:700 1.15cqw/1.15 var(--text);text-transform:uppercase;letter-spacing:.04em;padding:.25em .5em;white-space:nowrap;cursor:pointer}
+.gl i{display:inline-block;background:#a35aa8;color:#fff;border-radius:50%;width:1.5em;height:1.5em;text-align:center;line-height:1.5em;font-style:normal;margin-right:.4em}
+.gl.on{background:#ffe500;color:#111;box-shadow:0 0 0 .3cqw #111}
+.gtit{font:400 46px/1 "MB Fraktur",serif;text-align:center;margin:12px 0 2px}.gtit2{text-align:center;font:400 12px SMono,monospace;letter-spacing:.2em}
+.gr{background:#fff;padding:26px 34px 40px;color:#111;border-left:2px solid #111}
+.gr h2{margin:0;font:400 50px/1 "MB Fraktur",serif}
+.gr .the{font:400 13px var(--text);letter-spacing:.3em;text-transform:uppercase}
+.gr .st{font:400 16px/1.45 var(--text);margin:8px 0 12px}
+.gr ul{margin:0 0 14px;padding-left:18px;font:400 15px/1.5 var(--text)}
+.gr h5{margin:16px 0 4px;font:700 14px/1.2 Frank,sans-serif;border-bottom:2px solid #111;padding-bottom:3px}
+.gr ol{margin:0;padding:0;list-style:none;font:400 13px/1.4 SMono,monospace}
+.gr ol li{display:grid;grid-template-columns:26px 1fr;border-bottom:1px solid #bbb;padding:4px 0}
+.gr .sar{font:400 15px/1.45 var(--text)}
+.wz{display:flex;gap:6px;margin:14px 0 0;flex-wrap:wrap}.wz b{font:700 11px SMono,monospace;background:#111;color:#fff;padding:5px 8px}
+</style></head><body><div class="topbar"><button class="brand"><span class="logo"></span></button><nav class="ktabs"></nav><div class="sp"></div>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><circle cx="12.5" cy="11" r="2.3"/><path d="M8.8 18c.6-2.2 2-3.3 3.7-3.3s3.1 1.1 3.7 3.3"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5.5C6.5 4 9.5 4 12 6c2.5-2 5.5-2 8-.5V19c-2.5-1.5-5.5-1.5-8 .5-2.5-2-5.5-2-8-.5z"/><path d="M12 6v13.5"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg></button>
+<button class="ib"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div><nav class="reiter"><button class="">Spieltisch</button><button class="on">Abenteuer</button><button class="">Kreaturen</button><button class="">Tabellen</button><span class="sp"></span></nav><nav class="sub"><button class="">Rotblack Sludge</button><button class="">Mordverlies</button><button class="">Black Bvrn Bridge</button><button class="">Flails Akimbo</button><button class="">Forbidden Gate</button><button class="">Buskstätt</button><button class="">Vaults of Unfaith</button><button class="">Tragic Castle</button><button class="">Graves Left Wanting<span class='qz h'>Heretic</span></button><button class="">Sumpfhexe<span class='qz h'>Heretic</span></button><button class="">Death Ziggurat<span class='qz f'>Feretory</span></button><button class="">Goblin Grinder<span class='qz f'>Feretory</span></button></nav>
+<div class="gl-w"><div class="gk"><div class="gkarte"><span class="gl" style="left:12.4%;top:3.6%"><i>1</i>Der erwürgte Baum</span><span class="gl on" style="left:34.5%;top:25.5%"><i>2</i>Die Pestgrube</span><span class="gl" style="left:12.0%;top:92%"><i>3</i>Der Ursprungsbrunnen</span><span class="gl" style="left:77.5%;top:66%"><i>4</i>Maus’ Vomatorium</span><span class="gl" style="left:26%;top:7%">Die Kanalisation des Schattenkönigs</span><span class="gl" style="left:31.5%;top:18%">Bau des Schabenhirten</span><span class="gl" style="left:13%;top:47%">Katakombengang</span><span class="gl" style="left:34%;top:56%">Erhards Grab</span><span class="gl" style="left:70%;top:51%">Siebkammer</span><span class="gl" style="left:90%;top:92%">Die Hütte des Totengräbers</span></div>
+<div class="wz"><b>Pfade (W4)</b><b>Zufallsbegegnung (W10)</b><b>Was ihr über Graven-Tosk wisst (W6)</b><b>Sinnestrübungen (W8)</b></div></div>
+<div class="gr"><div class="the">Die</div><h2>Pestgrube<a class="pg">S. 22</a></h2>
+<p class="st"><i>Widerlicher Gestank. Erleuchtet von Mondlicht in der Farbe saurer Milch. Umringt von suppigem Nebel, dessen Schwaden bisweilen hinabkriechen.</i></p>
+<ul><li><b>Leichen</b> in unterschiedlichen Stadien der Verwesung.</li><li><b>Jede Richtung:</b> Der Friedhof.</li><li><b>Westen:</b> Ruinentunnel zu Erhards Grab.</li></ul>
+<h5>Die Leichen plündern (W6, zweimal würfeln)</h5>
+<ol><li><b>1.</b>3W10 Silber.</li><li><b>2.</b>W4 scheinbar essbare Rationen Trockenfleisch.</li><li><b>3.</b>Anhänger mit dem Bildnis eines mundlosen Mannes.</li><li><b>4.</b>Rostiges, aber brauchbares Kurzschwert (W4 Schaden).</li><li><b>5.</b>3 m Seil, die Schlinge noch fest geknotet.</li><li><b>6.</b>Beutel weißes Pulver (gewinnt automatisch den nächsten Initiativewurf). Enthält W6 Dosen.</li></ol>
+</div></div>
+<div class="ann" style="left:24px;top:640px;max-width:300px"><b>i</b>Leitstand wie Tragic Castle: Friedhofskarte links (Doppelseite, Namen deutsch auf die Originalbalken), Ort rechts. Szenarien der Cult-Bücher stehen in der Abenteuer-Leiste mit Abzeichen.</div></body></html>

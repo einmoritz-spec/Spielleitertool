@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1280, viewport-fit=cover">
+<script src="../shared/ladeschirm.js"></script>
+<script src="../shared/linkansicht.js"></script>
+<meta name="theme-color" content="#141a31">
+<title>Slayers</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="preload" href="fonts/sl-rocks.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../bookviewer/bookviewer.css">
+<link rel="stylesheet" href="../shared/galerie.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="ansichten.css">
+</head>
+<body>
+<div class="topbar kopf">
+  <button class="brand" onclick="go('start')" aria-label="Slayers – Startseite"><img src="../assets/logos/slayers.webp" alt="Slayers"></button>
+  <nav class="reiter" id="ktabs"></nav>
+  <div class="sp"></div>
+  <button class="tb-burger" onclick="openMenu(true)" aria-label="Menü" title="Menü"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+<div id="app"></div>
+<div class="mm-backdrop" id="mmB" onclick="openMenu(false)"></div>
+<div class="mm-panel" id="mmP"></div>
+<!--DATEN-->
+<script src="js/data/bestiarium-a.js"></script>
+<script src="js/data/bestiarium-b.js"></script>
+<script src="js/data/bezirk-ancients-arch.js"></script>
+<script src="js/data/bezirk-boca-de-lobo.js"></script>
+<script src="js/data/bezirk-gaspardly-hollow.js"></script>
+<script src="js/data/bezirk-janus.js"></script>
+<script src="js/data/bezirk-little-khoi.js"></script>
+<script src="js/data/bezirk-the-canvas.js"></script>
+<script src="js/data/bezirk-the-graveway.js"></script>
+<script src="js/data/bezirk-the-orchard.js"></script>
+<script src="js/data/bezirk-third-inochian.js"></script>
+<script src="js/data/bezirk-vihara-jagat.js"></script>
+<script src="js/data/bezirke-grundbuch.js"></script>
+<script src="js/data/bogen-layout.js"></script>
+<script src="js/data/jagd-entwerfen.js"></script>
+<script src="js/data/jagd-kult.js"></script>
+<script src="js/data/jagd-ruf.js"></script>
+<script src="js/data/jagd-untot.js"></script>
+<script src="js/data/karten.js"></script>
+<script src="js/data/klasse-arkanist.js"></script>
+<script src="js/data/klasse-klinge.js"></script>
+<script src="js/data/klasse-revolverheld.js"></script>
+<script src="js/data/klasse-taktiker.js"></script>
+<script src="js/data/regeln-charakter.js"></script>
+<script src="js/data/regeln-grund.js"></script>
+<script src="js/data/regeln-kampf.js"></script>
+<script src="js/data/regeln-uebersicht.js"></script>
+<script src="js/data/spielleitung.js"></script>
+<script src="js/data/stadt-erschaffen.js"></script>
+<script src="js/data/stadt.js"></script>
+<!--/DATEN-->
+<script src="../bookviewer/find.js"></script><script src="../bookviewer/bookviewer.js"></script>
+<script src="js/app.js"></script>
+<script src="js/klassen.js"></script>
+<script src="js/stadt.js"></script>
+<script src="js/jagden.js"></script>
+<script src="js/kampftafel.js"></script>
+<script src="js/stadtplan.js"></script>
+<script src="../shared/fillpdf.js"></script>
+<script src="js/bogen.js"></script>
+<script src="../shared/gsuche.js"></script>
+<script src="js/suche.js"></script>
+<script src="../shared/galerie.js"></script>
+<script src="js/data/galerie.js"></script>
+<script>BV.init({ libBase:"../bookviewer/lib/", defaultBook:"slayers_core", books:[{key:"slayers_core", name:"Slayers – Grundbuch (EN)"},{key:"slayers_alm", name:"Slayers Almanac (EN)"}], openSettings:function(){ openMenu(true); } });
+render();</script>
+<script src="../toolmenu.js"></script>
+<script>try{localStorage.setItem("gm_tool_mode_v1","slayers");}catch(e){}
+window.gmBook=function(){ var a=window.SL_BUCH==="alm"; return {name:a?"Slayers Almanac":"Slayers – Grundbuch", open:function(){ openBook(a?"alm":"core",1); }, books:[{name:"Grundbuch",sub:"Slayers Corebook (EN)",open:function(){openBook("core",1);}},{name:"Almanach",sub:"Slayers Almanac (EN)",open:function(){openBook("alm",1);}}]}; };</script>
+<script src="../shared/seitenleiste.js"></script>
+</body>
+</html>

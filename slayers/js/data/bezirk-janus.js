@@ -1,0 +1,38 @@
+// Slayers Almanach – Bezirk Janus (Almanach S. 27–30, Angela Lemus-Mogrovejo)
+window.SL = window.SL || {};
+SL.bezirke = SL.bezirke || {};
+SL.monster = SL.monster || [];
+
+SL.bezirke["janus"] = {
+  name: "Janus", buch: "alm", s: 27, autor: "Angela Lemus-Mogrovejo",
+  motto: "",
+  einleitung: "<p>Janus trägt den Namen der römischen Gottheit der Türen, Anfänge und Übergänge – ein passender Name für einen Bezirk, der endlos neue Grundrisse durchläuft. Alles an Janus ist eine Mischung aus Gegensätzen: uralte, hoch aufragende Bauwerke in Vierteln, die über Nacht entstehen und wieder verschwinden. Gotische Häuser, überwuchert von leuchtend lavendelfarbenen Blüten und blutroten Rosen. Ganz gleich, ob du einen Neuanfang suchst oder lange begrabene Geheimnisse aus der Vergangenheit der Stadt – Janus hat dir etwas zu bieten. Hoffe nur, dass du nicht zusammen mit den Vierteln verschwindest.</p>",
+  orte: [
+    { nr: 1, name: "Busker’s Lane", text: "<p>Ein Viertel, das ausschließlich aus Musikern, Stadtbotanikern und Slayern im Ruhestand besteht. Sie bieten musikalisches Geleit an, dessen Lieder und örtlich gezogene Pflanzen Bestien abschrecken, die in die dichter besiedelten Gegenden von Janus vordringen wollen.</p>" },
+    { nr: 2, name: "Delver’s Row", text: "<p>Ein Viertel, das den Eingang zu den Katakomben bildet, die sich durch die unterirdischen Bereiche des Bezirks ziehen. Schatzsucher und Parkour-Begeisterte stellen einen Großteil der Bewohner, alle vereint in dem Wunsch, die Geheimnisse von Janus aufzudecken.</p>" },
+    { nr: 3, name: "Hall of Remembrance", text: "<p>Einer der wenigen Orte, die jede Fassung von Janus überdauert haben, die es je gab. Unter der Aufsicht der Scholars of Disappearance bewahrt dieses Gebäude frühere Grundrisse der Viertel, Karten zum Ausleihen und Notizen über sichere Zonen in Janus auf; außerdem unterstützt es Bewohner, die kürzlich ihr Zuhause verloren haben.</p>" },
+    { nr: 4, name: "Plume Plaza", text: "<p>Ein zentraler Platz, an dem einst ein Phönix gestorben sein und seine Lebenskraft über die Stadt verteilt haben soll. Braucht ein Bewohner nachts Schutz, findet er Zuflucht unter den kristallenen Flügeln der Phönixstatue, die hier steht.</p>" },
+    { nr: 5, name: "Neidy’s Coven", text: "<p>Ein geschäftiger, spontaner Freiluftmarkt unter dem Schutz einer örtlichen Arkanistin und Hexe. Ob du Fundstücke tauschen oder Hinweise für deine nächste Jagd suchst – Neidy führt dich zum richtigen Stand mit dem besten Essen.</p>" },
+    { nr: 6, name: "The Fleeting Robin", text: "<p>Ein Botenturm, in dem abgerichtete Rotkehlchen Nachrichten zwischen den verschiedenen Vierteln überbringen. Ganz gleich, wie weit die Rotkehlchen fliegen, sie kehren immer zur Spitze dieses hoch aufragenden, kristallenen Turms in der Mitte des Bezirks zurück.</p>" }
+  ],
+  reise: "<p>Verschwinden und Erneuerung bilden das Herz dessen, wie der Bezirk Janus funktioniert. Tatsächlich leben viele Bewohner bewusst im Übergang und bauen ständig um, um mit dem steten Wandel der Viertel besser zurechtzukommen. Da man so oft sein Zuhause verliert, ist das der vernünftigste Weg – und einer, der den Kreislauf des Lebens in Janus widerspiegelt.</p>" +
+    "<p>Die Vergänglichkeit von Janus betrifft nicht nur seine Viertel. Wenn Viertel verschwinden, verschwinden meist auch die Erinnerungen der Menschen an sie. Deshalb sind allerlei Bräuche entstanden, um das wenige festzuhalten, woran man sich von früheren Vierteln noch erinnert. Von Hütern des Wissens in alten Bibliotheken und Hexenzirkeln, die Straßenessen verkaufen, bis zu Katakombenforschern und wandernden Musikern, die alte Lieder nachspielen – alle tun ihr Bestes, die Vergangenheit festzuhalten.</p>" +
+    "<p>Weil Wohnorte so flüchtig sind, könnte man meinen, Beständigkeit sei in Janus kaum zu finden. Und bis zu einem gewissen Grad stimmt das auch. Oft fühlen sich Geschöpfe der Nacht von Orten angezogen, an denen viele Menschen zusammenkommen – als zöge sie das Leben selbst an. Die Menschen wiederum meiden es, sich allzu oft in Gruppen zu sammeln, aus Angst, einer nach dem anderen erwischt zu werden. Trotzdem versuchen die Bewohner, so viel Normalität zu schaffen, wie sie können. Vieh wird im Vorbeigehen gezogen und verkauft, Blumenbeete wachsen, wo immer man sie anlegt, und Gemeinschaftseinrichtungen entstehen, wann immer es möglich ist.</p>" +
+    "<p>Leben und Tod, Erinnerung und Verlust. Der Bezirk spiegelt stets seinen sagenhaften Ursprung als Sterbebett des Phönix wider, der sein Leben gab. Bete, wenn du den Bezirk besuchst, dass du weißt, ob du dein Ende oder deinen Neuanfang suchst. Sonst entscheidet der Bezirk für dich.</p>",
+  fraktionen: [
+    { name: "The Guild of Shadows", text: "<p>Die am längsten bestehende Slayer-Gilde in Janus. Geführt wird sie von Mara The First Shade; ihre Mitglieder sind auf Schleichwaffen und Überraschungsangriffe spezialisiert.</p>" },
+    { name: "The Scholars of Disappearance", text: "<p>Sie verwalten in der Hall of Remembrance alle geschichtlichen Unterlagen über Janus. Viele helfen gern Slayern, die bereit sind, anderen Bewohnern des Bezirks zu helfen.</p>" }
+  ],
+  nsc: [
+    { name: "Alisha Imam", rolle: "Söldnerin, Medusa", text: "<p>Eine örtliche Söldnerin und Medusa, die unter den Katakombenforschern von Delver’s Row arbeitet und geübt im Kampf mit zwei Säbeln ist. Ihr verräterisches Schlangenhaar verbirgt sie oft unter Umhang und Kapuze. Nicht aus Angst, jemanden zu versteinern, sondern aus Angst, darauf angesprochen zu werden.</p>" },
+    { name: "Lakshmi Veracea", rolle: "Gastgelehrte, Taktikerin", text: "<p>Sie ist derzeit Gastgelehrte an der Hall und kommt aus dem nahen Bezirk The Orchard. Eine weise, aber oft müde Taktikerin, die seit über 40 Jahren Slayer in Kampffragen unterweist, obwohl sie selbst keine Kämpferin ist.</p>" },
+    { name: "Mahdia the Gunslinger", rolle: "Slayer, Revolverheld", text: "<p>Ein erfahrener Slayer, der die Musiker von Busker’s Lane unterstützt. Gelegentlich arbeitet Mahdia mit Alisha zusammen, Mahdias (Ex-)Partnerin. Mahdias ernster, unerschütterlicher Glaube an das Gute im anderen hat Mahdia das Wohlwollen vieler Musiker in Janus eingebracht.</p>" },
+    { name: "Neidy Orellana", rolle: "Fremdenführerin, Hexe und Bäckerin", text: "<p>Sie leitet die örtlichen Tauschmärkte und ist dort als Fremdenführerin ansässig. Halb Hexe, halb Bäckerin, bietet sie Neuankömmlingen köstliche Mahlzeiten an – und verteilt Gerüchte genauso bereitwillig.</p>" }
+  ],
+  geruechte: [
+    "Einige der örtlichen Katakombenforscher haben Knochen entdeckt, die wie Vogelknochen aussehen und sich warm anfühlen. Jeder, der den Knochen ausgesetzt war, hatte Visionen von mehreren Generationen eines Menschen, der einst in Janus lebte. Ein Streich der Einheimischen – oder vielleicht die Überreste des Phönix, der die Stadt hervorgebracht hat?",
+    "Seit Kurzem berichten einige Musiker aus Busker’s Lane von Monstern, die auf beinahe menschliche Weise zu ihren Liedern tanzen. Jede Nacht zur selben Stunde erscheint eine Gruppe haariger, schattenhafter Kreaturen, die ihre Bewegungen aufeinander abzustimmen scheinen und auf das verlassene Haus eines einst verehrten Musikers deuten. Nur eine übertriebene Geschichte beim Trinken – oder steckt mehr dahinter?",
+    "In letzter Zeit sind einige neue Viertel entstanden, deren Gestaltung auffallend den Gefühlen der Kinder in benachbarten Gemeinden ähnelt. Noch beunruhigender: Je unglücklicher sich die Kinder mit der Zeit fühlen, desto verfallener werden die Viertel. Ein Zufall – oder steckt mehr hinter der Geschichte?"
+  ],
+  extra: []
+};

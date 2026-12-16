@@ -1,0 +1,35 @@
+window.SL = window.SL || {};
+SL.bezirke = SL.bezirke || {};
+SL.monster = SL.monster || [];
+
+SL.bezirke["ancients-arch"] = {
+  name: "Ancient’s Arch", buch: "alm", s: 7, autor: "Josh Hittie",
+  motto: "",
+  einleitung: "<p>Ancient’s Arch ist eine unmöglich große Brücke über einen breiten Fluss, der an der Grenze zu den Nachbarbezirken auftaucht und wieder verschwindet. Auf dieser Brücke liegt das lebendige, geschäftige Herz des gesamten Bezirks. Vor langer Zeit stießen die Menschen, die Ancient’s Arch ihr Zuhause nannten, an die Grenzen der Brücke – also bauten sie nach oben und nach unten. Türme aus Stein und Holz ragen in die Höhe. Darunter hängen Gebäude an einem Labyrinth aus Seilstegen. Die Flussufer sind ebenso alt wie Ancient’s Arch selbst: Schicht um Schicht steinerner Bauwerke, die in die trüben Tiefen des Flusses hinabstürzen.</p>",
+  orte: [
+    { nr: 1, name: "Underside", text: "<p>Das raue, wilde Spiegelbild der Oberfläche von Ancient’s Arch. Gebäude hängen an Seilen und Ketten oder sind an die gewaltigen Steinpfeiler der Brücke geschraubt, an denen sie wie Seepocken kleben.</p>" },
+    { nr: 2, name: "The Glass Hall", text: "<p>Ein gewaltiges, kathedralenartiges Gebäude im dicht bebauten Zentrum von Ancient’s Arch. Der gesamte Boden besteht aus Buntglas, durch das man tief hinab auf die rauschenden Wasser blickt.</p>" },
+    { nr: 3, name: "The Grand Bazaar", text: "<p>Der älteste Markt des Bezirks. Der Grand Bazaar ist ein hoch aufragendes, schiefes Gebäude, eingesponnen in ein allgegenwärtiges Gewirr aus Baugerüsten. Drinnen erwartet einen ein Labyrinth aus engen Läden und geschäftstüchtigen Händlern.</p>" },
+    { nr: 4, name: "The Riverbanks", text: "<p>Die eigentlichen Ufer des wilden Flusses, der den Bezirk durchschneidet, bestehen aus steil abfallenden Stufen uralter Steinbauten. Darin finden sich allerlei Winkel und Nischen, in denen Seltsames und Gefährliches lauern kann.</p>" },
+    { nr: 5, name: "The Flotilla", text: "<p>Eine Gemeinschaft im Dazwischen aus zusammengebundenen Booten, Kähnen und Schiffen. Halb sesshaft, halb auf der Durchreise – wer weiß schon, was man in der Flotilla findet.</p>" }
+  ],
+  reise: "<p>Ancient’s Arch ist ein riesiger, uralter und dicht besiedelter Bezirk der Stadt. Niemand weiß, wer ihn erbaut hat. Auf der Oberseite der Brücke bauten die Menschen in die Höhe: hohe Türme aus Holz und Stein, allesamt in leuchtenden Farben gestrichen. Wer ein scharfes Auge hat, kann an den Farben der einzelnen Gebäudeschichten die verschiedenen Zeitalter des Bezirks erkennen. Die ältesten Schichten sind in verblassenden, abblätternden erdigen Rot- und Orangetönen gestrichen, die nach oben in hellere Regenbogen-Pastelltöne übergehen, während die höchsten Punkte tiefblau und abendrot-gelb sind und beinahe mit dem Himmel verschmelzen. Viele dieser Türme beherbergen mehrere Wohnungen, Geschäfte oder andere Einrichtungen. Manche Gebäude erstrecken sich über mehrere Türme und Stockwerke, die ihrerseits durch Holzbrücken verbunden sind: kleine Echos von Ancient’s Arch. Das ständige Rauschen des Flusses tief unten wird von den Menschenmassen gedämpft, die zu jeder Stunde unterwegs sind.</p>"
+    + "<p>Unterhalb von Ancient’s Arch liegt das raue, wilde Underside. Hier hängen Gebäude am Bauch der Brücke, verbunden durch ein schwankendes Labyrinth aus Seilstegen. Andere Gebäude klammern sich an die gewaltigen Steinpfeiler der Brücke; halsbrecherische Treppen verbinden die beiden Hälften von Ancient’s Arch. Underside liegt buchstäblich im Schatten von Ancient’s Arch und damit in ewigem Dämmerlicht. Underside ist meist ruhiger und zurückhaltender als die Upperside (wie die Undersider sie nennen) – vielleicht gezügelt von der allgegenwärtigen Gefahr, in die Tiefen des Flusses zu stürzen.</p>"
+    + "<p>Ancient’s Arch verbindet zwei gegenüberliegende Flussufer, wie man sie in der Natur nirgends findet. Statt aus Sand, Schlamm und Lehm bestehen die Ufer aus unzähligen Schichten uralter Steinbauten, die senkrecht bis weit in die Tiefen des Wassers abfallen – eher wie die Mauern eines Kanals als wie ein Flussufer.</p>",
+  fraktionen: [
+    { name: "Angler’s Guild", text: "<p>Eine Vereinigung von Begeisterten für Wassermonster. Der Angler’s Guild geht es weit weniger darum, Wassermonster zu erlegen, als um den Nervenkitzel der Jagd. Die Gilde heuert Slayer an, die sie auf Ausflügen begleiten, an die sich selbst die verkrustetsten Kiemenjäger allein nicht heranwagen würden.</p>" },
+    { name: "Diving Guild", text: "<p>Eine Gruppe von Plünderern und Schrottsammlern, die die dunklen Winkel der endlosen, längst verlassenen Steinbauten erkunden, aus denen die Flussufer und die tiefsten Tiefen des Flusses bestehen. Die Geheimnisse ihrer Taucheranzüge und Taucherglocken hüten sie sorgsam, doch für gefährlichere Tauchgänge nehmen sie bekanntermaßen Slayer unter Vertrag.</p>" }
+  ],
+  nsc: [
+    { name: "The Night Heron", rolle: "Enoch Qev", text: "<p>Die Bewohner von Underside sehen im Night Heron eine Art inoffiziellen Anführer. Das Amt des Night Heron wird gewissermaßen durch Wahl vergeben; der derzeitige Amtsinhaber, Enoch Qev, ist besonders jung und unerprobt.</p>" },
+    { name: "Mal Silten", rolle: "", text: "<p>Manche nennen Mal zwielichtig, er selbst sieht sich lieber als unternehmerisch. Mal hat sich in den schwankenden oberen Stockwerken des Grand Bazaar eingerichtet, wo er seltene – und ganz und gar rechtmäßig erworbene – Waren anbietet, außerdem gefährliche Aufträge, vor denen die meisten Slayer zurückschrecken würden.</p>" },
+    { name: "Nerra Shale", rolle: "", text: "<p>Die geheimnisvolle Gönnerschaft hinter dem Bau der Glass Hall. Manche sagen, Nerra Shales immenser Reichtum stamme aus verfluchten Schätzen, die aus den Tiefen der Flussufer geplündert wurden. Im Turm, in dem Nerra Shale residiert, sollen bösartige Geister umgehen.</p>" },
+    { name: "Captain-Mayor Val Torrent", rolle: "", text: "<p>Die Anführerin der Flotilla. Sie setzt ihre rohe Ausstrahlung und körperliche Stärke ein, um dafür zu sorgen, dass die Flotilla über Wasser bleibt. Wenn sie es allein nicht schafft, heuert sie Slayer an, um ihre schwimmende Gemeinschaft von gefährlichen Wassermonstern zu befreien.</p>" }
+  ],
+  geruechte: [
+    "Seit einigen Wochen erschüttern Beben die Fundamente von Ancient’s Arch und haben bereits mehrere ältere Gebäude zum Einsturz gebracht. Besonders die Menschen in Underside fürchten, dass das nächste große Beben ihre Gemeinschaft in den Fluss stürzen lässt. Etwas regt sich in der Tiefe, und die Slayer müssen herausfinden, was es ist – bevor der ganze Bezirk versinkt.",
+    "Die Angler’s Guild veranstaltet ihr alljährliches God-Fish Angler’s Tourney. Zu gewinnen gibt es Ruhm, Geld und außerdem die Gelegenheit, sich mit einigen der aufregendsten und gefährlichsten Flussmonster zu messen.",
+    "Ein Bergungstrupp wird vermisst, und die Diving Guild wird langsam verzweifelt. Unten im dunklen, schlammigen Wasser des Flusses muss etwas geschehen sein, und die Gilde will wissen, was."
+  ],
+  extra: []
+};

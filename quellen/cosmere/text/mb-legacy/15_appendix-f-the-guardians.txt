@@ -1,0 +1,404 @@
+
+=== S. 262 (PDF 265) ===
+T
+
+his appendix provides information on
+the Guardians organization featured in the
+Mistborn Legacy adventure (see “Organizations”
+in chapter 8 of the Mistborn Handbook). The Guardians
+are a secret society dedicated to protecting the Eternity
+Spike and opposing the Gilded Few—a mission spanning the centuries.
+Organizational Priority
+
+The Guardians initially formed in the wake of the
+labor negotiations at Kandor Construction in the year
+1024 FE, when the Era 1 party’s trusted NPCs became
+involved in opposing the Gilded Few. The primary
+purpose of the Guardians organization is always to
+protect and preserve the Vault Map across the eras—
+and with it, the Eternity Spike.
+However, the Guardians’ core philosophy and values
+are determined by the Era 1 PCs’ choices in chapter 3.
+Each possible Kandor Construction leader (Kandor,
+Bezryl, or Cynwise) has their own lasting impact on the
+organization’s future path and priorities. As the vault’s
+project supervisor and (usually) the first protector
+of the Vault Map, this NPC becomes an influential
+leader within the Guardians. Era 1 PCs who survived
+the Battle of Luthadel may also become fundamental
+to founding the Guardians; the players can learn
+about this from Merid (or Wynn) if the Era 2 PCs
+are inducted into the Guardians.
+The full name of the Guardians organization reflects
+the priorities of its founders: either the Guardians of
+Industry, the Guardians of Wisdom, or the Guardians
+of Labor. Each offers different membership benefits,
+and any organization goals the Guardians assign the
+Era 2 PCs should align with this priority.
+
+Organization Scale
+
+The Guardians organization starts at scale 1. The
+organization’s scale then adjusts in response to the
+PCs’ actions during the adventure. The following
+events affect the scale of the Guardians organization:
+
+◆If the PCs successfully completed “Red Dawn in
+
+Luthadel” in chapter 4, increase the scale by 1.
+
+◆If the PCs secured the Unity Medal (and didn’t take
+
+Bayron’s deal) in chapter 7, increase the scale by 1.
+
+◆If Merid died, decrease the scale by 1 (to a
+
+minimum of 1).
+
+The above determines the organization’s scale (a
+possible value of 1–3), which can change throughout
+the adventure.
+Guardians of Industry
+
+If the party chose Kandor, the Guardians prioritize
+merchant skaa in the years to come. They hate the
+nobility, but they’re hierarchical and pragmatic,
+ignoring the plight of the less fortunate.
+
+Return on Investment
+As an organization of merchants, the Guardians
+can provide interest-free loans to the party. Taking
+out a loan requires one day of downtime, the money
+is typically due back within a month, and only one
+loan can be made at a time.
+In addition, if a PC uses three days of downtime in
+any major city, they can locate a Guardians-affiliated
+merchant for a particular type of good (guns, musical
+instruments, metallurgist supplies, etc.), who sells to
+the PCs at a discount.
+
+Guardians of Industry Benefits
+
+Scale
+Loan
+Store Discount
+
+1
+Up to 500 boxings
+5%
+
+2
+Up to 1,000 boxings
+10%
+
+3
+Up to 2,000 boxings
+20%
+
+4+
+Up to 4,000 boxings
+30%
+
+Appendix F
+
+The Guardians
+
+=== S. 263 (PDF 266) ===
+Guardians of Wisdom
+
+If the party chose Bezryl, the Guardians prioritize
+information, historical context, and coalition building.
+They’re level-headed and knowledgeable, but bureaucratic and slow to act.
+
+We Can Find Out
+The organization can find the answer to any one question, if it was ever recorded at any point in Scadrial’s
+history. The GM determines how long getting this information takes, but obscure information should generally
+take days, while esoteric information takes weeks.
+
+Guardians of Wisdom Benefits
+
+Scale
+Knowledge Obscurity
+Additional Effects
+
+1
+Specialized, dense,
+or academic.
+
+—
+
+2
+Hidden or lost knowledge
+(low importance or lost
+on accident).
+
+Knowledge is enough to
+progress a related PC goal
+by 1.
+
+3
+Hidden knowledge (high
+importance, or hidden by
+powerful people).
+
+Knowledge is enough to
+progress a related PC goal
+by 2.
+
+4+
+Knowledge only ever
+recorded once in all
+of history.
+
+The organization can
+research 2 questions
+at once.
+
+Guardians of Labor
+
+If the party chose Cynwise and the workers, the
+Guardians take a collective, decentralized approach.
+Agile and adaptive, they favor retaliation, disruption,
+and anonymity.
+
+Common Cause
+The Guardians have agents placed among laborers,
+service workers, and mercenaries. During downtime,
+the PCs can approach the Guardians to identify agents
+who have infiltrated the ranks of an enemy organization
+(such as the Gilded Few). During a subsequent scene
+involving that organization, the specified number of
+NPCs surrender or withdraw, rather than opposing
+the party.
+
+Guardians of Labor Benefits
+
+Scale
+Effect
+
+1
+One minion
+
+2
+Two minions or one rival
+
+3
+Four minions or two rivals
+
+4+
+Up to six minions or three rivals
+
+DEANDRA SCICLUNA & LOGAN FELICIANO
+
+=== S. 264 (PDF 267) ===
+Acknowledgments
+
+We offer our sincere gratitude to those who braved the Scadrian mists and dedicated hours of playtesting
+
+time to Mistborn Legacy. Your names are written in steel, your legacy never forgotten…
+
+Survivors
+
+Zion Acosta, Ryann Allen, Zachary Anderson, Queila
+
+Leandra R. S. de Araújo, Nikki Ashton, Rex Becquet, Porter
+Biehler, Maximilian Boerner, Martin Starcke Boysen,
+Merlin Cabanban, Andy Carter, Sharat Chinnapa, Kyryl
+Chuhaievskyi, Cormroc, Coincidence Cosplay, Jack Cragg,
+Sarit Bitnun (Cravb), Thomas Ranum Damsgaard, Benjiman
+Davis, Pratt Despain, Malthe Bøgelund Emtkjær, Faija, Irving
+“Moonbear” Faverman, Ivan Fedoryshyn, Cate Felt, George
+
+Frank, Darcy Galwey, Federico “meesayen” Giovagnoli,
+Jenna Gold, Kallun Grabowski, Joshua Harkey, Austin
+“Autumn” Harmon, Aaron Haslehurst, Tomás “Vulture”
+
+Heurtley, Carter “Nox” Jelacic, Leonardo Borges São José,
+Echo Kaczmarczyk, Lara Kastrounis, Anna King, Ryan
+Krueger, Christopher “Doc” Krulewicz, Sophie Lages, Adam
+Lane, Tyler Larson, Jacob LeFevre, C.J. Jhan Lewis, Leo
+Linning III, Dustin Long, Duncan Lowther, Olena Luzhanytsia,
+
+Anthony de Machado Magno, Greg Martin, Brandon McKeon,
+Jerika McKeon, Kenan Rhoton Meléndez, ModestCthu,
+
+Owen Morley, Lauren Munchel, Taylor Nelson, Scott Ogden,
+Agá Oliveira, Kyle Ontiveros, Wiktor “Wikoroo” Orzołek,
+Cheddar Penguin, Duncan Pickett, Sarah Pickett, Jeremy
+Porter, Prymal, Lusbbel Gabriel N. de Queiroz, Ariel Ravid,
+Kim Reddick, Fabiam Rocha, Blake Romrell, Chris Rowles,
+Mattia “Jiem” Di Sabatino, Timo Schmermbeck, Rasmus
+Borrisholt Schmidt, Julie Shepard, Ryan Shepard, Hannah
+Short, Logan Short, Tyler Shotwell, Rebecca Smith, Ryan
+Smith, Daniel Sorensen, Neil Sorensen, Pedro Henrique
+Santos Souza, Maximilian Starzinski, Sam Storstein, Landen
+Thomas, Beck Tippets, Case Tippets, Quinn Tippets, Davide
+“berserker” Trastulli, Seth Tye, Dylan VanderJagt, Spencer
+
+Watts, Kyle “Dorksider” Wilson, Preston “Aeinarr” Winters,
+Thryi “Aisha” Winters, Yuliia Yereshchenko, and Zankas.
+
+Mistborn
+
+Maxim Abbing, Toni Alves, Ashton Baker, Femke van
+Barneveld, Carlos Jurado Barrau, Mick Berghuis, Yannick
+Broeks, Daniel Buhler, Julian Crowe, Branden Day, R.J. Day,
+Ren Donor, Fran Núñez Gavira, DaKota Greer, Damon de
+Groot, Víctor Gutierrez, Mark Hoffman III, Jack Kimelman,
+
+Hidde de Kort, Jelte de Kort, Lorenzo Lingardo, Isa Llerena,
+Álvaro López, John Markham IV, JustASimpleBun (Rebecca),
+Borja Tersa Rico, Dean Springmeyer, MJ Stepanek, Heather
+Sweeney, and Sean Visser.
+
+Twinborn
+
+Agente_DM_OD7SLP, Daniel Álvarez, Aramis, Bangy,
+Laura Barrio, Ryan Beard, Melissa Bentz, Nick “McLovin”
+Best , Adam W. Betten, Robert M. Betten, Jacob Bosecker,
+Kallum Bowman, Geoff Breedlove, Andy Broom, Noah
+Butner, Francisco Javier Ruíz Caballero, Kevin “Vesik”
+Carter, Alexander Casey, Victor (Omegavic) Ceron, Shadow
+cgparmando, Jacob Chisholm, Chris, Cindy, Ben Coltman,
+Conor, Miguel Contreras-Cervantes, Terance Crosby, Dustin
+Dell, Maxwell Denson, Katharina Dubuis, Bryce Eggers,
+Nathan Eolin, Eric García Esteve, Sabrina Fay, Robert
+Ferguson, Brennan Filips, Noah Filips, Justin Finger, Madelyn
+Finger, Corey Flynn, Mario De La Torre García, Mario García,
+Marco (GestaltWeiss), Celeste Giglio, Glen, Nate Glenn, Luke
+Goddard, Jeb Hamel, Julia Harlow, Ian Harris, Nicklas Helton,
+Jessie “Wan” Hengy, Enda Heverin, Jack, Aiden James,
+
+Jeromy, Joel, Jonathan, Matthew Kasinger, James Kauffman,
+
+William Keaton, Blake Keller, Krazy Kev, Elnaha Ladrian,
+Tim Lam, Alejandro Martín Ledesma, Dax Levine, Alfonso
+
+Llano, Jesús López Martín, Riley McCune, Curtis McLaws,
+Aodhan O’ Meara, Michael Mobley, Cackling Moon, Brigham
+Moore, Raúl “Yusaso” Moreno, Jess Mumma, Jack Osborne,
+Silverixx Parkes, Mahogany Patterson, Ian Phillipchuk, Jo
+Rees, Sonja Reinke, Joshua Reminga, Amelia Remington, Iker
+Muñoz del Rio, Patricia del Rocío Nievas Rosado, SaturnLena,
+Jafr “Drop Loc” Shabazz, Raji “Rogi” Shareef, S. Gordon
+
+Shryock, Marcos Sierra, Toker Smith, Cameron Stewart,
+McKay Stewart, Matt Sweat, Andrew Swope, Noah M. Toney,
+Anthony Tran, Concana Vega, Michael Walton, Josh Wilcoski,
+Julia Worrell, and Troy Zweber.
+
+=== S. 265 (PDF 268) ===
+Mistings
+
+Deanna A, Adorafox, Abbas “Tingratty” Alazawi, Alt, Mace
+Amber, Michael Ansley, Mike Arena, Toni Ashera, Kaipo
+Bandalan, Steven Barrett, Baskin, Ben, Andrew Bengelink,
+Nathan Bengelink, Peri Berman, Binky, Brett Boor,
+Tyler “The Lookout” Bowen, Riley Broach, Laurel Brown,
+
+ChuckleCrusader, Jordan Clarke, Wyatt “Young Thaddeous”
+Cole, Andrew Collins, Austin Collins, Jonna Coombs, Osmar
+Cossio, Olivia Cure, Stephanie Cuson, Cinnamon D’Aubigny,
+Kairi D’aubigny, Teddy Dalik, Tyler Dalik, Carlos David, Dylan
+DeLay, Ozan Demir, Chris Diggins, Alex Drake, Aaron Dukes,
+Lisa Dukes, Eliécer, Collin “Chubypants” Erickson, Fallapede,
+CS Fielder, Megan Flynn, Vincent Flynn, Aaron Foley, Bryan
+J. Fox, Rita Francis, Steuart G, Aaron Gable, Douglas Gray,
+
+Elayne Grimhawk, Juan J Guevara, Andrew “Troublemaker”
+Harrison, Ash Heartwood, Dan Heartwood, Peter “Pedro”
+Henderson, Ned Hunter, Marc Jett, JLW, Ernie Jones,
+Donald Dyster Jr, Juanpa, Tom “Wolk” Judd, Kaitlyn,
+Kenwell, Mikah O Kilgore, KillerFudge, Catie Kjorlien, Tyler
+Kjorlien, Megan Koritnik-Wright, John Korsavidis, Natalie
+
+Korsavidis, Jonathan Kruyer, Justin Kunimune, Kate
+Kuzmeskus, LampCritic, Nathaniel Lau, Gerrit Lubbers-
+Whitney, LuckyJim, Austin Lynema, Gabe Lynema, Jacob
+Lynema, Justin “KentuckyFriedJedi” M, madzookeeper,
+Jordan Marquis, Stephen Martinis, Brian McDow, Patrick
+
+McGean, Mr. McGough, Mia, Thomas “Wizardhood2003”
+Miele, Jordi Jose Fragoza Millan, Lexy Moddle, Jen Moir,
+Kevin “Vesik” Carter’s Mom, Nicole Monroe, Caleb J.
+Castillo Morales, Nick, Karl Nilsson, Charles O’Brien, Ray
+Olsen, Jared Parker, Ian Paul, Kayleigh Paxton, Loghan
+Paylor, Pedro, Ian Peers, Andrew Perrone, Andrew Peterson,
+Phatbiscuit, Michael Pilgrim, Kayla Pressley, Apurva Raman,
+Raúl, Nivio “Punished Elder” Reese, Audrey S., Bryan
+Sawyer, Joseph Scalet, Luis “Banto” Segovia, Sara Shirley,
+Asher Silverman, Meowing Snail, Mike Suckau, Tallenvar,
+Diana Taylor, TGNiklaus, TheElfDruid, Chris Timmermans,
+Michael Trout, Morgan Tyrrell, Alan-Michael Tyrson, David
+Vol, Regina Walker, Mark Weldon, William, Nathan Woods,
+Caille Yothaprasert, and YourLocalTiredTruthwatcher.
+
+Gamma Readers
+To our keen-eyed gamma readers, we send our deepest appreciation for
+
+helping to safeguard this text against Ruin’s corruption.
+
+David Boor, Kevin “Vesik” Carter, Julian Crowe, Robert
+DeBroeck, Tera Freeman, Nathan Haworth, Adam Lane,
+LewsTherinTelescope, Quantum Ogre LLC, Rae M., Anthony
+“AJ” Maggio, Owen Morley, Lauren Munchel, Ene Nytch,
+
+Kyle Oppy, Wiktor “Wikoroo” Orzołek, Jack Osborne,
+Taylor “Neon” Randall, Mattia “Jiem” Di Sabatino, Erik
+
+Scerri, Giovanni Tavaniello, Zach “Rost” Tooker, and Kyle
+“Dorksider” Wilson.
+
+We create things to watch them grow, Ruin… To take
+pleasure in seeing that which we love become more than
+it was before. You said that you were invincible—that all
+
+things break apart. All things are Ruined. But there are
+things that fight against you—and the ironic part is, you
+
+can’t even understand those things. Love. Life. Growth.
+
+—VIN, the Ascendant Warrior
+
+=== S. 266 (PDF 269) ===
+
+
+=== S. 267 (PDF 270) ===
+g
+
+m
+
+k
+
+n
+
+roleplaying game
+
+cosmererpg.com
+
+Production Batch Number: LongPack.XXXXXX
+9 781966 528081
+
+54999>
+ISBN 978-1-966528-08-1
+
+$49.9
+
+What Legacy Will You Leave Behind?
+
+When the Final Empire falls, the Gilded Few rise. They seek the Eternity
+Spike, an artifact created to empower a new Lord Ruler. These events kick
+
+off an epic Mistborn® adventure for the Cosmere® Roleplaying Game,
+
+spanning two eras and two parties!
+
+In Era 1 (levels 1–6), characters will navigate ballroom intrigue, horrific
+secrets, and the Siege of Luthadel. Their choices echo across the centuries
+
+in Era 2, when a new party (levels 3–9) must complete a thrilling treasure
+
+hunt to thwart nefarious nobles!
+
+This adventure requires a copy of the Mistborn Handbook to play.
+[Symbole ohne Zeile: {REAKT} {FREI}]

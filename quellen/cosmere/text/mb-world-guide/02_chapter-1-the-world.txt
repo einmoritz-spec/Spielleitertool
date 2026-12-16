@@ -1,0 +1,1957 @@
+
+=== S. 7 (PDF 10) ===
+s a world suffused with the intent
+of the Shards of Ruin and Preservation,
+Scadrial has been shaped and reshaped
+throughout its tumultuous history. The planet was
+created as part of an uneasy deal between its Shards:
+By Ruin’s demand, he’d one day be able to destroy
+Scadrial. Nevertheless, Scadrial endured its time of
+ash under the all-powerful Lord Ruler, then it flourished with the Ascension of its new god Harmony.
+Eras of Scadrial
+
+From the coming of the Deepness to the remaking
+of the world by Harmony, Scadrial has changed
+substantially over the millennia. The world’s history
+is commonly classified into three eras, each of which
+is detailed in chapter 4:
+
+Classical Scadrial. The time before the Final
+
+Empire is shrouded in mystery and recorded only
+in the mythology of the Steel Ministry (the Lord
+Ruler’s church), and in the records of the Keepers
+(a secretive sect of historians).
+Era 1: The World of Ash. Encompassing the
+
+thousand-year reign of the Lord Ruler and his Final
+Empire, the World of Ash is an era of authoritarian
+control and rebellion. This time also includes the rise
+of the New Empire after the Lord Ruler’s fall. (Era 1
+includes the time period of the original Mistborn
+trilogy of novels.)
+Era 2: The Post-Catacendre World. Following
+
+Harmony’s remaking of the world in the Catacendre,
+Scadrial entered a period of freedom and innovation.
+This era is one of adventure and opportunity. (Era 2
+includes the time period of the Wax and Wayne series
+of Mistborn novels.)
+
+A
+
+Push and Pull
+
+Reflecting the Shards who created it, Scadrial is a world
+of contrasts and conflicts. When playing the Cosmere
+RPG on Scadrial, you might explore major themes like
+the following:
+
+Revolution. In Era 1, the Lord Ruler’s Final Empire is
+
+an oppressive and hierarchical state. As the nobility
+wields its power against the oppressed skaa, some
+skaa seek to seize a better place in the world. In
+Harmony’s world in Era 2, the rise of industry and
+capital has opened a chasm between the rich and
+poor that must be challenged.
+Intrigue. In Era 1, the nobles of the Final Empire are
+
+in constant conflict, vying for political and economic
+gain in a system that deliberately drives competition.
+Those who wish to secure their fortunes might
+build coalitions on the ballroom floor or battle with
+Allomancers on the rooftops of Luthadel. In Era 2,
+tensions rise between the cities of the Elendel Basin,
+and the political landscape is further complicated
+with a new factor: the Southern Scadrians. This
+remade world is a powder keg waiting to be exploited.
+
+Eras of Play
+
+Deciding when to set your Scadrial campaign is crucial, as
+it helps determine the genre and tone of the experience.
+When a section applies to a single era, this book often
+denotes that with a symbol:  Era 1  for Era 1, and  Era 2
+for Era 2.
+The Era 1 materials assume your campaign begins
+about one year before the death of the Lord Ruler. The
+Era 2 materials assume your campaign begins after the
+Set is revealed and before the Southern Scadrians unify.
+However, you can set a campaign at any point during
+Scadrial’s history, such as in the early years of the Final
+Empire or during Alendi’s conquests of Classical Scadrial.
+The novels reference earlier eras, but many details—such
+as dates, concepts, and specific events—have yet to be
+fully explored. If your players don’t mind working with
+fewer canonical details, a setting like this allows for
+considerable creative freedom.
+
+Chapter 1
+
+The World
+
+Opposite: The Ironspine Building
+and Tekiel Tower flank the canal
+
+between Elendel’s fourth and
+
+fifth octants.
+
+=== S. 8 (PDF 11) ===
+Cultures on Scadrial
+
+Several sapient species inhabit Scadrial, most notably
+humans, kandra, and koloss—and in Era 2, koloss-
+blooded as well. Chapter 2 details the cultures of
+these peoples.
+In Era 1, humans were culturally and socially split
+between the nobles, skaa, and Terris people. During this
+time, humans were genetically adapted to the ash-filled
+air and low-nutrition produce of Scadrial. In Era 2, all
+humans were considered either Northerners (those from
+the Elendel Basin) or Southerners (those who hail from
+a distant group of nations). Noble houses and the Terris
+were numbered among the Northerners, but nobody was
+considered skaa anymore.
+The secretive and reclusive kandra were created by
+the Lord Ruler. They can reshape their bodies, taking
+on the exact appearance of a body they consume. As
+such, they frequently acted as spies and infiltrators
+during Era 1.
+Also created by the Lord Ruler, the koloss of Era 1
+were a human-like people with deep blue skin only
+loosely attached to their muscles. Ranging in height
+from five to twelve feet, the Lord Ruler’s koloss armies
+were known for their brutality and were feared across
+the Final Empire.
+After the Catacendre, the koloss were reborn as
+an autonomous species with the ability to reproduce.
+People born with koloss ancestry are called koloss-
+blooded people.
+
+The Mists
+
+An inextricable feature of Scadrial, the mists flow
+across the landscape in the Physical Realm. They’re
+so connected to life on Scadrial that in the Cognitive
+Realm, the thoughts of Scadrians influence the Scadrian
+subastral to appear as constrained mists. Most Scadrians
+in Era 1 fear the mists, and they believe being caught
+outdoors at night invites attack by mistwraiths and
+monsters. However, for some people, the mists are
+enigmatic, even playful.
+
+Properties
+
+During the Final Empire, the mists rose every night,
+blanketing the land in a dense haze. They rarely entered
+buildings, and they were distinct from mundane fog or
+haze. Allomancers had a particularly close connection to
+the mists, which curled and twisted toward them as they
+burned metals.
+After the Catacendre, the mists still appeared, but
+they were transient and less widespread.
+Origin
+
+Comprised of the gaseous Investiture of the Shard
+Preservation, the mists have always been present on
+Scadrial. They’re one of the major means by which
+Preservation influences the world.
+In the years prior to the Lord Ruler’s Ascension,
+the mists thickened and were named the Deepness.
+During the Final Empire, most people believed that
+the Deepness was a single, monstrous creature, and
+that the Lord Ruler brought the mists to punish the
+people for opposing him. In truth, Preservation was
+using the mists to create Mistings—the earliest type of
+Allomancer—while Ruin was enhancing the mists to
+cause a catastrophe (see “The Deepness” in chapter 4).
+Cultural Impact
+
+During the Final Empire, people viewed the ever-
+present mists with suspicion. Most skaa refused to go
+out at night, fearing the mists—or lurking mistwraiths—
+would steal their souls. This superstition was stronger
+among rural communities, though still prevalent in
+cities. The nobility also tended to be uncomfortable
+around the mists, but most covered this with bravado.
+Conversely, skaa thieving crews inured themselves
+to their fears, as misty nights allowed them to act
+more freely.
+Meanwhile, the powerful Allomancers known as
+Mistborn claimed the mists as their own. They wore
+mistcloaks—dark garments cut into strips that flare
+around the wearer—as they prowled the nights and
+rooftops of the Final Empire.
+After the Catacendre, the mists were seen as the
+presence and attention of Harmony. The Church of the
+Survivor revered them, and criminals saw them as a
+convenient way to hide their clandestine activities.
+
+Other Cultures in Era 1
+
+When this chapter discusses Era 1, the information
+focuses on the Final Empire. Chapter 2 provides details
+on the burnlanders who lived at the empire’s edges
+and the Southern Scadrians who lived in the southern
+polar regions.
+
+=== S. 9 (PDF 12) ===
+Metallic Arts
+
+Investiture on Scadrial is manipulated using three
+Metallic Arts: Allomancy, Feruchemy, and Hemalurgy.
+Allomancy and Feruchemy are heritable, driving many
+of Scadrial’s class and cultural divides; a person with
+Allomantic or Feruchemical abilities is considered
+Metalborn. By contrast, Hemalurgy can be performed
+by anyone with the proper knowledge and materials, but
+only a few people understand this forbidden art.
+All three arts interact with sixteen pure metals and
+alloys, as well as with the rare God Metals. During
+the Final Empire, the commonly known metals were
+categorized into the four physical metals (iron, steel,
+tin, and pewter) and the four mental metals (zinc, brass,
+copper, and bronze). Two temporal metals (gold and
+electrum) and two enhancement metals (aluminum and
+duralumin) were less commonly known and understood;
+this led to metallurgists and Allomancers outside the
+Steel Ministry incorrectly pairing gold with atium (one
+of the God Metals) as temporal “higher metals.”
+
+After the Catacendre, the remaining temporal
+metals (cadmium and bendalloy) and the remaining
+enhancement metals (chromium and nicrosil) became
+commonly known.
+Beyond the information in the following sections,
+you can learn more about Scadrial’s metals and Metallic
+Arts in chapter 6 of the Mistborn Handbook.
+
+Allomancy
+
+Allomancy is the Metallic Art of Preservation, allowing
+Allomancers to draw power from Preservation’s Investiture. To access this power, an Allomancer usually burns
+a metal they’ve ingested, manifesting the corresponding
+Allomantic power; however, with the blessing of Preservation or Harmony, Allomancers can instead draw
+directly on the mists themselves.
+During the Final Empire, humans with noble heritage sometimes discovered they had Allomantic abilities
+after suffering severe pain or trauma—a difficult process
+called Snapping. After the Catacendre, Allomantic
+powers developed around puberty, with no traumatic
+experience required.
+
+Vin Steelpushes coins
+
+at a pursuer.
+
+=== S. 10 (PDF 13) ===
+Prevalence
+Allomancy was mostly unknown in Classical Scadrial,
+with only scattered Mistings who had little knowledge
+of their abilities. To combat Ruin’s rising influence,
+Preservation began using the mists to Snap new
+Mistings, each of whom could wield one Allomantic
+power. During this time, Snapping a Misting was even
+more difficult and traumatic than in later eras (where
+the concentration of Allomantic ancestry reduced
+the required trauma). Scadrians assumed these were
+malevolent attacks, thus sparking their fear of the mists.
+During the Final Empire, Allomancy was much
+more common among nobles than among skaa, and all
+skaa Allomancers had a noble in their recent ancestry.
+To maintain the social hierarchy, the Canton of Inquisition relentlessly tracked down and executed all known
+skaa Allomancers. As such, Allomancers became
+mythologized in skaa folk tales, and full Mistborn
+(who could wield all Allomantic powers) were all but
+unheard of among skaa.
+
+Classifications
+Allomantic metals and their powers can be classified
+as follows:
+
+Category. Allomancy recognizes four primary
+
+categories of metals: physical, mental, enhancement,
+and temporal. Additionally, there are several powerful
+and enigmatic God Metals. These five categories
+roughly indicate the type of effect produced by
+burning a metal of that category.
+External or Internal. Each Allomantic power is
+
+classified either as an internal metal (affecting its
+user) or an external metal (affecting the world around
+its user). The paired alloy of each pure metal typically
+has the same classification.
+Pulling or Pushing. Allomancers classify each pure
+
+metal’s effects as Pulling and the paired alloy’s effects
+as Pushing. Though these names originally described
+the Allomantic effects of iron and steel, they became
+standard terms for all metals.
+
+Main Allomantic Metals
+There are sixteen main Allomantic metals. The Mistborn of Era 1 could use all metals available to them,
+whereas Mistings of either era could only use one metal.
+Each metal’s classifications appear in italics, then the
+description summarizes the metal’s most commonly
+known Allomantic effects.
+
+Iron
+Physical, External, Pulling
+
+Iron is burned to Pull nearby metals
+toward the Allomancer. Iron Mistings are
+called Lurchers.
+
+Steel
+Physical, External, Pushing
+
+Steel is burned to Push nearby metals away
+from the Allomancer. Steel Mistings are called
+Coinshots.
+
+Tin
+Physical, Internal, Pulling
+
+Tin is burned to enhance the Allomancer’s
+senses. Tin Mistings are called Tineyes.
+
+Pewter
+Physical, Internal, Pushing
+
+Pewter is burned to enhance the Allomancer’s
+strength, agility, and endurance. Pewter
+Mistings are called Pewterarms or Thugs.
+
+Zinc
+Mental, External, Pulling
+
+Zinc is burned to enflame emotions in others.
+Zinc Mistings are called Rioters.
+
+Brass
+Mental, External, Pushing
+
+Brass is burned to dampen emotions in others.
+Brass Mistings are called Soothers.
+
+Copper
+Mental, Internal, Pulling
+
+Copper is burned to hide the use of Allomancy
+in an area around the Allomancer. Doing so
+also makes the Allomancer immune to the
+emotional Allomancy of zinc and brass. Copper
+Mistings are called Smokers or Copperclouds.
+
+Bronze
+Mental, Internal, Pushing
+
+Bronze is burned to detect the use of Allomancy—and with sufficient skill, to sense
+different pulses from different categories of
+metal. Bronze Mistings are called Seekers.
+
+Cadmium
+Temporal, External, Pulling
+
+Cadmium is burned to create a bubble of
+slowed time around the Allomancer. Cadmium
+Mistings are called Pulsers. Cadmium wasn’t
+produced until Era 2.
+
+=== S. 11 (PDF 14) ===
+God Metals
+The following metals are important to the Metallic
+Arts, but they don’t fit into the standard classifications.
+Instead, each of these God Metals is either a Shard’s
+Investiture in physical form—sometimes called their
+body—or an alloy of such a metal.
+
+Atium
+The God Metal of Ruin, atium was of
+incomparable importance in the Final Empire
+as an Allomantic metal. Since burning it
+allows an Allomancer to see shadows of others’
+immediate futures—and to intuitively process
+and react to those potential futures—an
+Allomancer burning atium generally can’t be
+defeated except by another Allomancer burning
+atium. Atium Mistings are called Seers.
+In Era 1, most Scadrians were unaware of
+atium’s true nature and of how it was produced
+(see “Pits of Hathsin” in chapter 6). They
+simply believed it was a powerful but mundane
+metal that was traded by the Lord Ruler and
+the noble houses. The power of a noble house
+was often measured by its number of Mistborn
+and its atium reserves. In Era 2, atium was
+no longer produced.
+
+Lerasium
+The God Metal of Preservation, lerasium is
+exceedingly rare. With the necessary preparations, any person in the cosmere can burn
+lerasium—and in so doing, become a Mistborn.
+
+Malatium
+An alloy of atium and gold, malatium reveals
+shadowy projections of who someone else
+could’ve been if they’d made other past choices.
+Malatium Mistings are called Diviners. In the
+closing days of the Final Empire, malatium
+was known as the Eleventh Metal. In Era 2,
+malatium was no longer produced.
+
+Harmonium/Ettmetal
+The God Metal of Harmony, harmonium was
+known as ettmetal by the Southern Scadrians
+of Era 2. Harmonium is dangerously reactive
+with water, and its Allomantic uses are as yet
+unknown. (See “Invested Technologies” later
+in this chapter.)
+
+Bendalloy
+Temporal, External, Pushing
+
+Bendalloy is burned to create a bubble of quickened time around the Allomancer. Bendalloy
+Mistings are called Sliders. Bendalloy wasn’t
+produced until Era 2.
+
+Gold
+Temporal, Internal, Pulling
+
+Gold is burned to reveal shadowy projections
+of who the Allomancer might’ve been if they’d
+made other choices in their past. Gold Mistings
+are called Augurs. The Steel Ministry hid the
+existence of gold Mistings for most of Era 1,
+though full Mistborn regularly burned gold.
+
+Electrum
+Temporal, Internal, Pushing
+
+Electrum is burned to reveal shadowy projections of what the Allomancer might do in the
+immediate future. Electrum Mistings are called
+Oracles. The Steel Ministry suppressed knowledge of electrum for most of Era 1.
+Chromium
+Enhancement, External, Pulling
+
+Chromium is burned to drain the Allomantic
+reserves of someone the Allomancer touches.
+Chromium Mistings are called Leechers.
+Chromium wasn’t produced until Era 2.
+
+Nicrosil
+Enhancement, External, Pushing
+
+Nicrosil is burned to expend the Allomantic
+reserves of someone the Allomancer touches,
+manifesting the target’s power in an explosive
+burst. Nicrosil Mistings are called Nicrobursts.
+Nicrosil wasn’t produced until Era 2.
+
+Aluminum
+Enhancement, Internal, Pulling
+
+Aluminum is burned to empty all of the Allomancer’s own Allomantic reserves. Aluminum
+Mistings are called Aluminum Gnats. The Steel
+Ministry suppressed knowledge of aluminum
+for most of Era 1.
+
+Duralumin
+Enhancement, Internal, Pushing
+
+Duralumin is burned to expend the Allomancer’s own Allomantic reserves, manifesting
+their power in an explosive burst. Duralumin
+Mistings are called Duralumin Gnats. Duralumin’s Allomantic properties were unknown
+for most of Era 1.
+
+On the next spread: The Table
+of Allomantic Metals organizes
+
+Allomantic metals by their
+
+classifications.
+
+=== S. 12 (PDF 15) ===
+Table of Allom
+
+Aluminum
+z
+Aluminum Gnat
+Empties all of the
+Allomancer’s own
+Allomantic reserves.
+
+Chromium
+w
+Leecher
+Drains some of the
+Allomantic reserves of
+a target the Allomancer
+touches.
+
+Steel
+2
+Coinshot
+Pushes nearby
+metals away from
+the Allomancer.
+
+Duralumin
+s
+Duralumin Gnat
+Expends some of the
+Allomancer’s Allomantic
+reserves in an explosive
+burst.
+
+Pewter
+4
+Pewterarm ( Thug)
+Enhances the
+Allomancer’s strength,
+agility, and endurance.
+
+Nicrosil
+y
+Nicroburst
+Expends some of a
+target’s Allomantic
+reserves in an explosive
+burst.
+
+Key
+
+Enhancement
+
+Physical
+
+Iron
+1
+Lurcher
+Pulls nearby metals
+toward the
+Allomancer.
+
+Tin
+3
+Tineye
+
+Enhances the
+Allomancer’s senses.
+
+=== S. 13 (PDF 16) ===
+mantic Metals
+
+Gold
+m
+Augur
+Reveals projections
+of who the Allomancer
+might’ve been if they’d
+made other choices.
+
+Zinc
+5
+Rioter
+Enflames emotions in
+others.
+
+Lerasium
+a
+After necessary
+preparations, turns any
+person into a Mistborn.
+
+Cadmium
+G
+Pulser
+Creates a bubble of
+slowed time around the
+Allomancer.
+
+Copper
+7
+Smoker
+Hides the use of
+Allomancy in an area
+around the Allomancer.
+
+Electrum
+n
+Oracle
+Reveals projections of
+what the Allomancer
+might do in the
+immediate future.
+
+Brass
+6
+Soother
+Dampens emotions in
+others.
+
+Atium
+v
+Seer
+Reveals shadows of
+others’ immediate
+futures.
+
+Bendalloy
+k
+Slider
+Creates a bubble of
+quickened time around
+the Allomancer.
+
+Bronze
+8
+Seeker
+Detects the use of
+Allomancy.
+
+God Metals
+
+Temporal
+
+Mental
+
+BORN™
+
+=== S. 14 (PDF 17) ===
+Feruchemy
+
+Feruchemy is a Metallic Art of balance, belonging to
+both Preservation and Ruin. Unable to create or destroy
+power, Feruchemists instead store their own reserves of
+power in metalminds, then tap that power later—and
+in so doing, maintain the balance of power.
+In both Classical Scadrial and the Final Empire,
+Feruchemy was found only among the Terris people.
+The Lord Ruler spent centuries attempting to control
+Feruchemy by subjugating the Terris and trying to
+remove their Feruchemical abilities through strictly
+controlled reproduction. Nevertheless, Feruchemical
+heritage was kept alive by the secretive Keepers.
+
+Classifications
+Feruchemical powers are commonly classified into four
+categories: physical, cognitive, spiritual, and hybrid.
+Each includes four metals (two pure metals and their
+alloys). Additionally, there are several powerful and
+enigmatic God Metals; this section introduces the
+best known of these, atium.
+
+Feruchemical Metals
+There are sixteen Feruchemical metals, each allowing
+a Feruchemist to store a different attribute. The full
+Feruchemists of Era 1 could access all sixteen metals;
+in Era 2, they were replaced with Ferrings who could
+only access one.
+Each metal’s category appears in italics, then the
+description summarizes the metal’s most commonly
+known Feruchemical effects.
+
+Iron
+Physical
+
+Iron is used to store weight.
+Iron Ferrings are called Skimmers.
+
+Steel
+Physical
+
+Steel is used to store physical speed.
+Steel Ferrings are called Steelrunners.
+Tin
+Physical
+
+Tin is used to store senses.
+Each tinmind can only store one type of sense.
+Tin Ferrings are called Windwhisperers.
+
+Pewter
+Physical
+
+Pewter is used to store strength.
+Pewter Ferrings are called Brutes.
+Zinc
+Cognitive
+
+Zinc is used to store mental speed.
+Zinc Ferrings are called Sparkers.
+Brass
+Cognitive
+
+Brass is used to store warmth.
+Brass Ferrings are called Firesouls.
+
+Copper
+Cognitive
+
+Copper is used to store memories.
+Copper Ferrings are called Archivists.
+
+Bronze
+Cognitive
+
+Bronze is used to store wakefulness.
+Bronze Ferrings are called Sentries.
+
+Sazed’s Metalminds.
+
+=== S. 15 (PDF 18) ===
+Twinborn
+
+In Era 2, some very rare individuals with mixed
+heritage are born with both an Allomantic power and
+a Feruchemical power. These Metalborn are called
+Twinborn. There are 256 possible combinations of
+Twinborn; if both of a Twinborn’s abilities use the same
+metal, they’re called a Compounder. These powerful
+Twinborn can use their Allomancy to Compound—to
+fuel—their Feruchemy, achieving near-infinite
+Feruchemical reserves.
+
+Cadmium
+Hybrid
+
+Cadmium is used to store breath.
+Cadmium Ferrings are called Gaspers.
+Cadmium wasn’t produced until Era 2.
+
+Bendalloy
+Hybrid
+
+Bendalloy is used to store sustenance.
+Bendalloy Ferrings are called Subsumers.
+Bendalloy wasn’t produced until Era 2.
+
+Gold
+Hybrid
+
+Gold is used to store health.
+Gold Ferrings are called Bloodmakers.
+
+Electrum
+Hybrid
+
+Electrum is used to store determination.
+Electrum Ferrings are called Pinnacles.
+The Steel Ministry suppressed knowledge
+of electrum for most of Era 1.
+
+Chromium
+Spiritual
+
+Chromium is used to store Fortune.
+Chromium Ferrings are called Spinners.
+Chromium wasn’t produced until Era 2.
+
+Nicrosil
+Spiritual
+
+Nicrosil is used to store Investiture.
+Nicrosil Ferrings are called Soulbearers.
+Nicrosil wasn’t produced until Era 2.
+
+Aluminum
+Spiritual
+
+Aluminum is used to store Identity.
+Aluminum Ferrings are called Trueselves.
+The Steel Ministry suppressed knowledge of
+aluminum for most of Era 1.
+
+Duralumin
+Spiritual
+
+Duralumin is used to store Connection.
+Duralumin Ferrings are called Connectors.
+Duralumin’s Feruchemical properties were
+unknown for most of Era 1.
+
+Atium
+God
+
+In Feruchemy, atium is used to store youth.
+Atium was no longer produced after Era 1.
+To learn more about this prized metal, see
+the earlier “God Metals” section.
+
+Further Secrets of the Metals
+
+Atium, as it was called in the Final Empire, wasn’t actually
+the pure God Metal of Ruin. All atium in the Final Empire
+was the result of a natural process that tainted the God
+Metal with electrum at the Pits of Hathsin. This alloy of
+atium and electrum produced the effects historically
+associated with the metal: seeing atium shadows and
+storing youth. Like harmonium, the Metallic Arts uses of
+pure atium are as yet unknown.
+As the Final Empire crumbled and the people moved
+forward into an industrial age, Scadrians revised their
+previous understanding of ten metals to encompass new
+discoveries—but the updated table of sixteen remained
+an imperfect creation of scholars seeking to understand
+the Metallic Arts and the cosmere. These tools don’t
+reveal the whole truth, but throughout the centuries,
+the assumptions based on them have been used to
+convey meaning, such as when Preservation used the
+number sixteen as a message to Scadrians before the
+Catacendre.
+
+on the next spread: the Table
+
+of Feruchemical Metals
+organizes Feruchemical metals
+
+by their classifications.
+[Symbole ohne Zeile: {A1}]
+
+=== S. 16 (PDF 19) ===
+In Feruchemy, each metal acts as
+a medium through which the practitioner’s
+
+abilities are shuttled through time:
+Invest that metal on one day, withdraw
+
+the power on another day.
+
+Table of Feruch
+
+Iron
+Skimmer
+Stores weight.
+
+Chromium
+Spinner
+Stores fortune.
+
+Steel
+Steelrunner
+Stores physical
+speed.
+
+Nicrosil
+Soulbearer
+Stores Investiture.
+
+Physical
+
+Spiritual
+
+Feruchemy
+
+Tin
+
+Windwhisperer
+Stores senses.
+
+Pewter
+Brute
+Stores physical
+strength.
+
+Aluminum
+Trueself
+
+Stores Identity.
+
+Duralumin
+Connector
+Stores Connection.
+[Symbole ohne Zeile: {A1}]
+
+=== S. 17 (PDF 20) ===
+Atium
+
+Lerasium
+
+It’s theorized that if one could construct
+metalminds using a God Metal’s alloy, other
+
+abilities could be discovered.
+
+hemical Metals
+
+Cognitive
+
+Hybrid
+
+God Metals
+
+Zinc
+Sparker
+Stores mental
+speed.
+
+Cadmium
+Gasper
+Stores breath.
+
+Brass
+Firesoul
+Stores warmth.
+
+Bendalloy
+Subsumer
+Stores sustenance.
+
+Copper
+Archivist
+Stores memories.
+
+Bronze
+Sentry
+Stores wakefulness.
+
+Gold
+Bloodmaker
+Stores health.
+
+Electrum
+Pinnacle
+Stores determination.
+
+BORN™
+
+=== S. 18 (PDF 21) ===
+Chromium
+
+Might steal
+
+destiny.
+
+Iron
+Steals strength.
+
+Nicrosil
+
+Steals
+Investiture.
+
+Steel
+Steals physical
+
+Allomantic
+
+powers.
+
+Ta
+
+Physical
+
+Spiritual
+
+Steel linchpins are used
+to avoid the potential deadly
+
+side effects of bestowing
+
+four or more spikes.
+
+There are hundreds of
+Hemalurgic bind points on
+the human body. This chart
+concerns itself with the making
+
+of Steel Inquisitors.
+
+Hemalurgy
+
+The least known of Scadrial’s Metallic Arts belongs to
+Ruin. The practice of Hemalurgy is one of destruction,
+pain, and cruelty, and in almost all cases requires
+great sacrifice and suffering to function. The power’s
+focus is on metallic spikes; when precisely placed by
+a Hemalurgist and driven into flesh, they siphon a
+fragment of power from the victim (generally losing
+some power in the process). That stolen power can then
+be granted to another creature by driving the spike
+into them. This granted power can unlock access to
+Allomantic or Feruchemical abilities, or it can mutate
+the bearer of the Hemalurgic spike.
+
+Applications
+The result of applying a Hemalurgic spike depends
+on the metal used, the placement of those spikes,
+and the abilities of the people victimized. The most
+common results include the following:
+
+Hemalurgic Creatures. By precisely placing spikes,
+
+a Hemalurgist can reshape creatures into new forms.
+Control. Hemalurgic creatures with more than
+
+one spike can be directly controlled by Ruin or
+Harmony—or by a sufficiently powerful Soother
+or Rioter. Ruin and Harmony can even control
+humans who have four or more spikes.
+Theft of Power. By driving a spike through the heart
+
+of an Allomancer or Feruchemist, one of their powers
+can be transferred to the spike’s final recipient.
+The amount of power lost in the transfer varies,
+depending on the purity of the metal spikes and
+the time they remain outside a body.
+Voices of Gods. Ruin and Harmony can speak into
+
+the mind of someone pierced by at least one spike.
+
+Spiritwebs and Hemalurgy
+
+Every person in the cosmere has a spiritweb—a network
+of interwoven Connections and Investiture that forms
+their soul and other aspects of their non-physical self.
+In practices such as Hemalurgy, the recipient’s spiritweb
+is damaged by an Invested spike, and new Investiture is
+added to their spiritweb.
+
+Steel Inquisitors were made with
+
+the two archetypal eye-spikes,
+the hidden linchpin spike, and five
+
+or more additional spikes.
+
+=== S. 19 (PDF 22) ===
+Gold
+Steals hybrid
+Feruchemical
+
+powers.
+
+Copper
+
+Steals mental
+fortitude, memory,
+
+and intelligence.
+
+Atium
+
+Steals any power.
+
+Must be refined.
+
+Lerasium
+
+Steals
+all abilities.
+
+Bendalloy
+Steals spiritual
+
+Feruchemical
+
+powers.
+
+Brass
+Steals cognitive
+
+Feruchemical
+
+powers.
+
+Aluminum
+
+Removes
+all powers.
+
+Tin
+Steals senses.
+
+Duralumin
+
+Steals
+Connection/
+
+Identity.
+
+Pewter
+Steals physical
+
+Feruchemical
+
+powers.
+
+Cadmium
+Steals temporal
+
+Allomantic
+
+powers.
+
+Zinc
+Steals
+emotional
+
+fortitude.
+
+Electrum
+Steals enhancement Allomantic
+
+powers.
+
+Bronze
+
+Steals mental
+Allomantic powers.
+
+able of Hemalurgic Metals
+
+MISTBORN™
+
+Mental
+
+God Metals
+
+Temporal
+
+=== S. 20 (PDF 23) ===
+Practitioners
+Throughout Scadrial’s history, there have only been a
+few practitioners of Hemalurgy. Under the influence of
+Ruin, the Lord Ruler came to understand Hemalurgic
+theory during his Ascension. His experiments typified
+his ruinous policies, leading to the creation of kandra,
+koloss, and Steel Inquisitors. This knowledge of
+Hemalurgic experiments was then entrusted only
+to the Inquisitors.
+In Era 2, the study of Hemalurgy has survived
+in the hands of the Set (described in chapter 5). This
+organization, which has ambitious and tyrannical goals,
+has used Hemalurgy to grant powers to their members
+and create horrifying abominations.
+Before the Empire
+
+Before the rise of the Lord Ruler, Scadrial was a verdant
+and flourishing world, enjoying blue skies and a yellow
+sun. Many of its nations industrialized, achieving a
+relatively advanced scientific understanding. Though
+these advances were lost under the Final Empire
+and remained unmatched until centuries after the
+Catacendre, the influence of Classical Scadrial was
+felt long after its fall. For more details, see “Classical
+Scadrial” in chapter 4.
+In the classical era, Terris Feruchemists were
+numerous, though their abilities weren’t widely understood. Mistings were all but unknown, and there were
+no Mistborn.
+
+Secrets of Ascension
+
+Setting the stage for the classical world’s end and the
+reign of the Lord Ruler, a long-prophesied Hero of Ages
+rose in the powerful kingdom of Khlennium.
+Using the power at the Well of Ascension, the Lord
+Ruler moved the planet closer to the sun to burn away
+the mists. When this raised the temperature of the
+planet, he created the Ashmounts to protect from the
+resulting heat. Then he modified the people, flora, and
+fauna in the Final Empire so they could survive the new
+ecology. The specifics of these events were kept secret
+until the years before the Catacendre.
+For more details on the Lord Ruler’s rise to power,
+see “Ascension of the Lord Ruler” in chapter 4, and to
+learn more about him as a religious figure, see “The
+Lord Ruler” in chapter 3.
+
+The Lord Ruler’s World  Era 1
+
+Comprising the thousand years between the Lord
+Ruler’s rise and Harmony’s remaking of Scadrial,
+the World of Ash was dominated by the Final Empire.
+This section presents general information about the
+World of Ash; see chapter 4 for details on specific
+historical events during Era 1.
+
+Hierarchy and Oppression
+
+The Lord Ruler’s control of Scadrial was complete.
+To reward his allies and entrench his own prejudices,
+he established a system of oppressive hierarchy that
+lasted for a thousand years.
+
+Nobility
+The noble class of the Final Empire was rich and
+politically powerful. Nobles were descended from the
+Lord Ruler’s supporters, whom he made the original
+Mistborn. As such, nobles were much more likely
+than skaa to possess Allomantic abilities.
+
+Skaa
+Poor and downtrodden, the skaa were forced into
+backbreaking labor such as factory work, mining,
+or food production. Most enslaved skaa were
+bound to the land and nobility, unable to choose
+how and where to live their lives. A rare few skaa
+managed to earn riches as merchants or crafters,
+but only in tightly controlled roles or in the Outer
+Dominances far from Luthadel regulation.
+
+Terris
+The Lord Ruler brutally subjugated the Terris
+people for reasons unknown to many. Most Terris
+were forced to live apart from the rest of the Final
+Empire in the Terris Dominance, where their
+population was strictly managed in the Lord
+Ruler’s breeding programs. A select few were forced
+into a life of servitude for the nobility as Terris
+stewards. Despite the Lord Ruler’s best efforts, the
+Keepers—a scholarly sect of Feruchemists—worked
+in secret to maintain the histories and knowledge
+of the world that came before.
+
+Imperial Bureaucracy
+
+Religion in the Final Empire was inextricably tied
+to the imperial bureaucracy, existing entirely to
+govern and control Scadrial in the Lord Ruler’s
+
+=== S. 21 (PDF 24) ===
+name. Its practice was centralized in the Steel Ministry,
+which stood alongside the greatest noble houses as one
+of the empire’s most powerful institutions.
+
+Cantons
+The Ministry was divided into Cantons, which oversaw
+different aspects of governance. The Canton of Finance
+oversaw banking and other matters of wealth. The
+Canton of Resource managed trade, taxation, and
+imperial infrastructure. The Canton of Orthodoxy
+oversaw the religious and bureaucratic aspects of the
+Ministry, and the fearsome Canton of Inquisition
+enforced the Lord Ruler’s laws.
+
+Obligators
+Members of the Ministry were known as obligators and
+were identified by black tattoos around their eyes,
+sometimes including Allomantic letters denoting
+Misting status. Misting obligators in the Canton of
+Inquisition had a red symbol instead of black.
+
+As an obligator rose through the Ministry’s ranks,
+their tattoo grew more intricate. In addition to managing the work of the Cantons, obligators witnessed and
+approved all agreements between the nobility, including
+marriages. Many corrupt obligators played the same
+political games as the nobles they oversaw, seeking favor
+and fortune for themselves or their Canton.
+
+Steel Inquisitors
+A special class of obligator, the Steel Inquisitors
+served as direct instruments of the Lord Ruler’s will,
+tasked with policing the use and spread of Allomancy
+throughout the empire. Empowered with Metallic Arts
+through Hemalurgy, Inquisitors were easily identified by
+the large steel spikes driven through both their eyes.
+See “Steel Inquisitors” in chapter 3 and “Steel Ministry”
+in chapter 5 for more details.
+
+Steel Inquisitors prowled the
+Final Empire seeking skaa Allomancers.
+
+=== S. 22 (PDF 25) ===
+Currency and Economy
+
+Imperials were the currency of the Final Empire. The
+imperial gold coin—colloquially known as a boxing—
+was the Final Empire’s most iconic coinage. Its common
+name derived from its image of the Kredik Shaw palace:
+the Lord Ruler’s “box.”
+A boxing was worth 100 copper imperials, which
+were colloquially known as clips. Despite their low
+value, clips served an important purpose among
+Allomancers: Mistborn and Mistings who burn steel or
+iron often used these coins as affordable ammunition,
+or as anchors to Steelpush and Ironpull themselves
+through the skies.
+Paper notes existed, but their lowest denomination
+was worth 10 boxings; as such, these bills were generally
+found only in noble hands. Nobles also dealt in letters of
+credit authorized by the Lord Ruler’s obligators.
+Though boxings were the day-to-day currency of
+most Scadrians, the true wealth of the noble houses
+was measured by their stores of atium. The Lord Ruler
+controlled the economy—and the nobles—by selling
+atium stipends to the noble houses. High-level political
+deals, trade agreements, and even marriages might be
+backed by a portion of a house’s atium reserves.
+
+Canals
+Crucial to the Final Empire’s economy was its extensive
+network of canals. These trade routes connected all
+major cities and farmland across the Final Empire.
+Barges drawn by skaa and horses transported vast
+shipments of food and materials, while nobles used
+slimmer narrowboats for business and leisure trips.
+Though the skaa were forced to keep the canals clear
+of ash, they weren’t usually permitted to travel through
+the empire themselves.
+Calendar
+
+In the World of Ash, the years were counted from the
+founding of the Final Empire (FE). The 224-day year
+was divided into 8 months, each of which had 28 days
+and four 7-day weeks. As part of the Lord Ruler’s
+cultural erasure, the months were simply named First
+Month, Second Month, and so on to the Eighth Month.
+The days of the week were named for seven of the eight
+base Allomantic metals known to most Scadrians:
+Ironday, Steelday, Tinday, Pewterday, Zincday,
+Brassday, and Copperday.
+
+Every night, the mists
+arrive to curl around the
+architecture of Luthadel.
+
+=== S. 23 (PDF 26) ===
+Outside the Final Empire
+
+In the wake of the Lord Ruler’s Ascension, much
+of Scadrial was left uninhabitable. These expansive
+deserts, scorched mountains, and boiling oceans were
+called the burnlands. However, isolated communities
+of nomads, bandits, and rebel skaa in Northern Scadrial
+managed to eke out a living in the hostile borderlands—
+the fringes of habitable land between the Final Empire
+and the wastes beyond.
+In Scadrial’s far south, a small population of humans
+dwelled. For more details about these peoples, see
+“Southern Scadrial” in chapter 2.
+Ashmounts
+
+The towering volcanoes known as Ashmounts filled
+the atmosphere with black ash, cooling the lands of the
+Final Empire to a habitable level. Due to the blanket of
+ash in Scadrial’s upper atmosphere, both the sun and
+the sky had a rich red hue when seen from the ground.
+Seven distinct Ashmounts stood sentinel across the
+lands of the Final Empire: Doriel, Faleast, Kalling,
+Morag, Torinost, Tyrian, and Zerinah. All were raised
+in the lowlands of the Inner Dominances, standing
+starkly alone rather than as part of a mountain range.
+Each loomed over the cities and towns of the empire,
+acting as a monument to the Lord Ruler’s power.
+Best known was Mount Tyrian, which rose from
+a lake of the same name just hours to the west of
+Luthadel. For more details on the Ashmounts’ history,
+see “Ascension of the Lord Ruler” in chapter 4.
+
+Ashfalls
+Ash from the seven mounts fell to Scadrial’s surface in
+intermittent ashfalls. The downpour was largely continuous across the Inner Dominances, though local variations were driven by changes in the wind and weather.
+The Outer Dominances saw intermittent ashfalls.
+The ash released by the mounts was unlike mundane
+ash produced by fires. Pure black without white or gray
+flakes, it left stains of black on buildings and landscapes
+across the empire.
+The buildup of ash was too vast to simply wash
+or drift away. In the cities, skaa laborers were forced
+to sweep the streets and clean noble estates. In the
+countryside, skaa farmers constantly cleared the fields
+to maintain crop health. Likewise, trade and transport
+throughout the Final Empire was only possible with the
+regular removal of ash from the canals by enslaved skaa.
+
+Mount Tyrian, rising from
+Lake Tyrian and continuously
+
+spewing ash into the sky.
+
+=== S. 24 (PDF 27) ===
+Exploitation
+Over the millennium of the Final Empire, the Lord
+Ruler and his obligators found ways to exploit the
+Ashmounts as a natural resource. Most importantly,
+the mounts were mined for metals that were otherwise
+rare, particularly aluminum in the form of bauxite. To
+maintain the Lord Ruler’s control over these valuable
+metals—and to keep the secret Allomantic metals
+unknown to the general population—mining near the
+Ashmounts was forbidden to all but to the Ashwalkers,
+a discrete organization within the Canton of Resource.
+
+After the Final Empire
+During the final years of the World of Ash, the ashfalls
+were one of Ruin’s greatest weapons. Ruin drove the
+Ashmounts to increase their ceaseless burning, spewing
+ever more ash into Scadrial’s atmosphere. The ashfalls
+increased in kind, and toward the end of that era, the
+land was buried in up to four feet of ash.
+Upon Harmony’s Ascension, the Ashmounts were
+no longer needed to protect Scadrial’s inhabitants
+from the sun. Harmony halted the millennium of
+continuous eruption, bringing an end to the reddened
+and smoke-filled skies. Most Ashmounts were flattened
+in Harmony’s shaping of the Elendel Basin or otherwise
+incorporated into the new geography. Mount Faleast, for
+example, was incorporated into the Faleast Range along
+the Basin’s northern edge, whereas the city of Doriel
+was built into the flats where Mount Doriel once stood.
+Flora
+
+In Classical Scadrial and after the Catacendre,
+Scadrial’s flora was like many life-harboring worlds
+throughout the cosmere. However, during the Final
+Empire, the plant life suffered and changed under the
+Lord Ruler’s oppressive reign.
+
+Beneath the Ash
+With the skies and earth blanketed by ash, the flora
+of Classical Scadrial could no longer survive, so the
+Lord Ruler modified plants to more efficiently extract
+energy from the reduced sunlight. Where once they
+were green, the plants became brown with thick stalks
+and hardy leaves. To complete his ecosystem, the Lord
+Ruler created new plants and microbes that could break
+down the ashfalls.
+After a few generations, the people of the Final
+Empire remembered nothing of the verdant garden of
+Classical Scadrial. The idea that plants could be green,
+let alone bear flowers, was considered a strange fantasy.
+
+Despite these changes, many familiar (if modified)
+food crops grew across the Final Empire. Grains, corn,
+barley, apples, and mushrooms—all in shades of deep
+browns and dirty whites—were staples of the Scadrian
+diet. In the Western Dominance, tart speckleberry pies
+were a favored dessert. Wines derived from rust-colored
+grapes graced the dining tables of the nobility, while
+hearty brown ales were common in skaa establishments.
+With a good contact and enough boxings, enjoyers
+of the finer things could even acquire luxury spices
+and tobacco.
+Hierarchical Divides
+Under the Final Empire, the nobility predictably
+enjoyed a far more comfortable and varied relationship
+with Scadrial’s plant life than did other Scadrians.
+Noble estates commonly boasted ornamental gardens,
+rich in vibrant reds, yellows, and oranges. Cultivated
+arboretums and sculpted topiaries were valued not only
+as status symbols but also as shelter from the ashfalls
+for promenading nobles.
+Contraband
+The political games played by nobles also propagated
+more dangerous flora. Subtle poisons such as birchbane
+were staples of clandestine noble scheming. Similarly,
+addiction to expensive stimulants such as Black Frayn
+might push a noble to seek underworld contacts.
+Farming
+Skaa and Terris people were forced into a more utilitarian relationship with the world’s flora. Throughout
+much of the Final Empire, farming was the sole purview
+of the skaa. In the mountainous Terris Dominance to
+the north, the hardy, ash-resistant foliage was used to
+graze sheep.
+A Touch of Color
+Growth of plant-based dyes further exemplified the
+class divide. The laborious process of extracting
+pigments—such as yellow from callowfield tree bark or
+maroon from laget roots—was forced on the exploited
+skaa, and pulling blues and greens in minute quantities
+from ramshadow leaves was even more intense. Nobles
+wore these colors to their elegant balls as a sign of their
+dominance.
+
+After the Final Empire
+After the fall of the Lord Ruler, the mists became
+increasingly common even during the daytime. Thick
+blankets across the skies and over the fields significantly
+reduced sunlight hours, causing widespread crop
+failures across the New Empire. The threat of famine
+drove major unrest even after the Lord Ruler’s death.
+
+=== S. 25 (PDF 28) ===
+Fauna
+
+When Ruin and Preservation created Scadrial many millennia ago, they populated the world with fauna familiar
+to other worlds across the cosmere, including humanity
+itself. However, upon his Ascension, the Lord Ruler
+subtly altered the physiology of many of the world’s
+animals to better survive in his new World of Ash.
+With newfound hardiness, horses, dogs, goats,
+and sheep (among many other animals) remained an
+important part of the world’s ecology. Nevertheless, the
+Lord Ruler recognized the need for caution. He left a
+population of people and animals in Southern Scadrial
+unchanged by his genetic manipulations—a control
+group in case his experimentation failed.
+
+Mistwraiths
+Perhaps the best known of Scadrial’s unique wildlife was the mistwraith. Their amorphous mass of
+translucent flesh surrounded a frame of mismatched
+bones incorporated from many different species. The
+largest and oldest mistwraiths could tower over humans,
+especially after absorbing the bodies of large animals
+such as horses, deer, and cattle. As implied by their
+name, mistwraiths were only active at night, when
+the mists were thick.
+
+The fearsome appearance of mistwraiths inspired
+myth and superstition among the skaa. The mistwraiths were said to be able to steal the face of a
+person caught out in the mists, or even to replace them
+entirely. As such, many skaa feared to step foot into
+the mists, keeping to their homes and shelters. Given
+their confinement, most skaa never saw a mistwraith,
+and many considered them to be the stuff of stories.
+In truth, mistwraiths were largely harmless. Typically
+docile roamers, they sustained themselves by scavenging
+discarded bodies. Though mistwraiths wouldn’t hesitate
+to consume human flesh, they didn’t seek it with any
+particular preference.
+
+After the Final Empire
+The mistwraiths apparently disappeared with Harmony’s
+recreation of the world. Drifting into Basin legend,
+mistwraith statues became common as wards in
+cemeteries.
+However, Harmony created hidden sanctuaries
+of surviving mistwraiths far from human settlements.
+In the far northern mountains surrounding Old Terris,
+the mistwraiths continued an uninterrupted life across
+stunning vistas, in deep caves, and with a wide selection
+of natural fauna.
+
+Mistwraith crawling over a ruined building on a misty night.
+
+=== S. 26 (PDF 29) ===
+
+
+=== S. 27 (PDF 30) ===
+Harmony’s World  Era 2
+
+Just over a thousand years into his rule, the Lord Ruler
+was killed and the skaa rose up in revolution. Soon
+after, Ruin escaped from his imprisonment and brought
+Scadrial close to its end. However, in a direct clash
+between the powers of Ruin and Preservation, their
+Vessels were destroyed and Sazed, Keeper of Terris,
+took up both powers, becoming Harmony.
+Upon his Ascension, Harmony reversed the damage
+inflicted on the planet by the Lord Ruler, restoring its
+original orbit, reseeding the lands with classical plant
+and animal life, and reversing the genetic modifications
+of the Lord Ruler. Harmony’s remaking of the world was
+known as the Catacendre—the end of the World of Ash.
+In reshaping Scadrial, Harmony meticulously
+crafted an especially fertile region known as the Elendel
+Basin. The region was designed to help repopulate
+Scadrial in the wake of the Catacendre. However, the
+changes to the planet’s orbit caused temperatures at
+the planet’s south pole to plummet. This led to the Ice
+Death, creating famine and a near-collapse of Southern
+society—a stark contrast to the thriving societies in
+Northern Scadrial. For more details about these events,
+see “Harmony’s Ascension” and “The Ice Death” in
+chapter 4.
+The upcoming sections present general information
+about the post-Catacendre world; see chapter 4 for
+details on specific historical events during Era 2.
+
+The Preservers
+
+Given their role in the fall of the Lord Ruler and Ruin,
+the members of Kelsier’s crew became historical icons
+known as the Preservers. Their names and stories were
+remembered in religion, art, and even geography.
+
+◆The Lord Mistborn, once known as Lestibournes or
+
+Spook, reigned as emperor over the Elendel Basin for
+a hundred years.
+
+◆Many of the Preservers penned foundational literature
+
+to guide the new society. These exist alongside the
+Words of Founding, a written account of all records
+within Sazed’s copperminds.
+
+◆Although many gender prejudices of the old world made
+
+their way into the new, some societal expectations
+changed. Vin, as the Ascendant Warrior, firmly
+established the archetype of fighting women, while
+Allrianne espoused the value of noble femininity.
+
+For more information on the Preservers, see “Kelsier and
+his Crew” in chapter 5.
+
+Shape of Society
+
+The survivors of the Catacendre became known as the
+Originators. Naturally, society was heavily shaped by
+their values, their heritages, and their stories of the fall
+of the old world. A fifth of the survivors were Terris,
+whose traditions could now propagate openly.
+
+High Society
+Surviving noble lines maintained significant power in
+the Elendel Basin. After the Catacendre, the noble class
+claimed land and administered the rebuilding of society.
+
+Koloss-Blooded
+With Harmony’s rise, the koloss were given freedom
+and the ability to reproduce. Their children—called
+koloss-blooded—closely resembled humans with blue or
+gray skin. Koloss-blooded youths were given the choice
+to accept Hemalurgic spikes (thus becoming full koloss)
+or continue as koloss-blooded people.
+
+Religion
+Several religions thrived in the Elendel Basin, including
+the Church of the Survivor, the Path, and Sliverism (see
+“Major Religions” in chapter 3). Adherents recognized
+the various powers and divinities of Scadrial and
+its history.
+
+The Roughs
+Outside the fertile lands of the Elendel Basin stretched
+the dry grasslands of the Northern Roughs and the
+tangled frontier of the Southern Roughs. Both areas
+were nearly lawless and sparsely populated.
+
+Terris Enclaves
+Several Terris communities thrived in the Elendel Basin,
+most notably the Village in Elendel. The people of these
+communities developed a unique culture, melding
+their thousand years under the Final Empire with their
+historical culture revealed by Harmony.
+
+Working Class
+No longer slaves or skaa, the working class ranged from
+wealthy business owners to common laborers. They
+even had representation in the government, though
+the nobility still wielded a disproportionate share of
+political power.
+
+OPPOSITE:
+Kelsier in the mists.
+
+=== S. 28 (PDF 31) ===
+Currency and Banking
+
+The cities of the Elendel Basin adopted boxings and
+clips as their formal currency. The coinage no longer
+bore the fearsome image of Kredik Shaw, but instead
+the profile of the Lord Mistborn. Paper money became
+more widespread; 1-note bills worth 10 boxings were
+most common, but 5-, 10-, 20-, and 50-note bills were
+all circulated.
+In an economy driven by private enterprise, the
+banking sector became well established throughout
+the Basin. Many noble houses maintained a strong
+interest in banking firms, including the formidable
+First Central Bank and First Insurance Bank. Though
+their services were traditionally the concern of the rich,
+many companies were eager to wield the system to
+exploit the poor and working classes.
+
+Calendar
+
+In the Elendel Basin and surrounding lands, the years
+were counted Post-Catacendre (PC). The 368-day
+year was divided evenly into 16 months of 23 days
+each. The seven days of the week were named for seven
+of the Allomantic metals: Ironday, Steelday, Tinday,
+Pewterday, Zincday, Brassday, and Copperday. The
+months in this calendar were named to honor the
+Preservers and the Shards, and each new year began in
+autumn with the month of Lers. The Post-Catacendre
+Months and Holidays table lists the months and most
+notable holidays of the year.
+
+Post-Catacendre Months and Holidays
+
+Season
+Months
+Holidays
+
+Autumn
+Lers
+—
+
+Kels
+Survivorday. The holiest day for the
+Survivorist Church. Observed on the
+first of Kels.
+
+Marsh
+All Slivers’ Night. A Sliverist holy day
+where people wear festive Inquisitor
+masks and stay out late. Observed on
+the last night of Marsh.
+
+Doxil
+—
+
+Winter
+Hammondar
+Day of Founding. Celebrates the official founding of the city of Elendel. (Also
+known as the Tinth of Hammondar.)
+
+Tenson
+Vershaday. Celebrates the koloss hero
+called Human and of the heritage of
+koloss-blooded people.
+
+Alcett
+Harmontide. A midwinter holiday
+celebrated from the end of Tenson to
+the start of Alcett.
+
+Lestib
+—
+
+Spring
+Belsdret
+—
+
+Cladence
+—
+
+Marewill
+Mistwatch Eve. A Pathian holy day.
+
+Breezin
+—
+
+Summer
+Vinuarch
+Day of Ascent. A celebration of Vin, the
+Ascendant Warrior.
+
+Elendar
+—
+
+Tindwylar
+Mareweather. A summer holiday.
+
+Sazembar
+—
+Scadrial after the Catacendre.
+
+=== S. 29 (PDF 32) ===
+Toward the Future
+
+During the height of internal tensions on the Northern
+Continent, the people of the Elendel Basin established
+contact with the nations that had grown on the Southern
+Continent, particularly the Malwish (see “Southern
+Scadrial” in chapter 2). Cultural and political tensions
+between the Northern cities and the Malwish became
+fraught, and for many, war seemed inevitable.
+Nevertheless, Malwish advances in Invested technology revolutionized Scadrial. One of their most impactful
+creations was the Feruchemical medallion, which
+allowed anyone to access Feruchemical abilities. As airships based on these technologies took to the skies, the
+world found itself on the brink of major change.
+Science and Technology
+
+With Scadrial’s history of cataclysms, scientific growth
+on the planet was far from linear. Nevertheless, the
+post-Catacendre world quickly sprang to the forefront of
+technological progress across the cosmere.
+Through the Ages
+
+At the end of the classical era, Scadrial was poised for
+industrial revolution. In particular, the kingdom of
+Khlennium was known for advanced clockwork and
+steam applications. However, the Deepness caused the
+collapse of the ancient nations and their technology.
+
+Preservation and Stagnation
+To maintain his power—and to ensure his guardianship
+of the Well of Ascension—the Lord Ruler enforced
+a millennium of technological stagnation. He even
+suppressed many burgeoning technologies of Classical
+Scadrial. However, as a Sliver of Preservation,
+the Lord Ruler oversaw the emergence of several
+technologies that supported his contingencies
+against Ruin’s release. Perhaps best known were
+Scadrial’s canneries, which enabled long-term storage
+and transport of food across both Scadrial and the
+wider cosmere.
+
+Harmony and Progress
+After the Catacendre, Scadrial again set on a path
+of technological progress. With the combination
+of Preservation and Ruin, Harmony subtly guided
+Scadrial’s development to help reestablish society.
+
+For many years, much scientific advancement came
+at the hands of lone scientists working in their private
+laboratories; for example, the rise of Remmingtel Tarcsel
+and Professor Yennev Hanlanaze sparked their rivalry
+over the future of electricity. However, that era drew to
+a close as the Elendel Basin reached a historic turning
+point: a looming technological arms race between
+organizations, cities, governments, and nations.
+Metallurgy
+
+The sciences of metallurgy and mineralogy have
+always held great significance on Scadrial. Advances
+were driven in part by the need to refine pure metals
+or precisely balanced alloys for use with Allomancy,
+Feruchemy, and Hemalurgy.
+Aluminum refinement was a secretive and costly
+process during the Lord Ruler’s reign. Even once its
+secrets became known, aluminum remained an exceptionally expensive metal in the Elendel Basin. Prized
+for being Allomantically inert, it offered a vital advantage against Metalborn; for example, steel and iron
+Mistings (commonly called Coinshots and Lurchers)
+couldn’t disarm a foe with an aluminum weapon, nor
+alter the trajectory of an aluminum projectile.
+Firearms
+
+Though gunpowder weaponry existed in Classical
+Scadrial, the Lord Ruler suppressed that technology,
+limiting its threat to his carefully crafted hierarchy.
+After the Catacendre, firearms became not only
+widely available but dominant in combat, offering
+an equalizer between Allomancers and people
+without those powers.
+
+An Era 1 glass dagger
+and an Era 2 revolver.
+
+=== S. 30 (PDF 33) ===
+Advanced Firearms
+Inspired by hazekillers—specialists trained to fight
+Allomancers—Era 2’s inventors began to experiment with firearms designed specifically to combat
+Metalborn. Some were as simple as ceramic-tipped
+bullets that couldn’t be deflected by Coinshots, while
+others contained more complex mechanisms such as
+compartments of shrapnel that released when Pulled by
+a Lurcher. Fortunately for Mistings, these experimental
+rounds remained uncommon.
+As aluminum became easier to produce or acquire,
+firearms and bullets made entirely of the Allomantically
+inert metal grew more common, though they
+remained costly.
+Invested Technologies
+
+As Scadrial reached new frontiers of discovery after
+the Catacendre, its people found more opportunities
+to combine their technology with the Metallic Arts.
+Inventors developed locks that could only be activated
+with a Push or Pull from a skilled Coinshot or Lurcher;
+subtle invisible inks that could only be read by a tin
+Misting (commonly called a Tineye) who flared their
+power; and diving equipment usable only by a cadmium
+Ferring (commonly known as a Gasper).
+
+Ettmetal
+Ettmetal lay at the heart of Southern Scadrial’s
+technological wonders. Known as harmonium among
+Northern scholars, this God Metal is the solid form of
+Harmony’s Investiture. Although Allomancers can’t
+burn ettmetal due to its high reactivity with water, it
+has other unique interactions with the Metallic Arts:
+
+Primer Cubes. When imbued by an Allomancer,
+
+ettmetal primer cubes can reproduce their abilities.
+For example, a Coinshot can touch a primer cube to
+cause it to continue Steelpushing without their input;
+this effect is crucial to Malwish airship technologies.
+Similarly, Metallic Arts that usually originate from
+a person can be displaced, allowing a primer cube
+to create localized speed bubbles.
+Explosives. Ettmetal’s explosive interaction with water
+
+can be used as the basis of simple (if expensive)
+bombs. As Era 2 progressed, some scientists in the
+Basin also began experimenting with ettmetal’s
+inherent instability, exploring the potential for
+catastrophically powerful explosions.
+
+Advanced Metalminds
+After the Catacendre, the people of Scadrial developed
+new ways to access Feruchemical abilities:
+
+Unkeyed Metalminds. Through combining specific
+
+Metalborn powers and Hemalurgy, an organization
+called the Set learned to create metalminds accessible
+to any Ferring who had the corresponding power.
+Unsealed Metalminds. The Southern Scadrians
+
+developed metalminds anyone can use, even without
+Feruchemical powers. These medallions were initially
+used by the Firemothers and Firefathers to help their
+people survive the Ice Death. Later advances included
+medallions that allow users to speak other languages
+or manipulate their weight to help airships fly.
+Transportation
+
+With the overturning of geography in each age, the
+Scadrians developed and redeveloped their methods
+of transportation, leading to significant advancements
+after the Catacendre.
+
+Canals and Shipping
+A radial network of canals spanned the Elendel Basin,
+with the city of Elendel at their center. Improvements
+in mechanization, mass production, and metallurgy
+allowed for rapid improvement in long-distance shipping
+on Scadrial. Though some goods were shipped along the
+coast, this network was less developed, and oceangoing
+vessels were exceedingly rare.
+
+A Primer Cube from Southern
+Scadrial, called an Allomantic
+Grenade by Northern Scadrians.
+
+=== S. 31 (PDF 34) ===
+Trains
+Engineers devised new transportation methods using
+steam engines, which Harmony hinted at in the Words
+of Founding. The Elendel Basin’s rail technology
+flourished, serving the cities in a network centered
+on Elendel, mirroring the canals.
+Since the Basin had few railway interchanges
+(the most notable of which was in Doriel, southeast
+of Elendel), most trains traveled to Elendel before
+reaching other cities. Both Elendel and Bilming also
+provided public rail transportation; Elendel expanded
+into subways and Bilming focused on an elevated
+rail. Rail lines in the Roughs included routes to larger
+settlements as well as poorly maintained routes to
+mineral claims, though many of those lines became
+abandoned.
+Foremost among Basin train technology was
+the Breaknaught, a vault-style train car designed by
+House Tekiel. Breaknaughts transported valuable
+goods with leading security measures.
+
+Automobiles
+The first experimental motorcars were unreliable steam-
+powered curiosities. As advancements led to the Basin’s
+first gas-powered motorcars, city infrastructure soon
+shifted to accommodate automobiles.
+In the Roughs, vehicle styles tended toward boxy,
+rugged motor carriages used by farmers. Elendel
+aesthetics tended toward refined automobiles with
+enclosed cabins. In Bilming, factories churned out
+aerodynamic steel motorcars as well as larger vehicles
+for commercial use; the city also led in producing
+affordable vehicles and fuel alternatives like biodiesel.
+
+Airships
+Perhaps the most impressive Southern Scadrian
+innovation was the airship. These varied in size from
+small skimmers bearing fewer than a dozen occupants
+to large warships suited for long military campaigns.
+Each Scadrian airship required a combination of
+ettmetal, Allomancy, and Feruchemy to function.
+Propulsion and lift were provided by impellers driven
+by either a Coinshot or a primer cube charged with
+Steelpushing. The weight of crewmembers was reduced
+by unsealed iron metalminds—medallions enabling
+their wearers to store weight as would an iron Ferring.
+A Lurcher vigilante pursues gangsters
+
+through the streets of Elendel.
+
+=== S. 32 (PDF 35) ===
+

@@ -1,0 +1,4564 @@
+=== S. 1 (PDF 1) ===
+The First Step
+A Level Zero Stormlight ™ Adventure
+for the Cosmere® Roleplaying Game
+
+™
+
+=== S. 2 (PDF 2) ===
+cosmere
+roleplaying ga me
+
+The Cosmere® RPG was created by Brotherwise Games and Dragonsteel Entertainment.
+Executive Producer: Brandon Sanderson
+Producers: Isaac Stewart and Dan Wells
+Creative Director: Johnny O’Neal
+Designers: Sen-Foong Lim and Meric Moir
+Additional Design: Lyla McBeath Fujiwara
+Book Editor: Sebastian Yūe
+Art Director: Katie Payne
+Graphic Designer: Igor Freitas
+Concept Artist: Marie Seeberger
+Cover Illustrator: Kevin O’Neill
+Interior Illustrators: Valeria Casale, Ashley
+Coad, Eduardo Nonato Cavalcante,
+Vincent Dutrait, Antti Hakosaari, Amirul
+Hhf, Svetlana Kostina, Julia Maddalina,
+Andrea Montalto, Kevin O’Neill,
+Florencia Rocca, Sami Rytkönen, Darko
+Stojanovich, Sonderflex Studio
+Dragonsteel Art Team: Ben McSweeney,
+Shawn Boyles, Jennifer Neal, Rachael
+Lynn Buchanan, Anna Earley, Hayley
+Lazo, and Priscilla Spencer
+Continuity Editor: Karen Ahlstrom
+Worldsingers: David Behrens, Joshua
+Harkey, Eric Lake, Ben Marrow, Ian
+McNatt, and Evgeni “Argent” Kirilov
+Sensitivity Consultant: Basil Wright
+Accessibility Consultant: Chris Hopper
+Proofreaders: James Kauffman and
+Eli Scovill
+Brand and Marketing: Adam Horne, Matt
+Molandes, and Jillian Schumacher
+
+Cosmere RPG Lead Team
+Lead Designer: Andrew Fischer
+Lead Writer: Lydia Suen
+Lead Editor: Laura Hirsbrunner
+Project Lead: Lyla McBeath Fujiwara
+Playtesters: Absimiliard, Ryan Apigian, Taylor Ashton, Second Attemps, Autumn, Corey
+Barnes, Carlos Jurado Barrau, Ryan Bennett, Tahirih Bennett, berserker, Zach Bertram,
+Ryan Berwick, Sarah Berwick, Collin Berwick, Nick “McLovin” Best, Bluerevel, Aviv
+Blumfield, Bone, Jonathan Bowe, Anna Buchele, Josh Burnley, William Burnley, Ryan
+Busenbark, Kyle Casey, Chortana, Claire, CptObvious, Daniel Álvarez Cristóbal,
+Tarryon Darrington, Keegan Darrow, DashTheFlash, Jase Maurice Davies, Ryan Dineen,
+Ren Donor, Jacob Edel, Natalia Español (Nami), Alfonso Llano Fernández, Natasha
+Fetzer, Andrew Fetzer, Tanya Fetzer, Mary Fonvielle-Lewis, Bryan J. Fox, Mario García
+Gago, Kody Gainey, Micah Galicinski, Matthew Galicinski, Anna Galicinski, Fran
+Núñez Gavira, Al Gonzalez, Darcy Good, Glenn Grout, Marco Guarnera, Andrew
+Gubler, Matt Gubler, William Guyaux, Deborah Guyaux, HangMan, Jordynne Hatton,
+Annelies Hell, David Lol Hendren, Emma Inglis, Michael Inglis, Tom Ingram, Joshua
+Ingram, Andrew Ingram, Jace, Micah Jackson, Alex Jackson, Gunilla Johann, Jyx, Jim
+Kauffman, Zechariah Kelly, KentuckyFriedJedi, Marlon Kovarbasic, Krista, Better Kyle
+(Beurkle), Jeremy Lance, Nick Leix, Ping Trowa Li, Isa Llerena, Jake MacMillan, James
+Mantooth, Javier Martínez Martín, Álvaro Fernández Mateos, Josh McClellan, Cailin
+McClung, Taylor McDonald, Patrick McGean, Meesayen, Marcus Merritt, Michael
+Miller, Felicity Miller, Jen Moir, Derrick Moore, Bradley moose, Claudia Ramos Moro,
+Ryan Movens, Declan Mulhall, Jess Mumma, Joshua Murphy, NamiStuff, Devin Niesen,
+Garrett Nielsen, Ashley Nordquist, Nyxia, Jameson O’Quinn, Braeden O’Quinn, Marcos
+Sierra Obrero, Concana Vega Palacios, Cat Parker, Ian Paul, Faustina Pauwels, Diego
+García Peris, Luke Pillar, Laurier Rochon, Ruben López Rodríguez, Rythecomicbookguy,
+Mattia “Jiem” Di Sabatino, Aaron Scott-Poritz, Stubborn Sheepcow, Chris Shoemaker,
+Lukas Siedentop, Tyler Singleton, Bart Sloan, Soulcatcher, Eric Stang, Lukas Stariha,
+MJ Stepanek, Bailey Storm-Pillar, Sarah Stout, Heather Sweeney, Taken, TenTen, Borja
+Tersa, TheCollector, Trebor, Mike Turner, Lily Lyn-Marie Varner, Nicolas Villatte, Visimir,
+Matthew Wallace, Natalie Williams, Devon Williams, Robbie Winter, Jade Witzel,
+Abigail Wood, Eddie Woodard, Steph Woodard, Chris Woody, Michelle Xiong, Danielle
+Yang, Joseph Yang, Joshua Yip, and Daniel Zazo
+
+© 2025 by Brotherwise Games, LLC. Based on The Stormlight Archive®
+novels by Brandon Sanderson, copyright © 2010, 2014, 2017, 2020,
+2024 by Dragonsteel Entertainment, LLC, and used with the express
+permission of Dragonsteel Entertainment, LLC.
+Plotweaver™ Game System © 2025 Brotherwise Games, LLC.
+ISBN: 978-1-966528-05-0
+First Printing (v1.01)
+Printed in China
+
+=== S. 3 (PDF 3) ===
+Contents
+The First Step . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 4
+Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  4
+Running the Adventure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  4
+Before You Begin . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  4
+Adventure Conventions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  4
+Getting Started . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  5
+Tracking Decisions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  5
+The Stormlight Archive Timeline . . . . . . . . . . . . . . . . . . . . . . . . . .  6
+Playing With Singers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  6
+Safety Tools . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  6
+Adventure Summary . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  6
+Adventure Flowchart . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  7
+Pronunciation Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  7
+
+Around the Breakfast Campfire . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+Cultures . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+Appearance and Ancestry . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28
+Character Relationships . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28
+Prompts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28
+Part 3: The Stranger .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 30
+
+Running Part 1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  8
+The Character Sheet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  8
+Making a Skill Test . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  8
+Taking the First Step . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  9
+Part 1 Choice . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  9
+A: Search Gear . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  9
+B: Check on Companions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  15
+C: Engage in Battle . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  18
+D: Find Brightlady Ralanat . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+
+Running Part 3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30
+Character Statistics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30
+A New Day Begins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30
+Managing Resources . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+Stranger on the Road . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+Running a Combat . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+Combat Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+Making an Attack . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+Adversaries . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+Fighting the Axehounds . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+Stonewalkers Adventure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+Adventure Hooks . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+Conclusion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+Paths and Talents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+Radiant Paths . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+Purpose and Obstacle . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+Next Steps . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+
+Part 2: A Night in the Ravine .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 24
+
+Appendix A: Equipment . .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 38
+
+Running Part 2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+The Caravan Rallies . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+Survive the Night . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+Running the Endeavor . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+Raising the Stakes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+Resolving the Endeavor . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+
+Improvised Weapons . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
+Unarmed Attacks . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
+
+Part 1: Alethi Ambush .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 8
+
+Appendix B: Paths and Ideals .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 40
+Appendix C: Expertises .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 41
+Tracking Sheet .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 42
+
+=== S. 4 (PDF 4) ===
+The First Step
+
+W
+
+elcome to Roshar, the world of the
+Stormlight Archive novels and the first
+campaign setting for the Cosmere RPG.
+This is an epic fantasy world on the brink of incredible
+upheaval and change. In the Stormlight setting, players
+create characters entwined with this world’s destiny.
+Many characters start from humble or mundane
+beginnings as soldiers, crafters, or ardents. Some
+are more privileged, coming from the nobility or
+prestigious scholarly placements.
+All characters are at the center of an exciting and
+continuing story, and some may swear oaths to ancient
+powers, gaining dramatic supernatural abilities and
+becoming new Knights Radiant. Hateful powers are
+rising, and heroes are needed on Roshar.
+
+Introduction
+The First Step is an introductory adventure for the
+Cosmere RPG that teaches players to build their
+characters and use the rules of the game. As the
+narrative unfolds, the decisions the players make shape
+their characters. The adventure is designed to appeal to
+fans of Brandon Sanderson’s Stormlight Archive novels
+and fans of epic fantasy in general.
+The First Step outlines the events of a dramatic
+ambush in central Alethkar, along the border between
+the Thanadal and Kholin princedoms. After the attack,
+the characters must rally and aid the survivors before
+striking out on their own into this dangerous region.
+This adventure takes approximately three to four
+hours to complete and is optimized for four to six players
+plus a game master (GM).
+At the end of the adventure, each player will have a
+complete level 1 character, and your group can continue
+their adventures using either your own stories or the
+Stonewalkers adventure.
+
+Running the Adventure
+From here on, this text is meant for the GM—the person
+setting the scenes and facilitating the game. Anyone
+playing the game with a player character (PC) should
+stop reading now to avoid spoilers.
+
+Before You Begin
+This adventure assumes the players are unfamiliar with
+the Stormlight Archive series, but that the GM has basic
+familiarity and can explain concepts such as Shardplate
+
+4
+
+The First Step
+
+and highstorms. If you’re looking for a primer on the
+Stormlight Archive, see Welcome to Roshar, a short
+booklet that introduces the setting, or the Stormlight
+World Guide for a more in-depth introduction to Roshar.
+This book contains all of the information you need
+to run the adventure. After the adventure, you will need
+the Stormlight Handbook to fully create your character.
+If you are planning to run the Stonewalkers adventure
+after The First Step, familiarize yourself with Taszo-sonClutio, a non-player character (NPC) who appears
+at the end of this adventure and at the beginning of
+Stonewalkers.
+Finally, you can visit CosmereRPG.com/the-first-step
+for supplemental online content, including a solo version
+of this adventure.
+
+Adventure Conventions
+The following conventions are used to make running
+this adventure easier for you:
+Text in a box like this is meant to be read aloud or
+paraphrased to the players, typically when a specific
+situation is triggered (as described by the text).
+Equipment and items are described in the Stormlight
+Handbook and in appendix A of this book.
+When new game terms are introduced, they are
+formatted as bold and blue.
+
+Sidebars
+Helpful lore information or notes are presented in sidebars
+like this one.
+The adventure is divided into three parts, and each part
+starts with a mechanics checkpoint where you instruct
+the players how to fill in their character sheets. The
+mechanics checkpoints look like this:
+
+Mechanics Checkpoint
+Start every attribute (Strength, Speed, Intellect,
+Willpower, Awareness, and Presence) at 1.
+Basic information for resolving skill tests, running
+endeavors, using the plot die, and other features of the
+Cosmere RPG are introduced as they become relevant.
+Detailed information regarding these mechanics can be
+found in the Stormlight Handbook.
+
+=== S. 5 (PDF 5) ===
+Getting Started
+Before playing, do the following:
+1. Read the “Adventure Flowchart” section, and
+familiarize yourself with the format of the adventure.
+2. Print a character sheet for each player. You can
+copy a character sheet from the last page of the
+Stormlight Handbook, or you can download one from
+CosmereRPG.com/character-sheets.
+3. Print the tracking sheet at the end of this book. You’ll
+use it to record information.
+4. Optionally, print the other appendices to share with
+the players.
+5. Gather enough dice and writing utensils for each
+player.
+6. Prepare for the combat scene in part 3. Consider
+picking out some miniatures or tokens to represent
+the PCs, Taszo, and their axehound attackers.
+7. Have fun! Remember—journey before destination.
+
+Tracking Decisions
+As the players make decisions for their characters, the
+text prompts you and the players to record details about
+those decisions. The two types of prompts look like this:
+◆
+◆
+
+Tracking sheet prompt: Path Agent
+Character sheet prompt: Attribute +1 Speed
+
+The tracking sheet prompt is meant for you, the GM,
+to record on your tracking sheet. The printable tracking
+sheet can be found at the end of this book or at
+CosmereRPG.com/the-first-step.
+The character sheet prompt is for players to record on
+their character sheets.
+In the case of those examples, you record the
+character’s Agent-related decision on your tracking
+sheet, and the player increases the Speed attribute on
+their character sheet by 1.
+
+Attributes, Skills, and More
+Each player starts with a blank character sheet. As
+they make decisions in the adventure (and whenever
+prompted with a character sheet prompt), they add the
+information to their character sheet. Player decisions
+directly add attributes, skills, equipment, expertises, and
+goals to the character sheet. These character elements
+are all described as they become relevant.
+Sometimes the player might have two options, which
+looks like this:
+◆
+
+Paths
+Paths in the Cosmere RPG are similar to “classes” in
+other roleplaying games. They represent what a hero has
+trained in and what special abilities they have.
+The Roshar setting has heroic paths and Radiant
+paths which you can learn more about in appendix B.
+Radiant paths align with the nine available Radiant
+orders. (The Order of Bondsmiths is not available to
+PCs.) Characters cannot become Radiant at level 1, but
+by finishing The First Step, players are given a suggested
+Radiant path to pursue. It is important to note that,
+from a roleplaying perspective, most PCs don’t know
+they are becoming Radiants. For example, it took
+Kaladin a long time to discover how his bond with Syl
+was changing him.
+As players make decisions, use the tracking sheet to
+record possible paths a character might take. Decisions
+that mark multiple paths can mark up to three paths
+simultaneously.
+Don’t tell the players what you’re recording. At the end
+of the game, you’ll have the opportunity to dramatically
+reveal the results, telling each player which heroic and
+Radiant paths their character is likely to follow. If a
+character is tending strongly toward a particular Radiant
+order, you can optionally hint via roleplay that they are
+being observed by an associated Radiant spren.
+The Radiant Values and Philosophies table in
+appendix B shows each Radiant order’s key ideal, which
+The First Step uses to reference when you should mark a
+Radiant path on the tracking sheet. The table also lists
+each Radiant order’s associated spren.
+
+Resources and Equipment
+You’ll also be tracking Resources, an abstract
+representation of things the characters might find or lose
+during the adventure—for example, a small tool, a cache
+of food, an inspired comrade, or a few spheres.
+When the characters are successful, you will
+sometimes be directed to increase their Resources on
+your tracking sheet. When they fail, you might decrease
+their Resources. Resources never go below zero.
+Resource prompts look like this:
+◆
+◆
+
+Resources +1
+Resources −1
+
+Toward the end of the adventure, this Resources score
+will help determine the equipment the characters receive.
+The group starts with 1 Resource per character.
+Resources are shared as a group, until they are split
+between the characters in part 3.
+
+Attribute +1 Willpower or Presence
+
+When different options are offered, the player chooses
+which option to record.
+
+The First Step
+
+5
+
+=== S. 6 (PDF 6) ===
+The Stormlight
+Archive Timeline
+
+Handbook gives broad advice on how to address
+marginalization dynamics while roleplaying.
+
+The First Step is set at the end of a period in Roshar
+known as the Era of Solitude, coinciding with events
+that take place during the novel Words of Radiance. The
+Alethi are fulfilling the Vengeance Pact on the Shattered
+Plains, waging a years-long war against the Parshendi.
+The infamous Assassin in White has reappeared to
+slaughter more world leaders. The majority of singers are
+enslaved and locked in forms without songs, and the few
+remaining Knights Radiant are untrained and isolated.
+A more complete timeline can be found in chapter 4
+of the Stormlight World Guide.
+
+Everyone at the table is responsible for making sure
+the game remains enjoyable for all players. As the GM,
+you are responsible for creating a gaming environment
+where this can happen. One way to support this is by
+using safety tools: communication exercises that help
+tables identify story elements or themes that they do or
+don’t want to include in the game. Before you start your
+adventure, you should review the “Safety Guide” section
+in chapter 13 of the Stormlight Handbook.
+
+Playing With Singers
+This adventure was written with human characters in
+mind. However, you can include singer characters with a
+little adjustment. Listener spies might be included among
+the parshman workers in the caravan, or you could depart
+from canon and include an enslaved singer character
+before the Everstorm restores their spiritual health.
+The Era of Solitude was a deeply traumatic time for
+singers. The handling of singer characters, both PCs
+and NPCs, is something that GMs and players must
+determine together. The “Including Marginalization
+Responsibly” section in chapter 13 of the Stormlight
+
+Safety Tools
+
+Adventure Summary
+The First Step is designed to teach new players how to
+play a roleplaying game, as well as to gradually introduce
+experienced roleplayers to the Cosmere RPG’s mechanics:
+Part 1: Alethi Ambush focuses on individual
+characters, providing spotlight scenes to get players
+rolling dice and making clearly defined choices.
+These scenes should be quick and set the stage. Treat
+this section as a warm-up to the actual roleplaying in
+parts 2 and 3.
+
+=== S. 7 (PDF 7) ===
+Part 2: A Night in the Ravine encourages players
+to take more narrative license with how scenes play
+out. More often, they’re instructed to describe how
+their character engages with or resolves a scene.
+Additionally, this section introduces the endeavor
+scene type. Endeavors flexibly combine roleplay
+and skill tests to determine the outcome and
+consequences of the characters’ efforts.
+Part 3: The Stranger brings all the rules together and
+introduces the players to a combat scene where they
+act in turn order to overcome a threat.
+To get the most out of The First Step, find exciting times
+to ask the players to add details to the scene. How do
+their characters perform the chosen action? What does
+the item they picked up look like? Add flavor to the
+results without changing the outcomes, and the session
+will become much more engaging for everyone.
+Finally, play up the drama! This adventure represents
+a defining moment in the characters’ history. Ask the
+players to choose options based on how their characters
+might feel. Ask them how their decision defines their
+past or outlines their future. We’re here to play and find
+out who these characters are.
+
+Adventure Flowchart
+Part 1: Alethi Ambush
+
+KEVIN O’NEILL
+
+An ambush by unknown soldiers on the border
+of the Kholin princedom forces the characters
+to scramble to safety, rally troops, or gather
+what valuables they can in the chaos.
+
+Pronunciation Guide
+The Pronunciations table lists the pronunciations of
+names and terms in this adventure.
+As with all worlds in the cosmere, the Rosharan
+pronunciation of words varies by region and dialect. If
+a pronunciation here doesn’t match how you or your
+players say it, that doesn’t mean you’re wrong! It’s far
+more likely that you simply hail from a different land
+than the writer of this guide.
+
+Pronunciations
+Word
+
+Pronunciation
+
+Adolin
+
+AY-doh-lin
+
+Alethi
+
+uh-LETH-ee
+
+Alethkar
+
+AL-eth-kar
+
+Bettani
+
+beh-TAH-nee
+
+chull
+
+CHUL
+
+cosmere
+
+KOZ-meer
+
+crem
+
+KREM
+
+Dalinar
+
+DAL-in-ar
+
+fabrial
+
+FAB-ree-uhl
+
+havah
+
+HAH-vah
+
+Herdazian
+
+hayr-DAZ-ee-uhn
+
+Kharbranthian
+
+kar-BRANTH-ee-uhn
+
+khokh
+
+COKE
+
+Kholin
+
+koh-LIN
+
+linil
+
+LIN-eel
+
+Parshendi
+
+par-SHEN-dee
+
+Ralanat
+
+RAHL-uh-naht
+
+Reshi
+
+RESH-ee
+
+Part 2: A Night in the Ravine
+
+Resi
+
+REH-zee
+
+As the tide of battle turns in favor of the
+Kholin troops, a full Shardbearer sweeps
+through, destroying all resistance and
+trapping the characters and their caravan
+in a canyon. The characters have a chance
+to strengthen their bonds with one
+another as they tend to the wounded and
+protect themselves through the night.
+
+Roshar
+
+ro-SHAR
+
+Shinovar
+
+SHIN-oh-var
+
+spren
+
+SPREN
+
+Taln
+
+TALN
+
+Tashikki
+
+ta-SHI-kee
+
+Taszo-son-Clutio
+
+TAH-zo-suhn-KLOO-tee-oh
+
+Thanadal
+
+THAH-nuh-dahl
+
+Thaylen
+
+THAY-len
+
+Unkalaki
+
+oon-kah-LAH-kee
+
+Part 3: The Stranger
+
+Veden
+
+VAY-din
+
+In the morning, the characters marshal their
+meager resources and leave the canyon, striking
+out to find help. Instead, they find a lone Shin
+man being attacked by wild axehounds.
+
+Velin
+
+VEH-lin
+
+Vorin
+
+VOR-in
+
+Zinden
+
+ZIN-dehn
+
+The First Step
+
+7
+
+=== S. 8 (PDF 8) ===
+Part 1
+
+Alethi Ambush
+The characters are part of a caravan headed to a frontier
+called the Shattered Plains, a war-torn region where
+the Alethi clash with their enemies, the listeners. The
+listeners, whom the Alethi call Parshendi, are a nonhuman people who are native to the Shattered Plains.
+Unfortunately for the characters, the corrupt caravan
+leader Brightlady Ralanat has conspired with the
+Shardbearer Brightlord Resi to destroy the convoy. Resi
+is a petty noble in the Thanadal army who was slighted
+by the caravan’s owner Brightlord Adolin Kholin—and
+now Resi wants to strike at Adolin indirectly.
+
+Running Part 1
+The adventure begins with a narrative scene that
+introduces the setting, the caravan, and the ambush.
+After that, you provide the players with four choices.
+Each choice leads to a different scene, branching
+into individual stories that help players define how
+their character reacts to situations, thereby creating a
+personality and history for the character.
+Multiple players can choose the same option. How to
+handle those decisions, and how to order the scenes, are
+described in the “Taking the First Step” section. Fully
+resolve one narrative path before moving to another player,
+but do your best to give each player an equal amount of
+spotlight while moving the scenes along briskly.
+This section of the adventure is procedural and
+defined. It introduces how to roll dice for skill tests, and
+some light descriptive roleplay. If any players are feeling
+constrained by part 1, reassure them they’ll have much
+more freedom in parts 2 and 3.
+
+The Character Sheet
+Distribute a blank character sheet to each player if you
+haven’t already. Before moving to the first mechanics
+checkpoint, take some time to explore the character
+sheet with your players.
+Attributes. The six attributes are Strength, Speed,
+Intellect, Willpower, Awareness, and Presence.
+Attributes are your character’s innate characteristics
+and form the foundation for their physical and mental
+limits, skills, and more. Characters start with an
+attribute score of 1 and will increase and decrease
+attribute scores to a maximum of 3 and a minimum
+of 0 throughout this adventure. The higher the score,
+the more exceptional a character is in that area.
+When you tell the players to increase or decrease an
+
+8
+
+Part 1: Alethi Ambush
+
+attribute score, have them replace the number in their
+attribute score box with the modified value.
+Skills. As you play the game, characters will frequently
+use skills to attempt various tasks. They might make
+a Stealth test to sneak past an enemy, or they might
+forage in the wilderness with a Survival test. There
+are 18 skills, and the more ranks a character has in a
+skill, the better they are at tests and abilities that use
+that skill. Characters start with 0 ranks in all skills
+and can gain ranks up to a maximum of 2 in various
+skills throughout this adventure. When you tell the
+players to increase the number of ranks they have in
+a skill, have them fill in one of the rank boxes to the
+right of the skill name.
+Skill Modifier. The box to the left of each skill name
+is for the skill modifier, which is the sum of the
+skill’s ranks plus its linked attribute (indicated by the
+three letters in parentheses to the right of the skill
+name). For example, the Agility skill modifier is the
+character’s Speed attribute score plus their ranks
+in Agility.
+The other sections on the character sheet—from
+character name and level to equipment, expertises, and
+goals—will be explained as they become relevant.
+When everyone is ready, begin with the first
+mechanics checkpoint:
+
+Mechanics Checkpoint
+Start every attribute score (Strength, Speed, Intellect,
+Willpower, Awareness, and Presence) at 1.
+
+Making a Skill Test
+When the outcome of a character’s actions is uncertain,
+they make a skill test by rolling a twenty-sided die
+(called a d20) to determine whether they succeed or fail.
+Tests are the core mechanic of this game, so you and the
+players will make them frequently! The “Skills” section
+of chapter 3 of the Stormlight Handbook further details
+how skill tests work, but at their most basic, tests follow
+these steps:
+1. The GM picks a skill, then the player rolls the
+dice. The GM chooses which skill best applies to the
+situation. The GM also sets a difficulty class (DC),
+which is a number the player must reach or exceed to
+succeed on the test; the higher the DC, the harder it
+is to succeed. After these are chosen, have the player
+roll one d20.
+
+=== S. 9 (PDF 9) ===
+2. Add the skill modifier. On the character sheet,
+find the number in the box to the left of the applicable
+skill, and add it to the d20 roll.
+3. Add any bonuses or penalties. Some tests gain
+bonuses or penalties in certain circumstances. Add
+any of these to your d20 roll.
+4. Compare the test’s total to the test’s DC. Add
+up the d20 roll plus skill modifiers, bonuses, and
+penalties; if that result equals or exceeds the DC the
+GM set, the character succeeds at their task.
+5. Resolve the results. Resolve the results of the
+success or failure.
+In part 1 of The First Step, the appropriate skills, the
+skill DCs, and the results of success and failure are
+provided for you. When an attribute or skill is increased,
+the character gains that benefit immediately. The player
+should increase the appropriate ability or skill ranks on
+the character sheet, then recalculate skill modifiers if
+needed before continuing.
+
+Expertise
+Beyond attributes and skills, characters have several
+areas of expertise—specialized knowledge from personal
+experience. An expertise could represent intricate
+knowledge of one kind of weapon, years of learning about
+an academic subject, or deep familiarity with a given
+culture. Some expertises are assigned by choices, while
+others will be defined by the player. For a list of example
+cultural, weapon, armor, and utility expertises, see
+appendix C.
+
+Taking the First Step
+When you and the players are ready to begin, read or
+paraphrase the following:
+It’s been weeks since you last saw the windblades of
+Kholinar when you joined this caravan and began your
+travels to the Shattered Plains. Your journey has taken
+you south through Kholinar and along the Thanadal
+border, before continuing east toward the warcamps.
+At the end of another long day, Brightlady Ralanat, the
+caravan’s noblewoman leader, decides to set up camp in
+a nearby ravine. Its steep walls promise protection from
+both bandits and highstorms—the tempests that rage
+across Roshar every few days. The chulls, horse-sized
+crustaceans, make their slow descent into the ravine.
+As you settle in, the only sounds you hear are the
+Kholin soldiers’ quiet conversation and the soft clicks of
+dozing chulls. You, too, are nodding off when a panicked
+sentry cries, “Bandits!”
+
+Startled, you hurry to the center of camp to find spear
+infantry streaming down the east side of the ravine.
+These aren’t undisciplined bandits. They move with
+military precision. To the west, arrows whistle toward
+civilians who clutch their belongings as they run. Many fall,
+arrow shafts protruding from their backs. Fearspren seep
+from the ground, forming purple pools around the boots
+of the miniscule Kholin military contingent guarding
+the caravan.
+After this read-aloud text, provide the players with the
+options in “Part 1 Choice.” Once each player has chosen
+a response from A, B, C or D, resolve one player’s scene
+before returning to “Part 1 Choice” to resolve the next
+player’s scene. Resolve players’ scenes in order, starting
+with players who choose A, then players who choose
+B, and so on. Most players should resolve their scenes
+individually. However, players who choose choice D
+should resolve that scene together.
+
+Part 1 Choice
+Do you…
+1. Search your gear for something useful? Go to A
+(below).
+2. Check on the people who were ambushed by the
+archers? Go to B (page 15).
+3. Grab a weapon and engage the spear infantry?
+Go to C (page 18).
+4. Run toward the center of camp to find Brightlady
+Ralanat? Go to D (page 20).
+
+A: Search Gear
+You quickly rummage through your gear and grab the first
+thing you find.
+
+What is it?
+1. A weapon. Go to A1 (page 10).
+2. A long-distance communication tool called a
+spanreed. Go to A2 (page 11).
+3. A roll of tools. Go to A3 (page 12).
+4. A small technological device called a fabrial. Go to
+A4 (page 12).
+5. A document. Go to A5 (page 13).
+6. A medical kit. Go to A6 (page 14).
+
+Part 1: Alethi Ambush
+
+9
+
+=== S. 10 (PDF 10) ===
+A1
+Attribute +1 Strength or Speed
+You pick up your weapon, its leather-wrapped grip fitting
+comfortably in your hands.
+
+Do you have a…
+1. Dagger? Path Agent Attribute +1 Intellect
+2. Shortbow?
+Path Hunter Attribute +1 Awareness
+3. Shortspear? Path Warrior
+Attribute +1 Willpower In Alethkar, a spear is a
+weapon commonly used by men from the non-noble
+darkeyes class. Are you…
+
+2. To confront the archers firing down into the ravine
+from the west. Ideal Protection
+Skill +2 Light Weaponry or Heavy Weaponry
+Make a DC 10 Light Weaponry or Heavy
+Weaponry test.
+Success: The arrows fall around you. Describe
+how you draw the archers’ attention away from the
+civilians. Resources +1
+Failure: The arrows fall around you with
+increased fury. Describe how you save yourself.
+3. To rally the troops around you.
+Ideal Tenacity Skill +2 Leadership
+Make a DC 10 Leadership test.
+
+◆
+
+Alethi? Expertise Alethi
+
+Success: You call out to the stunned Kholin
+caravan soldiers. Describe how you take
+charge. Resources +1
+
+◆
+
+Foreign? Expertise Another culture (See
+appendix C)
+
+Failure: Describe how you fail to gather the
+attention of the stunned Kholin caravan soldiers.
+
+4. Sidesword? Path Leader
+Attribute +1 Presence In Alethkar, a sidesword is
+a weapon commonly used by nobles of the lighteyes
+class. Are you…
+◆
+
+Alethi? Expertise Alethi
+
+◆
+
+Foreign? Expertise Another culture (See
+appendix C)
+
+Gain: Equipment The weapon you chose
+
+How familiar are you with the weapon?
+1. You’ve trained for hours with this weapon.
+Expertise The weapon you chose There’s no
+better time than the present to put that training to
+good use.
+2. You need to put more time in.
+Goal “I will find an instructor who can teach
+me how to use my [weapon].” This sudden,
+dangerous situation has convinced you to seek out
+further training.
+
+1. To repel the spear infantry who swarmed in from the
+east. Ideal Self-Mastery
+Skill +2 Light Weaponry or Heavy Weaponry
+Make a DC 10 Light Weaponry or Heavy
+Weaponry test.
+Success: Describe how you reinforce the
+troops, thinning the enemies with your
+attack. Resources +1
+Failure: Describe how you throw yourself into
+the fray, but the lines continue to falter and break.
+
+10
+
+Part 1: Alethi Ambush
+
+If every player has had a scene, go to part 2 (page 24).
+Otherwise, go to “Part 1 Choice” (page 9) and
+resolve another player’s scene.
+
+Goals
+As characters adventure across Roshar, they grow not
+only by gaining levels but by completing personal goals.
+Each goal includes three milestone boxes, representing
+progress toward completing the goal. Generally, only one
+milestone box can be marked per session. After completing a goal, a character earns rewards that grant them
+powerful items, relationships, or abilities. See chapter 8 of
+the Stormlight Handbook for more information.
+
+VINCENT DUTRAIT
+
+Now that you’re armed and ready, where are
+you headed?
+
+=== S. 11 (PDF 11) ===
+A2
+Attribute +1 Willpower or Presence
+Grabbing your pack, you pull out the spanreed you were
+charged with carrying. You remove the thin cloth from the
+device and place the split ruby, filled with Stormlight, in
+its receptacle. The spanreed blinks to life and the stylus
+begins to move, controlled by distant, unseen hands.
+
+Do you read Alethi women’s script, or is the
+message sent in glyphs?
+
+Do you plan to work with them or try to get
+out of it?
+1. I will follow through on my obligation.
+Ideal Justice
+Goal “I will ingratiate myself with [Faction].”
+2. I will avoid this obligation. Ideal Freedom
+Goal “I will find another way to repay
+my debt to [Faction].”
+Gain: Equipment Spanreed You only have one
+of the pair.
+
+1. Women’s script. Expertise Literature You strain
+to read the sharp lines in the chaos around you.
+“Make haste. We have need of your expertise in the
+warcamps.”
+2. Glyphs. Expertise Stormwardens Quick motions
+carve out several glyphs including a ship with sails
+unfurled, an empty book, and crossed spears behind
+a low wall. You decipher the message as meaning
+“Travel quickly. Great need. Warcamps.”
+
+Who sent this message?
+1. The Kholins, an honorable Alethi noble family
+including the king and his advisors.
+2. The Thanadals, a scheming Alethi noble family.
+3. The Ghostbloods, a secret organization with very
+resourceful and diverse members.
+4. The Sons of Honor, a secret organization seeking to
+return the Vorin church to power.
+
+What do they want from you?
+1. Enforcement and intimidation.
+Path Warrior Attribute +1 Strength
+2. Discipline and diplomacy.
+Path Envoy Attribute +1 Willpower
+3. Recruitment and training.
+Path Leader Attribute +1 Presence
+4. Research and study.
+Path Scholar Attribute +1 Intellect
+5. Scouting and reports.
+Path Hunter Attribute +1 Awareness
+
+SONDERFLEX STUDIO
+
+6. Spying and subterfuge.
+Path Agent Attribute +1 Speed
+
+Describe one mission that you have done for
+this faction before.
+
+If every player has had a scene, go to part 2 (page 24).
+Otherwise, go to “Part 1 Choice” (page 9) and
+resolve another player’s scene.
+
+=== S. 12 (PDF 12) ===
+Attribute +1 Intellect or Awareness
+You reach into your pack and find the reassuring weight
+of a well-oiled leather pouch containing your most prized
+possessions—your tools. With them, you can create.
+Without them, you’d be lost.
+
+What kind of tools are these?
+1. Art supplies. Expertise Visual Arts
+2. Blacksmithing tools. Expertise Weapon Crafting
+3. Leatherworking tools. Expertise Armor Crafting
+4. Cooking knives. Expertise Culinary Arts
+
+What is your preferred way to use these tools?
+1. You like to work on big projects or large-scale
+endeavors that call for heavy lifting.
+Ideal Potential Attribute +1 Strength
+2. You multitask; working on many projects at once calls
+for split-second timing.
+Ideal Self-Mastery Attribute +1 Speed
+
+3. Artisan. Skill +2 Crafting, Discipline, or Lore
+Gain: Equipment The tools you chose
+Resources +1
+If every player has had a scene, go to part 2
+(page 24). Otherwise, go to “Part 1
+Choice” (page 9) and resolve another
+player’s scene.
+
+A4
+Attribute +1 Intellect or Willpower
+You search frantically, sighing in relief when you come
+upon the small fabrial. It may be simple, but it has great
+meaning to you. The gemstone caged within the wire
+frame glows, charged with Stormlight.
+
+Where did you get this fabrial?
+1. You helped your mentor build it.
+Ideal Potential Skill +2 Crafting
+
+3. You approach every project with analytical precision.
+Ideal Potential Attribute +1 Intellect
+
+2. You scavenged it from a caravan that had been
+destroyed in a highstorm.
+Ideal Remembrance Skill +2 Stealth
+
+4. You let your passions guide you to the finished
+product.
+Ideal Freedom Attribute +1 Presence
+
+3. Someone you respect awarded it to you for a job well
+done.
+Ideal Justice Skill +2 Leadership
+
+5. You focus on precision work, making every choice
+and action count.
+Ideal Self-Mastery Attribute +1 Willpower
+
+4. You stole it.
+Ideal Secrecy Skill +2 Thievery
+
+6. Your project depends more on the raw materials than
+the tools.
+Ideal Truth Attribute +1 Awareness
+
+5. You won it in a game of breakneck.
+Ideal Freedom Skill +2 Insight
+6. You got it for an incredibly good price.
+Ideal Truth Skill +2 Persuasion
+
+Why are these tools precious to you?
+
+What does this fabrial do?
+
+1. They were passed down by your mentor. They
+remind you of the legacy that you carry.
+Ideal Remembrance
+
+1. It is a round fabrial that warms your hands when
+held. Path Hunter Attribute +1 Willpower
+
+2. They help you create things that enrich people’s lives,
+revealing the glory of the cosmere. Ideal Truth
+3. You have worked hard and studied long, but you
+know there are still many techniques you have yet to
+add to your repertoire. Ideal Secrecy
+4. Through practice and toil, you use these tools to
+become a fuller, more confident version of yourself.
+Ideal Potential
+
+What is your level of training with these tools?
+1. Apprentice. Skill +2 Crafting
+
+12
+
+2. Adept. Skill +2 Crafting or Discipline
+
+Part 1: Alethi Ambush
+
+2. It is a pair of sturdy boots that fasten without any need
+for laces. Path Warrior Attribute +1 Strength
+3. It is a disk that glows like a candle when pressure is
+applied. Path Envoy Attribute +1 Awareness
+4. It is a lock that shows if it has been tampered with.
+Path Agent Attribute +1 Speed
+5. It is an arrow-shaped fabrial that points towards the
+Thaylen City docks.
+Path Leader Attribute +1 Presence
+6. It is a small stormclock which can be set to count
+down to a specific time.
+Path Scholar Attribute +1 Intellect
+
+VINCENT DUTRAIT
+
+A3
+
+=== S. 13 (PDF 13) ===
+You are inspecting your fabrial for damage when a spearwielding enemy soldier in a red and brown tabard comes
+upon you. His eyes go wide when he sees the fabrial
+glowing in your hands, and he reaches for it!
+
+Do you…
+1. Run away and try to lose the soldier in the fray?
+Path Agent Skill +2 Agility
+Make a DC 10 Agility test.
+Success: Describe how you break away from the
+soldier and disappear into the night.
+2. Glare at or threaten the soldier, so he knows to leave
+you alone? Path Leader Skill +2 Intimidation
+Make a DC 10 Intimidation test.
+Success: Describe how the soldier hesitates,
+then leaves.
+3. Grapple with the soldier? Path Warrior
+Skill +2 Athletics Make a DC 10 Athletics test.
+Success: Describe how you fight the soldier off.
+4. Beg and plead to be left alone?
+Path Envoy Skill +2 Persuasion
+Make a DC 10 Persuasion test.
+Success: Describe how the soldier takes
+pity on you.
+Failure: Read the following:
+The soldier rips the fabrial from your hands but curses in
+disgust when he realizes that it’s not a pouch of spheres.
+He tears at the gem, damaging the frame, before
+throwing the fabrial in frustration and running off.
+Gain: Equipment Minor fabrial
+This unique fabrial produces the simple effect described
+earlier in this section. If in good condition, the fabrial
+is worth 30 marks to an artifabrian. If you failed the
+last test, the fabrial is broken; when you have access to
+a workshop, it can be repaired with a successful DC 15
+Crafting test.
+If every player has had a scene, go to part 2 (page 24).
+Otherwise, go to “Part 1 Choice” (page 9) and
+resolve another player’s scene.
+
+A5
+Attribute +1 Intellect or Awareness
+You take the small hogshide cylinder and look for a place
+to keep it safe.
+
+Do you…
+1. Ward off the crowd with raised fists?
+Attribute +1 Strength Skill +2 Athletics
+Make a DC 10 Athletics test.
+Success: Describe how you force your way
+through the press. Resources +1
+2. Slip it into a boot and sprint through the tumult?
+Attribute +1 Speed Skill +2 Agility
+Make a DC 10 Agility test.
+Success: Describe how you stay ahead of
+enemies. Resources +1
+3. Find a place to stash the cylinder in the chaos?
+Attribute +1 Awareness Skill +2 Perception
+Make a DC 10 Perception test.
+Success: Describe the hiding place you find.
+Resources +1
+Failure: Read the following:
+Some enemy soldiers break away from the fight to chase
+you. You eventually lose them, but they regroup to flank
+the Kholin caravan soldiers.
+
+What does this document contain?
+1. The locations of informants in one of the warcamps.
+Ideal Truth Path Agent
+2. Trade secrets that must be delivered to a merchant at
+one of the warcamps.
+Ideal Secrecy Path Envoy
+3. Scout reports about bandit activity in the Unclaimed
+Hills that must be delivered to the Kholin patrols in
+the warcamps. Ideal Protection Path Hunter
+4. Training and conflict reports from your citylord to a
+highprince in one of the warcamps.
+Ideal Tenacity Path Leader
+5. The last letter of an ailing parent addressed to a soldier
+you trained with. You can find them in one of the
+warcamps. Ideal Remembrance Path Warrior
+6. Schematics for a new type of war engine that must
+be delivered to an engineer in one of the warcamps.
+Ideal Self-Mastery Path Scholar
+
+Part 1: Alethi Ambush
+
+13
+
+=== S. 14 (PDF 14) ===
+Do you plan to honor your agreement or take
+advantage of your knowledge?
+1. I will follow through on my obligation.
+Ideal Justice
+Goal “I will deliver the document I carry
+as required of me.”
+2. I will take advantage of this opportunity.
+Ideal Potential
+Goal “I will get the best price I can for
+the document I carry.”
+Gain:
+Equipment Hogshide cylinder with document
+If every player has had a scene, go to part 2 (page 24).
+Otherwise, go to “Part 1 Choice” (page 9) and
+resolve another player’s scene.
+
+A6
+Attribute +1 Intellect or Presence
+You open the medical kit and give it a once over, taking
+stock of your supplies.
+
+What kind of things comprise your kit?
+1. Anatomical drawings and medical texts.
+Path Scholar Skill +1 Medicine
+2. Herbs and poultices.
+Path Scholar and Hunter Skill +1 Survival
+3. Scalpels, forceps, and sewing needles.
+Path Scholar and Leader Skill +1 Discipline
+4. Tinctures for sedating and disinfecting.
+Path Scholar and Agent Skill +1 Thievery
+
+Success: Describe how you provide medical aid. Resources +2
+Failure: Describe how and why you’re
+unable to help.
+2. To tend to fallen civilians struck by arrows from the
+west. Ideal Protection Skill +1 Agility
+Make a DC 10 Agility test.
+Success: Describe how you avoid volleys of arrows
+and pull casualties to safety. Resources +2
+Failure: Describe how the press of battle stops
+you from saving everyone.
+3. To gather more medical supplies from the caravan.
+Ideal Self-Mastery Skill +1 Deduction
+Make a DC 10 Deduction test.
+Success: You sprint to the wagons, hiding behind
+the chulls who retreated into their protective
+shells. Rooting around in the sacks, you find weak
+antiseptic. Gain:
+Equipment Antiseptic (weak, 5 doses)
+Failure: You search the wagons, but find
+nothing of use.
+4. To organize those around you to bring the wounded
+into the cover of the wagons.
+Ideal Freedom Skill +1 Leadership
+Make a DC 10 Leadership test.
+Success: Describe how you organize the noncombatants around you. Resources +2
+Failure: You gather a small group of noncombatants around you, but the fighting is too furious to
+stay in any one place.
+Gain: Equipment Surgical supplies
+
+As a surgeon, doctor, or apothecary, what are
+you best known for?
+1. An extensive knowledge of medical procedures.
+Attribute +1 Intellect
+2. Professionalism and level-headedness.
+Attribute +1 Willpower
+3. An uncanny ability to diagnose with incomplete
+information. Attribute +1 Awareness
+
+Now that you have your kit, where are
+you headed?
+1. To tend to fallen Kholin caravan soldiers to the east.
+Ideal Tenacity Skill +1 Athletics
+Make a DC 10 Athletics test.
+
+14
+
+Part 1: Alethi Ambush
+
+If every player has had a scene, go to part 2 (page 24).
+Otherwise, go to “Part 1 Choice” (page 9) and
+resolve another player’s scene.
+
+VINCENT DUTRAIT
+
+4. An incredible bedside manner.
+Attribute +1 Presence
+
+=== S. 15 (PDF 15) ===
+B: Check on Companions
+Some merchants who joined the caravan for protection
+only yesterday, now lie pinned to the ground, their bodies
+riddled with arrows—arrows fletched with brown and red.
+
+2. Sit close and spend her last moments with her?
+Ideal Remembrance Skill +2 Leadership
+Make a DC 10 Leadership test.
+Success: The woman calms, looking up at you
+and smiling. You see appreciation in her eyes.
+Failure: The woman thrashes, trying to get up,
+before falling back, exhausted. She will pass soon.
+
+Do you recognize the colors on the arrows?
+1. Yes. Expertise Alethi Those are the colors
+of Highprince Thanadal. Thanadal is a rival to
+Brightlord Adolin, your caravan’s owner.
+2. No. Expertise Another culture (See appendix C)
+Packages once held so dear lie scattered, their contents
+spilled across the dirt. One of the merchants, a Thaylen
+woman, lies on her side, coughing blood onto her bright
+orange dress. “Help me…” she says desperately, blood
+trickling from the corner of her mouth. Violet fearspren
+globules wriggle around her and the arrow lodged in her
+back. Before you can act, a voice yells from the ridgetop,
+“Archers, ready!”
+
+Do you…
+1. Help the woman? Go to B1 (below).
+2. Grab whatever spilled onto the ground and run before
+you’re the next target? Go to B2 (page 16).
+3. Attempt to ascend the ravine wall to outflank the
+archers? Go to B3 (page 17).
+
+B1
+Attribute +1 Awareness or Intellect
+You rush to the woman’s side and try to help her.
+
+Do you…
+1. Tend to her wounds?
+Ideal Protection Skill +2 Medicine
+Make a DC 10 Medicine test.
+
+VALERIA CASALE
+
+Success: You drag the woman into cover before
+treating her wound, working as quickly and
+efficiently as possible, given the hail of enemy fire
+you’re under. She looks as if she’ll survive, but
+she’s quickly losing consciousness.
+Failure: The wound is dire. You call on every
+ounce of skill you have, but it isn’t enough. The
+woman will pass soon.
+
+She moves her lips as if to speak, but her exhaustion
+overcomes her. She presses something into your hand
+before her eyes close.
+
+What is it?
+1. A whetstone. Path Warrior Resources +2
+2. A small notebook. Path Scholar Resources +2
+What are the notes about?
+◆
+
+Alethi noble families
+
+◆
+
+Azish law
+
+◆
+
+Herdazian recipes
+
+◆
+
+Natural history
+
+◆
+
+Vorinism
+
+=== S. 16 (PDF 16) ===
+◆
+
+Kholin, an army known for its discipline and
+effectiveness.
+
+◆
+
+Thanadal, an army known for its strength
+and tactics.
+
+◆
+
+Roion, a small army with well-trained archers.
+
+◆
+
+Sadeas, a brutal army full of scheming and
+inequality.
+
+◆
+
+Sebarial, a well-supplied army with unparalleled
+logistics.
+
+4. A glass vial with a single dose of weak poison inside.
+Wrapped around the vial is a strip of paper with
+writing on it. Path Hunter Do you read Alethi
+women’s script, or does the paper have a glyphpair?
+◆
+
+Women’s script. Expertise Literature
+A single name is written on the paper, “Bettani.”
+
+◆
+
+Glyphs. Expertise Stormwardens
+The glyphpair reads “khokh” and “linil” and is
+shaped like a set of books. It either means “Kholin
+library,” or “Kholin librarian.”
+
+5. A finely crafted spanreed. Path Envoy
+What sort of organization do you think has the other
+paired spanreed?
+◆
+
+Criminals
+
+◆
+
+Merchants
+
+◆
+
+Nobility
+
+◆
+
+Soldiers
+
+6. A fully infused topaz broam worth 20 marks.
+Path Agent
+
+Bettani
+Bettani is a scribe in the Kholin warcamp on the Shattered
+Plains, and she features in chapter 2 of the Stonewalkers
+adventure.
+Gain: Equipment The item you chose
+Go to B4 (page 18).
+
+B2
+Attribute +1 Speed or Willpower
+You scramble toward the scattered packages, deftly
+snatching one up. Ducking and dodging, you make your
+way back to cover with your prize. As arrows fly overhead,
+you quickly look at the package.
+
+What does it contain?
+1. An ornate pewter cup, engraved with a strange sigil.
+Path Agent
+2. A leather-bound tome, clasped shut. Path Scholar
+3. A stringed instrument made of fine wood.
+Path Envoy
+4. An axehound’s collar and training lead made of fine
+hogshide. Path Hunter
+
+Do you…
+1. Conceal the package among your belongings?
+Skill +1 Thievery Make a DC 10 Thievery test.
+Success: You hide the package just as two
+civilians from the caravan take cover next to you.
+They look terrified. Resources +1
+Failure: Two civilians from the caravan take
+cover with you, and one of them looks at you with
+disgust, eyeing your stolen goods.
+2. Leave cover and try to get a second package?
+Skill +1 Agility Make a DC 10 Agility test.
+Success: Describe how you recover another
+package quickly or carefully. What does it contain?
+◆
+
+A large lump of light, shiny metal carefully
+wrapped in cloth. Path Scholar
+
+◆
+
+An ardent’s staff head, Soulcast into
+crystal. Path Envoy
+
+◆
+
+A sack full of ridgebark, a
+medicine. Path Scholar
+
+◆
+
+A bottle of mudbeer. Path Envoy
+
+Failure: The arrows are falling with fury, and you
+have to turn back and seek cover before you can get
+close to the scattered packages. Resources −1
+You take cover from the onslaught of arrows, and several
+civilians jostle their way behind you—putting everyone in
+danger—as black crosses of anxietyspren twist in the air
+around you.
+
+16
+
+Part 1: Alethi Ambush
+
+VINCENT DUTRAIT AND FLORENCIA ROCCA
+
+3. A medal of valor marked with rank and insignia.
+Path Leader Resources +1 Which highprince’s
+army is this medal from?
+
+=== S. 17 (PDF 17) ===
+Do you…
+
+Do you…
+
+1. Calm them down and lighten their mood with some
+gallows humor? Skill +1 Persuasion
+Ideal Secrecy Make a DC 10 Persuasion test.
+
+1. Improvise a melee weapon, then leap at the archers
+and attempt to take them down in close-quarters
+combat? Ideal Justice
+Skill +2 Light Weaponry or Heavy Weaponry
+Make a DC 10 Light Weaponry or Heavy
+Weaponry test.
+
+Success: Describe how you say just the
+right thing. Resources +1
+Failure: The civilians stare at you with
+blank expressions, then one of them suggests that everyone should just keep their
+head down. Resources −1
+2. Bark some orders and get them in line?
+Ideal Self-Mastery Skill +1 Intimidation
+Make a DC 10 Intimidation test.
+
+Success: Describe how you thwart the archers.
+Resources +2
+2. Buy the caravan guards some time by picking up a
+rock and throwing it far away from you, in hopes the
+archers fire at the sound? Ideal Secrecy
+Skill +2 Deception Make a DC 10 Deception test.
+
+Success: The civilians fall still and listen, staying
+orderly and out of danger. Resources +1
+
+Success: Describe how you use the distraction to
+force some archers to retreat. Resources +2
+
+Failure: One of the civilians shouts right back at
+you, then a stray arrow slams into them. The other
+civilians bolt into the night. Resources −1
+
+3. Stay hidden until a better opportunity presents itself?
+Ideal Potential Skill +2 Stealth
+Make a DC 10 Stealth test.
+
+3. Surrender the best cover to them, leaving yourself
+more vulnerable? Ideal Protection
+Skill +1 Discipline Make a DC 10 Discipline test.
+
+Success: A pair of Kholin caravan soldiers wave
+to you, motioning to convey that they want to
+attack simultaneously. Do you…
+
+Success: Describe how you protect the
+cowering civilians. They look at you with awe and
+gratitude. Resources +1
+
+◆
+
+Distract the archers by pelting them with rocks
+while the soldiers attack? Ideal Tenacity
+The soldiers crash into the archers, sowing
+chaos and confusion. An archer turns to attack,
+but you pick them off, saving your ally’s life.
+Only a few archers manage to shoot into the
+ravine as intended. Resources +2
+
+◆
+
+Retreat to safety? The soldiers rush into the
+archers, but one of them is felled instantly, and
+the other retreats.
+
+Failure: You stay exposed for a few moments
+but are forced to retreat to cover. The civilians
+welcome you back, and everyone squeezes in
+uncomfortably. Resources −1
+Gain: Equipment The item(s) you found
+Go to B4 (page 18).
+
+B3
+Attribute +1 Strength or Speed
+Clinging to the near-vertical walls of the ravine, you
+avoid the keen eyes of the archers above you. You crest
+the ridge and slide over to a rocky outcrop. From your
+vantage point, you can see archers aiming into the ravine,
+arrows nocked.
+“Wait for stragglers, men,” the soldier in command
+mutters to his troops in a low voice. “Pick them off,
+one by one.”
+
+Failure: Two archers see you and turn in your
+direction. You’re forced to retreat as arrows fly
+toward you.
+
+In between volleys of arrows, do you…
+1. Search for valuables to pocket?
+Path Agent Attribute +1 Awareness
+Gain: Marks 1d6 marks
+2. Carve a glyphward to the Almighty in the dirt, invoke
+the Passions, or make some other religious gesture?
+Path Envoy Expertise Chosen religion
+Attribute +1 Willpower
+3. Search for more enemies to remove from the fighting?
+Path Hunter Attribute +1 Speed
+Goal “Avenge the fallen from our caravan.”
+4. Look for a group of soldiers to join? Path Warrior
+Goal “Serve the Kholin military.”
+Attribute +1 Strength
+
+Part 1: Alethi Ambush
+
+17
+
+=== S. 18 (PDF 18) ===
+6. Take stock of the ambush and try to reason out the
+tactics? Path Scholar Attribute +1 Intellect
+Goal “Reveal who masterminded this ambush.”
+Gain: Resources +1
+If every player has had a scene, go to part 2 (page 24).
+Otherwise, go to “Part 1 Choice” (page 9) and
+resolve another player’s scene.
+
+B4
+As you make your way to the center of the
+camp, do you…
+1. Salvage a piece of wagon or crate to use as a
+makeshift shield?
+Path Scholar Attribute +1 Strength
+2. Move carefully and quietly from cover to cover,
+avoiding attention as much as you can?
+Path Hunter Attribute +1 Speed
+3. Listen to the battle calls of the attackers and deduce
+the safest route?
+Path Agent Attribute +1 Intellect
+4. Gather a group of survivors around you and shepherd
+them to safety?
+Path Leader Attribute +1 Presence
+5. Put a storming righteous fear into anyone foolish
+enough to cross your path?
+Path Warrior Attribute +1 Willpower
+6. Watch the Kholin caravan soldiers and civilian
+movements, finding the right opportunities to slip
+through the lines and engagements?
+Path Envoy Attribute +1 Awareness
+If every player has had a scene, go to part 2 (page 24).
+Otherwise, go to “Part 1 Choice” (page 9) and
+resolve another player’s scene.
+
+C: Engage in Battle
+You pick up whatever looks like it could be useful in a fight
+and rush to aid the caravan’s beleaguered Kholin soldiers,
+only to find most skewered on the business end of a
+spear. The enemy soldiers advance toward your position
+in lockstep, shields and spears at the ready. You stand
+there with your makeshift weapon in hand, one person
+defying an entire troop. Red anticipationspren stream all
+around you, blowing in the wind.
+
+Do you…
+1. Hold your ground against the oncoming soldiers?
+Ideal Tenacity Ideal Protection Go to C1
+(page 19).
+2. Go back into the shadows, hoping the spear infantry
+don’t spot you in the melee? Go to C2 (page 19).
+3. Drop your weapon and retreat to the center of the
+camp? Go to C3 (page 20).
+
+ANTTI HAKOSAARI
+
+5. Look for a group of soldiers to lead? Path Leader
+Goal “Lead survivors safely to the warcamps.”
+Attribute +1 Presence
+
+=== S. 19 (PDF 19) ===
+C1
+
+◆
+
+Attribute +1 Strength or Speed
+Wielding one of the long sticks the chull drivers use to
+prod the docile beasts of burden along, you stand fast.
+
+Foreign? Expertise Another culture (See
+appendix C)
+
+Gain: Equipment The weapon you chose
+
+Do you…
+1. Urge the Kholin caravan soldiers to fight?
+Ideal Tenacity Skill +1 Leadership
+Make a DC 10 Leadership test.
+Success: Describe how you rally the defenders.
+Resources +2 Attribute +1 Presence
+Failure: Your defensive line cracks, and attackers
+pour in among your faltering ranks.
+Resources −1 Attribute −1 Strength
+2. Move behind your compatriots to lash out with the
+whiplike stick and knock the enemy spears off-target?
+Ideal Potential Skill +1 Intimidation
+Make a DC 10 Intimidation test.
+Success: The attackers are distracted enough that
+your compatriots strike a few impressive blows,
+but the attackers continue forward.
+Resources +2 Attribute +1 Willpower
+Failure: Your actions are ignored, and the
+attackers continue their grisly work, cutting into
+your compatriots.
+Resources −1 Attribute −1 Willpower
+Despite your brave efforts, the enemy soldiers gain
+ground, rarely giving any. You’re able to grab a weapon
+from one of your fallen allies.
+
+Do you have a…
+1. Dagger? Path Agent Attribute +1 Intellect
+2. Shortbow?
+Path Hunter Attribute +1 Awareness
+3. Shortspear?
+Path Warrior Attribute +1 Willpower
+◆
+
+In Alethkar, a spear is usually a weapon used by
+men from the non-noble darkeyes class. Are you
+◆
+
+VINCENT DUTRAIT
+
+◆
+
+Alethi? Expertise Alethi
+Foreign? Expertise Another culture (See
+appendix C)
+
+4. Sidesword?
+Path Leader Attribute +1 Presence
+◆
+
+In Alethkar, a sidesword is usually a weapon used
+by nobles of the lighteyes class. Are you
+◆
+
+Alethi? Expertise Alethi
+
+Do you…
+1. Hold the line as long as you can, letting the slower
+and less trained retreat first? Path Warrior
+Ideal Tenacity Skill +1 Discipline
+2. Organize a measured withdrawal, leaping to the
+defense of others who stumble?
+Path Leader Ideal Protection
+Skill +1 Light Weaponry or Heavy Weaponry
+3. Break from the lines and run as soon as you see an
+opportunity? Path Agent Path Hunter
+Skill +1 Insight
+You disengage from the fighting and move toward the
+center of the encampment.
+If every player has had a scene, go to part 2 (page 24).
+Otherwise, go to “Part 1 Choice” (page 9) and
+resolve another player’s scene.
+
+C2
+Attribute +1 Speed or Awareness
+Deciding to risk less to gain more, you blend into the
+shadows and wait for your moment to strike from
+the darkness.
+Ideal Secrecy Ideal Potential Path Agent
+Resources +1 Skill +1 Stealth
+Part 1: Alethi Ambush
+
+19
+
+=== S. 20 (PDF 20) ===
+The enemy soldiers drive the Kholin caravan soldiers back
+further, and now that they’ve pushed past your hiding
+spot, their backs are to you.
+
+Do you…
+1. Strike at the unaware attackers with your improvised
+weapon? Path Warrior
+Skill +1 Light Weaponry or Heavy Weaponry
+Make a DC 10 Heavy Weaponry or Light
+Weaponry test.
+Success: Describe how your attack catches them by
+surprise. Resources +2 Attribute +1 Speed
+Failure: The attackers react with surprising
+swiftness, forcing you to retreat before you do
+any damage.
+2. Draw their attention to yourself, letting the Kholin
+caravan soldiers rally? Path Envoy
+Ideal Protection Skill +1 Intimidation
+Make a DC 10 Intimidation test.
+Success: The attackers are distracted enough that
+the Kholin caravan soldiers strike a few impressive
+blows, but the attackers continue forward.
+Resources +2 Attribute +1 Willpower
+Failure: Your actions are ignored, and the
+attackers continue their grisly work, cutting into
+the Kholin caravan soldiers.
+Attribute −1 Willpower
+3. Find a way to roll a nearby wagon into the back lines
+of the attackers?
+Path Scholar Ideal Potential
+Skill +1 Crafting Make a DC 10 Crafting test.
+Success: The wagon rumbles down a short
+incline, slamming into the attackers and scattering
+them for a few moments. The Kholin caravan
+soldiers rally and move toward safety.
+Resources +2 Attribute +1 Intellect
+Failure: The wagon rumbles forward a few feet
+before hitting a dip and turning wildly.
+The attackers move out of the way quickly and
+send a small group to chase you off.
+Attribute −1 Willpower
+The fight isn’t going well for the Kholin caravan soldiers,
+and you find yourself driven toward the center of the
+camp where a last stand is forming.
+If every player has had a scene, go to part 2 (page 24).
+Otherwise, go to “Part 1 Choice” (page 9) and
+resolve another player’s scene.
+
+20
+
+Part 1: Alethi Ambush
+
+C3
+Though it pains you to see people fall to enemy spears,
+your instinct for self-preservation overrides any foolhardy
+notion of going out in a blaze of glory. Instead, you turn
+tail and flee toward the command pavilion in the center of
+camp. Red and white shamespren float to the ground like
+petals in your wake.
+Go to D (below).
+
+D: Find Brightlady Ralanat
+All players in this scene should make decisions as a
+group and resolve the scene together. For decisions that
+don’t require a test, all PCs gain the same benefits on
+their character sheet or on the tracking sheet.
+If a decision calls for a test, have all PCs roll the
+test. If any of them succeed, the story progresses as if
+everyone succeeded, but only the PCs who successfully
+passed the test receive the benefits of that success. PCs
+who fail a test mark no changes on their character sheet
+or the tracking sheet.
+The center of the camp is in chaos. Soldiers in Kholin
+blue uniforms run to the east, where the enemies first
+breached the caravan’s defenses. Other non-combatants
+scramble haphazardly between tents, trying to escape.
+In the commotion, no one questions your presence near
+Brightlady Ralanat’s command pavilion.
+Two people—a woman and a man—stand out as they
+move opposite to the mass exodus. The woman’s long,
+white hair marks her as Brightlady Ralanat, her safehand
+covered by the left sleeve of her lavender havah dress.
+The man is her assistant, another Alethi named Zinden.
+They enter the command pavilion, rummaging around
+and moving conspiratorially. They’re discussing escape.
+
+Do you…
+1. Approach quickly and quietly to hear them more
+clearly? Path Hunter Ideal Truth
+Go to D1 (page 21).
+2. Enter the tent and accuse Brightlady Ralanat of
+treason against the Kholins? Ideal Truth
+Go to D2 (page 22).
+3. Enter the tent and offer your assistance to Brightlady
+Ralanat? Path Agent Go to D3 (page 22).
+4. Wait and follow Brightlady Ralanat at a distance to
+try to escape this ambush? Path Hunter
+Go to D4 (page 23).
+
+=== S. 21 (PDF 21) ===
+Roleplaying
+Brightlady Ralanat
+Characteristics: Haughty,
+obstinate, cunning.
+Goal: Escape the ravine with her
+riches while ensuring she is not
+implicated in the attack.
+Appearance: Ralanat (RAHL-uh-naht; she/her) is a tall,
+stately Alethi human with yellow eyes and intricately
+braided white hair.
+Ralanat is a third dahn Alethi, making her a person of
+some importance among the nobility. She inherited
+nothing from her second dahn parents, so Ralanat has
+resolved to make her own luck. She is quick to command
+anyone beneath her as if they were her personal servants.
+She never uses her safehand and would never use her
+freehand either, if she had anything to say about it.
+
+Roleplaying Zinden
+Characteristics: Dutiful, stoic, rigid.
+Goal: Serve the interests of Brightlady Ralanat while
+keeping her safe.
+Appearance: Zinden (ZIN-dehn; he/him) is an older Alethi
+human with characteristic tan skin and black hair pulled
+back in a ponytail. Zinden wears plain, well-made
+clothing. Being of only the tenth dahn, Zinden eschews
+wearing anything too ostentatious. His light purple
+eyes are the only indication that he is a lighteyes.
+Zinden is Brightlady Ralanat’s personal aide, though she
+treats him more like an indentured servant. While he may
+not agree with Ralanat’s actions, he never contradicts her
+aloud and carries out her orders to the best of his abilities.
+
+D1
+
+SVETLANA KOSTINA
+
+“Zinden, collect all the broams,” Brightlady Ralanat hisses.
+“I will destroy anything that could be used as evidence
+against me.”
+“Yes, brightlady,” comes the reply. The spheres clink
+as they are dropped into a bag while something else
+crackles in a fire. The smell of burning and ash wafts
+toward you from inside the tent.
+
+“That pompous fool, Adolin, has really stepped in the crem
+this time,” Ralanat laughs scornfully. “Brightlord Resi is
+about to pay Adolin back for the humiliation he suffered
+at that fop’s hands during their last duel! It’ll cost Adolin
+and his self-righteous father this whole storming caravan!
+Ash’s eyes, but I wish I could be there when Adolin learns
+that his precious caravan was destroyed!”
+“But we were so careful, brightlady,” Zinden replies
+with faux seriousness. “We didn’t know this ravine was
+within Thanadal’s borders.”
+They laugh grimly at their betrayal before leaving the
+pavilion, laden with bags, and heading northwards.
+Failure: You overhear the following:
+In your haste, you make a small noise and stop dead in
+your tracks.
+“What was that, brightlady?” Zinden asks from
+inside the tent.
+“I’m sure it’s nothing,” she replies, her tone haughty
+but cautious, now that her suspicion has been raised.
+“Our troops are going to suffer,” Zinden says, his voice
+trailing off quietly.
+“Not my concern. Each soldier that buffoon kills today
+is like a cut to Kholin himself,” Ralanat replies under
+her breath. “It’s what he paid for. We need to get to the
+northern edge, quickly!”
+The two exit the pavilion quietly, each carrying several
+bags with them. You couldn’t hear everything they said,
+but you’ve heard enough to know that something is amiss.
+
+Brightlady Ralanat has betrayed the Kholins!
+Do you plan to…
+1. Expose her oathbreaking to the Kholins when you
+arrive at a warcamp? Path Leader Ideal Truth
+Goal “Report Ralanat to the Kholins.”
+2. Sell this information to further your own goals?
+Path Agent Ideal Secrecy
+Goal “Find a buyer for Ralanat’s secret.”
+
+Do you…
+1. Approach and offer your assistance to Brightlady
+Ralanat? Path Agent Go to D3 (page 22).
+2. Wait and follow Brightlady Ralanat at a distance?
+Path Hunter Go to D4 (page 23).
+
+Make a DC 10 Stealth test. Skill +1 Stealth
+Success: You overhear the following:
+
+Part 1: Alethi Ambush
+
+21
+
+=== S. 22 (PDF 22) ===
+D2
+
+Success: You trail Brightlady Ralanat and Zinden
+to the edge of camp and watch her signal a group
+of soldiers clad in red and brown. They escort the
+two out of the fighting area, beyond your reach.
+Do you recognize the soldiers’ colors?
+
+Attribute +1 Willpower or Presence
+You burst into the pavilion, accusing Brightlady Ralanat
+of treason against the Kholins. Both she and Zinden stop
+what they’re doing and turn toward you.
+“Whatever do you mean?” Ralanat asks, her safehand
+covering her mouth in shock. When her hand drops, she
+is smiling warmly. Her eyes, however, remain cold. “I
+don’t know what you think you heard,” she muses, “but
+treason is a very serious accusation. No one will believe
+that I could do anything of the sort. Why, I am the very
+model of a loyal noble,” she says, fluttering her light eyes
+mockingly. “Isn’t that right, Zinden?”
+“Yes, brightlady,” Zinden replies as he resumes
+his task—packing more broams than you’ve ever seen
+into a bag.
+
+Do you…
+1. Order Brightlady Ralanat to surrender herself to your
+custody? Path Leader Ideal Justice
+Attribute +1 Presence
+2. Attack Brightlady Ralanat and her assistant?
+Path Warrior Ideal Protection
+Attribute +1 Strength or Speed
+3. Grab Brightlady Ralanat and bring her to the Kholin
+soldiers? Path Envoy Ideal Self-Mastery
+Attribute +1 Strength
+Before you can act, Zinden activates a strange fabrial with
+wires that run to the rug beneath you. Pain fills your body,
+causing your muscles to lock in place. By the time you
+recover, Brightlady Ralanat and Zinden have escaped, a
+tear in the pavilion’s wall being their most likely exit.
+
+Do you…
+1. Search for incriminating evidence they left behind?
+Path Agent Ideal Secrecy
+Skill +1 Perception Make a DC 10 Perception test.
+Success: You find a hogshide map case that was
+dropped during Ralanat’s escape. It contains
+maps of the Thanadal-Kholin border that show
+each of the highprinces’ territories, proving this
+ravine is clearly within Thanadal’s sphere of
+influence. Resources +1 Gain:
+Equipment Hogshide map case and maps
+Failure: Brightlady Ralanat and Zinden seem to
+have taken or destroyed anything of interest.
+2. Chase after Ralanat and Zinden?
+Path Hunter Ideal Justice
+Skill +1 Athletics Make a DC 10 Athletics test.
+
+22
+
+Part 1: Alethi Ambush
+
+◆
+
+Yes. Expertise Alethi Resources +2
+Those are the colors of Highprince Thanadal.
+Thanadal is a rival to Brightlord Adolin, your
+caravan’s owner.
+
+◆
+
+No. Expertise Another culture (See
+appendix C) Resources +2
+
+Failure: In the chaos of the night, you lose
+Brightlady Ralanat and Zinden.
+Every player should have completed a scene, and you
+should proceed to part 2 (page 24). If any players
+have not completed a scene, return to “Part 1 Choice”
+(page 9) and resolve any final player scenes.
+
+D3
+Attribute +1 Presence or Strength
+“Well, now… I could use some strong backs,” Brightlady
+Ralanat says, tapping her lip with her finger. “Ten marks
+in advance for your service,” she announces, handing you
+a sphere along with some heavy bags, “and another one
+when we reach our destination. Now hurry! There’s not
+much time!”
+Gain: Marks 10 marks Do you…
+1. Follow Brightlady Ralanat into the chaos of battle?
+Path Hunter Ideal Potential
+Attribute +1 Speed Skill +1 Agility
+Make a DC 10 Agility test.
+Success: Carrying your load, you follow Ralanat
+and Zinden through the shifting lines. As two
+attackers move to intercept, you call out for help.
+Ralanat looks back at you with cold, cruel eyes and
+turns away, using your predicament to cover her
+escape. Do you…
+◆
+
+Attack the soldiers?
+Path Warrior Ideal Tenacity
+Resources +1
+Skill +1 Light Weaponry or Heavy Weaponry
+Describe how you fight a quick, furious battle
+with the two soldiers.
+
+◆
+
+Retreat from the soldiers?
+Path Agent Ideal Self-Mastery
+Resources +1 Skill +1 Athletics
+Describe how you avoid the soldiers.
+
+◆
+
+Surrender your heavily laden bag to them?
+Path Envoy Ideal Freedom
+
+=== S. 23 (PDF 23) ===
+Skill +1 Discipline Skill +1 Insight
+You drop the heavy bag and run back into the
+furious battle. The two soldiers do not pursue
+you—but you do not gain Brightlady Ralanat’s
+heavily laden bag (see the end of this section).
+Every player should have completed a scene and
+you should proceed to part 2 (page 24). If
+any players have not completed a scene, return
+to “Part 1 Choice” (page 9) and resolve
+any final player scenes.
+Failure: You do your best to follow behind,
+but you are gradually separated from Brightlady
+Ralanat and Zinden.
+2. Suggest that you’ll fare better if you split up and meet
+later? Path Envoy Ideal Potential
+Attribute +1 Presence Skill +1 Persuasion
+Make a DC 10 Persuasion test.
+Success: Brightlady Ralanat nods in agreement,
+eyes wide at the carnage around her. She shouts
+instructions to you over the din, but all you catch
+are the words, “Find me in the warcamps!”
+Resources +1
+Goal “Deliver Brightlady Ralanat’s bag.”
+Failure: Brightlady Ralanat starts to disagree
+with your assessment when an arrow slams into
+her chest. She collapses as a flurry of arrows
+forces you to take cover. When the barrage lets up,
+Ralanat and Zinden are nowhere to be found.
+Gain:
+Equipment Brightlady Ralanat’s heavily laden bag
+This bag contains a selection of
+books including a heavy, well-worn
+tome with many blank pages bound
+between hogshide leather covers.
+Every player should have completed a scene
+and you should proceed to part 2 (page 24). If any
+players have not completed a scene, return to “Part 1
+Choice” (page 9) and resolve any final player scenes.
+
+D4
+
+VINCENT DUTRAIT
+
+Attribute +1 Speed or Intellect
+You wait until Brightlady Ralanat and Zinden are focused
+on escaping before you tail them from a distance.
+The pair weaves between the tents, following a
+circuitous path to the northern edge of the ravine. While
+a more direct path would be quicker, they avoid the most
+congested areas of the camp. Even when they come across
+skirmishes, the attacking soldiers avoid engaging with the
+brightlady and her retainer, letting them pass unaccosted.
+Something about this whole situation stinks.
+
+Do you…
+1. Follow as carefully as you can, darting from cover
+to cover and avoiding confrontation? Path Agent
+Ideal Truth Ideal Secrecy Skill +1 Stealth
+Make a DC 10 Stealth test.
+Success: You follow Brightlady Ralanat and
+Zinden to the edge of the camp, where Ralanat
+gives a signal to a group of enemy soldiers. They
+gather around her and then move her out of the
+fighting area, beyond your reach. Resources +1
+Failure: In the chaos of the night, you lose
+Brightlady Ralanat and Zinden.
+2. Try to figure out where they plan to leave the ravine
+and then find your own way there?
+Path Hunter Ideal Potential
+Ideal Self-Mastery Skill +1 Deduction
+Make a DC 10 Deduction test.
+Success: You search the ridges of the ravine and
+spy a likely escape point. As you arrive, you see
+Brightlady Ralanat and Zinden rendezvous with
+a group of enemy soldiers. They escort the two
+beyond your reach. Resources +1
+Failure: The clamor of battle presses around you,
+and you lose your quarry.
+3. Decide to abandon the hunt and aid the injured
+civilians? Path Scholar Ideal Remembrance
+Ideal Freedom Attribute +1 Intellect
+Skill +1 Medicine
+Make a DC 10 Medicine test.
+Success: You leave the machinations of
+the lighteyes behind and go to help the
+wounded. Resources +2
+Failure: You find yourself among the civilians,
+tending to arrow and spear wounds. It is long,
+hard, exhausting work.
+
+Brightlady Ralanat was acting suspiciously. Do
+you plan to…
+1. Investigate her actions for the Kholins when you
+arrive at the Shattered Plains? Path Leader
+Ideal Truth Skill +1 Leadership
+Goal “Investigate Ralanat’s Actions.”
+2. Sell this information to further your own goals?
+Path Agent Ideal Secrecy Skill +1 Insight
+Goal “Find a buyer for Ralanat’s secret.”
+Gain: Resources +1
+Every player should have completed a scene and you
+should proceed to part 2 (page 24). If any players
+have not completed a scene, return to “Part 1 Choice”
+(page 9) and resolve any final player scenes.
+Part 1: Alethi Ambush
+
+23
+
+=== S. 24 (PDF 24) ===
+Part 2
+
+A Night in the Ravine
+Running Part 2
+Brightlord Resi, a powerful noble with Shards, nearmythical weapons and armor, arrives and destroys any
+organized resistance from the Kholin caravan. After his
+humiliation in the dueling arena on the Shattered Plains,
+he seeks revenge against his opponent—Highprince
+Dalinar’s older son, Adolin Kholin.
+During this scene, the players describe how their
+characters react to the changing situation, introducing
+more narrative roleplaying aspects to the game.
+After Resi leaves, the players describe how their
+characters rally and tend to the survivors. This section
+introduces an endeavor, a type of scene where
+characters make a series of skill tests contributing
+toward a communal goal.
+In the morning, the characters gather around
+the breakfast fire, and each player establishes their
+character’s culture, ancestry, and character relationships.
+
+Mechanics Checkpoint
+◆
+
+No attribute can be raised above 3 at character
+creation. If any are above 3, players should reduce
+them to 3.
+
+◆
+
+Players should add points to attributes until they have
+a total of 9. (Characters will have a total of 12 points
+spread among attributes at the end of the adventure.)
+
+The Caravan Rallies
+When you and the players are ready to begin, read or
+paraphrase the following:
+Despite the initial shock of the ambush, the soldiers of
+House Kholin are well trained. The remaining troops form
+a tight line, re-collecting themselves and surging forward
+like a stormwall crashing into the ambushers. Reorganized
+and reinvigorated, the tide of battle shifts in favor of the
+blue-clad Kholin troops, and their enemies waver.
+Cheers go up among the Kholin caravan soldiers, their
+spirits buoyed as they mount a defense.
+
+24
+
+Part 2A Night in the Ravine
+
+How do you respond as the tide of battle turns?
+Provide the following options to the players and have
+them each narrate their success or failure, describing
+how they affect the caravan and the people around them.
+For every success, record Resources +1 .
+1. Say inspiring words to the troops. Path Envoy
+Ideal Secrecy Make a DC 12 Persuasion test.
+2. Take the injured to cover for safety. Path Scholar
+Ideal Remembrance Make a DC 12 Medicine test.
+3. Loot the fallen attackers for valuables. Path Agent
+Ideal Potential Make a DC 12 Thievery test.
+4. Rally troops and push forward to break the spirit
+of the attackers. Path Leader Ideal Tenacity
+Make a DC 12 Leadership test.
+5. Step in the way of an attacker trying to skewer a
+Kholin caravan soldier. Path Warrior
+Ideal Protection Make a DC 12 Heavy Weaponry
+or Light Weaponry test.
+6. Check fallen enemies to make sure they aren’t
+preparing a trap. Path Hunter
+Ideal Self-Mastery Make a DC 12 Insight test.
+Once every player has had an opportunity to make a test
+and describe their character’s actions, read the following:
+Above the din, a wordless battlecry rings across the
+chasm. All eyes turn to see an imposing figure, clad in
+black armor, standing at the ravine’s southern end. A
+wicked blade coalesces from thin air in their hand, and the
+ground around their feet bubbles with angerspren. They
+bellow once more, launching themselves through the air.
+Their hulking form blots out what remains of the
+daylight as they land amid the remaining Kholin caravan
+soldiers, scattering them like cremlings before a
+chasmfiend. The warrior stalks forward with supreme
+confidence, their Blade passing effortlessly through
+bodies. Corpses with smoking eyes litter the ground. The
+Kholin caravan soldiers stand no chance against a full
+Shardbearer in all their stormborn glory.
+This Shardbearer is a disguised Brightlord Resi.
+Characters are not intended to fight Brightlord Resi—a
+Shardbearer is more like a force of nature than a foe at
+this point in any character’s career.
+
+KEVIN O’NEILL
+
+Once all the individual scenes in part 1 have resolved,
+the characters start part 2.
+
+=== S. 25 (PDF 25) ===
+Roleplaying Brightlord Resi
+Characteristics: Vengeful, stubborn, imposing.
+Goal: Humiliate Adolin by destroying the Kholin caravan.
+Appearance: Resi (REH-zee; he/him) is a physically
+imposing figure, due to his full set of the highprince’s
+Shards. While he typically wears yellow Shardplate, it is
+currently painted black to disguise his presence.
+Resi is a battle-tested, lighteyed warrior who bears the
+title of Thanadal’s Royal Defender along with all the
+privileges that rank affords. He is not one to take a loss
+lightly, even when the stakes are low, and he will exact
+a heavy penalty on anyone he believes has wronged
+him or his liege. Resi believes he can exact vengeance
+while maintaining plausible deniability for his role in
+the attack. In the unlikely event that any witnesses
+survive, he can always claim the “border skirmish” was a
+misunderstanding. Violent clashes between princedoms
+are all too common in Alethi culture.
+Provide the following options to the players and have
+them narrate their characters’ actions.
+
+Do you…
+1. Run for cover, given the shift in battle?
+Path Agent Path Scholar
+2. Nock an arrow to launch an attack, despite the odds?
+Path Hunter Path Leader Ideal Justice
+3. Try to identify who this new opponent might be?
+Path Agent Path Scholar Ideal Truth
+Make a DC 15 Lore test.
+Success: The attacker stands in Stonestance. The
+armor looks like it’s been painted over—you can
+see yellow peeking through where the armor has
+been scratched.
+Expertise Dueling Conventions
+or High Society
+Failure: Though Shardbearers are rare and
+storied, you’re not certain who this is.
+4. Tend to the wounded, despite the danger?
+Path Scholar Ideal Remembrance
+5. Call out for the remaining Kholin caravan soldiers
+to form on you? Path Leader Path Warrior
+Ideal Tenacity Ideal Protection
+Once each player has described how their characters
+react, read or paraphrase the following:
+The armored warrior leaps once again, Shardblade
+pointed skyward, their Shardplate propelling them
+towards their destination—a rough-hewn wall built atop
+the cliff at the northern edge of the canyon. They slash
+
+downward in a vicious arc, cutting through the wooden
+wall with a single stroke. A low rumble quickly becomes a
+cacophony as huge stones crash into the gorge.
+“Run!” someone yells. Without mercy, rocks pulverize
+the caravan’s last defenders. Painspren erupt from the
+ground, latching onto any Kholin caravan soldiers who
+didn’t perish in the brutal trap.
+
+Do you…
+1. Drag a fallen merchant out of harm’s way?
+Ideal Remembrance
+2. Focus on escaping, despite the many injured people
+around you? Attribute +1 Willpower
+3. Sacrifice your own safety to cover a wounded soldier
+who is about to get trampled in the chaos?
+Ideal Protection
+4. Call out to the panicked survivors and lead them to
+safety? Ideal Freedom
+Once each player has described how their characters
+react, read or paraphrase the following:
+With the trap sprung to deadly effect and the caravan
+boxed in, neither the enemy Shardbearer nor their
+troops stay to witness the attack’s aftermath, callously
+abandoning any survivors to their fate. Only faint moans
+and fretful clicks are heard now—a stark contrast to the
+recent tumult of combat.
+Most of the small Kholin soldier contingent guarding the
+caravan are dead, as are many of the civilian travelers.
+
+=== S. 26 (PDF 26) ===
+Survive the Night
+After the characters react to Brightlord Resi’s exit, read
+or paraphrase the following:
+Left for dead, you and any others must last through the
+night. The few survivors eye each other warily, and there
+is open talk about everyone going their separate ways.
+You must rally the survivors, tend to the wounded, and
+reestablish the camp if you don’t want what remains of
+this caravan to fall apart.
+This next scene is an endeavor, a scene type described
+in chapter 12 of the Stormlight Handbook. An endeavor
+allows characters to work toward a defined objective
+while combining roleplay and skill tests to determine the
+outcome. During endeavors, time flows at whatever pace
+best fits the story. This endeavor represents a montage of
+how each character organizes and leads the survivors.
+
+Running the Endeavor
+Ask the players how each PC contributes to rallying the
+survivors and preparing for a night in the ravine. If a
+player is unsure what to do, you can offer suggestions
+from the “Fighting for Survival” section.
+If the PC picks an action similar to those described in
+“Fighting for Survival,” have them make the suggested
+DC 12 skill test and mark the suggested Ideal and path.
+If they take an approach not on the list, see “Other
+Approaches” for what skill to test and what to mark.
+If the character succeeds, narrate how the character’s
+actions contribute toward accomplishing the goal, and
+mark a success on the tracking sheet in the “Survive the
+Night Endeavor Tracking” section. If they fail, describe
+how they falter or make the situation worse and mark a
+failure on the tracking sheet.
+Resolve each player’s description and roll before
+moving on to the next player, and make sure every
+player contributes once before any player contributes a
+second time.
+For this endeavor, if the characters achieve 6
+successes before 4 failures, they succeed on the
+endeavor; otherwise they fail. The results are described
+in the “Resolving the Endeavor” section.
+
+Fighting for Survival
+Possible approaches for this endeavor include the
+following:
+Rallying Survivors. The surviving Kholin caravan
+soldiers, merchants, and chull herders are shocked
+and leaderless. A character could organize and order
+survivors to help (DC 12 Leadership Path Leader
+Ideal Potential ), convince them to help (DC
+12 Persuasion Path Envoy Ideal Freedom ),
+or force them to help under a veiled threat (DC 12
+Intimidation Path Warrior Ideal Justice ).
+
+26
+
+Part 2A Night in the Ravine
+
+This is a good place to raise the stakes, as described
+in the “Raising the Stakes” section.
+Scavenging Supplies. Scattered among the dead are
+supplies for arming civilians, securing the camp, or
+simply surviving until dawn. A character could try to
+determine what armor and weaponry are still usable
+(DC 12 Light Weaponry or Heavy Weaponry
+Path Warrior Ideal Protection ), find food and
+water in the barren chasm (DC 12 Survival
+Path Hunter Ideal Self-Mastery ),
+or build shelter for the survivors (DC 12 Crafting
+Path Leader Ideal Tenacity ).
+Healing the Wounded. There are many wounded
+among the survivors. Healing them requires medical
+training (DC 12 Medicine Path Scholar
+Ideal Remembrance ), a steady hand (DC 12
+Discipline Path Warrior Ideal Truth ),
+or careful assessment of those whose
+wounds aren’t merely physical (DC 12
+Insight Path Envoy Ideal Secrecy ).
+Scouting for Enemies. Scouting the surrounding area
+could help to ensure everyone’s safety. A character
+might have to climb up the ravine walls (DC 12
+Athletics Path Warrior Ideal Freedom ), sneak
+carefully to avoid being detected (DC 12 Stealth
+Path Agent Ideal Secrecy ), or use their keen
+vision to spy approaching enemies (DC 12 Perception
+Path Hunter Ideal Justice ). This is a good
+place to raise the stakes, as described in the “Raising
+the Stakes” section.
+
+Other Approaches
+If players suggest unique approaches to complete the
+endeavor, first, select the appropriate skill for them to
+roll. The DC for the test is 12, and if the action is risky,
+raise the stakes as described in “Raising the Stakes.” As
+shown in the example approaches, every test gives both
+a path and Ideal. Use appendix B to choose a path and
+Ideal for the player’s unique approach and record the
+path and Ideal in the tracking sheet.
+For example, if a player states their character
+wants to rig their warming fabrial to remain active all
+night long, have them roll a DC 12 Crafting test. To
+determine the Ideal and path, ask probing questions as
+to why they chose this approach instead of another, or
+how they accomplish this approach. The player might
+respond that their character aims to avoid physical risk
+to themself while ensuring the comfort of the survivors.
+You might note Scholar and Protection for that player on
+the tracking sheet.
+
+Raising the Stakes
+During this endeavor, introduce the players to raising
+the stakes, which involves Opportunities, Complications,
+and the plot die (described in the introduction of the
+Stormlight Handbook).
+
+=== S. 27 (PDF 27) ===
+When a test is risky, tense, or critical to the plot,
+you can tell a player to “raise the stakes.” When
+they make their test, they additionally roll a special die
+called the plot die. The plot die has six sides with the
+following symbols:
+
+1
+
+2
+
+2
+
+4
+
+3
+
+4
+
+5
+
+6
+
+O O
+
+Note that you can use a regular six-sided die, matching
+the number with the symbol in the image. The symbols
+mean the following:
+No symbol: The plot die has no effect.
+: The character gains an Opportunity.
+◆
+: The character gains a Complication and adds +2
+to their test.
+◆
+: The character gains a Complication and adds +4
+to their test.
+◆
+◆
+
+Characters can gain an Opportunity or Complication
+regardless of whether they succeed or fail on the test, as
+these represent side effects.
+
+Opportunities and Complications
+Gaining an Opportunity means a player applies
+a beneficial side effect to the test, and gaining a
+Complication means the GM applies a negative
+side effect to the test. Some example Opportunity
+and Complication effects are listed in the Survive the
+Night table.
+Let your players know that when they roll the d20 for
+a test, they gain an Opportunity if they roll a 20, and a
+Complication if they roll a 1.
+
+Resolving the Endeavor
+The characters succeed on this endeavor by reaching 6
+successes before 4 failures.
+Success. The characters survive the night and
+awake with renewed hope. Every PC gains the
+Determined condition and can choose one
+expertise from the list in appendix C.
+Expertise Chosen expertise
+The party gains Resources +1 for each PC.
+
+Determined Condition
+When you fail a test while Determined, you can add an
+Opportunity to the result. After you choose to do so,
+remove the Determined condition.
+Failure. The characters survive the night, but
+several survivors succumb to their wounds, and
+others have deserted the group, taking valuable
+supplies. The party loses Resources −1 for
+each PC. In addition, the poor sleeping conditions
+mean every character gains the Exhausted [−1]
+condition.
+
+Exhausted Condition
+While Exhausted, characters subtract the number in the
+brackets from every test they make. The next full night of
+sleep, the character reduces their Exhaustion penalty by 1.
+
+Around the
+Breakfast Campfire
+As the characters gather for the new day, some meet
+each other for the first time.
+
+Survive the Night
+
+Cultures
+
+Result
+
+Example
+
+Opportunity
+
+A cultivationspren takes interest in a character
+who took the approach “Healing the Wounded.”
+
+Opportunity
+
+One of the NPCs feels indebted toward the
+characters.
+
+Opportunity
+
+Resources +1
+
+Complication
+
+A character takes a minor wound in their struggle against the elements. When they calculate
+health in part 3, they take 1 damage, reducing
+their current health by 1.
+
+Complication
+
+Resources −1
+
+Complication
+
+A character is overwhelmed by attempting to
+bring order to this chaos. When they calculate
+focus in part 3, they lose 1 focus.
+
+In the Cosmere RPG, characters choose up to two
+cultures that represent the society (or societies) in which
+they were raised or have spent time. If your players are
+familiar with Roshar, have each player declare one of
+their cultures now, which they gain as an expertise.
+Expertise Chosen culture
+Otherwise, have the characters pick an item from the
+Cultural Items table, gaining the associated culture as
+an expertise. Expertise Chosen culture For more
+information about these cultures, see appendix C.
+All characters then find an item from their culture
+among their belongings. If the character gained a
+culture from a previous event, the player can choose an
+associated item from either culture.
+Gain: Equipment Cultural item
+
+Part 2A Night in the Ravine
+
+27
+
+=== S. 28 (PDF 28) ===
+Cultural Items
+
+Character Relationships
+The characters have gone through quite a bit together,
+from weeks on the road to the ambush they survived
+the day before. Go around the table once and ask each
+player to pick one of the prompts from the Prompts table
+to establish their relationships.
+They should read the prompt aloud, and then one
+other player should provide an answer based on their
+character. Both players should build on each other and
+must agree on the connection they establish.
+
+Culture
+
+Item
+
+Alethi
+
+Training medal
+
+Azish
+
+Book on law
+
+Herdazian
+
+Sparkflicker
+
+Iriali
+
+Crafting tools or art gear
+
+Kharbranthian
+
+Reference book
+
+Natan
+
+Nautical maps
+
+Reshi
+
+Keepsake from an island trip
+
+Shin
+
+Simple clothing in muted brown
+
+Thaylen
+
+A seashell lucky charm
+
+d10
+
+Relationship Prompt
+
+Unkalaki
+
+Chicken (goose) feather
+
+1
+
+Veden
+
+A Vorin glyphward
+
+You don’t trust me. What surreptitious act did you witness
+me doing?
+
+Wayfarer
+
+Bedroll
+
+2
+
+I had a moment of vulnerability with you on the road. What
+caused it, and why could you relate?
+
+3
+
+You have either woken up early with me or stayed up late
+with me. What have we learned about each other?
+
+4
+
+By coincidence, I have a friend or family member in
+common with you. Who is our mutual connection? How did
+I find this out?
+
+5
+
+You and I have butted heads. What was our argument
+about?
+
+6
+
+I am fast friends with you. What pastime have we enjoyed
+together on our travels?
+
+7
+
+I have a controversial opinion about our caravan mates.
+Why do you agree with me? How have we communicated
+away from the others?
+
+8
+
+I find something about you or your life fascinating. What
+question of mine were you not ready to answer?
+
+9
+
+One night over dinner, I shared a cultural practice or family
+tradition. Did you already know the tradition? If not, what
+made you join in?
+
+10
+
+I needed a small favor along the way. Why did I approach
+you specifically, and what did I ask you for?
+
+Appearance and Ancestry
+Go around the table and have the players each introduce
+their character by name and describe their general
+appearance. Name Character’s name
+Appearance Character’s description
+In doing so, they should pick an ancestry, which
+represents which species—humans or singers—they’re
+descended from. Ancestry Human or singer
+If a player is having difficulty coming up with a name
+or description for their character, they can take a look
+at the lists in the “Culture” section in chapter 2 of the
+Stormlight Handbook.
+
+Playing a Singer
+
+Once character relationships have been established, go
+to part 3 (page 30).
+
+VINCENT DUTRAIT
+
+This adventure takes place roughly around the events
+of Words of Radiance and before the Everstorm. If any
+players want to play a singer, they should choose the
+Listener cultural expertise and declare they are a singer.
+Expertise Listener If they do, their cultural item is
+a piece of chitin from a chasmfiend, a monstrously large
+crustacean predator native to the Shattered Plains.
+Gain: Equipment Piece of chasmfiend chitin
+
+Prompts
+
+28
+
+Part 2A Night in the Ravine
+
+=== S. 29 (PDF 29) ===
+DARKO STOJANOVICH AND JULIA MADDALINA
+
+Alethi
+
+Azish
+
+Herdazian
+
+Thaylen
+
+Veden
+
+Unkalaki
+
+Part 2A Night in the Ravine
+
+29
+
+=== S. 30 (PDF 30) ===
+Part 3
+
+The Stranger
+When the characters are ready to break camp,
+begin part 3.
+
+Running Part 3
+After dividing supplies, the characters leave the
+survivors in the hands of a sturdy veteran named Velin.
+They strike out to find help, and after a short journey,
+they come across a lone Shin traveler harried by feral
+axehounds—wild, carapace-covered predators. This
+begins a combat encounter where the characters must
+fight or scare off the beasts.
+After the combat, introduce them to Taszo, the Shin
+traveler. Taszo is a key character in the Stonewalkers
+adventure. The First Step offers options for continuing
+the story with the Stonewalkers adventure or with your
+own custom adventure.
+There are two mechanics checkpoints in this chapter.
+The first one follows next and prepares each character
+for combat. The second mechanics checkpoint is at the
+end of the adventure and finalizes each character.
+
+Character Statistics
+Based on a character’s final choice of attribute points,
+they will have different derived character statistics. The
+following statistics are important for the upcoming battle:
+Defenses represent a character’s resilience against
+attacks, coercion, and other unwanted effects. The
+higher the defense, the harder it is for opponents to
+succeed on skill tests against the character. There
+are three types of defenses: Physical, Cognitive, and
+Spiritual.
+Health is a resource that represents a character’s
+stamina and resistance to minor injuries. When
+a character is reduced to 0 health, they sustain
+injuries or die.
+Focus is a resource representing mental resolve and
+ability to perform complex maneuvers. Focus is spent
+to fuel character abilities and resist influence.
+Movement rate determines how fast your character can
+move in tense situations such as combat.
+See chapter 3 of the Stormlight Handbook for detailed
+descriptions of these statistics.
+
+30
+
+Part 3: The Stranger
+
+Mechanics Checkpoint
+◆
+
+No attribute can be raised above 3 at character
+creation. If any are above 3, players should reduce
+them to 3.
+
+◆
+
+Everyone should add or remove attribute points until
+they have an exact total of 12, the total number of
+points for a level 1 character.
+
+◆
+
+Record several character statistics:
+◆
+◆
+
+◆
+
+◆
+◆
+
+◆
+
+Physical Defense 10 + Strength + Speed
+Cognitive Defense
+10 + Intellect + Willpower
+Spiritual Defense
+10 + Awareness + Presence
+Health 10 + Strength
+Movement Rate 20 feet (Speed 0),
+25 feet (Speed 1–2), 30 feet (Speed 3)
+Focus 2 + Willpower
+
+◆
+
+No skill can have ranks above 2 at character creation. If
+any skill has more than 2 ranks, players should reduce
+that skill to 2 ranks.
+
+◆
+
+Everyone should add or remove ranks to skills until they
+have a total of 4 skill ranks.
+
+If the characters succeeded on the Survive the Night
+endeavor, remember to apply the Determined condition
+to each PC. If they failed, apply the Exhausted [−1]
+condition to each of them.
+
+A New Day Begins
+When everyone is ready to begin, read or paraphrase the
+following:
+At dawn, Velin, the de facto captain of the remaining
+Kholin caravan soldiers, approaches you and takes stock
+of the tattered remnants of the caravan. Plumes of dusty
+brown exhaustionspren spiral around him.
+“Most are in bad shape,” he growls, gesturing at the
+survivors. “And it’ll take a week to shift those boulders.
+We’ll need help.” He looks at you appraisingly.
+“There are other Kholin forces headed to the
+Shattered Plains. Would you be up to finding them and
+sending help back our way?”
+
+=== S. 31 (PDF 31) ===
+If the characters accept this mission from Velin, one or
+all of them gain Goal “Send help to the caravan.”
+Read or paraphrase the following:
+“Heralds be praised for you. A larger caravan left not long
+after ours, headed to Covenant Stone Crossroads to the
+east. You might find help there. But first, let’s look at what
+sort of gear survived the rockslide and get you armed.”
+
+Covenant Stone Crossroads
+The Covenant Stone Crossroads is a large stone formation
+in the Unclaimed Hills that protects caravans from
+highstorms. This location is detailed in chapter 1 of
+Stonewalkers.
+If the characters don’t accept Velin’s mission, read or
+paraphrase the following:
+“Storms, this is a mess. I can’t fault you. This isn’t your
+responsibility. Before you go, let’s make sure you’re
+armed and there’s enough for those of us staying behind.”
+
+Roleplaying Velin
+Characteristics: Wise, no-nonsense, generous.
+Goal: Get the caravan survivors to safety and report what
+happened.
+Appearance: Velin (VEH-lin; he/him) is an Alethi human
+with weather-beaten skin, graying hair, and piercing
+green eyes. A grizzled veteran of many trips across the
+Shattered Plains, he wears the knee-length coat he was
+issued when he was a soldier in the Kholin army.
+Velin is a lighteyes of the eighth dahn, retired from military
+service. He is a committed defender of the chulls, wagons,
+and travelers he serves. Despite his gruff exterior, he is
+well-loved by those in the caravan.
+
+Managing Resources
+
+SAMI RYTKÖNEN
+
+The characters can leave equipment for the survivors,
+but doing so reduces their Resources before they equip
+themselves. Have each character decide if they leave
+food, weapons, water, blankets, tools, or nothing.
+
+3. Water is the least you can leave, but it’s something.
+Ideal Potential Path Leader Path Warrior
+Resources −1
+4. Blankets will keep them warm and comfortable until
+you can return with help. Ideal Secrecy
+Path Agent Path Warrior Resources −1
+5. A few choice tools so they can repair the wagons.
+Ideal Tenacity Path Leader Path Scholar
+Resources −1
+6. Nothing—you’re going to need everything you have
+to make it to safety. Ideal Justice Path Agent
+Path Hunter
+
+Equipping Characters
+Once the characters have decided what, if anything, they
+leave for the other survivors, they can equip themselves.
+Use the Available Resources table in appendix A to
+determine how many common, uncommon, and rare
+items are available. Generate scavenged items using the
+item tables in appendix A.
+For example, if a group has accrued 9 Resources
+at this point in the adventure, roll ten times on the
+Common Items table, six times on the Uncommon
+Items table, and twice on the Rare Items table.
+Once you have generated the list of scavenged items,
+players are encouraged to discuss who should have each
+piece of equipment. It’s not intended for each character
+to have the same amount of equipment to start. Use the
+item entries in appendix A to record the statistics for
+any items the characters gained here or earlier in the
+adventure. (Chapters 3 and 7 of the Stormlight Handbook
+have rules for weapon and armor expertises, but you
+should ignore these expertises until you finish The
+First Step.)
+Gain: Equipment Scavenged equipment
+
+Wearing Armor
+If any of the characters put on armor, they
+might gain a deflect value (see “Making an
+Attack”). For now, find the armor’s deflect
+value in appendix A and have characters record
+that value. Deflect The armor’s deflect value
+
+1. They’re going to need some food if they hope
+to survive until someone comes across them.
+Ideal Remembrance Path Envoy
+Path Hunter Resources −1
+2. Weapons at least give them a fighting chance if those
+enemy soldiers return. Ideal Self-Mastery
+Path Envoy Path Scholar Resources −1
+
+Part 3: The Stranger
+
+31
+
+=== S. 32 (PDF 32) ===
+Marks
+To round out each character’s inventory, have each
+player roll on the Marks table to determine the number
+of marks they individually scavenge from the wreckage.
+
+Marks
+2d6
+
+Number of Marks
+
+2
+
+0
+
+3–5
+
+2d6
+
+6–8
+
+4d8
+
+9–11
+
+3d12
+
+12
+
+4d20
+
+Gain: Marks Scavenged marks
+
+Currency on Roshar
+Most nations on Roshar use spheres as their primary
+currency. Each sphere is a gemstone encased in a glass
+bead, slightly flattened on one side to keep it from rolling
+away. The glass beads are always the same size, but the
+size and type of gemstone inside determines the sphere’s
+value. The three sizes of gem are chips, marks, and
+broams. For simplicity, the Cosmere RPG uses diamond
+marks as its standard currency when adventuring on
+Roshar. See chapter 7 of the Stormlight Handbook for
+more information on spheres.
+
+Stranger on the Road
+You shoulder your packs and clamber over boulders, the
+pink and purple tendrils of fingermoss retracting into their
+shells as you search for handholds. Velin waves goodbye
+from the ravine. By midday, you have left the caravan far
+behind you.
+The day stretches long as you travel through the
+barren landscape. Small rockbuds—hard-shelled plants—
+dot the side of the wagon track, and playful, translucent
+windspren dart between waving grasses.
+As night falls on your first day of travel, you hear a cry
+of alarm followed quickly by an ominous trumping.
+A curly-haired man wearing grey robes lurches into
+view. Orange painspren like long-fingered hands claw
+their way up his body toward his arm, which he cradles
+across his chest. Seeing your group, hope alights his face.
+“Help!” he cries, stumbling.
+Behind him, several feral axehounds—six-limbed
+creatures—lope forward with frightening speed.
+
+32
+
+Part 3: The Stranger
+
+Running a Combat
+This scene is designed to be a simple introduction
+to combat in the Cosmere RPG. The following is a
+summarized explanation of how to run combat. For
+a full description of combat, see chapter 10 of the
+Stormlight Handbook. The upcoming “Fighting the
+Axehounds” section describes the specific setup of
+this combat.
+
+Combat Structure
+The Cosmere RPG divides combat time into a series
+of rounds. During each round, the PCs, enemies, and
+other participants each take one turn.
+Each round, all characters gain a reaction and choose
+to take either a fast or a slow turn. This choice grants a
+certain number of actions, which represent the many
+things characters can do on their turn.
+Fast Turn. By choosing a fast turn, a character acts
+quickly, but they only get two actions ( ) to use on
+their turn.
+
+AMIRUL HHF
+
+When the characters leave the caravan, read or
+paraphrase the following:
+
+=== S. 33 (PDF 33) ===
+Slow Turn. By choosing a slow turn, a character
+instead acts after any fast characters, but they get
+three actions (
+) instead of two.
+Reactions. Characters use reactions (marked by )
+to respond to a specific event, known as a trigger, that
+happens on the battlefield. Each reaction describes
+its specific trigger. Typically, a character uses a
+reaction on another character’s turn. At the start of
+combat, unless the character is Surprised, they gain a
+reaction, which they can use any time before the start
+of their first turn. Each reaction lasts until the start of
+their next turn (or until they use it), and they gain a
+new reaction at the start of each of their turns.
+Characters can change their choice of fast or slow
+turn each round, and their decision doesn’t need to be
+made at the start of the round. Encourage the players
+to coordinate with each other. Each round of combat
+follows this sequence:
+1. Fast PC turns
+2. Fast NPC turns
+3. Slow PC turns
+4. Slow NPC turns
+Once every character has taken one turn, the round ends
+and the next one begins. Repeat these steps until the
+combat is resolved.
+
+Actions
+Each action can only be used once per turn unless
+stated otherwise. For this first combat, characters are
+encouraged to use the Disengage, Gain Advantage,
+Move, Strike, and Use a Skill actions, described
+as follows:
+Disengage ( ). You carefully step away from an
+enemy, defending yourself so they can’t seize the
+opportunity to attack. Move 5 feet without triggering
+Reactive Strikes.
+Gain Advantage ( ). You use one of your skills to seek
+the upper hand over your opponent, such as through
+clever tactics, unexpected feints, or superior strength.
+Explain how you are doing so, then make a test using
+a relevant skill against the enemy’s corresponding
+defense (Physical, Cognitive, or Spiritual). On a
+success, you gain an advantage (see “Advantage and
+Disadvantage”) on your next test against that enemy
+that uses a different skill.
+Move ( ). You move a distance up to your movement
+rate. You can use the Move action more than
+once per turn.
+Strike ( ). You attack using an unarmed attack or a
+weapon you’re wielding against the Physical defense
+of a target. You can use the Strike action more than
+once per turn, but each attack must use a different
+hand. If you attack using your offhand, you must
+spend 2 focus.
+
+Use a Skill ( ). You use one of your skills to perform
+challenging tasks around the battlefield—for
+example, you could make a Perception test to
+search the environment, a Stealth test to hide, or
+an Intimidation test to scare an enemy. This action
+covers many creative tasks you might attempt.
+
+Reactions
+Characters can also use reactions. Encourage characters
+to use the following reactions:
+Dodge ( ). Before an enemy targets you with an
+attack, you can use this reaction and spend 1
+focus to add a disadvantage (see “Advantage and
+Disadvantage”) to their attack test.
+Reactive Strike ( ). When an enemy voluntarily
+leaves your reach, you can use this reaction and spend
+1 focus to make a melee weapon attack against the
+enemy’s Physical defense.
+
+Free Actions
+Free actions (marked by ) follow the same rules as
+other actions, except they don’t use one of your available
+actions. Unless a condition or other effect currently
+prevents you from taking actions, you can use an unlimited
+number of different free actions on your turn.
+The full list of common actions and reactions also
+includes Aid, Avoid Danger, Banter, Brace, Drop,
+Grapple, Interact, Ready, Recover, and Shove. For more
+advanced play, see the “Actions and Reactions” section
+of chapter 10 of the Stormlight Handbook.
+
+Advantage and Disadvantage
+Sometimes tests are modified by positive or negative
+circumstances, such as with the Gain Advantage action.
+Advantage. For each advantage affecting the test,
+choose one die you’re about to roll for your test; you
+can pick the d20, the plot die, a damage die, or any
+other die. Roll two of each chosen die, then choose
+one of the two results to keep, discarding the other
+with no effect.
+Disadvantage. For each disadvantage affecting
+the test, the GM chooses one die you’re about to
+roll for your test. Roll two of the GM’s chosen die,
+then the GM chooses one of the two results to keep,
+discarding the other with no effect.
+You can choose each die only once during a test. If you
+have two advantages or disadvantages, you’ll have to roll
+copies of two different dice, instead of rolling three of
+the same die. When a test is affected by both advantages
+and disadvantages, they cancel each other out on a
+one-to-one basis.
+
+Part 3: The Stranger
+
+33
+
+=== S. 34 (PDF 34) ===
+Making an Attack
+
+Opportunities and Complications
+
+In this combat, most characters make attacks with the
+Strike ( ) action. All attacks follow these steps unless
+otherwise specified:
+
+Remember that Opportunities and Complications occur
+when they show up on the plot die and when characters
+roll a natural 20 or a natural 1 on a d20.
+
+1. Choose your target.
+2. Roll the attack test and damage dice.
+
+Adversaries
+
+3. Resolve damage.
+
+Adversary stat blocks include abilities and statistics for
+adversaries. For a full description of each part of a stat
+block, see the “Using Adversaries” section in chapter 13
+of the Stormlight Handbook.
+
+Choose Your Target. Each weapon has a defined
+reach. If you’re making a melee attack, your target
+must be within your reach. If you’re making a ranged
+attack, your target can be anywhere within the
+specified range.
+Roll the Attack Test and Damage Dice. Make a
+skill test against the target’s specified defense. For
+the Strike action, you target Physical defense, and
+depending on your weapon, you usually use either
+the Light Weaponry or Heavy Weaponry skill (see
+appendix A). When you make the skill test, also roll
+the number of damage dice specified in the attack at
+the same time.
+Resolve Damage. The result of your skill test
+determines how much damage you deal to the target.
+If the target has a deflect value, reduce the total
+damage by that number, then deal the remaining
+damage to their health.
+Miss. If your test fails, you miss the target, dealing
+no damage. (However, when this happens, you can
+decide to graze them instead.)
+◆ Graze. When you miss one or more targets, you can
+spend 1 focus per target of your choice to instead
+graze them. When you do, deal damage equal to the
+total rolled on the damage dice.
+◆ Hit. If your test succeeds, you hit the target. Deal
+damage equal to the total rolled on the damage dice +
+your modifier for the skill you used for the test.
+◆ Critical Hit. When you hit with an attack, you can
+find a weakness by spending an Opportunity
+,
+changing the hit into a critical hit. This maximizes
+the result of your damage dice against all targets of
+that attack: treat all damage dice as if they rolled their
+highest number.
+◆
+
+Deflect Value
+Note that deflect only applies to the energy, impact, and
+keen damage types (see “Deflect” in chapter 3 of the
+Stormlight Handbook).
+For the purposes of The First Step, characters and NPCs
+who are reduced to 0 health are rendered unconscious.
+
+34
+
+Part 3: The Stranger
+
+Axehound
+Axehounds are a motley species of six-legged predators
+native to Roshar. The largest of them reach the height
+of an average human waist. Axehounds have a smooth
+hide made of interlocking segments, fish-like tails,
+and feathery antennae. Their jaw and mandibles allow
+them to vocalize by “trumping,” which sounds like two
+overlapping voices.
+
+Axehound
+Tier 1 Minion – Small Animal
+Physical			
+Cognitive			 Spiritual
+str def spd
+int def wil
+awa def pre
+2
+14
+2
+0
+10
+0
+3
+13
+0
+Health: 12 (9–15)
+
+Focus: 2
+
+Investiture: 0
+
+Movement: 40 ft.
+Senses: 40 ft. (smell)
+Physical Skills: Agility +4, Athletics +4, Stealth +3
+Spiritual Skills: Perception +5, Survival +4
+Languages: none
+
+Features
+Enhanced Senses. The axehound gains an advantage on
+non-attack tests that rely on smell.
+Minion. The axehound’s attacks can’t critically hit, and
+they’re immediately defeated when they suffer an injury.
+
+Actions
+Strike: Bite. Attack +4, reach 5 ft., one target. Graze: 2
+(1d4) keen damage. Hit: 6 (1d4 + 4) keen damage, and if the
+target is Medium or smaller, the axehound can spend 1 focus
+to knock the target Prone, then move up to 10 feet while
+dragging the target behind them.
+Pack Instincts. While within 5 feet of an ally, the
+axehound can use the Gain Advantage action as ▷.
+On the Hunt. After an enemy within 30 feet of the
+axehound falls Prone, the axehound moves up to 15 feet
+toward them.
+
+=== S. 35 (PDF 35) ===
+Roleplaying
+Taszo-son-Clutio
+Characteristics: Duty-bound,
+empathetic, inquisitive.
+Goal: Protect Roshar by delivering
+Taln’s Honorblade to Shinovar.
+Appearance: Taszo (“TAH-zo”; he/him) is
+a Shin human in his early thirties. He is short—even by
+Shin standards—with pale pink skin, round dark-blue
+eyes, and a crop of curly dust-blond hair. He currently
+has a broken arm.
+Taszo is compassionate, sometimes to his own detriment.
+He wants to be useful to the PCs—and to anyone else he
+can be—though he’s hindered by his broken arm. Taszo is
+also curious, especially about people and their lives.
+
+Fighting the Axehounds
+There are a number of axehounds equal to the number
+of characters. For simplicity, Taszo does not have a stat
+block: he takes fast turns only and attempts to flee. The
+axehounds attack only the PCs.
+If you are playing with a grid map and miniatures, set
+them up now; you can find a full-page copy of the map at
+the end of this adventure. Place Taszo and the axehounds
+in the northeast corner of the map. Have the PCs choose
+their locations in the southwest portion of the map.
+When confronted, the axehounds leave Taszo and
+rush toward the characters.
+
+Slowed and Prone Conditions
+While Slowed, your movement rate is halved.
+While Prone, you are lying flat on the ground. While
+Prone, you are also Slowed and melee attacks against you
+gain an advantage. You can stand and end this condition
+as ▷. After you do, your movement rate is reduced by 5
+until the start of your next turn.
+
+EDUARDO NONATO CAVALCANTE
+
+Battlefield Effects
+During the battle with the axehounds, the following
+effect is active:
+Skittish Predators. When startled by loud sounds
+or intimidated by competent prey, the axehounds
+reconsider their attack. Share this information if a PC
+gains an Opportunity, or if they Use a Skill ( ) and
+succeed on a DC 8 Lore, Survival, or Insight test.
+A character can Use a Skill ( ) to intimidate or
+scare off the axehounds; when they do, ask the player to
+describe how they attempt to do so. The DC of this skill
+test is equal to the axehound’s most relevant defense. For
+example, if a character wants to shout at the creatures
+to leave, they make an Intimidation test against the
+
+1 square = 5 ft.
+axehound’s Cognitive defense. If a character wants to
+mimic the sound of a larger predator, they could make a
+Deception test against the axehound’s Spiritual defense.
+
+Raising the Stakes
+As GM, you choose when to raise the stakes on a skill
+test, prompting the player to include the plot die in their
+roll and signaling this test is important to the story. This
+doesn’t reflect how hard a test is—that’s what advantages
+and disadvantages are for. Raising the stakes is a tool for
+you to use to create dynamic, exciting, and unpredictable
+moments in your games
+
+Aftermath
+The battle ends in success at the end of the second
+round or if half or more of the axehounds are reduced to
+0 health. On a success, any surviving axehounds see they
+are overmatched and flee into the darkness.
+Otherwise, the battle ends in a loss if half or more of
+the PCs are reduced to 0 health. Read or paraphrase the
+following to explain how Taszo scares
+the axehounds away:
+Part 3: The Stranger
+
+35
+
+=== S. 36 (PDF 36) ===
+Despite your best efforts, you are beaten back by the
+axehounds. The creatures turn to their original prey,
+closing in on the Shin man. With a burst of panicked
+energy, the man leaps to his feet, screaming and waving
+his uninjured arm wildly. The axehounds pause, and
+then—wary of their prey’s newfound energy—they retreat
+into the darkness, looking for an easier meal. After a beat,
+the man, breathing heavily, collapses to his knees.
+
+“I recognize that this is a great, great imposition,” he says
+earnestly, “but these lands hold such danger.” His eyes
+meet yours and his voice lowers. “My fallen brothers and I
+were on a journey of utmost importance to the Shattered
+Plains. I am duty bound to complete this task, which I
+cannot do if I am eaten by axehounds. I have marks. I
+would like to hire you as bodyguards.”
+
+Shin Stone Shamans
+
+After either outcome, continue reading:
+
+If you’d like to connect this story to the Stonewalkers
+adventure, continue with the “Stonewalkers Adventure”
+section. Otherwise, see the “Adventure Hooks” section.
+
+Stonewalkers Adventure
+If you plan to continue to the Stonewalkers adventure,
+Taszo tells the characters that he and his companions, a
+group of Stone Shamans from Shinovar, were attacked
+by assassins on the road a few days ago. Now, he is
+alone. He concludes by saying the following:
+
+If the characters accept Taszo’s offer, they travel with
+Taszo in search of Taln’s Honorblade in the Stonewalkers
+adventure. The characters must each have one goal
+related to traveling with or helping Taszo that represents
+their connection to his storyline. See “Adventure Goals”
+in the introduction to Stonewalkers. Modify goals as
+needed to align with your story in The First Step. When
+finished, proceed to the “Conclusion” section.
+
+Adventure Hooks
+If your players do not wish to play the Stonewalkers
+adventure, and the characters succeeded in the battle,
+Taszo thanks them for their help and gives the party all
+the marks he can spare. Gain: Marks 10 marks
+Taszo can be used as a quest-giver for your own
+adventures or simply as a friendly NPC. If you are
+looking for further adventure hooks, here are some ideas:
+Tell the Kholins about Brightlady Ralanat’s betrayal.
+Bring the murderous Shardbearer to justice.
+◆ Discover why the Thanadal troops attacked.
+◆
+◆
+
+Players can choose a relevant goal for their characters,
+possibly from one of the above bullets. Once done, proceed.
+
+Conclusion
+The adventure is complete! Having survived the
+ambush, rallied survivors, and made contact with Taszoson-Clutio, the characters have finished The First Step.
+Tally up the results from each player’s choices and
+then go around the table revealing which heroic path
+and Radiant path their character’s actions align with.
+Players can read through appendix B to learn the basics
+of their path.
+
+Paths and Talents
+To complete this step, use chapter 4 in the Stormlight
+Handbook, which includes a full description of all heroic
+paths. Each path consists of a tree of talents and a
+starting skill. Talents grant a benefit or new ability.
+
+DARKO STOJANOVICH
+
+After a few moments, the curly-haired man looks to you,
+holding his arm gingerly.
+“I am grateful for your intervention,” he says in
+heavily accented Alethi. “You have my thanks. Please call
+me Taszo.”
+
+In Shinovar, a far-western isolationist nation, a group
+called the Stone Shamans (or the Shamanate) oversees
+laws, culture, and religion.
+
+=== S. 37 (PDF 37) ===
+Each player should choose one heroic path as their
+starting path (whether the recommended one or
+something else). The character’s chosen path has a key
+talent, which the player should add to their character
+sheet. Path Starting path Talent Key talent
+The character also gets 1 rank in the path’s starting
+skill. Skill +1 Starting skill See appendix B for
+more details about paths and key talents.
+
+Ancestry Talents
+Once they’ve chosen their starting path, the next
+step depends on the character’s chosen ancestry. For
+characters with a human ancestry, players must choose
+one more talent. This talent can be from the same heroic
+path, or they can start a second heroic path from chapter
+4 of the Stormlight Handbook. (Characters who start a
+second path don’t gain an additional starting skill from
+that second path.) Talent Second talent
+If any players are playing singer characters, they
+instead gain the Change Form (Singer Key) talent along
+with one bonus talent connected to it. See chapter 2 of
+the Stormlight Handbook. Talent Change Form
+Talent Singer bonus talent
+
+Radiant Paths
+Radiant paths are unlocked at level 2. Knowing which
+Radiant order a character identifies with can aid the
+player when roleplaying so they form a bond with an
+appropriate spren. See “Attracting a Spren” in chapter 5
+of the Stormlight Handbook.
+
+Mechanics Checkpoint
+◆
+
+No attribute can be raised above 3 at character
+creation. If any are above 3, players should reduce
+them to 3.
+
+◆
+
+Each PC should have exactly 12 points in attributes.
+
+◆
+
+Each PC should have two cultural expertises plus one
+additional expertise per point of Intellect (see appendix
+C for some examples).
+
+◆
+
+Each PC should have 5 skill ranks, no skill should have
+ranks above 2, and one rank must be in their heroic
+path’s starting skill.
+
+Finally, reflecting on the events of The First Step, players
+should define their character’s purpose and obstacle. A
+character’s purpose is what drives them, what defines
+them, and what inspires them to the lofty goals of the
+adventures ahead.
+Their obstacle, on the other hand, is a flaw that
+stands in the way of their purpose. This could be pride,
+impulsiveness, greed, or anything else that keeps them
+from their full potential. See chapter 8 of the Stormlight
+Handbook for more guidance on defining both.
+Purpose Chosen purpose
+Obstacle Chosen obstacle
+
+◆
+
+Record several character statistics (see chapter 3 of the
+Stormlight Handbook):
+
+Next Steps
+
+◆
+
+◆
+
+ASHLEY COAD
+
+Purpose and Obstacle
+
+◆
+
+Recovery die 1d4 (Willpower 0),
+1d6 (Willpower 1–2), 1d8 (Willpower 3)
+Senses range 5 ft. (Awareness 0),
+10 ft. (Awareness 1–2), 20 ft. (Awareness 3)
+Lifting capacity 100 lb. (Strength 0),
+200 lb. (Strength 1–2), 500 lb. (Strength 3)
+
+For full explanations about the recovery die, senses, and
+lifting capacity, see chapter 3 of the Stormlight Handbook.
+
+Each player should have a complete level 1 Cosmere
+RPG character. If any player is unhappy with the
+character they built—let them change it. Alternatively,
+let them go through the regular character creation
+process with their fuller understanding of the game.
+However it shakes out, we hope your players
+enjoy The First Step and are ready to embark on epic
+adventures in the world of Roshar.
+Remember—journey before destination.
+Part 3: The Stranger
+
+37
+
+=== S. 38 (PDF 38) ===
+Appendix A
+
+Equipment
+Available Resources
+
+Uncommon Items
+
+Resources
+
+Common
+
+Uncommon
+
+Rare
+
+d12
+
+Item
+
+0
+
+5
+
+3
+
+0
+
+1
+
+Axe
+
+1–3
+
+6
+
+4
+
+1
+
+2
+
+Book (reference)
+
+4–6
+
+8
+
+5
+
+1
+
+3
+
+Clothing (fine)
+
+7–9
+
+10
+
+6
+
+2
+
+4
+
+Longsword
+
+10+
+
+12
+
+7
+
+3
+
+5
+
+Mace
+
+6
+
+Musical Instrument
+
+7
+
+Poison (effectual, 1 dose)
+
+8
+
+Poleaxe
+
+Common Items
+d20
+
+Item
+
+1
+
+10 sheets of paper and 1 bottle of ink
+
+2
+
+Blanket
+
+3
+
+Bottle (glass)
+
+4
+
+Flint and steel
+
+5
+
+Food (ration)
+
+6
+
+Glyphward
+
+7
+
+Hammer
+
+8
+
+Javelin
+
+9
+
+Knife
+
+10
+
+Leather armor
+
+11
+
+Lockpick
+
+12
+
+Longspear
+
+13
+
+Manacles
+
+14
+
+Oil
+
+15
+
+Rope
+
+16
+
+Shortspear
+
+17
+
+Sling
+Uniform
+
+19
+
+Staff
+
+20
+
+Wax and 5 candles
+
+Shortbow
+Sidesword
+
+11
+
+Surgery kit
+
+12
+
+Tuning fork
+
+ANDREA MONTALTO
+
+18
+
+9
+10
+
+38
+
+Appendix A: Equipment
+
+=== S. 39 (PDF 39) ===
+Rare Items
+d8
+
+Item
+
+1
+
+Breastplate
+
+2
+
+Crossbow
+
+3
+
+Greatsword
+
+4
+
+Heatrial
+
+5
+
+Longbow
+
+6
+
+Pulley system
+
+7
+
+Rapier
+
+8
+
+Violet wine
+
+Armor
+Type
+
+Deflect Value
+
+Uniform
+
+0
+
+Leather
+
+1
+
+Breastplate
+
+2
+
+Light Weapons (Light Weaponry Skill)
+
+Improvised Weapons
+
+Type
+
+Damage
+
+Range
+
+Javelin
+
+1d6 keen
+
+Melee
+
+Knife
+
+1d4 keen
+
+Melee
+
+Mace
+
+1d6 impact
+
+Melee
+
+Rapier
+
+1d6 keen
+
+Melee
+
+Shortspear
+
+1d8 keen
+
+Melee
+
+Sidesword
+
+1d6 keen
+
+Melee
+
+Staff
+
+1d6 impact
+
+Melee
+
+Shortbow
+
+1d6 keen
+
+Ranged [80/320]
+
+Sling
+
+1d4 impact
+
+Ranged [30/120]
+
+When you attack with an improvised weapon, the GM
+decides which non-special light or heavy weapon it is
+most similar to. Make the attack as though with that
+weapon, adding the following trait:
+Fragile. When you attack with this weapon, the GM
+can spend a Complication to cause it to break after
+the attack is resolved.
+
+Heavy Weapons (Heavy Weaponry Skill)
+Type
+
+Damage
+
+Range
+
+Axe
+
+1d6 keen
+
+Melee
+
+Greatsword
+
+1d10 keen
+
+Melee
+
+Hammer
+
+1d10 impact
+
+Melee
+
+Longspear
+
+1d8 keen
+
+Melee [+5]
+
+Longsword
+
+1d8 keen
+
+Melee
+
+Poleaxe
+
+1d10 keen
+
+Melee
+
+Crossbow
+
+1d8 keen
+
+Ranged [100/400]
+
+Longbow
+
+1d6 keen
+
+Ranged [150/600]
+
+Unarmed attacks add the following unique traits:
+Always Available. Unarmed attacks don’t count as
+weapon attacks, but they are melee attacks intrinsic
+to each character. You don’t have to be holding a
+weapon to make an unarmed attack, and you can’t
+be disarmed of your unarmed attacks. You can make
+an unarmed attack even if each of your hands is
+holding something, but if your second Strike on a
+turn is an unarmed attack, it follows the rules for an
+offhand attack.
+Strength Training. When you make an unarmed
+attack, its damage die is based on your Strength
+score, as shown on the Unarmed Damage table.
+
+Unarmed Damage
+
+Other Weapons
+SAMI RYTKÖNEN
+
+Unarmed Attacks
+
+Type
+
+Skill
+
+Damage
+
+Range
+
+Improvised
+Weapon
+
+Same as similar
+weapon
+
+Same as similar
+weapon
+
+Melee
+
+Unarmed
+Attack
+
+Athletics
+
+Unique
+
+Melee
+
+Strength
+
+Unarmed Damage
+
+0–2
+
+1 impact (no die roll)
+
+3–4
+
+1d4 impact
+
+Appendix A: Equipment
+
+39
+
+=== S. 40 (PDF 40) ===
+Appendix B
+
+Paths and Ideals
+Heroic Paths at a Glance
+Path
+
+Theme
+
+Specialties
+
+Starting Skill
+
+Summary of Key Talent
+
+Agent
+
+A talented operative who solves
+problems with a keen mind or deft hand.
+
+Investigator, Spy,
+Thief
+
+Insight
+
+Opportunist: Reroll the plot die once per round.
+
+Envoy
+
+An insightful negotiator who adeptly
+influences others.
+
+Diplomat, Faithful,
+Mentor
+
+Discipline
+
+Rousing Presence: Make an ally Determined.
+
+Hunter
+
+A skilled sharpshooter and outdoorsperson who seeks and eliminates problems.
+
+Archer, Assassin,
+Tracker
+
+Perception
+
+Seek Quarry: Choose one character to pursue and
+gain an advantage against.
+
+Leader
+
+A poised commander who directs and
+guides others to be their best.
+
+Champion, Officer,
+Politico
+
+Leadership
+
+Decisive Command: Add a d4 “command die” to
+an ally’s tests.
+
+Scholar
+
+An adroit thinker who excels at planning
+and building.
+
+Artifabrian, Strategist, Surgeon
+
+Lore
+
+Erudition: Gain bonus skill ranks you can
+reallocate.
+
+Warrior
+
+A fighter who relies on their skill, brute
+strength, or indomitable will.
+
+Duelist, Shardbearer, Athletics
+Soldier
+
+Vigilant Stance: Gain a fighting stance that makes
+you more responsive and flexible in combat.
+
+Radiant Values and Philosophies
+Ideal
+
+Order
+
+Surges
+
+Spren
+
+Philosophy
+
+Freedom
+
+Willshapers
+
+Cohesion and Transportation
+
+Lightspren
+
+Seek freedom and choice for all peoples.
+
+Justice
+
+Skybreakers
+
+Division and Gravitation
+
+Highspren
+
+Enforce the law and strive for justice.
+
+Potential
+
+Elsecallers
+
+Transformation and Transportation
+
+Inkspren
+
+Strive to reach your true potential.
+
+Protection
+
+Windrunners
+
+Adhesion and Gravitation
+
+Honorspren
+
+Protect the innocent and the defenseless.
+
+Remembrance
+
+Edgedancers
+
+Abrasion and Progression
+
+Cultivationspren
+
+Remember and serve those who others forget.
+
+Secrecy
+
+Lightweavers
+
+Illumination and Transformation
+
+Liespren
+
+Separate truth from lies.
+
+Self-Mastery
+
+Dustbringers
+
+Abrasion and Division
+
+Ashspren
+
+Great power requires strong discipline.
+
+Tenacity
+
+Stonewards
+
+Cohesion and Tension
+
+Peakspren
+
+Be the support on which others can depend.
+
+Truth
+
+Truthwatchers
+
+Illumination and Progression
+
+Mistspren
+
+Search for fundamental truth and share it.
+
+Unity*
+
+Bondsmith*
+
+Adhesion and Tension
+
+Unique Spren*
+
+Unite before you divide, and strive for peace
+before engaging in war.
+
+shaper
+
+in
+
+s
+
+il l
+
+d ru n ner
+
+r
+
+s
+
+s
+
+rs
+
+w
+
+t w e av e
+
+s
+
+s
+
+h w at c h e
+
+s
+
+s
+
+s
+
+ut
+
+gh
+
+ec a l l er
+
+w
+
+ne ward
+
+li
+
+e
+
+ls
+
+eda ncer
+
+tr
+
+s
+
+s
+
+to
+
+dg
+
+e
+
+tbrin ger
+
+bre aker
+
+n d s m it h
+
+ky
+
+us
+
+d
+
+bo
+
+s
+
+*Not available for PCs.
+
+=== S. 41 (PDF 41) ===
+Appendix C
+
+Expertises
+Cultural Expertises
+Culture
+
+Description
+
+Alethi
+
+A militaristic kingdom that glorifies conquest, hierarchy, and competition.
+
+Azish
+
+A sprawling empire known for bureaucracy, logistics, and intricate codes of law.
+
+Herdazian
+
+A coastal nation of prolific agriculturalists who value family and community.
+
+Iriali
+
+A nation of people who believe their ancestors were travelers from other worlds.
+
+Kharbranthian
+
+A sheltered city-state home to the world’s greatest library and hospitals.
+
+Listener
+
+Tribal families of singers whose ancestors rejected the war between Honor and Odium.
+
+Natan
+
+The remnants of a once-mighty civilization whose lives are shaped by highstorms.
+
+Reshi
+
+An archipelago of island nations with a diverse array of cultures.
+
+Shin
+
+An isolated enclave of people who have forsaken a legacy of violence and follow a shamanistic religion.
+
+Thaylen
+
+A maritime kingdom known for merchants, sailors, and technological innovation.
+
+Unkalaki
+
+Clans of people who live near remote alpine hot springs and revere spren.
+
+Veden
+
+A kingdom where tradition and religion shape modern political intrigue.
+
+Wayfarer
+
+A perpetual traveler familiar with the risks and modes of long-distance transportation.
+
+Other Expertise Examples
+Expertise
+Animal Care (utility)
+Armor Crafting (utility)
+Breastplate (armor)
+Culinary Arts (utility)
+Engineering (utility)
+Equipment Crafting (utility)
+High Society (cultural)
+History (utility)
+Improvised Weapons (weapon)
+Knife (weapon)
+Leather Armor (armor)
+Military Strategy (utility)
+Religion (utility)
+Riding Horses (utility)
+Shortbow (weapon)
+Shortspear (weapon)
+STEVE PRESCOTT
+
+Sidesword (weapon)
+Unarmed Attacks (weapon)
+Underworld (cultural)
+Weapon Crafting (utility)
+Visual Arts (utility)
+
+Appendix C: Expertises
+
+41
+
+=== S. 42 (PDF 42) ===
+Tracking Sheet
+The First Step Character Tracking
+Names
+Heroic
+Paths
+
+Player 1
+
+Player 2
+
+Player 3
+
+Player 4
+
+Player 5
+
+Player 6
+
+Agent
+Envoy
+Hunter
+Leader
+Scholar
+Warrior
+
+Ideals
+
+Player 1
+
+Player 2
+
+Player 3
+
+Player 4
+
+Player 5
+
+Freedom
+(Willshaper)
+Justice
+(Skybreaker)
+Potential
+(Elsecaller)
+Protection
+(Windrunner)
+Remembrance
+(Edgedancer)
+Secrecy
+(Lightweaver)
+Self-Mastery
+(Dustbringer)
+Tenacity
+(Stoneward)
+Truth
+(Truthwatcher)
+
+Resources Tracking
+Resources Start with one per character. Resources never go below 0.
+
+Survive the Night Endeavor Tracking
+Successes
+
+Failures
+
+the first step tracking sheet | © 2025 brotherwise games
+
+Player 6
+
+=== S. 43 (PDF 43) ===
+=== S. 44 (PDF 44) ===
+=== S. 45 (PDF 45) ===
+Step Into the World of Roshar!
+Ordinary people must rise and become heroes in this unique
+adventure for the Cosmere® Roleplaying Game.
+The First Step ™ is a “session zero” adventure in which players begin with blank
+character sheets. As the story progresses, each player’s choices determine the
+character they create—and the fate of a convoy ambushed by a vengeful Shardbearer!
+This adventure contains basic rules required for play, but a copy of the
+Stormlight ™ Handbook completes the experience. The First Step
+can also serve as a prologue for the Stonewalkers™ adventure.
+
+roleplaying ga me
+
+cosmererpg.com
+$14.99
+ISBN 978-1-966528-05-0
+51499>
+
+9 781966 528050
+Production Batch Number: LongPack.6508518
+
+

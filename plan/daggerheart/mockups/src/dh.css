@@ -1,0 +1,77 @@
+/* Daggerheart – Entwurfs-Stile (Mockups). Schriften aus dem Buch: Eveleth Clean (Titel), Questa Sans (Text), Overpass (Karten) */
+@font-face{font-family:"DH Eveleth";src:url(fonts/dh-eveleth.woff2)}
+@font-face{font-family:"DH Eveleth Thin";src:url(fonts/dh-eveleth-thin.woff2)}
+@font-face{font-family:"DH Questa";src:url(fonts/dh-questa.woff2);font-weight:400}
+@font-face{font-family:"DH Questa";src:url(fonts/dh-questa-medium.woff2);font-weight:500}
+@font-face{font-family:"DH Questa";src:url(fonts/dh-questa-bold.woff2);font-weight:700}
+@font-face{font-family:"DH Questa";src:url(fonts/dh-questa-italic.woff2);font-style:italic;font-weight:400}
+@font-face{font-family:"DH Questa";src:url(fonts/dh-questa-bolditalic.woff2);font-style:italic;font-weight:700}
+@font-face{font-family:"Overpass";src:url(fonts/overpass-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:"Overpass";src:url(fonts/overpass-latin-400-italic.woff2);font-weight:400;font-style:italic}
+@font-face{font-family:"Overpass";src:url(fonts/overpass-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:"Overpass";src:url(fonts/overpass-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:"Figtree";src:url(fonts/figtree-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:"Figtree";src:url(fonts/figtree-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:"DH Hand";src:url(fonts/dh-ellis.woff2)}
+
+:root{
+  --nacht:#17152b;      /* Kopfzeile, dunkle Klassen-Paneele */
+  --nacht2:#221f3a;
+  --tinte:#231f20;      /* Textfarbe wie im Buch */
+  --papier:#fbf9f5;
+  --papier2:#f3eee4;    /* Gegner-Kästen */
+  --gold:#c9a24a;
+  --gold2:#e7c873;
+  --gold-dunkel:#9c7a2e;
+  --rot:#b3202a;        /* Gegner-Überschriften */
+  --tuerkis:#23495a;    /* Kampagnenrahmen */
+  --grau:#77716a;
+  --t:"DH Eveleth","Figtree",sans-serif;
+  --tt:"DH Eveleth Thin","DH Eveleth","Figtree",sans-serif;
+  --s:"DH Questa","Figtree",sans-serif;
+  --k:"Overpass","Figtree",sans-serif;
+  /* Domänenfarben */
+  --arcana:#5c3a86; --blade:#a3242a; --bone:#b8bcc2; --codex:#24508f; --grace:#c3407e;
+  --midnight:#26262b; --sage:#1d7a3e; --splendor:#e3b622; --valor:#df7a1f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--s);color:var(--tinte);background:var(--papier);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{display:block}
+
+/* ---------- Kopfzeile ---------- */
+.kopf{position:sticky;top:0;z-index:20;background:var(--nacht);color:#fff;height:62px;display:flex;align-items:stretch;padding:0 22px 0 18px}
+.kopf.durch{position:absolute;left:0;right:0;background:linear-gradient(180deg,rgba(10,8,25,.55),rgba(10,8,25,0))}
+.logo{display:flex;align-items:center;gap:10px;margin-right:30px;cursor:pointer}
+.logo .em{height:40px}
+.logo .wm{height:17px}
+.logo .pf{width:10px;height:10px;border-right:1.5px solid rgba(255,255,255,.55);border-bottom:1.5px solid rgba(255,255,255,.55);transform:rotate(45deg) translate(-3px,-3px);margin-left:2px}
+.kopf.durch .logo{opacity:0}
+.reiter{display:flex;align-items:stretch}
+.reiter a{display:flex;align-items:center;padding:0 19px;font-family:var(--t);font-size:15px;letter-spacing:.09em;color:rgba(255,255,255,.82);text-transform:uppercase}
+.reiter a.an{background:var(--nacht2);color:var(--gold2)}
+.knoepfe{margin-left:auto;display:flex;align-items:center;gap:18px}
+.knoepfe svg{width:21px;height:21px;fill:none;stroke:rgba(255,255,255,.82);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.unter{position:sticky;top:62px;z-index:19;background:var(--nacht2);height:44px;display:flex;align-items:stretch;padding:0 40px;gap:4px}
+.unter a{display:flex;align-items:center;padding:0 14px;font-family:var(--s);font-weight:500;font-size:14.5px;color:rgba(255,255,255,.72);position:relative}
+.unter a.an{color:var(--gold2);font-weight:700}
+.unter a.an:after{content:"";position:absolute;left:14px;right:14px;bottom:0;height:2px;background:var(--gold2)}
+
+/* ---------- Pinselstrich-Linie (wie Seitenfuß im Buch) ---------- */
+.strich{height:3px;background:linear-gradient(90deg,var(--gold-dunkel),var(--gold2) 12%,rgba(231,200,115,.55) 70%,rgba(231,200,115,0));border-radius:2px}
+.sa{font-family:var(--s);font-size:11.5px;color:#a59c8f;letter-spacing:.02em;font-weight:400;text-transform:none}
+
+/* ---------- Seitenleiste ---------- */
+.mit-leiste{display:grid;grid-template-columns:200px 1fr;gap:42px;padding:0 40px 60px 0}
+.leiste{position:sticky;top:106px;align-self:start;padding:0 0 0 22px;font-size:14px}
+.leiste a{display:block;padding:7px 0 7px 12px;border-bottom:1px solid #e8e1d4;color:#4a443e;line-height:1.25}
+.leiste a.an{color:var(--gold-dunkel);font-weight:700;border-left:2px solid var(--gold);padding-left:10px}
+.leiste a .klein{display:block;font-size:11.5px;color:#9b938a;font-weight:400;margin-top:1px}
+.leiste .sub{padding:2px 0 6px 22px;border-bottom:1px solid #e8e1d4}
+.leiste .sub span{display:block;font-size:12px;color:#9b938a;padding:2px 0}
+.leiste .zu{float:right;color:#b0a89c;font-size:16px;line-height:1}
+
+/* ---------- Erklär-Notizen (nur in der erklärten Fassung) ---------- */
+.anm{position:absolute;z-index:50;background:#fff7c2;color:#3b3418;font:500 12.5px/1.35 "Figtree",sans-serif;padding:7px 10px;border-radius:3px;box-shadow:0 2px 8px rgba(0,0,0,.25);max-width:240px;border-left:3px solid #e0b400}
+.anm b{font-weight:600}
+body.sauber .anm{display:none}
+.rel{position:relative}

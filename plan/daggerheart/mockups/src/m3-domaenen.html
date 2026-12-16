@@ -1,0 +1,72 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Daggerheart – Domänenkarten</title>
+<link rel="stylesheet" href="dh.css">
+<style>
+body{background:#efe9df}
+.filter{background:#fff;border-bottom:1px solid #e4dccd;padding:14px 40px;display:flex;align-items:center;gap:34px}
+.fg{display:flex;align-items:center;gap:8px}
+.fg .lab{font-family:var(--t);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#a0968a;margin-right:4px}
+.fw{width:26px;height:37px;background-size:100% 100%;display:flex;justify-content:center;padding-top:6px;opacity:.35;cursor:pointer}
+.fw img{width:15px;height:15px;object-fit:contain;filter:brightness(0) invert(1)}
+.fw.d img{filter:brightness(0)}
+.fw.an{opacity:1}
+.st{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:700 13px var(--k);color:#6d665e;cursor:pointer}
+.st.an{background:var(--nacht);color:var(--gold2)}
+.chip{font:500 13.5px var(--s);padding:4px 12px;border-radius:14px;color:#6d665e;cursor:pointer}
+.chip.an{background:#f1e8d4;color:var(--gold-dunkel);font-weight:700}
+.wahlk{font:500 13.5px var(--s);border:1px solid #e0d7c6;border-radius:4px;padding:5px 30px 5px 10px;position:relative;color:#4a443e}
+.wahlk:after{content:"";position:absolute;right:11px;top:10px;width:6px;height:6px;border-right:1.5px solid #8d857a;border-bottom:1.5px solid #8d857a;transform:rotate(45deg)}
+.raster{display:grid;grid-template-columns:repeat(5,1fr);gap:26px 22px;padding:30px 40px 60px}
+/* Karte – Nachbau der Domänenkarten */
+.karte{background:#fff;border-radius:11px;box-shadow:0 6px 18px rgba(35,31,32,.16);overflow:hidden;min-height:380px;display:flex;flex-direction:column;position:relative;cursor:pointer}
+.karte .bild{height:178px;background-size:cover;background-position:center;position:relative;flex:none}
+.karte .ban{position:absolute;left:12px;top:-2px;width:44px;height:74px;background-size:100% 100%;display:flex;flex-direction:column;align-items:center;padding-top:6px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
+.karte .ban b{font:900 24px/1 var(--k);color:#fff}
+.karte .ban img{width:20px;height:20px;object-fit:contain;margin-top:5px;filter:brightness(0) invert(1)}
+.karte .ban.d b{color:#231f20}.karte .ban.d img{filter:brightness(0)}
+.karte .ruf{position:absolute;right:10px;top:10px;width:34px;height:34px;border-radius:50%;background:#231f20;box-shadow:0 0 0 2px var(--gold2);display:flex;align-items:center;justify-content:center;gap:1px;font:900 14px var(--k);color:#fff}
+.karte .ruf svg{width:9px;height:13px;fill:#fff}
+.karte .rahmen{position:absolute;left:0;right:0;bottom:-6px;height:12px;background:linear-gradient(180deg,#f5e3a8,#c99b3c 55%,#f0d990);clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.karte .typ{position:absolute;left:50%;bottom:-11px;transform:translateX(-50%);z-index:2;padding:3px 26px 2px;font:900 11px var(--k);letter-spacing:.14em;color:#fff;text-transform:uppercase;clip-path:polygon(9px 0,calc(100% - 9px) 0,100% 50%,calc(100% - 9px) 100%,9px 100%,0 50%)}
+.karte .typ.d{color:#231f20}
+.karte h3{font:900 15px/1.15 var(--k);text-transform:uppercase;text-align:center;letter-spacing:.02em;margin:20px 12px 6px}
+.karte .tx{font:400 12px/1.38 var(--k);padding:0 14px;color:#231f20}
+.karte .tx p{margin-bottom:5px}
+.karte .tx.l2{font-size:11.4px}.karte .tx.l3{font-size:10.9px;line-height:1.34}
+.karte .tx b{font-weight:900}
+.karte .fuss{margin-top:auto;padding:6px 14px 8px;font:italic 9px var(--k);color:#a39b90}
+</style></head><body>
+<div class="kopf"><div class="logo"><img class="em" src="img/emblem.png"><img class="wm" src="img/wordmark-hell.png"><span class="pf"></span></div>
+<nav class="reiter"><a class="an">Charaktere</a><a>Regeln</a><a>Spielleitung</a><a>Gegner</a></nav><div class="knoepfe"></div></div>
+<div class="unter"><a>Erschaffung</a><a>Klassen</a><a>Abstammungen</a><a>Gemeinschaften</a><a class="an">Domänen</a><a>Ausrüstung</a><a>Beute</a><a>Aufstieg</a><a>Charakterbogen</a></div>
+<div class="filter rel">
+  <div class="fg" id="fd"><span class="lab">Domäne</span></div>
+  <div class="fg" id="fs"><span class="lab">Stufe</span></div>
+  <div class="fg"><span class="chip an">Alle</span><span class="chip">Zauber</span><span class="chip">Fähigkeit</span><span class="chip">Grimoire</span></div>
+  <div class="fg" style="margin-left:auto"><span class="wahlk">Alle Klassen</span></div>
+  <div class="anm" style="left:40px;top:62px">Wimpel = Domänen-Filter (mehrere wählbar), Stufe 1–10, Typ, Klasse (setzt automatisch ihre zwei Domänen)</div>
+</div>
+<div class="raster rel" id="r"></div>
+<script src="icons.js"></script>
+<script>
+const DOMF={arcana:"#5c3a86",blade:"#a3242a",bone:"#c9cdd2",codex:"#24508f",grace:"#c3407e",midnight:"#2a2a2f",sage:"#1d7a3e",splendor:"#e6bb2a",valor:"#df7a1f"};
+const HELL={bone:1,splendor:1};
+fd.innerHTML+=Object.keys(DOMF).map(d=>`<span class="fw an${HELL[d]?" d":""}" style="background-image:url(img/banner-${d}.png)"><img src="img/ico-${d}.png"></span>`).join("");
+fs.innerHTML+=[1,2,3,4,5,6,7,8,9,10].map(n=>`<span class="st${n==1?" an":""}">${n}</span>`).join("");
+const B='<svg viewBox="0 0 10 14"><path d="M6 0L0 8h4l-1 6 7-9H6z"/></svg>';
+const K=[
+["rune-ward","arcana",1,0,"Zauber","Runenschutz",`<p>Du besitzt ein sehr persönliches Schmuckstück, das mit Schutzmagie aufgeladen und von dir oder einem Verbündeten als Schutzzeichen getragen werden kann. Beschreibe, was es ist und warum es dir wichtig ist. Wer es trägt, kann eine Hoffnung ausgeben, um eingehenden Schaden um <b>1W8</b> zu verringern.</p><p>Zeigt der Schutzwürfel eine 8, erlischt die Kraft, nachdem sie den Schaden dieses Zuges verringert hat. Bei deiner nächsten Rast lädt es sich kostenlos wieder auf.</p>`,"Laura Marie Neal"],
+["get-back-up","blade",1,1,"Fähigkeit","Wieder aufstehen",`<p>Erleidest du schweren Schaden, kannst du <b>einen Stress markieren</b>, um die Schwere um eine Schwelle zu senken.</p>`,"Jenny Tan"],
+["untouchable","bone",1,1,"Fähigkeit","Unberührbar",`<p>Erhalte einen Bonus auf deinen Ausweichwert in Höhe der Hälfte deiner Beweglichkeit.</p>`,"Henry Peters"],
+["book-of-ava","codex",1,2,"Grimoire","Buch der Ava",`<p><b>Machtstoß:</b> Zauberwurf gegen ein Ziel im Nahkampf. Bei Erfolg wird es auf weite Reichweite zurückgeworfen und erleidet <b>W10+2</b> magischen Schaden mit deiner Kompetenz.</p><p><b>Tavas Rüstung:</b> Gib eine Hoffnung aus: Ein berührtes Ziel erhält +1 auf seinen Rüstungswert bis zur nächsten Rast.</p><p><b>Eisspitze:</b> Zauberwurf (12), um in weiter Reichweite eine große Eisspitze zu beschwören. […]</p>`,""],
+["enrapture","grace",1,0,"Zauber","Verzaubern",`<p>Mach einen <b>Zauberwurf</b> gegen ein Ziel in naher Reichweite. Bei Erfolg ist es vorübergehend <i>verzaubert</i>: Seine Aufmerksamkeit ist ganz auf dich gerichtet, sein Blickfeld verengt sich und es hört nur noch deine Stimme. Einmal pro Rast kannst du bei Erfolg <b>einen Stress markieren</b>, damit auch das Ziel einen Stress markiert.</p>`,"Letícia Freitas"],
+["rain-of-blades","midnight",1,1,"Zauber","Klingenregen",`<p><b>Gib eine Hoffnung aus</b>, mach einen <b>Zauberwurf</b> und beschwöre Wurfklingen, die alle Ziele in sehr naher Reichweite treffen. Ziele, gegen die du Erfolg hast, erleiden <b>W8+2</b> magischen Schaden mit deiner Kompetenz.</p><p>Ist ein getroffenes Ziel <i>verwundbar</i>, erleidet es zusätzlich <b>1W8</b> Schaden.</p>`,"Linda Lithén"],
+["natures-tongue","sage",1,0,"Fähigkeit","Sprache der Natur",`<p>Du sprichst die Sprache der Natur. Willst du mit Pflanzen und Tieren reden, mach einen <b>Instinktwurf (12)</b>. Bei Erfolg teilen sie ihr Wissen mit dir; bei einem Wurf mit Furcht ist es vielleicht begrenzt oder hat einen Preis.</p><p>Außerdem kannst du in natürlicher Umgebung vor einem Zauberwurf <b>eine Hoffnung ausgeben</b> für +2.</p>`,"Simon Pape"],
+["mending-touch","splendor",1,1,"Zauber","Heilende Berührung",`<p>Du legst einer Kreatur die Hände auf und schließt ihre Wunden. Nimmst du dir ein paar Minuten Zeit, kannst du <b>2 Hoffnung ausgeben</b>, um bei ihr einen TP oder einen Stress zu heilen.</p><p>Einmal pro langer Rast: Erfährst du dabei etwas Neues über sie oder verrätst etwas über dich, heilst du stattdessen 2 TP oder 2 Stress.</p>`,"Suzanne Helmigh"],
+["i-am-your-shield","valor",1,1,"Fähigkeit","Ich bin dein Schild",`<p>Würde ein Verbündeter in sehr naher Reichweite Schaden erleiden, kannst du <b>einen Stress markieren</b>, dich dazwischenwerfen und selbst zum Ziel des Angriffs werden. Erleidest du dadurch Schaden, kannst du beliebig viele Rüstungsfelder markieren.</p>`,"Juan Salvador Almencion"],
+["not-good-enough","blade",1,1,"Fähigkeit","Nicht gut genug",`<p>Wenn du deine Schadenswürfel wirfst, kannst du jede 1 und 2 neu werfen.</p>`,"Ernanda Souza"]
+];
+r.innerHTML=K.map(k=>`<div class="karte"><div class="bild" style="background-image:url(img/karte-${k[0]}.jpg)"><div class="ban${HELL[k[1]]?" d":""}" style="background-image:url(img/banner-${k[1]}.png)"><b>${k[2]}</b><img src="img/ico-${k[1]}.png"></div><div class="ruf">${k[3]}${B}</div><div class="rahmen"></div><div class="typ${HELL[k[1]]?" d":""}" style="background:${DOMF[k[1]]}">${k[4]}</div></div><h3>${k[5]}</h3><div class="tx ${k[6].length>520?"l3":k[6].length>380?"l2":""}">${k[6]}</div><div class="fuss">${k[7]}</div></div>`).join("")+
+`<div class="anm" style="left:300px;top:8px">Karten im Original-Look nachgebaut (Bild aus dem Buch, Text deutsch): Wimpel mit Stufe + Symbol, Rückrufkosten oben rechts, Typ-Plakette</div>
+<div class="anm" style="right:44px;top:330px">Text wird nie abgeschnitten: Schrift nach Länge gestaffelt, Karten einer Reihe gleich hoch. Klick → Karte groß mit S.-Link</div>`;
+</script>
+</body></html>

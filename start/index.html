@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1280, viewport-fit=cover">
+<meta name="theme-color" content="#08080b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Erzähler-Tafel">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<title>Erzähler-Tafel</title>
+<link rel="preload" href="img/h-tftl.webp" as="image">
+<link rel="stylesheet" href="start.css">
+<script>try{ localStorage.setItem("gm_hub_v1", "1"); }catch(e){}</script>
+</head>
+<body>
+<header class="kopf" id="kopf">
+  <a class="marke" href="#" aria-label="Nach oben"><i></i>Erzähler-Tafel</a>
+  <button class="kn" id="suchKnopf" type="button" aria-label="Suchen" data-tip="Suchen (F)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></button>
+</header>
+
+<section class="hero" id="hero">
+  <div class="hero-bilder" id="heroBilder"></div>
+  <div class="hero-schleier"></div>
+  <div class="hero-inhalt">
+    <div class="hero-kicker">Spielleitertool</div>
+    <h1 class="hero-titel">Erzähler-Tafel</h1>
+    <div class="hero-zeile" id="heroZeile"></div>
+  </div>
+  <a class="hero-quelle" id="heroQuelle" href="#"></a>
+  <div class="hero-punkte" id="heroPunkte"></div>
+  <a class="hero-pfeil" href="#welten" aria-label="Zu den Systemen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></a>
+</section>
+
+<div class="ambient" id="ambient"><i></i><i></i></div>
+
+<main class="welten" id="welten"></main>
+
+<div class="suche" id="suche" hidden>
+  <div class="suche-feld">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+    <input id="sucheEin" type="text" placeholder="System suchen …" autocomplete="off" spellcheck="false">
+    <kbd>Esc</kbd>
+  </div>
+</div>
+
+<script src="systeme.js"></script>
+<script src="start.js"></script>
+<script>
+if("serviceWorker" in navigator && /^https?:$/.test(location.protocol)){
+  window.addEventListener("load", function(){ navigator.serviceWorker.register("../sw.js", {scope:"../"}).then(function(r){ r.update(); }).catch(function(){}); });
+}
+</script>
+</body>
+</html>

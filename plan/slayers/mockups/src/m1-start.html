@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="sl.css">
+<style>
+body{background:var(--nacht)}
+.held{height:560px;position:relative;overflow:hidden;background:#11162a}
+.held img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.held::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,19,38,.92) 0%,rgba(15,19,38,.55) 38%,rgba(15,19,38,0) 62%),linear-gradient(0deg,var(--nacht) 0%,rgba(20,26,49,0) 30%)}
+.held .inh{position:absolute;left:96px;top:150px;z-index:2}
+.held .inh img{width:560px;display:block;filter:drop-shadow(0 6px 22px rgba(0,0,0,.5))}
+.held .inh .zeile{font:400 34px/1.05 var(--titel);color:var(--mond);margin-top:26px;letter-spacing:.01em}
+.held .inh .zeile span{color:#fff}
+.bereiche{display:grid;grid-template-columns:repeat(6,1fr);gap:22px;padding:6px 40px 0;position:relative;z-index:3;margin-top:-80px}
+.ber{color:#fff;cursor:pointer}
+.ber .bild{height:250px;position:relative;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 90%,0 100%);background:var(--b,#2a355f)}
+.ber .bild img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ber h2{font:400 34px/1 var(--titel);margin:12px 0 8px;letter-spacing:.01em}
+.ber ul{list-style:none;margin:0;padding:0;font:400 15px/1.75 var(--text);color:#b6c1db}
+.ber:hover h2{color:var(--mond)}
+.abschn{padding:56px 40px 64px}
+.abschn h3{font:700 13px var(--etikett);letter-spacing:.16em;color:#7f8db3;margin:0 0 16px;display:flex;align-items:center;gap:14px}
+.abschn h3::after{content:"";flex:1;height:1px;background:#2c3659}
+.jagden{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.jg{position:relative;height:210px;overflow:hidden;background:var(--gruft);cursor:pointer}
+.jg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;opacity:.9}
+.jg::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(22,15,27,.95) 8%,rgba(22,15,27,0) 70%)}
+.jg h4{position:absolute;left:20px;bottom:38px;z-index:2;font:400 33px/1 var(--titel);color:var(--gold)}
+.jg .bz{position:absolute;left:20px;bottom:16px;z-index:2;font:400 12px var(--etikett);letter-spacing:.12em;color:#c9c2d2}
+.bezstreifen{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}.bezstreifen.alm{grid-template-columns:repeat(5,1fr);margin-top:8px}.bezstreifen.alm div{aspect-ratio:1.55}
+.bezstreifen div{aspect-ratio:.7;overflow:hidden;position:relative}
+.bezstreifen img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.bezstreifen .alm{outline:0}
+.bezstreifen .trenn{grid-column:span 1}
+.lbl{display:flex;justify-content:space-between;font:400 11.5px var(--etikett);letter-spacing:.12em;color:#7f8db3;margin-top:8px}
+</style></head>
+<body data-reiter="">
+<section class="held"><img class="bg" src="img/rueckseite-gross.webp">
+  <div class="inh"><img src="img/logo-weiss.webp" alt="Slayers"><div class="zeile">Monsterjagd in einer verfluchten Stadt.<br><span>Also, an die Arbeit.</span></div></div>
+</section>
+<div class="bereiche">
+  <div class="ber" style="--b:#1d2546"><div class="bild"><img src="img/bezirke-collage.webp" style="object-position:50% 20%"></div><h2>Die Stadt</h2><ul><li>Die Stadt</li><li>Die Stadt erschaffen</li><li>Bezirke</li><li>Almanach</li></ul></div>
+  <div class="ber" style="--b:#232934"><div class="bild"><img src="img/regel4.webp" style="object-position:50% 0;height:150%"></div><h2>Regeln</h2><ul><li>Was ist Slayers?</li><li>Regel der 4+</li><li>Kampf</li><li>Charaktererschaffung</li><li>Regelübersicht</li></ul></div>
+  <div class="ber" style="--b:#6f846f"><div class="bild"><img src="img/kl-klinge.webp" style="object-fit:cover;object-position:62% 10%;transform:scale(1.25);transform-origin:60% 15%"></div><h2>Klassen</h2><ul><li>Klinge</li><li>Revolverheld</li><li>Arkanist</li><li>Taktiker</li><li>Charakterbögen</li></ul></div>
+  <div class="ber" style="--b:#121a1e"><div class="bild"><img src="img/jagd-kroko.webp" style="object-position:50% 40%"></div><h2>Jagden</h2><ul><li>Eine Jagd entwerfen</li><li>Herr der (Un)toten</li><li>Kult der Ausgerenkten Hand</li><li>Reputation</li></ul></div>
+  <div class="ber" style="--b:#2b2a40"><div class="bild"><img src="img/sl-art3.webp" style="object-position:50% 12%"></div><h2>Bestiarium</h2><ul><li>Alle Monster</li><li>Aus den Jagden</li></ul></div>
+  <div class="ber" style="--b:#2f3a2a"><div class="bild"><img src="img/sl-art1.webp" style="object-position:50% 20%"></div><h2>Spielleitung</h2><ul><li>Ratschläge</li><li>Monster erschaffen</li><li>Kampftafel</li></ul></div>
+</div>
+<section class="abschn">
+  <h3>JAGDEN</h3>
+  <div class="jagden">
+    <div class="jg"><img src="img/jagd-untot-kopf.webp"><h4>Herr der (Un)toten</h4><div class="bz">DIE GRÜFTE</div></div>
+    <div class="jg"><img src="img/jagd-kult.webp"><h4>Kult der Ausgerenkten Hand</h4><div class="bz">REVULSION</div></div>
+    <div class="jg"><img src="img/jagd-ruf.webp"><h4>Reputation</h4><div class="bz">OPALINE</div></div>
+  </div>
+  <h3 style="margin-top:44px">BEZIRKE</h3>
+  <div class="bezstreifen">
+    <div><img src="img/bz-slayers-row.webp"></div><div><img src="img/bz-wych-wood.webp"></div><div><img src="img/bz-librarium.webp"></div><div><img src="img/bz-underground.webp"></div><div><img src="img/bz-chromatic-bazaar.webp"></div><div><img src="img/bz-agora.webp"></div><div><img src="img/bz-wharf.webp"></div>
+  </div><div class="lbl"><span>GRUNDBUCH</span></div>
+  <div class="bezstreifen alm">    <div><img src="img/bz-ancients-arch.webp"></div><div><img src="img/bz-boca-de-lobo.webp"></div><div><img src="img/bz-the-canvas.webp"></div><div><img src="img/bz-gaspardly-hollow.webp"></div><div><img src="img/bz-the-graveway.webp"></div><div><img src="img/bz-janus.webp"></div><div><img src="img/bz-little-khoi.webp"></div><div><img src="img/bz-the-orchard.webp"></div><div><img src="img/bz-third-inochian.webp"></div><div><img src="img/bz-vihara-jagat.webp"></div>
+  </div>
+  <div class="lbl"><span>ALMANACH</span></div>
+</section>
+<div class="ann" style="left:700px;top:90px"><b>1</b>Startseite wie das Cover: Nachtstadt mit Mond (Buchrückseite) in voller Breite, Logo freigestellt, Satz von der Rückseite. Auf der Startseite keine Reiter – nur Logo und Knöpfe.</div>
+<div class="ann" style="left:60px;top:520px"><b>2</b>Sechs Bereiche = später die Reiter oben. Bildkarte (Bild aus dem jeweiligen Kapitel, unten schräg angeschnitten wie die Buchrahmen), Titel in Chinese Rocks, Unterpunkte als ruhige Liste.</div>
+<div class="ann" style="left:640px;top:1000px"><b>3</b>Die drei Beispiel-Jagden als Bildkarten (Kopfbild der Jagd, Titel gold wie im Buch, Bezirk darunter).</div>
+<div class="ann" style="left:880px;top:1400px"><b>4</b>Alle 17 Bezirke als Plakate (7 Grundbuch + 10 Almanach) – Klick öffnet den Bezirk.</div>
+<script src="sl.js"></script></body></html>

@@ -1,0 +1,164 @@
+/* City-of-Mist-Charakterbogen: Original-Seiten (englische Beschriftung retuschiert) als Hintergrund, deutsche Beschriftung und Felder exakt darüber */
+@font-face{font-family:"CB Bebas";font-weight:400;font-display:swap;src:url(../assets/fonts/bebas-neue-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"CB Oswald";font-weight:500;font-display:swap;src:url(../assets/fonts/oswald-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"CB Oswald";font-weight:600;font-display:swap;src:url(../assets/fonts/oswald-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"CB Courier";font-weight:400;font-display:swap;src:url(../assets/fonts/courier-prime-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"CB Courier";font-weight:700;font-display:swap;src:url(../assets/fonts/courier-prime-latin-700-normal.woff2) format("woff2")}
+:root{--bg:#e4e1d9;--bg2:#dcd8cf;--panel:#fbfaf7;--panel2:#f0eee8;--line:#cfcac0;--text:#22211e;--mute:#6f6b62;--tone:#5a5648;--acc:#7d6a3d;--lime:#d9d3c2}
+body{background:#d9d5cc;min-height:100vh;color:var(--text)}
+.mi-head{background:#f5f3ee;border-bottom:1px solid #dcd7cc}
+.mi-head .mi-logo{filter:invert(1) brightness(.25)}
+.mi-main.mi-wide{max-width:1300px}
+.mi-bar{margin-bottom:10px}
+.mi-chips a.on{color:#fff;background:#4b483f}
+.mi-ib{color:#6f6b62}.mi-ib:hover{color:#22211e;background:#ece9e1}
+
+.ob{--hand:"CB Courier","Courier New",monospace}
+.os-seite{position:relative;aspect-ratio:792/612;background-size:100% 100%;container-type:inline-size;--pt:calc(100cqw / 792);margin:0 0 26px;box-shadow:0 3px 14px rgba(40,35,25,.25);overflow:hidden;color:#2a2925}
+.os-seite>*,.kg>*{position:absolute;box-sizing:border-box;margin:0}
+.kg{position:absolute;inset:0;pointer-events:none}
+.kg>*{pointer-events:auto}
+.kg>.t{pointer-events:none}
+.os-seite [data-tip]{position:absolute}
+.buch .ii[data-tip]{position:relative}
+.os-seite [data-tip]:hover:after{white-space:normal;width:max-content;max-width:calc(var(--pt)*170);left:0;right:auto;top:calc(100% + 2px);z-index:60}
+.t{white-space:nowrap;pointer-events:none;display:flex;align-items:center;overflow:visible}
+.t.titel{font:400 calc(var(--pt)*25)/1 "CB Bebas",sans-serif;color:#111;-webkit-text-stroke:calc(var(--pt)*.6) #111;text-transform:uppercase;letter-spacing:.01em}
+.t.copy{font:400 calc(var(--pt)*9.5)/1 Georgia,"PT Serif",serif;color:#222}
+.t.kw{font:600 calc(var(--pt)*7.2)/1 "CB Oswald",sans-serif;color:#f4f2ec;text-transform:uppercase;letter-spacing:.06em}
+.t.bar{font:400 calc(var(--pt)*13.5)/1 "CB Bebas",sans-serif;color:#4a4842;-webkit-text-stroke:calc(var(--pt)*.45) #4a4842;text-transform:uppercase;letter-spacing:.01em;padding-top:calc(var(--pt)*1)}
+.t.bar .aus,.t.klein .aus{opacity:.38}
+.t.klein{font:500 calc(var(--pt)*5)/1 "CB Oswald",sans-serif;color:#6b6860;text-transform:uppercase;letter-spacing:.08em}
+.t.klein .ein{color:#2a2925;font-weight:600}
+.t.duenn{font:500 calc(var(--pt)*8.4)/1 "CB Oswald",sans-serif;color:#77746b;text-transform:uppercase;letter-spacing:.02em}
+.t.fett{font:600 calc(var(--pt)*6.6)/1 "CB Oswald",sans-serif;color:#2f2e2a;text-transform:uppercase;letter-spacing:.06em}
+
+/* Eingaben (Schreibmaschinen-Ebene, durchsichtig) */
+.o-in{background:transparent;border:0;outline:0;padding:0 calc(var(--pt)*2.5);font:700 calc(var(--pt)*10)/1.2 var(--hand);color:#1d1c19}
+.o-in:hover{background:transparent}
+.o-in:focus{background:transparent;box-shadow:inset 0 calc(var(--pt)*-.8) 0 rgba(60,55,45,.5)}
+.o-in.s{font-size:calc(var(--pt)*9)}
+.o-in.z{text-align:center}
+.o-in.lbl{font:400 calc(var(--pt)*13)/1 "CB Bebas",sans-serif;color:#2d2b27;padding:calc(var(--pt)*1) 0 0 calc(var(--pt)*5)}
+.o-name,.o-titel{background:none;border:0;outline:0;resize:none;overflow:hidden;padding:calc(var(--pt)*2) calc(var(--pt)*3) 0;font:400 calc(var(--pt)*22)/calc(var(--pt)*26.2) "CB Bebas",sans-serif;color:#2a2925;text-transform:uppercase;letter-spacing:.01em}
+.o-name::placeholder,.o-titel::placeholder{color:#fff;opacity:.9}
+.o-mot{display:block;padding:calc(var(--pt)*3) calc(var(--pt)*3) 0;font:italic 700 calc(var(--pt)*9.6)/calc(var(--pt)*21.2) var(--hand);color:#1d1c19;text-decoration:none;cursor:pointer;white-space:pre-wrap;overflow:hidden}
+a.o-mot.lang{font-size:calc(var(--pt)*7.4)}
+.o-titel.lang{font-size:calc(var(--pt)*16.5)}
+a.o-mot:hover{background:rgba(255,255,255,.25)}
+
+/* Kopf der Themenkarte */
+.ty{border-radius:50%;cursor:pointer}
+.ty:hover{background:rgba(255,255,255,.25)}
+.ty.on{box-shadow:0 0 0 calc(var(--pt)*1) #f4f2ec;background:rgba(255,255,255,.16)}
+.buch{display:flex;align-items:flex-end;padding:0 calc(var(--pt)*2) calc(var(--pt)*1.2);font:600 calc(var(--pt)*8.6)/1 "CB Oswald",sans-serif;color:#f4f2ec;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;text-transform:uppercase;letter-spacing:.05em}
+.buch.leer{color:rgba(244,242,236,.6)}
+.buch:hover{background:rgba(255,255,255,.12)}
+.buch span{overflow:hidden;text-overflow:ellipsis}
+.buch .ii{flex:none;width:calc(var(--pt)*7.5);height:calc(var(--pt)*7.5);margin:0 0 calc(var(--pt)*.6) calc(var(--pt)*3)}
+.ii{display:grid;place-items:center;border-radius:50%;border:calc(var(--pt)*.7) solid #e9e6de;color:#f4f2ec;font:italic 700 calc(var(--pt)*5.6)/1 Georgia,serif;cursor:pointer;text-decoration:none}
+.ii:hover{background:rgba(255,255,255,.2)}
+
+/* Stärken/Schwächen */
+.feld{display:flex;align-items:center;padding:0 calc(var(--pt)*2.5);font:700 calc(var(--pt)*9.6)/1.1 var(--hand);color:#1d1c19;text-decoration:none;cursor:pointer;overflow:hidden}
+.feld:hover{background:rgba(255,255,255,.3)}
+.feld.lang{font-size:calc(var(--pt)*7.6);line-height:1.02}
+.feld.lang2{font-size:calc(var(--pt)*6.3);line-height:1}
+.feld.lang3{font-size:calc(var(--pt)*5.4);line-height:1}
+.feld .ph{font:italic 400 calc(var(--pt)*7.2)/1.2 var(--hand);color:#8b877d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block;max-width:100%}
+.feld.burned span{text-decoration:line-through;text-decoration-color:#c0581f;color:#6f6b62}
+.let{display:flex;align-items:center;justify-content:center;font:700 calc(var(--pt)*9.5)/1 var(--hand);color:#55524a;text-decoration:none;pointer-events:none}
+.burn{border-radius:50%;cursor:pointer}
+.burn:hover{box-shadow:0 0 0 calc(var(--pt)*1.1) #c0581f}
+.burn.on{background:radial-gradient(circle,rgba(255,170,70,.55) 0,rgba(255,120,30,.25) 55%,transparent 72%);display:grid;place-items:center}
+.burn.on svg{width:78%;height:78%;fill:#e8621a;filter:drop-shadow(0 0 calc(var(--pt)*1.6) #ff9a3c) drop-shadow(0 0 calc(var(--pt)*.6) #fff3)}
+.inv{position:absolute;cursor:pointer;border-radius:calc(var(--pt)*1.2)}
+.trk{cursor:pointer;border-radius:50%}
+.trk:hover{background:radial-gradient(circle,rgba(42,41,37,.3) 0 24%,transparent 28%)}
+
+/* Charakterkarte Rückseite */
+.evo{display:flex;align-items:center;position:absolute;gap:calc(var(--pt)*5.5);font:400 calc(var(--pt)*7)/1 Helvetica,Arial,sans-serif;color:#2f2e2a;text-decoration:none;cursor:pointer;white-space:nowrap}
+.evok{cursor:pointer;border-radius:calc(var(--pt)*1)}
+
+.evo:hover span{text-decoration:underline;text-decoration-color:rgba(0,0,0,.3)}
+.evo em{font-style:italic}
+
+/* Verbesserungen auf der Rückseite */
+.spec{display:block;padding:calc(var(--pt)*2) calc(var(--pt)*4);background:#f3f1ec;border-bottom:calc(var(--pt)*.8) dashed #9b978c;color:#1d1c19;text-decoration:none;cursor:pointer;overflow:hidden}
+.spec:hover{background:#faf8f2}
+.spec b{display:block;font:400 calc(var(--pt)*11)/1.1 "CB Bebas",sans-serif;letter-spacing:.02em;color:#3b3934}
+.spec small{display:block;font:400 calc(var(--pt)*6.6)/calc(var(--pt)*7.6) Helvetica,Arial,sans-serif;color:#3d3b36}
+.spec.neu{background:transparent;border:0;display:flex;align-items:center}
+.spec.neu .ph{font:italic 400 calc(var(--pt)*8)/1 var(--hand);color:#8b877d}
+.spec.neu:hover{background:rgba(255,255,255,.3)}
+
+/* Panels */
+.mi-pop.ob-panel{width:380px;padding:12px 14px;gap:8px;max-height:none;background:#fbfcfd;border-color:#8c877a;color:var(--text)}
+.mi-pop.ob-panel.breit{width:440px;max-height:480px;overflow:auto}
+.ob-pk{font:400 18px "OB Bebas",sans-serif;letter-spacing:.03em;color:#4b483f}
+.ob-pq{font:600 15px/1.35 "OS Plex",sans-serif}
+.ob-pin{width:100%;border:1px solid #c6ced8;border-radius:6px;padding:8px 10px;font:600 15px "OS Plex",sans-serif;outline:0;resize:vertical}
+.ob-pin:focus{border-color:#8c877a;box-shadow:0 0 0 3px rgba(140,135,122,.3)}
+.ob-pex{display:flex;flex-wrap:wrap;gap:5px;max-height:190px;overflow:auto}
+.ob-pex a{font-size:12.5px;padding:3px 8px;border-radius:12px;background:#eef1f5;border:1px solid #d6dce5;cursor:pointer}
+.ob-pex a:hover{background:#4b483f;border-color:#8c877a}
+.ob-mex{flex-direction:column;flex-wrap:nowrap}
+.ob-mex a{border-radius:6px;font-style:italic}
+.ob-mex small{display:block;font-style:normal;color:var(--mute);font-size:11px}
+.ob-pn{margin:0;font-size:12px;color:var(--mute)}
+.ob-pa{display:flex;gap:14px;justify-content:flex-end;align-items:center;margin:2px 0 0}
+.ob-pa a{font-size:13px;color:var(--mute);cursor:pointer}
+.ob-pa a:hover{color:var(--text)}
+.ob-pa a.ok{background:#4b483f;color:#fff;padding:5px 14px;border-radius:6px;font-weight:700}
+.ob-ql{display:flex;flex-direction:column;max-height:420px;overflow-y:scroll;margin:0 -6px}
+.ob-ql a{display:flex;gap:10px;padding:7px 8px;border-bottom:1px solid #e3e7ec;cursor:pointer;font-size:14px;line-height:1.3}
+.ob-ql a:hover{background:#f3f0e8}
+.ob-ql i{flex:none;font:700 12px/20px "OS Plex",sans-serif;font-style:normal;width:22px;height:20px;text-align:center;background:#e8ecf2;border-radius:4px}
+.ob-ql small{display:block;color:var(--mute);font-size:11.5px;margin-top:2px}
+.ob-binfo h4{margin:0 0 4px;font:400 24px "OB Bebas",sans-serif}
+.ob-binfo p,.ob-binfo li{font-size:13.5px;line-height:1.45}
+.mi-pop:not(.ob-panel){background:#fbfcfd;color:var(--text)}
+.mi-info{background:#fbfcfd;color:var(--text)}
+
+/* Dialog bei vollem Upgrade-/Decay-Track */
+.ob-modal{position:fixed;inset:0;z-index:600;background:rgba(18,24,32,.45);display:grid;place-items:center}
+.ob-mbox{width:min(460px,92vw);background:#fbfcfd;border-radius:12px;border-top:6px solid #6b675c;box-shadow:0 20px 60px rgba(0,0,0,.35);padding:18px 20px 14px;font:15px/1.5 "OS Plex",sans-serif;color:#1c2330}
+.ob-mbox h3{margin:0 0 8px;font:400 26px/1.1 "OB Bebas",sans-serif;letter-spacing:.02em}
+.ob-mbox p{margin:0 0 10px}
+.ob-mopts{display:flex;flex-direction:column;gap:6px;margin:6px 0 4px}
+.ob-mopt{display:block;padding:9px 12px;border:1px solid #d3dae3;border-radius:8px;cursor:pointer;text-decoration:none;color:inherit}
+.ob-mopt:hover{border-color:#8c877a;background:#f5f2ea}
+.ob-mopt.haupt{background:#e3ddcc;border-color:#b9b19c}
+.ob-mopt.off{opacity:.4;cursor:default;pointer-events:none}
+.ob-mopt b{display:block;font-weight:700}
+.ob-mopt small{display:block;color:#6a7586;font-size:13px}
+.ob-mfuss{display:flex;justify-content:flex-end;margin-top:8px}
+.ob-mfuss a{color:#6a7586;cursor:pointer;font-size:14px}
+.ob-mfuss a:hover{color:#1c2330}
+
+@page{size:A4 landscape;margin:0}
+.os-pg{display:contents}
+/* Druck: A4 quer, unterer Rand (Copyright) abgeschnitten, volle Breite genutzt */
+@media print{
+  body{background:#fff}
+  .mi-main,.mi-main.mi-wide{max-width:none;padding:0;margin:0}
+  .os-pg{display:block;height:210mm;overflow:hidden;break-after:page;break-inside:avoid}
+  .os-pg:last-child{break-after:auto}
+  .os-seite{width:288.8mm;height:223.1mm;aspect-ratio:auto;margin:0 auto;box-shadow:none}
+  .os-seite,.os-seite *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .feld .ph,.spec.neu,.spec.neu .ph,.ii,.buch.leer{color:transparent!important;border-color:transparent!important}
+  .o-in::placeholder,.o-name::placeholder,.o-titel::placeholder{color:transparent!important}
+  .mi-toast,.ob-modal{display:none!important}
+}
+
+
+.trk.on,.inv.on,.evok.on{background-repeat:no-repeat,no-repeat;background-position:center,center;filter:drop-shadow(0 0 calc(var(--pt)*1.6) #ff9a3c) drop-shadow(0 0 calc(var(--pt)*.6) rgba(255,255,255,.35))}
+.trk.on{background-image:radial-gradient(circle,rgba(255,215,90,.5) 0,rgba(235,175,30,.2) 55%,transparent 72%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='%23d9a21b' %3E%3Cpath d='M12 1.500c.9 5.500 3.500 8.100 9 9-5.500.9-8.100 3.500-9 9-.9-5.500-3.500-8.100-9-9 5.500-.9 8.100-3.500 9-9z' transform='translate%280 .5%29'/%3E%3C/g%3E%3C/svg%3E");background-size:100% 100%,70% 70%}
+.trk.att.on{background-image:radial-gradient(circle,rgba(110,225,150,.5) 0,rgba(40,170,90,.2) 55%,transparent 72%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='%232f9e5a' %3E%3Cpath d='M12 5C6.5 5 2.8 9.2 1.5 12c1.3 2.8 5 7 10.5 7s9.2-4.200 10.500-7C21.200 9.200 17.500 5 12 5zm0 11.200a4.200 4.200 0 1 1 0-8.400 4.200 4.200 0 0 1 0 8.400z'/%3E%3Ccircle cx='12' cy='12' r='2.300'/%3E%3C/g%3E%3C/svg%3E");background-size:100% 100%,68% 68%;background-position:center,center}
+.trk.fade.on{background-image:radial-gradient(circle,rgba(185,156,245,.5) 0,rgba(130,90,210,.2) 55%,transparent 72%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='%238a5fd0' %3E%3Cpath d='M13.500 1.500 4.500 13.500h6l-1.500 9 10-13h-6.500z'/%3E%3C/g%3E%3C/svg%3E");background-size:100% 100%,58% 58%;background-position:center,center}
+.inv.on,.evok.on{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='%232f9e5a' %3E%3Cpath d='M3.500 13.200c2.200 1.600 3.800 3.600 5.200 6.300C11.600 12.200 15.800 6.600 21 3.400' fill='none' stroke='%232f9e5a' stroke-width='3.600' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/g%3E%3C/svg%3E");background-size:78% 78%}
+
+.trk.on{filter:drop-shadow(0 0 calc(var(--pt)*1.6) #ffd35a) drop-shadow(0 0 calc(var(--pt)*.6) rgba(255,255,255,.35))}
+.trk.att.on{filter:drop-shadow(0 0 calc(var(--pt)*1.6) #6be39a) drop-shadow(0 0 calc(var(--pt)*.6) rgba(255,255,255,.35))}
+.trk.fade.on{filter:drop-shadow(0 0 calc(var(--pt)*1.6) #b99cf5) drop-shadow(0 0 calc(var(--pt)*.6) rgba(255,255,255,.35))}
+.inv.on,.evok.on{filter:drop-shadow(0 0 calc(var(--pt)*1.6) #6be39a) drop-shadow(0 0 calc(var(--pt)*.6) rgba(255,255,255,.35))}

@@ -1,0 +1,82 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="sl.css">
+<style>
+:root{--c:#f2693d;--c2:#a1374e;--bg:#26121d;--bg2:#331827}
+body{background:var(--bg);color:#f1e7ea}
+.bzl{background:#1a0c14;height:38px;display:flex;align-items:center;gap:2px;padding:0 22px;margin-top:0;overflow:hidden}
+.bzl i{font:normal 700 10px var(--etikett);letter-spacing:.14em;color:#6f5664;margin:0 8px 0 4px}
+.bzl i+a{margin-left:0}
+.bzl a{font:400 11.5px var(--etikett);letter-spacing:.05em;color:#a88f9b;padding:4px 6px;white-space:nowrap}
+.bzl a.on{color:var(--c);font-weight:700}
+.bzl a.grp{font-weight:700;font-size:10.5px;letter-spacing:.14em;color:#6f5664}.bzl a.grp.on{color:#fff;background:#3a2030}.bzl .t{width:1px;height:16px;background:#4a2f3d;margin:0 10px}
+.wrap{display:grid;grid-template-columns:330px 1fr;gap:34px;padding:26px 40px 50px}
+.plakat img{width:100%;display:block}
+.plakat .intro{font:400 16px/1.55 var(--text);margin-top:16px;color:#eadde2}
+.plakat .intro::first-letter{font:400 46px/0.8 var(--titel);color:var(--c);float:left;margin:4px 6px 0 0}
+.plakat .aut{font:400 11.5px var(--etikett);letter-spacing:.1em;color:#a88f9b;margin-top:12px}
+.karte{position:relative;border:2px solid #4a2333}
+.karte img{width:100%;display:block}
+.pin{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--c);border:3px solid #26121d;box-shadow:0 0 0 2px var(--c);font:700 10px/16px var(--etikett);color:#26121d;text-align:center}
+.pin.on{box-shadow:0 0 0 2px #fff,0 0 18px var(--c);background:#fff}
+.pin span{position:absolute;left:24px;top:-2px;white-space:nowrap;background:#26121d;color:var(--c);font:700 11.5px var(--etikett);letter-spacing:.08em;padding:3px 8px;border:1px solid var(--c)}
+.orte{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 26px;margin-top:22px}
+.ort h4{font:700 14px var(--etikett);letter-spacing:.07em;color:var(--c);margin-bottom:3px;display:flex;gap:8px;align-items:baseline}
+.ort h4 em{font-style:normal;font-size:11px;color:#26121d;background:var(--c);padding:0 5px}
+.ort p{margin:0;font-size:15px;line-height:1.48;color:#e3d4da}
+.ort.on{background:var(--bg2);outline:8px solid var(--bg2)}
+.unten{grid-column:1/-1;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:34px;margin-top:6px}
+.unten h3{font:400 30px var(--titel);color:#fff;margin-bottom:10px;display:flex;align-items:center;gap:12px}
+.unten h3::after{content:"";flex:1;height:2px;background:var(--c2)}
+.unten p{margin:0 0 11px;font-size:15.5px;line-height:1.55;color:#e3d4da}
+.fr{margin-bottom:12px;font-size:15px;line-height:1.48;color:#e3d4da}
+.fr b{font:700 13.5px var(--etikett);letter-spacing:.06em;color:#fff}
+.ger{display:block;position:relative;padding:12px 14px 12px 44px;margin-bottom:10px;background:var(--bg2);font-size:15px;line-height:1.48;cursor:pointer;clip-path:polygon(0 0,100% 0,99% 100%,0 100%)}
+.ger::before{content:"";position:absolute;left:14px;top:16px;width:16px;height:12px;background:var(--c);clip-path:polygon(0 30%,100% 0,85% 100%,10% 85%)}
+.ger.weg{opacity:.38}
+.ger.weg::before{background:#8a6e7c}
+.ger .zj{display:block;margin-top:6px;font:700 11px var(--etikett);letter-spacing:.1em;color:var(--c)}
+</style></head>
+<body data-reiter="Die Stadt" data-unter="Die Stadt|Die Stadt erschaffen|Bezirke|Stadtplan" data-unter-on="Bezirke">
+<nav class="bzl"><a class="grp">GRUNDBUCH</a><a class="grp on">ALMANACH</a><span class="t"></span><a>ANCIENT’S ARCH</a><a>BOCA DE LOBO</a><a>THE CANVAS</a><a>GASPARDLY HOLLOW</a><a>THE GRAVEWAY</a><a class="on">JANUS</a><a>LITTLE KHÔI</a><a>THE ORCHARD</a><a>THE THIRD INOCHIAN</a><a>VIHARA JAGAT</a></nav>
+<div class="wrap">
+  <div class="plakat"><img src="img/bz-janus.webp">
+    <div class="intro">Janus trägt den Namen der römischen Gottheit der Türen, Anfänge und Übergänge – ein passender Name für einen Bezirk, der endlos neue Grundrisse durchläuft. Alles an Janus ist eine Mischung aus Gegensätzen: uralte, hoch aufragende Bauten in Vierteln, die über Nacht entstehen und wieder verschwinden. Gotische Häuser, überwuchert von leuchtend lavendelfarbenen Blüten und blutroten Rosen. Ob du einen Neuanfang suchst oder lang begrabene Geheimnisse aus der Vergangenheit der Stadt – Janus hat dir etwas zu bieten. Hoffe nur, dass du nicht mit den Vierteln verschwindest.<a class="sz">S. 27</a></div>
+    <div class="aut">VON ANGELA LEMUS-MOGROVEJO</div>
+  </div>
+  <div>
+    <div class="karte"><img src="img/janus-karte.webp">
+      <div class="pin" style="left:15.9%;top:33.5%">1</div><div class="pin" style="left:21.9%;top:64.1%">2</div><div class="pin" style="left:61.8%;top:59.8%">3</div><div class="pin on" style="left:51.1%;top:51%">4<span>PLUME PLAZA</span></div><div class="pin" style="left:35.1%;top:59.8%">5</div><div class="pin" style="left:82.1%;top:68.9%">6</div>
+    </div>
+    <div class="orte">
+      <div class="ort"><h4><em>1</em>BUSKER’S LANE</h4><p>Ein Viertel, das nur aus Musikern, Stadtbotanikern und Slayern im Ruhestand besteht. Sie bieten musikalisches Geleit an, dessen Lieder und örtlich gezogene Pflanzen Bestien abschrecken, die in die dichter besiedelten Gegenden von Janus vordringen wollen.</p></div>
+      <div class="ort"><h4><em>2</em>DELVER’S ROW</h4><p>Ein Viertel am Eingang zu den Katakomben, die sich durch die unterirdischen Gegenden des Bezirks ziehen. Schatzsucher und Parkour-Begeisterte stellen viele der Bewohner, vereint im Wunsch, die Geheimnisse von Janus aufzudecken.</p></div>
+      <div class="ort"><h4><em>3</em>HALL OF REMEMBRANCE</h4><p>Einer der wenigen Orte, die jede Fassung von Janus überdauert haben. Die Gelehrten des Verschwindens bewahren hier frühere Grundrisse der Viertel, Karten zum Ausleihen und Notizen über sichere Zonen auf und helfen kürzlich Vertriebenen.</p></div>
+      <div class="ort on"><h4><em>4</em>PLUME PLAZA</h4><p>Ein zentraler Platz, an dem ein Phönix gestorben sein und seine Lebenskraft über die Stadt verteilt haben soll. Braucht jemand nachts Schutz, findet er ihn unter den kristallenen Flügeln der Phönixstatue.</p></div>
+      <div class="ort"><h4><em>5</em>NEIDY’S COVEN</h4><p>Ein geschäftiger, spontaner Freiluftmarkt unter dem Schutz einer örtlichen Arkanistin und Hexe. Ob du Fundstücke tauschen oder Hinweise für deine nächste Jagd suchst – Neidy führt dich zum richtigen Stand mit dem besten Essen.</p></div>
+      <div class="ort"><h4><em>6</em>THE FLEETING ROBIN</h4><p>Ein Botenturm mit abgerichteten Rotkehlchen, die Nachrichten zwischen den Vierteln tragen. Wie weit sie auch fliegen, sie kehren immer zur Spitze dieses kristallenen Turms in der Mitte des Bezirks zurück.</p></div>
+    </div>
+  </div>
+  <div class="unten">
+    <div><h3>Reiseführer</h3>
+      <p>Verschwinden und Erneuerung bilden das Herz dieses Bezirks. Viele Bewohner leben bewusst im Übergang und bauen ständig um, um mit dem steten Wandel der Viertel zurechtzukommen. Da man so oft sein Zuhause verliert, ist das der vernünftigste Weg – und er spiegelt den Kreislauf des Lebens in Janus.<a class="sz">S. 29</a></p>
+      <p>Mit den Vierteln verschwinden auch die Erinnerungen der Menschen an sie. Deshalb sind allerlei Bräuche entstanden, um das wenige festzuhalten, woran man sich noch erinnert: Hüter des Wissens in alten Bibliotheken, Hexenzirkel mit Straßenessen, Katakombenforscher und wandernde Musiker, die alte Lieder nachspielen.</p>
+      <p>Geschöpfe der Nacht fühlen sich oft von Orten angezogen, an denen viele Menschen zusammenkommen, als zöge sie das Leben selbst an. Trotzdem schaffen sich die Bewohner so viel Normalität, wie sie können: Vieh wird im Vorbeigehen gezogen und verkauft, Blumenbeete wachsen, wo immer man sie anlegt.</p>
+    </div>
+    <div><h3>Fraktionen &amp; NSC</h3>
+      <div class="fr"><b>ALISHA IMAM:</b> Eine örtliche Söldnerin und Medusa unter den Katakombenforschern von Delver’s Row, geübt im Kampf mit zwei Säbeln. Ihr Schlangenhaar verbirgt sie unter Umhang und Kapuze.</div>
+      <div class="fr"><b>LAKSHMI VERACEA:</b> Gastgelehrte der Halle aus dem nahen Bezirk The Orchard. Eine weise, oft müde Taktikerin, die seit über 40 Jahren Slayer im Kampf unterweist.</div>
+      <div class="fr"><b>MAHDIA THE GUNSLINGER:</b> Ein erfahrener Slayer, der die Musiker von Busker’s Lane unterstützt.</div>
+      <div class="fr"><b>THE GUILD OF SHADOWS:</b> Die älteste Slayer-Gilde in Janus, geführt von Mara, der Ersten Schattengestalt.</div>
+    </div>
+    <div><h3>Gerüchte</h3>
+      <div class="ger weg">Katakombenforscher haben vogelartige Knochen entdeckt, die sich warm anfühlen. Wer ihnen ausgesetzt ist, hat Visionen mehrerer Generationen eines einstigen Bewohners von Janus.<span class="zj">→ GENUTZT</span></div>
+      <div class="ger">Musiker aus Busker’s Lane berichten von Monstern, die fast menschlich zu ihren Liedern tanzen – jede Nacht zur selben Stunde, vor dem verlassenen Haus eines einst verehrten Musikers.</div>
+      <div class="ger">Neue Viertel ähneln auffällig den Gefühlen der Kinder benachbarter Gemeinden. Je schlechter es den Kindern geht, desto verfallener werden die Viertel.</div>
+    </div>
+  </div>
+</div>
+<div class="ann" style="left:640px;top:96px"><b>1</b>Bezirks-Leiste unter der Unterleiste (wie die Abenteuer-Leiste bei Tales from the Loop): Umschalter Grundbuch/Almanach, dann die Bezirke der Gruppe, der aktive in seiner Farbe.</div>
+<div class="ann" style="left:60px;top:560px"><b>2</b>Plakat des Bezirks ungeschnitten, Einleitung mit Initiale in der Bezirksfarbe.</div>
+<div class="ann" style="left:1060px;top:180px"><b>3</b>Karte aus dem Almanach mit den Punkten, an denen im Buch die Linien zu den Orten enden – Klick auf einen Punkt hebt den Ort hervor und umgekehrt.</div>
+<div class="ann" style="left:1100px;top:1010px"><b>4</b>Gerüchte = mögliche Jagden. Klick markiert als genutzt (grau). Texte im Entwurf gekürzt.</div>
+<div class="ann" style="left:380px;top:860px"><b>5</b>Jeder Bezirk im Farbklima seiner Buchseiten (Janus: Weinrot, Orange).</div>
+<script src="sl.js"></script></body></html>

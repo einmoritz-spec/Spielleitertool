@@ -1,0 +1,3240 @@
+
+=== S. 115 (PDF 118) ===
+he opposed Intents of Preservation and
+Ruin inevitably influence stories on Scadrial,
+resulting in recurring themes: oppression and
+control, revolution and change. Scadrial’s heroes—and
+your game’s player characters—must find their place in
+this world of conflict and upheaval as they come into
+their abilities, and they can’t do so without navigating
+the push of powerful characters and the pull of
+influential institutions.
+This chapter discusses the main players on the
+stage of Scadrial, as brought to life in the Mistborn
+series, with an emphasis on how you can use them
+in your own campaigns. Many of the people and
+organizations discussed here can support the player
+characters’ adventures and goals, while others might
+act against them.
+Using This Chapter
+
+Scadrial is rich with secret alliances and clandestine
+politics, but no matter what shape your campaign’s
+allies and organizations take, relying on them will help
+Scadrial feel like a living, interconnected setting. And
+as the player characters (PCs) make allies and enemies
+in this changing world, the PCs can become important
+nexuses as well.
+Different connections are available in each of
+Scadrial’s eras. This chapter first presents canonical
+individuals and organizations available in Era 1,
+followed by those available in Era 2. Each entry
+discusses its history, achievements, specialties, and
+areas of oversight, providing details to help connect
+them to your narrative.
+
+T
+
+Patrons and Mentors
+
+The game master (GM) can include any of the
+characters in this chapter as a non-player character
+(NPC)—be they friendly or hostile—but they can also
+serve as a patron for any PC.
+The party can connect with these figures and groups
+in many ways. A PC might gain patronage or mentoring
+from individuals or organizations, seek allies to solve
+problems or combat a threat, bond with friends through
+adversity, or integrate these figures into their personal
+history or future aspirations.
+Players less familiar with the Mistborn series might
+wish to make ties to just one patron or organization,
+while confident players might weave a complex web of
+connections.
+Each entry in this chapter presents specific patron
+amenities in its “Goals and Rewards” section;
+additionally, any patron can help connect the party
+with other valuable rewards such as a hideout or a
+supply of a rare Allomantic metal (see chapter 8 of the
+Mistborn Handbook for details on patron benefits and
+other rewards).
+Additionally, if an NPC is particularly skilled in an
+Allomantic or Feruchemical power (as specified in their
+patron benefits), they might take a more direct role by
+mentoring a Metalborn PC. Such a mentor can speed
+the completion of a Metalborn goal (see “Metalborn
+Goals and Rewards” in chapter 5 of the Mistborn
+Handbook) or mentor the PC during downtime to grant
+an advantage on a related test (see “Downtime Activity
+Ideas” in chapter 9 of the Mistborn Handbook).
+
+Chapter 5
+
+Allies and Organizations
+
+Opposite: Marsh, an agent of Rebellion, Ruin, and Harmony.
+
+=== S. 116 (PDF 119) ===
+Seeking Allies
+
+You can introduce the people and organizations in this
+chapter to help the party solve short-term problems. For
+example, a PC might consult with Tindwyl about the life
+of a historic figure, or they might commission Ranette
+for a new firearm or hazekiller round. These initial
+interactions may eventually develop into long-term
+relationships, if the players wish.
+Being Recruited
+
+As world-shaping events bring turmoil to Scadrial, many
+of the world’s organizations seek talented individuals
+to tip the balance in their favor. The party might find
+themselves caught up in events like the following:
+
+The Skaa Rebellions. The party might be drawn
+
+into historic skaa resistance movements or take part
+in the revolution that sees the Lord Ruler’s end.
+Kelsier’s crew might reach out for help from skilled
+PCs, or the party might be recruited into the army
+raised by Yeden.
+Surviving the Collapse. In the wake of the Lord
+
+Ruler’s demise, a hopeful or ambitious few try to
+make something of the new world. The party might
+fight for one of the armies defending or attacking
+Luthadel, or they might set out to bring vital supplies
+to isolated settlements in the Farmost Dominance.
+Autonomy’s Invasion. As the forces of Autonomy
+
+gather, the Constabulary might task the party with
+investigating the Set’s activities. Meanwhile,
+the Ghostbloods might reach out for aid with
+their own clandestine missions.
+
+The State of Play
+
+The allies and organizations presented in this chapter are
+generally set within the same moment in history as the
+rest of this book (unless noted otherwise). For Era 1, this
+is approximately one year before the Lord Ruler’s death.
+For Era 2, this is after the reveal of the Set but before the
+unification of Southern Scadrial.
+While you can use the information here to inform the
+likely state of characters and organizations at different
+times or even across eras, you may need to adjust the
+resources, goals, and rewards they offer PCs to reflect
+those changes.
+
+Elend Venture  Era 1
+
+Heir to the most powerful noble house in the Final
+Empire, Elend Venture is a dilettante, philosopher,
+and dreamer. After the fall of the Final Empire, Elend
+grows from a timid scholar to a promising politician,
+and finally, to a well-intentioned emperor. To his
+enemies, Elend becomes a new tyrant—but to his
+friends, he stands as a bold icon of hope and a warrior
+for his people.
+Idealistic Scholar
+
+Born to Straff and Sabrienne Venture, Elend grew
+up with privilege and power. Sabrienne died when
+Elend was young, and Straff spent years attempting
+to impart his ideals of strength and power to his heir.
+The only acknowledged child of Straff Venture, Elend
+was unaware he had numerous half siblings, including
+Zane, a dangerous Mistborn (see the upcoming “House
+Venture: Straff and Zane” section).
+As a young man, Elend spends his time frustrating
+his father with adolescent rebellion or debating scholarly
+points with his closest friends, Jastes Lekal and Telden
+Hasting. At the grand balls in Luthadel, Elend falls in
+love with a woman he knows as Valette Renoux (see
+“Vin” later in this chapter) and begins a journey of
+incredible growth.
+
+Emperor Elend Venture
+wielding a koloss blade.
+
+=== S. 117 (PDF 120) ===
+King of the
+Central Dominance
+
+After the Final Empire falls and Straff flees Luthadel,
+Elend claims Keep Venture and the throne, naming
+himself king of the Central Dominance. He writes
+a new set of laws for a representative parliament,
+based on his idealized political theory. For a time, the
+Assembly functions well and stabilizes the city. This
+gives Elend precious time to learn the ways of past kings
+from Tindwyl, a Terris Keeper (see “Tindwyl” later in
+this chapter).
+Though reluctant at first, Elend quickly realizes he
+needs to learn how to command and lead if he wants
+to ensure his principles will prevail in politics and war.
+Unfortunately, before Elend can act on his new outlook,
+the Assembly uses his own laws to remove him from
+the throne.
+
+Emperor of the New Empire
+
+Following the Battle of Luthadel and a close brush
+with death at the Well of Ascension, Elend survives not
+only as a newly empowered Mistborn but as a tougher
+leader altogether. He becomes more willing to resort to
+combat and coercion instead of diplomacy. However,
+as he works to bring more settlements and survivors
+under his rule, he fears he’s becoming more like the
+Lord Ruler.
+With Vin as his teacher, he quickly learns to use
+his new Mistborn powers. Elend proves capable of
+achieving powerful feats of physical Allomancy as well
+as controlling entire armies of koloss.
+As Ruin marches the world toward its end, Vin and
+Elend travel through the dominances to unite the people
+under their rule and seek the Lord Ruler’s hidden
+caches. During this absence, Elend leaves the empire’s
+administration to his subject monarchs: Ferson Penrod,
+Ashweather Cett, and Janarle. Ultimately, in the final
+battle against Ruin, Elend leads his Allomancers to a
+last stand outside the Pits of Hathsin. Elend sacrifices
+his life, allowing Vin the freedom to put a final
+end to Ruin.
+Legacy
+
+Following the Catacendre, Elend is honored by
+survivors as the Last Emperor. The city of Elendel
+and the Elendel Basin are named in his memory, and
+the new government is based on his theories. In the
+Field of Rebirth (see “Elendel” in chapter 7), a statue
+displaying his likeness stands next to one of Vin, the
+Ascendant Warrior.
+
+Goals and Rewards
+
+If you’re using Elend in your campaign, individual PCs
+who complete goals for him may be able to gain him as
+a patron, and in so doing, gain his patron benefit.
+
+Patron Goals
+Elend might offer goals like the following:
+
+Idealistic Erudition. Bring Elend a rare (or forbidden)
+
+book, especially on philosophy, alternate forms of
+governance, or the logistics of running a nation.
+Decentralized Reconnaissance. Venture beyond
+
+Luthadel to a town outside the Central Dominance,
+perform a survey of their state of affairs (both skaa
+and nobility), and report your findings to Elend.
+
+Patron Benefit: Elend Venture
+In addition to offering amenities in House Venture’s
+various holdings, Elend is well-connected with the
+scions of other Luthadel noble houses, and after the fall
+of the Final Empire, his influence spreads even further
+into politics and the military. If he believes your purpose
+aligns with his goals, he can facilitate meetings with
+people in privileged positions.
+Additionally, when interacting with such a person,
+you can invoke Elend’s patronage to gain an advantage
+on various tests based on your tier, as shown in the
+Elend Venture Patron Advantages table. However,
+the GM might spend C from these tests to introduce
+various challenges, as the web of intrigue in Scadrial is
+labyrinthine, and Elend isn’t universally well regarded.
+
+Elend Venture Patron Advantages
+
+Tier
+Tests
+Bonus
+
+1
+Persuasion
+One advantage
+
+2
+Deduction, Persuasion
+One advantage
+
+3
+Deduction, Leadership, Persuasion
+Two advantages
+
+4+
+Deduction, Insight, Leadership,
+Persuasion
+
+Two advantages
+
+A muted thump sounded as
+someone dropped a stack of books
+onto her table. Vin jumped in
+startlement, turning as Elend
+Venture pulled over a chair, then
+
+sat down with a relaxed posture.
+
+=== S. 118 (PDF 121) ===
+Allrianne Cett
+
+Full of wits and cunning, Allrianne is a capable
+diplomat, a powerful zinc Misting (commonly called a
+Rioter), and an insightful strategist. She elicits pride and
+exasperation in equal measure from her long-suffering
+father. As the first Allomancer born to the Cetts in
+centuries, Allrianne grew up both pampered and
+disciplined. Though allowed to be herself, playful and
+energetic, she was also taught the expectations of noble
+court, as well as the Cett family’s way with words.
+At a young age, Allrianne struggled with the effects
+her Allomancy had on the people around her. It was
+difficult for her to tell if people liked her for who she
+was, or if they only did as she asked because she burned
+a little zinc. These experiences have pushed Allrianne
+to be more open when expressing her feelings—be it
+her desire for comfort, love of pastries, or preference
+for the color pink.
+
+Courtier in the New Empire
+Allrianne became smitten with Breeze after discovering
+how attuned the man was to his own emotions. His
+awareness made manipulation difficult—a challenge
+she relished. Breeze, notably older than Allrianne,
+attempted to keep his distance, but for Allrianne, this
+turned their interactions into a competition. Their
+mutual affection eventually deepens into appreciation
+and love.
+Using her skills as a Rioter, Allrianne aids the New
+Empire’s diplomatic and peacekeeping efforts.
+
+Legacy Post-Catacendre
+Following the Catacendre, Allrianne is recognized
+as one of the Preservers (see “The Preservers” sidebar
+in chapter 1), and her speeches on femininity and self-
+actualization serve as guides to generations of Scadrians.
+Goals and Rewards
+
+If you’re using Lord Ashweather or Allrianne in your
+campaign, individual PCs who complete goals for that
+character may be able to gain them as a patron, and in
+so doing, gain their patron benefit.
+
+House Cett: Ashweather
+and Allrianne  Era 1
+
+Based in the Western Dominance, House Cett is
+a noble house whose wealth stems from agricultural
+products such as wheat flour, cheeses, and fruit
+preserves. Pragmatic in their alliances, the family
+boasts a large amount of power but very few friends.
+The house’s great secret is its lack of Allomancers.
+Ashweather Cett
+
+Ashweather, the current head of House Cett (and father
+to Allrianne and Gneorndin), is a rude, cutthroat man
+with a savvy political mind. As a child, Ashweather
+lost the use of his legs to an unknown ailment. One
+granduncle in the Cett line took a particular interest in
+the boy and his insightful poetry, training Ashweather
+in politics.
+
+A Crafty Monarch
+After the fall of the Final Empire, Ashweather becomes
+king of the Western Dominance. Rather than place
+his seat in Tremredare, he rules from Fadrex City,
+a highly defensible location better suited to the needs
+of a military campaign. As Ashweather conquers
+and travels, the dominance’s nobles turn toward the
+obligator Aradan Yomen for stability. With House Cett’s
+political power waning, Ashweather heeds counsel from
+Breeze (see “Kelsier and His Crew” later in this chapter)
+and strikes out to seize the Lord Ruler’s atium cache
+from the Central Dominance.
+In a daring move, Ashweather enters the besieged city
+of Luthadel, bribing and threatening the beleaguered
+Assembly into considering him as a replacement king.
+His plan fails, but he doesn’t retreat. Instead, Ashweather’s daughter, Allrianne, coerces him into helping
+Luthadel attack Straff Venture’s army. Ashweather
+swears fealty to Elend as the new emperor, becoming
+a general in the New Empire.
+
+“If you want to protect me, Father,”
+
+she yelled, “you’d better charge!”
+
+=== S. 119 (PDF 122) ===
+Patron Goals
+Lord Cett might offer goals like the following:
+
+Advance Position. Discover leverageable intelligence
+
+on one of Lord Cett’s rivals, or lay the groundwork
+for one of his military schemes.
+
+Allrianne might offer goals like the following:
+
+Creature Comforts. Acquire luxury clothing or rare
+
+desserts for Allrianne—or, after the fall of the Final
+Empire, aid her in allocating simple comforts like
+warm blankets among the soldiers to improve morale.
+
+Patron Benefit: Ashweather Cett
+In addition to offering amenities throughout the
+Western Dominance, after the fall of the Final Empire,
+Lord Cett has one of the largest private armies on
+Scadrial. When you request his assistance, Ashweather
+can provide you with guards or other military personnel
+for missions in alignment with his interests. These
+personnel follow the rules for companions of your
+tier (see “Companions” in chapter 8 of the Mistborn
+Handbook) and stay with you until the stated mission
+is complete.
+
+Patron Benefit: Allrianne Cett
+In addition to offering impressive amenities—usually
+including Wealthy lodgings—Allrianne is a strategic,
+skillful diplomat who prioritizes her alliances. She can
+secure you a letter of introduction or an invitation to
+a high-society event, if your mission aligns with her
+interests. The amount of time it takes for this letter
+or invitation to arrive is at the GM’s discretion. The
+Allrianne Cett Patron Frequency table lists how often
+you can call for this help, depending on your tier.
+Additionally, Allrianne can act as a Zinc Allomancy
+mentor (see “Patrons and Mentors” at the beginning of
+this chapter).
+
+Allrianne Cett Patron Frequency
+
+Tier
+Frequency
+
+1
+Once per month
+
+2
+Once per week
+
+3+
+Unlimited
+
+Allrianne Cett, a talented Rioter.
+
+=== S. 120 (PDF 123) ===
+House Venture:
+Straff and Zane  Era 1
+
+As one of the most powerful noble houses of Luthadel,
+the Ventures are known for throwing lavish balls at
+Keep Venture, where the highest ranks of the nobility
+conduct court. House Venture rules the city of Urteau
+and its surrounding lands in the Northern Dominance.
+During the reign of the Lord Ruler, House Venture
+secretly oversees the mining of his atium from the
+Pits of Hathsin, though the house is unaware of the
+Ministry’s true reasons for concealing atium logistics.
+Straff Venture
+
+Straff is the head of House Venture and bases his main
+operations in Luthadel. A tin Misting (commonly called
+a Tineye), Straff holds himself with an air of power
+and disdain for others. While Elend is his sole heir (see
+“Elend Venture” earlier in this chapter), Straff has sired
+children with dozens of mistresses in the hopes one
+would be a Mistborn. Of many Allomancers he fathered,
+only Zane turned out to be Mistborn.
+Straff runs his house and his household as a ruthless
+tyrant. Even among other Final Empire nobility, who
+subject their children to physical abuse to release
+potential Allomancy, Straff is particularly cruel,
+and he abandons any children who don’t Snap.
+After the fall of the Final Empire, Straff
+declares himself king of the Northern Dominance
+and marches an army to besiege Luthadel. His
+mistress, Amaranta, and his son, Zane, eventually
+betray him, and at the end of the Siege of
+Luthadel, Vin kills him.
+
+Zane Venture
+
+A skilled Mistborn and tool for Straff Venture, Zane
+grew up separated from his father and the privilege of
+the Venture name. Though he proved to be a Mistborn,
+exactly as his father wanted, Zane was still considered
+illegitimate and hidden in the shadows.
+As a result of a self-inflicted spike, Zane is incredibly
+powerful with Steel Allomancy, and Ruin speaks to him.
+Zane believes this is the voice of god, even as it compels
+him to kill everyone he encounters, with one notable
+exception: Vin (see “Vin” later in this chapter).
+Zane often wears dark, simple clothing without a
+mistcloak. His arms are covered in self-inflicted scars,
+which some mistake for evidence of surviving the Pits
+of Hathsin. What he has survived, however, is a life of
+abuse and neglect, first by Straff, and then by Ruin.
+Violent and emotionally volatile, Zane enjoys inflicting
+pain and perpetuating carnage.
+During the Siege of Luthadel, Zane spars with Vin,
+attempting to gain her affections. When Vin refuses to
+leave Luthadel with him, Zane attacks her in a rage,
+revealing his true intentions: Zane believes Vin is his
+only hope of salvation.
+
+“Assuming this turnover of power
+
+happens as you promised, no one will
+have to end up dead. Who knows,
+maybe I’ll let you keep that crown
+of yours.”
+
+—Straff Venture
+
+Straff Venture, High Lord of House Venture.
+
+=== S. 121 (PDF 124) ===
+Goals and Rewards
+
+If you’re using Straff or Zane in your
+campaign, individual PCs who complete
+goals for that character may be able to gain
+them as a patron, and in so doing, gain
+a patron benefit. However, these NPCs’
+motivations might not always align with
+those of everyone in the party.
+
+Patron Goals
+For PCs who are willing to risk association
+with Straff, he might offer goals like the
+following:
+
+Grant Him the Upper Hand. Identify
+
+a weakness in one of Straff’s adversaries
+that allows him to deliver a catastrophic
+military, political, or personal blow.
+
+For PCs who are willing to risk association
+with Zane, he might offer goals like the
+following:
+
+Deadly Intelligence. Provide information
+
+to Zane about the travel schedule
+and daily routine of one of his
+assassination targets.
+
+Patron Benefit: Straff Venture
+In addition to offering amenities, Straff can provide
+you with specialized Mistings for missions that align
+with his interests. These Mistings use a non-Metalborn
+stat block with one Allomancy module added from
+“Adversary Modules” in chapter 8. They follow the
+rules for companions of your tier (see “Companions”
+in chapter 8 of the Mistborn Handbook), and they stay
+with you until the stated mission is complete.
+Additionally, Straff might provide you a bead of
+atium from the Pits of Hathsin. The amount of time
+it takes for the bead to arrive is at the GM’s discretion.
+The Straff Venture Atium Frequency table lists how
+often you can call for this help, depending on your tier.
+
+Straff Venture Atium Frequency
+
+Tier
+Frequency
+
+1
+Once per month
+
+2
+Once per week
+
+3+
+Unlimited
+
+Zane prowls through Luthadel at night.
+
+Patron Benefit: Zane Venture
+Zane can’t provide access to the normal amenities of
+a patron. However, if you name a target that aligns
+with his interests (or even a neutral one), Zane will
+eliminate them for you. The amount of time it takes
+for the assassination to occur is at the GM’s discretion.
+The Zane Venture Assassination Frequency table lists
+how often you can call for this help, depending on your
+tier. However, if you make a request that works against
+Zane’s interests, you may soon find yourself on the
+wrong end of his coins.
+Additionally, if it suits his own interests, Zane might
+agree to act as a Steel Allomancy mentor (see “Patrons
+and Mentors” at the beginning of this chapter).
+
+Zane Venture Assassination Frequency
+
+Tier
+Frequency
+
+1
+Once per month
+
+2
+Once per week
+
+3+
+Unlimited
+
+=== S. 122 (PDF 125) ===
+Kelsier and His Crew  Era 1
+
+Charismatic, violent, and irrepressible, Kelsier is a
+Mistborn and a daring crew leader. Once known as
+the best thief in Luthadel, a person who cared for little
+beyond his own comforts, he was destroyed and reborn
+in the Pits of Hathsin prison camp. After his escape, he
+became the legendary Survivor of Hathsin, beginning a
+series of events that would reshape Scadrial itself.
+In the centuries following the Catacendre, Kelsier
+operates behind the scenes through a secret organization
+called the Ghostbloods. (For more information
+on Kelsier in Era 2, see “Ghostbloods” later in
+this chapter.)
+Life Before the Legend
+
+Born of both noble and skaa lineage, Kelsier was raised
+among the nobility. He enjoyed a life of privilege until
+his mother was revealed as skaa and killed. This event
+shaped Kelsier’s hatred of the nobility and created one
+of the first rifts between him and his brother Marsh
+(see the “Marsh” section later in this chapter).
+Shunned by the nobility, Kelsier grew into a young
+adult who loved the con. Clever and insightful, he
+excelled at card tricks and scams since childhood. In
+his early years as a thief, he met Mare, a member of
+the skaa rebellion who would become his wife, and
+Dockson, a runaway plantation skaa who would become
+his best friend. During an audacious attempt to rob
+the Lord Ruler himself, Mare and Kelsier were caught
+and sent to the Pits. After Mare’s brutal death there,
+Kelsier Snapped, awakening his Mistborn powers.
+Kelsier became the first to escape the prison mine alive,
+beginning the tale of the Survivor of Hathsin: a rebel
+recognized by the scars running up his arms.
+Driven to survive and seek revenge, Kelsier has one
+motive: to destroy the Lord Ruler and the Final Empire,
+at any cost.
+An Impossible Job
+
+Kelsier has gathered the best skaa thieves and
+Allomancers he knows for an impossible goal—to topple
+the Final Empire. Hired by Yeden, the leader of the
+skaa rebellion, Kelsier aims to train a skaa army, deliver
+the city of Luthadel to them, and steal the Lord Ruler’s
+wealth. It’s a mission nearly too big to comprehend, but
+Kelsier and his crew excel at turning a big problem into
+small, manageable sections.
+
+Kelsier contracts the kandra OreSeur to act as a
+front and prepares him to manufacture a miracle in
+case of Kelsier’s death. In the months leading up to the
+rebellion, Kelsier spends his nights slaughtering noble
+targets, sowing the seeds of hope among the skaa, and
+causing general mayhem.
+Ultimately, Kelsier dies facing the Lord Ruler. He
+becomes a martyr, giving the rebellion one of the last
+pieces it needs to flourish—hope.
+Facades of the Survivor
+
+Kelsier carries himself with an air of confidence and
+self-importance that lets him easily pass for a full-
+blooded noble. By night, he prowls the rooftops in a
+mistcloak, more at home in the mists than he has ever
+been elsewhere.
+There is a duality to Kelsier. Outwardly, he seems a
+fearless and sentimental visionary. He’s self-centered,
+but earnest and caring. Optimistic and driven, he
+teaches his friends there’s something the Lord Ruler
+can never take from them—their friendships and
+connections.
+Beneath that face is another Kelsier, an arrogant
+man who uses people to accomplish his own ends.
+Though his relationships with Dockson and the other
+crewmembers soften this harshness, and his paternal
+bond with Vin helps him grow, Kelsier is mainly driven
+by his need to prove himself, to be the best, and to
+accomplish great things.
+
+Figure of Faith
+When Kelsier is killed, he forges a legacy that endures
+for centuries. The Church of the Survivor is founded
+in his name and gives hope and meaning to the people
+as the world ends and is then reborn. His activities
+elsewhere on Scadrial also ensconce Kelsier in legend
+with other peoples (see “The Ice Death” in chapter 4).
+
+Prisons and Mists
+After his death, Kelsier convinces Preservation to grant
+him additional time in the Cognitive Realm. Kelsier
+enters the Well of Ascension—Ruin’s prison—and
+observes the world’s events, though he’s also trapped
+there until Ruin is released. For the next few years,
+Kelsier helps where he can, attuning himself to the
+power of Preservation with an artifact created by
+worldhoppers known as the Ire, and even holding the
+Shard of Preservation until Vin becomes its Vessel.
+These experiences widen Kelsier’s understanding of
+the cosmere and lay the foundation for the Ghostbloods
+(see “Ghostbloods” later in this chapter).
+
+=== S. 123 (PDF 126) ===
+Kelsier’s Crew
+
+To engineer the fall of the Final Empire, Kelsier and
+Dockson assemble a crew of Mistings. The crew initially
+believes the job is to steal wealth and destabilize the
+government, but in truth, Kelsier has been working to
+recruit and train good people who would become leaders
+in a new government. (Other notable members of the
+crew, such as Marsh, Sazed, and Vin, are detailed in
+later sections in this chapter.)
+
+Breeze
+A charismatic, well-dressed brass Misting (commonly
+called a Soother), Breeze burns brass with a gentle
+touch, setting those around him at ease in a practiced
+manner. Secretly, Breeze is Edgard Ladrian, a full-
+blooded noble who pretends to be skaa to work in the
+thieving crews. After the fall of the Final Empire, Breeze
+becomes a diplomat and engages in a relationship with
+Allrianne Cett.
+
+Demoux
+A captain in the rebel army, Demoux isn’t part of the
+original crew. His loyalty and reverence to Kelsier helps
+him preserve a small portion of the army when Yeden
+leads the majority on a disastrous raid. After the fall of
+the Final Empire, Demoux becomes a key asset to the
+crew, eventually joining their inner circle. He becomes
+a general and an atium Misting, and he marries a
+Terris woman named Aslydin. Eventually, Demoux
+and Aslydin join an organization called the Seventeenth
+Shard, becoming worldhoppers.
+
+Dockson
+An old friend of Kelsier’s, Dockson is a tactician with
+an eye for detail. As a former plantation skaa, Dockson
+shares Kelsier’s deep hatred for the nobility. He brings
+the crew together and takes on the administrative tasks
+of the rebellion. After the fall of the Final Empire, he
+administers the new kingdom, and he dies during the
+Siege of Luthadel.
+
+Vin, Spook, Dockson, Hammond, Kelsier, and Breeze
+strategize as Clubs shields the group with a Coppercloud.
+
+=== S. 124 (PDF 127) ===
+Ham
+A thoughtful family man who enjoys rhetoric and logical
+puzzles, Hammond—who usually goes by Ham—is a
+pewter Misting (commonly called a Thug or Pewterarm).
+Ham joined the thieving crews for the pay, to give his wife
+and children a good life. He has contacts in the Luthadel
+Garrison and serves as a trainer and general for the
+rebellion’s army. After the fall of the Final Empire, Ham
+continues to lead armies, but he’s uncomfortable with his
+role as a general.
+
+OreSeur
+As a kandra of the Third Generation, OreSeur is over
+700 years old. He impersonates Lord Renoux—a rural
+noble working to improve his standing in Luthadel—to
+act as a front for the crew. OreSeur also has a Contract
+with Kelsier to impersonate Kelsier on his death, to help
+spur people’s faith. After the fall of the Final Empire,
+OreSeur’s Contract passes from Kelsier to Vin. However,
+OreSeur’s kin, TenSoon, kills and impersonates him.
+
+Clubs
+Clubs—whose real name is Cladent—is a copper Misting
+(commonly called a Smoker) who maintains a thieving
+crew hideout in his woodworking shop, employing
+several additional Smokers as apprentices. An older,
+tired carpenter, Clubs walks with a limp from a wound
+suffered during his time as a soldier in the Lord Ruler’s
+armies. After the fall of the Final Empire, Clubs becomes
+a general, and he dies during the Siege of Luthadel.
+
+Spook
+Disowned by his parents for being a Tineye, the young
+man from the Eastern Dominance chose the name
+Lestibournes (meaning “Lefting I’m born” or “I’ve
+been abandoned”) when his uncle Clubs took him away
+to Luthadel. Kelsier gives him the nickname Spook
+after the young Misting joins the crew. Spook speaks in
+Eastern street slang—a difficult-to-understand dialect—
+and serves the crew as a scout, sentry, and spy.
+After the fall of the Final Empire, Spook has a crisis
+of self-worth, becomes a tin savant, leads a second
+revolution in the northern city of Urteau as the Survivor
+of the Flames, and is transformed into a Mistborn by
+Harmony during the Catacendre. He goes on to become
+the Elendel Basin’s first ruler.
+
+Goals and Rewards
+
+If you’re using Kelsier and his crew in your campaign,
+individual PCs who complete goals for them may be
+able to gain them as a patron, and in so doing, gain their
+patron benefit.
+
+Patron Goals
+Kelsier and his crew might offer goals like the following:
+
+Aid Rebellion. Locate information or secrets that can
+
+help an underprivileged group make progress toward
+their cause.
+Inspire the Skaa. Go to a plantation or skaa
+
+neighborhood and inspire them to join the rebellion,
+pursue education, or flee to a less oppressive corner
+of the Final Empire.
+
+Patron Benefit: Kelsier
+and His Crew
+In addition to providing amenities in crew hideouts
+and rebellion bunkers throughout the Central and
+Inner Dominances, the crew are focused on training
+an army up in military strategy, specialized techniques,
+and Allomancy. They can provide you with experts
+you can train with during downtime (see “Downtime”
+in chapter 9 of the Mistborn Handbook) to gain any
+weapon or armor expertise (including special weapons
+and armor), as well as mentors who specialize in any
+Allomancy (see “Patrons and Mentors” at the beginning
+of this chapter).
+If your character is a Mistborn and you train
+with Kelsier himself—who can mentor you in any
+Physical Allomancy of your choice—he’ll also gift you
+a mistcloak and grant you the Mistcloak expertise
+after the first time you train with him.
+
+Clubs operates a
+woodworking shop as
+
+the crew’s hideout.
+
+=== S. 125 (PDF 128) ===
+The Kandra  Era 1   Era 2
+
+After the Lord Ruler Ascended (see “Ascension of the
+Lord Ruler” in chapter 4), he transformed his friends
+into mistwraiths, then used Hemalurgy to turn them
+into immortal kandra (see “Kandra” in chapter 2). They
+became the First Generation of the kandra people.
+Culture of the Homeland
+
+Every century, the kandra requested new Hemalurgic
+spikes from the Lord Ruler to create a new generation.
+A secluded culture, the kandra base much of their
+identity on these distinct generations.
+In the days before the Catacendre, all eleven
+generations live in the kandra Homeland; they’re
+only permitted to leave it when bound by a Contract
+to a human, serving as skilled imitators and spies in
+exchange for atium. For more information about the
+kandra Homeland, see “Pits of Hathsin” in chapter 6.
+After the Catacendre, kandra Contracts remain an
+important tradition, but the kandra are no longer bound
+by their stipulations. Kandra may move freely, aren’t
+enslaved to humans, and aren’t forbidden from harming
+them—though kandra are discouraged from doing so.
+For more information about Contracts, see “Kandra
+Contracts” in chapter 2.
+Evolving Culture
+
+During Era 2, the kandra serve Harmony as spies and
+agents. Called the Faceless Immortals by residents of
+the Elendel Basin, the kandra are respected by many as
+holy messengers. Beyond their role with Harmony, most
+kandra live regular lives, pursuing their own interests
+and engaging with the world.
+Goals and Rewards
+
+If you’re using kandra in your campaign, individual PCs
+who complete goals for them may be able to gain them
+as a patron, and in so doing, gain their patron benefit.
+
+Patron Goals
+Kandra might offer goals like the following:
+
+Maintain the Deal. Show you can uphold your end
+
+of an agreement or contract—especially if it’s difficult
+or costly—including maintaining any requested
+boundaries.
+Ghastly Gift. Deliver them the bones of an interesting
+
+creature or historically significant figure to add to
+their collection.
+
+Patron Benefit: The Kandra
+Kandra typically can’t provide the normal amenities of a
+patron, except to other kandra. However, these ancient
+shapeshifters have long memories and know many
+secrets of the Final Empire. If you can contact a kandra,
+they may provide you information long erased from
+history or secrets about particular individuals. Alternatively, if you provide them a bead of atium, they can
+impersonate a person you choose for the duration of a
+mission; you must also provide the bones of the person
+you wish them to imitate. If you want this imitation
+to be believable, you must also describe the person’s
+personality and mannerisms.
+The amount of time it takes for the information or
+imitator to arrive is at the GM’s discretion. The Kandra
+Patron Frequency table lists how often you can call for
+this help, depending on your tier.
+
+Kandra Patron Frequency
+
+Tier
+Frequency
+
+1
+Once per month
+
+2
+Once per week
+
+3+
+Unlimited
+
+“What do you think we are?”
+
+TenSoon asked. “Humans,
+
+with their rebellions and
+upheavals? We are kandra.
+We are of Preservation.
+We follow order.”
+
+=== S. 126 (PDF 129) ===
+Marsh  Era 1   Era 2
+
+Marsh, also known as Ironeyes, is a bronze Misting
+(commonly called a Seeker) with an unyielding disposition and a burning hatred for the Steel Ministry, which
+he blames for the loss of his mother. He was raised as
+a noble along with his brother Kelsier (see “Kelsier
+and His Crew” earlier in this chapter); like his brother,
+Marsh also had romantic feelings for Mare, though he
+never made them known. Marsh led the skaa rebellion
+for years, but after Mare was sent to the Pits of Hathsin,
+Marsh left the group.
+When Kelsier returns from the Pits with a plan to
+overthrow the empire, Marsh resents his brother—both
+for the loss of Mare and for his callous use of the skaa
+rebellion for his own ends. Marsh doesn’t believe his
+brother has changed, remembering Kelsier as a reckless,
+youthful thief, but he still reluctantly joins Kelsier’s crew.
+Marsh infiltrates the Steel Ministry, revealing
+operations and resources across Luthadel. For a time,
+the crew believes Marsh was discovered and tortured
+to death, but they later learn Marsh was turned into a
+Steel Inquisitor. Marsh proves instrumental in Vin’s
+attack on the Lord Ruler.
+
+After the Final Empire
+Following the Lord Ruler’s death, Marsh
+falls under Ruin’s influence. He becomes the
+Shard’s tool, helping progress Ruin’s plans.
+Marsh bides his time, working to stave off despair and
+looking for an opportunity to
+undermine Ruin. During this
+time, Ruin gives Marsh additional Hemalurgic spikes,
+granting him Feruchemical
+powers alongside his existing
+Allomantic powers.
+While Marsh’s Hemalurgic spikes take a physical,
+mental, and spiritual toll,
+they also preserve him. This
+allows him to live far beyond
+the Catacendre, working well
+into Era 2, sometimes as an
+agent of Harmony. Called
+Ironeyes by the people of
+the Basin, Marsh ultimately
+becomes the personification
+
+of death, and Harmony occasionally empowers him
+to greet souls before they pass into the Beyond. To
+learn how the Sliverist religion of Era 2 viewed Marsh,
+see “Sliverism” in chapter 3.
+Goals and Rewards
+
+If you’re using Marsh in your campaign, individual PCs
+who complete goals for him may be able to gain him as a
+patron, and in so doing, gain his patron benefit.
+
+Patron Goals
+Marsh might offer goals like the following:
+
+Prove Your Intentions. Progress the cause of an
+
+underprivileged or oppressed group—and take
+nothing for yourself in the process.
+
+Patron Benefit: Marsh
+Marsh doesn’t have access to the normal amenities of
+a patron. However, he can give various insights into the
+Steel Ministry. Once per week, if you can contact him
+and it aligns with his interests, he’ll reveal what the Steel
+Ministry or Lord Ruler is planning, provide insights into
+how to escape their notice on your next mission, or offer
+information about poorly guarded supplies. The amount
+of time it takes for the information to arrive is at the
+GM’s discretion.
+Additionally, Marsh can act as a Bronze Allomancy
+mentor (see “Patrons and Mentors” at the beginning of
+this chapter).
+
+Marsh as an
+
+Inquisitor.
+
+=== S. 127 (PDF 130) ===
+Quellion  Era 1
+
+Born in Urteau, the ancestral home of House Venture in
+the Northern Dominance, Quellion and his sister Beldre
+believed they were full nobles for most of their lives.
+Shortly before the fall of the Final Empire, obligators
+discover Quellion and Beldre’s noble father used a
+skaa maidservant to have children when his wife was
+unable to conceive. The family is nearly executed, and
+Quellion and Beldre are only saved by the collapse of the
+government.
+After the Lord Ruler’s death, the king of the
+Northern Dominance—Straff Venture—leaves Urteau
+to besiege Luthadel. Taking advantage of this void
+in leadership, Quellion seizes power, calling himself
+the Citizen. A devout member of the Church of the
+Survivor, he hides his noble heritage and uses the words
+of Kelsier to create a new society, driven by the skaa and
+inimical to nobles. During this time, guided by Ruin,
+Quellion gives himself a Hemalurgic spike, granting
+him the abilities of a bronze Misting (commonly called
+a Seeker). This helps him find Allomancers as well as
+allowing him to hear Ruin, who speaks to him in the
+guise of the Survivor.
+
+The Citizen
+The skaa people of Urteau thrive under Quellion for a
+time. But as the months go by, under Ruin’s influence,
+Quellion distorts the teachings of the Church of the
+Survivor to extremes. Quellion comes to rule Urteau
+with an authoritarian fist, executing not just nobles, but
+also any skaa with even distant noble heritage.
+As Citizen, Quellion treats himself and his sister
+(secretly a Coinshot) as exceptions—in part because he
+believes he can protect his people as a force for good,
+but also because Ruin is warping his mind. Quellion’s
+greatest hypocrisy is his secret recruitment and extortion
+of Allomancers: He uses executions to isolate them, then
+threatens their families in exchange for service.
+Quellion is ultimately deposed by Spook, the Survivor
+of the Flames, who removes Quellion’s spike, freeing his
+mind from Ruin.
+
+Goals and Rewards
+
+If you’re using Quellion in your campaign, individual
+PCs who complete goals for him may be able to gain
+him as a patron, and in so doing, gain his patron benefit.
+However, Quellion is violent and dogmatic due to Ruin’s
+influence, and his motivations might not always align
+with those of everyone in the party.
+
+Patron Goals
+For PCs who are willing to risk association, Quellion
+might offer goals like the following:
+
+Follow the Survivor. Show you adhere to the strictest
+
+interpretations of the Survivor’s teachings by punishing those who don’t—or who have noble blood.
+
+Patron Benefit: Quellion
+In addition to offering amenities throughout Urteau,
+you can invoke Quellion’s patronage while within the
+Northern Dominance to gain an advantage on various
+tests, as shown on the Quellion Patron Advantages
+table. However, when you invoke Quellion’s name, the
+GM might spend C from this test to introduce various
+challenges, as the formerly entrenched powers in the
+Northern Dominance despise him.
+
+Quellion Patron Advantages
+
+Tier
+Tests
+Bonus
+
+1
+Leadership
+One advantage
+
+2
+Intimidation, Leadership
+One advantage
+
+3
+Insight, Intimidation, Leadership
+Two advantages
+
+4+
+Deception, Insight, Intimidation,
+Leadership
+
+Two advantages
+
+Quellion, the Citizen.
+
+=== S. 128 (PDF 131) ===
+Sazed  Era 1
+
+A Keeper of Terris and a member of Kelsier’s crew,
+Sazed is warm and resolute. He’s soft-spoken and
+charitable—the consummate Terris steward—while
+also being a radical and a rebel.
+Sazed prides himself on collecting and sharing
+the religions of Scadrial’s historical cultures, despite
+having no knowledge of his people’s own Terris religion.
+Instrumental in world events, Sazed uses his knowledge,
+faith, and generosity to reshape Scadrial in ways both
+small and large. He eventually plays a pivotal role in the
+fall of the Final Empire and the Catacendre, changing
+the world forever.
+Early Life
+
+Sazed was born in the Terris Dominance. As part of
+the Lord Ruler’s Terris breeding program, Sazed (like
+most other Terris men) was castrated in his youth. After
+surviving the mutilation, Sazed was sent to the Steward
+training program. Fortunately for Sazed, the Keepers
+found him early and protected him.
+Sazed took to scholarship quickly, becoming passionate about the world’s lost religions. He rose through the
+ranks of Keepers, eventually joining the Synod itself,
+though he often opposed their conservative rule. Sazed
+was later stripped of his membership in the Synod
+for his dangerously close associations with the skaa
+rebellion. At this time, he formed a deep relationship
+with Tindwyl, a Feruchemist whom the Synod had
+placed in the breeding program (see “Tindwyl” later
+in this chapter).
+Through his activities with the skaa rebellion,
+Sazed worked alongside Mare, who eventually
+introduced the Keeper to her husband, Kelsier.
+The Crew
+
+When Kelsier assembles his crew, Sazed fulfills the role
+of Terris steward to House Renoux and assists Vin in her
+disguise as Valette.
+Sazed takes every opportunity he can to teach
+religions to the crewmembers. Their lack of interest in
+the faiths of the past often disappoints him.
+He protects Vin, who later becomes the Ascendant
+Warrior. He also counsels her and Elend Venture, and
+he performs their marriage ceremony.
+
+After the Final Empire
+
+Returning to his roots as a traveling Keeper, Sazed
+brings his knowledge of farming and irrigation to
+villages across the empire. He remains disappointed in
+how little interest people give to their ancestral religions.
+During the Siege of Luthadel, Sazed and Tindwyl
+study a historical document written by the Terris
+Worldbringer, Kwaan. Unaware the document has been
+altered by Ruin, they look for hints about the Hero of
+Ages and the Well of Ascension—and amid this shared
+scholarship, the two rekindle their bond. When the
+koloss attack, Sazed leads soldiers and holds one of the
+gates, but he later discovers that his love Tindwyl has
+been killed in the fighting.
+The shock of losing Tindwyl and discovering Ruin’s
+manipulation of their work changes Sazed’s outlook on
+life. He questions his calling, removes his metalminds,
+and stops speaking of lost religions. Studying each
+religion, he looks for answers that might prove the
+value of faith, but he finds none.
+
+Sazed,
+Terris Keeper.
+
+=== S. 129 (PDF 132) ===
+Supporting the New Empire
+
+Serving as a diplomat and advisor to Emperor Venture,
+Sazed works to stabilize the empire, even as his faith
+eludes him. He negotiates treaties with the Southern
+Dominance, and he accompanies Breeze to help pacify
+the rebellion in Urteau.
+Eventually, Sazed journeys to the kandra Homeland
+to uncover the secrets of the ancient Terris religion. He
+brings the First Generation of kandra the news of Ruin
+and the world’s ending.
+As Ruin’s forces close in on the Pits of Hathsin,
+Sazed’s faith reignites, centered on Vin as the Hero
+of Ages. When he finds Vin and Elend dead, Sazed is
+nearly broken. In the wake of this devastation, Sazed
+finds both Shards—Preservation and Ruin—both
+without Vessels. Sazed takes up both powers, Ascends to
+godhood, and becomes Harmony. For more information
+on Sazed in Era 2, see the “Harmony” section of
+chapter 3.
+Goals and Rewards
+
+If you’re using Sazed in your campaign, individual PCs
+who complete goals for him may be able to gain him as a
+patron, and in so doing, gain his patron benefit.
+
+Patron Goals
+Sazed might offer goals like the following:
+
+Find Faith. Bring Sazed information on a lost religion
+
+or a completely new one (including religions from
+other planets in the cosmere).
+Keep Confidence. Acquire important information
+
+from the Terris Synod or the skaa rebellion and
+deliver it to Sazed, possibly passing through or into
+restricted territory.
+
+Patron Benefit: Sazed
+Sazed doesn’t have access to the normal amenities of a
+patron. However, he has a deep well of knowledge stored
+in his copperminds and the ability to contact other
+Keepers for information. After a long rest during which
+you wrote a letter to or read one from Sazed, you can
+choose one cultural or utility expertise you don’t already
+have. You temporarily gain that expertise until you use
+this patron benefit again. (If you gain the Erudition
+talent from the Scholar path, this expertise counts as
+being granted by Erudition.)
+Additionally, Sazed can act as a mentor for any
+Feruchemical power (see “Patrons and Mentors” at
+the beginning of this chapter). Each time you train
+with him, you choose which Feruchemical power he
+mentors you in.
+
+Steel Ministry  Era 1
+
+The Steel Ministry is equal parts church and
+government. Individual obligators are as diverse as their
+varied roles but remain united in faith and ambition.
+Ministry Doctrine
+
+The Steel Ministry teaches that the Lord Ruler is the
+Sliver of Infinity, an independent piece of a greater,
+omniscient, and omnipresent god. The Lord Ruler uses
+a combination of all three Metallic Arts, perfected over
+centuries, to reinforce his divinity. (To learn more, see
+“The Lord Ruler” in chapter 3.)
+Cantons
+
+The most important suboffices—or Cantons—of the
+Steel Ministry are Orthodoxy, Inquisition, Finance,
+and Resource.
+
+Canton of Orthodoxy
+The Canton of Orthodoxy is the primary bureaucratic
+arm of the Ministry: Orthodoxy scholars draft legal
+codes, and Orthodoxy theologians set Ministry
+doctrine. Orthodoxy obligators perform rituals and
+engage in active worship as a sign of faith. Most
+obligators hired by the noble houses hail from the
+Canton of Orthodoxy.
+
+Canton of Inquisition
+The Canton of Inquisition is the smallest but most
+fearsome of the Cantons. Inquisition obligators police
+the populace and prosecute crimes, proving their faith
+by success in these endeavors. The Canton of Inquisition
+oversees the Terris population in the Terris Dominance
+and maintains Allomancer-staffed stations to control
+the populace and detect skaa Allomancers. Inquisition
+tattoos include a bright red Allomantic letter denoting
+which Allomantic power they have naturally, if any.
+
+Canton of Finance
+The Canton of Finance is the Final Empire’s bank,
+and it oversees the Ministry’s many contracts. Finance
+regulates the mercantile endeavors of the noble houses
+and provides grants and loans. Finance obligators view
+prudent use of Ministry funds as a form of worship.
+
+Canton of Resource
+The Canton of Resource oversees the allocation of the
+empire’s resources: feeding people, maintaining canals,
+and supplying other Cantons. The Canton of Resource
+also manages the secret transport of atium to the Lord
+Ruler’s atium cache. Resource often attracts analytical
+thinkers and philosophers, and they view creating
+reliable infrastructure as a form of worship.
+
+=== S. 130 (PDF 133) ===
+Obligators
+
+Trained to recognize attempts to influence their
+emotions with emotional Allomancy, obligators serve
+as lawmakers, judges, investigators, architects, political
+advisors, engineers, and scientists. Obligators ensure
+nobles pay taxes and abide by the law; they solemnize
+marriages as political unions, regardless of gender or
+level of commitment; and they witness and approve
+other agreements between nobility.
+Obligators are recruited based on their skills,
+connections, and Allomancy. Acolytes shave their heads
+when they begin their education at the Conventical of
+Erudean in the northern Central Dominance. They
+complete their instruction in Luthadel and then receive
+tattoos around their eyes, marking their membership
+in a specific Canton. Obligators’ tattoos become more
+intricate as their rank increases. Most obligators wear
+dark gray robes.
+
+Prelans and High Prelans
+Prelans are senior obligators who oversee specific
+offices or portfolios. A Finance prelan may monitor the
+interest rates applicable to different houses, while an
+Orthodoxy prelan may administer a Ministry facility
+or regulate the licensing of a specific profession. High
+prelans supervise the work of other prelans and may
+be responsible for broader portfolios or multiple offices
+across larger regions.
+
+Lord Prelan
+The lord prelan leads the Canton of Orthodoxy, holding
+the highest office within the Steel Ministry. Technically,
+even the Steel Inquisitors answer to the lord prelan.
+
+Steel Inquisitors
+Steel Inquisitors operate outside the Ministry’s usual
+hierarchy and have special jurisdiction over investigating
+the misuse of Allomancy and skaa with noble parentage.
+To learn more, see “Steel Inquisitors” in chapter 3.
+Notable Obligators
+
+Obligators are highly skilled and may be motivated by
+a combination of selfish ambitions or genuine faith.
+The following are representative members of the Steel
+Ministry. (Aradan Yomen, a prelan in Fadrex City,
+is also detailed later in this chapter.)
+
+Arriev
+High Prelan Arriev of the Canton of Finance is cunning
+and confident, with a predatory demeanor. Arriev is
+particularly skilled at detecting emotional Allomancy.
+
+Two Steel Ministry Inquisitors
+
+and an obligator.
+
+=== S. 131 (PDF 134) ===
+Noorden
+Noorden is a reclusive scholar from the Canton of
+Orthodoxy with a keen mind for law, philosophy, and
+statistics. He’s unusually cheerful for an obligator and
+oblivious to the schemes of his colleagues.
+
+Tevidian
+Tevidian Tekiel, the last lord prelan during the Final
+Empire, hails from a potent Allomantic bloodline. The
+Steel Inquisitors successfully sought his removal from
+office, chasing rumors of a skaa mistress who escaped
+execution and bore children. Tevidian is a skilled
+politician with a severe and condescending manner.
+Goals and Rewards
+
+The Steel Ministry often plays an important role in
+Era 1 campaigns, usually as an adversary. However,
+individual PCs may wish to align themselves with the
+Ministry. Such PCs may be able to complete goals for
+the Ministry to gain them as a patron, and in so doing,
+gain their patron benefit.
+
+Patron Goals
+For PCs willing to risk association, the Steel Ministry
+might offer goals like the following:
+
+Expose Corruption. Prove the guilt of a noble family
+
+suspected of blasphemy against the Lord Ruler or of
+disguising skaa blood in their line.
+
+Patron Benefit: Steel Ministry
+In addition to offering amenities throughout Scadrial,
+once per week you can ask an obligator to suspend a
+criminal investigation or prosecution (of yourself or
+someone else). However, an obligator’s mercy is fleeting,
+and some crimes are unforgivable. The Obligator
+Pardons table lists the maximum magnitude of crime for
+which you can seek clemency, depending on your tier.
+
+Obligator Pardons
+
+Tier
+Crime Pardoned
+
+1
+1 minor crime (such as stealing less than 1,000 bx, or
+possessing banned texts).
+
+2
+1 medium crime (such as stealing 1,000–3,000 bx, or
+lying to an obligator).
+
+3
+Multiple minor (max 3) or medium (max 2) crimes.
+
+4+
+1 major crime (such as stealing more than 3,000 bx, or
+using Allomancy if you’re skaa).
+
+The Canton of Orthodoxy in Luthadel
+
+is the center of government
+operations in the Final Empire.
+
+=== S. 132 (PDF 135) ===
+Tindwyl  Era 1
+
+Tindwyl is a scholar, a teacher, and a Keeper of Terris
+who obtains her knowledge through rigorous study.
+Tindwyl is confident, worldly, and unafraid to speak
+her mind, especially when she has expertise on the
+matter at hand.
+While she endured the role of a Terris mother in the
+Lord Ruler’s breeding program, Tindwyl studied the
+biographies of historical figures within a set of hidden
+copperminds. She was determined to ensure their stories
+weren’t forgotten under the oppression of the Final
+Empire. After thirty years in the program, she became
+a member of the Synod. Although often perceived by
+others to be a harsh realist, Tindwyl has a charitable
+nature and a sharp insight into people, which she
+ascribes to her experience raising many children.
+Once the Final Empire falls, Tindwyl makes her way
+to Luthadel, where she reunites with Sazed—an old
+friend and fellow Keeper with whom she shared a deep
+respect and love. She also takes a position as a mentor
+to King Elend Venture, counseling him in matters of
+leadership and proving instrumental in his success as
+king. (See the “Sazed” and “Elend Venture” sections
+earlier in this chapter for more about these key figures in
+Tindwyl’s life.)
+Tindwyl dies during the Battle of Luthadel while
+defending the city against the koloss attack.
+Goals and Rewards
+
+If you’re using Tindwyl in your campaign, individual
+PCs who complete goals for her may be able to gain her
+as a patron, and in so doing, gain her patron benefit.
+
+Patron Goals
+Tindwyl might offer goals like the following:
+
+Seek Lost Knowledge. Recover knowledge that
+
+was lost or suppressed by the Final Empire,
+especially relating to interesting historical rulers
+and leaders. This could be practical knowledge or
+purely academic.
+
+Patron Benefit: Tindwyl
+In addition to offering amenities in the Terris Dominance
+after the fall of the Final Empire, Tindwyl can provide
+information about historical figures or assist in studying
+artifacts and historical documents. Additionally, while
+attempting to influence a character in a leadership
+position, you can recall Tindwyl’s lessons to gain an
+advantage on various tests based on your tier, as shown
+in the Tindwyl Patron Advantages table. However, the
+GM might spend C from these tests to introduce various
+challenges, as Tindwyl’s lessons—which primarily deal
+with historical figures—might not always apply perfectly
+to the modern day.
+
+Tindwyl Patron Advantages
+
+Tier
+Tests
+Bonus
+
+1
+Lore
+One advantage
+
+2
+Leadership, Lore
+One advantage
+
+3
+Deduction, Leadership, Lore
+Two advantages
+
+4+
+Deduction, Leadership, Lore, Persuasion
+Two advantages
+
+Additionally, Tindwyl can act as a mentor for Copper
+Feruchemy or Tin Feruchemy (see “Patrons and
+Mentors” at the beginning of this chapter).
+
+Don’t ask questions; say what
+you mean. If you object, object—
+
+don’t leave your words up to
+my interpretation.
+
+Tindwyl, a scholar of historical leaders.
+
+=== S. 133 (PDF 136) ===
+Vin  Era 1
+
+The daughter of a skaa mother she can hardly remember
+and—as she learns much later—of Tevidian Tekiel,
+Vin grew up powerless and destitute in the thieving
+crews of the Final Empire. Vin is a cynical, resourceful
+pragmatist who learned early to never let her guard
+down. One of her greatest strengths is her insight,
+enabling her to cut through distractions and see to
+the heart of things.
+While infiltrating noble society, Vin discovers a love
+of elegance and ball gowns, realizing there’s more to
+life than survival. After killing the Lord Ruler, she’s
+hailed as a religious figure, a role she feels deeply
+uncomfortable with. As empress of the New Empire,
+Vin learns to honor both the mistcloak and the gown as
+important expressions of who she is. Despite a lifetime
+of Ruin’s manipulation, Vin eventually seizes power and
+choice for herself, becoming the hero Scadrial needs.
+Mistborn
+
+Discovered in the skaa thieving crews by Marsh and
+recruited by Kelsier (see “Kelsier and His Crew” earlier
+in this chapter), Vin is at first unaware of her own
+Allomantic abilities. Though suspicious of Kelsier’s
+motives, she allows him to mentor and train her.
+Vin slowly becomes receptive to Kelsier’s values of
+friendship, trust, and community—though she doesn’t
+absorb his prejudices against the nobility.
+Vin throws herself into her role as the country
+noblewoman Valette Renoux, working hard to learn and
+prove her value to the crew. After striving her entire life
+to avoid notice, in learning to be Valette, Vin discovers
+she can choose who she wants to be. At the balls, she
+meets and begins to court Elend Venture (see “Elend
+Venture” earlier in this chapter).
+After Kelsier is killed, Vin accepts the role she
+believes Kelsier was truly training her for: assassin. She
+confronts the Lord Ruler at Kredik Shaw and kills him,
+ending the tyrant’s thousand-year reign.
+Burning Out
+
+Following the death of the Lord Ruler, Vin serves as the
+Mistborn threat behind Elend’s throne, but she feels
+inadequate and unsure of herself. At the same time,
+Elend’s secret half brother, Zane Venture, tempts Vin to
+explore her violent impulses (see “House Venture: Straff
+and Zane” earlier in this chapter). Zane’s influence
+eventually helps Vin realize Elend is who she wants—
+and needs.
+
+When she’s not patrolling, Vin becomes enthralled
+with Alendi’s logbook (see “Alendi, the Hero of Ages”
+in chapter 4). Not realizing the document has been
+altered by Ruin, Vin follows its prophecies to the Well
+of Ascension. Determined to prove herself the true
+Hero of Ages, she seizes and releases the power of
+Preservation—at what appears to be great personal
+cost—and in so doing, inadvertently frees Ruin (see
+“Well of Ascension” in chapter 4).
+Empress and Vessel
+
+After accepting her place as a leader in the doomed
+world, Vin draws on Scadrial’s mists—the gaseous form
+of Preservation’s Investiture—and Ascends as the new
+Vessel of Preservation. Ruin counters Vin’s attempts to
+save humanity until she eventually sacrifices herself to
+destroy him. (For more details, see “Ruin” in chapter 3.)
+
+Legacy
+
+Vin is honored as the Ascendant Warrior and, after
+the Catacendre, as a nighttime guardian in the mists.
+A statue of Vin stands in the Field of Rebirth, next to
+one of Elend.
+
+Goals and Rewards
+
+If you’re using Vin in your campaign, individual PCs
+who complete goals for her may be able to gain her as a
+patron, and in so doing, gain her patron benefit.
+
+Patron Goals
+Vin might offer goals like the following:
+
+Earn Trust. Convince Vin she can trust you through
+
+repeated displays of reliability, such as passing her
+tests of loyalty or defeating assassins sent after Elend
+or Kelsier’s crew.
+
+Influence of the Shards
+
+Preservation chose Vin as his successor when she was
+very young. Ruin sought to corrupt this champion by
+influencing her through her Hemalurgic spike earring.
+Vin was always able to draw on the mists in small ways to
+empower her Allomancy, though this ability was blocked
+whenever she was wearing her earring. After entering the
+Well of Ascension, Vin became more perfectly attuned
+to the Shard’s power, and she could Ascend to become
+Preservation’s Vessel.
+
+=== S. 134 (PDF 137) ===
+Patron Benefit: Vin
+Though Vin doesn’t have access to the normal amenities
+of a patron until the Lord Ruler’s death, she’s interested
+in experimental metallurgy, seeking new and suppressed
+Allomantic metals. She can act as a source of aluminum,
+duralumin, electrum, and gold (see “Recurring Supplies
+of Rare Metals” in chapter 8 of the Mistborn Handbook).
+Additionally, Vin is a skilled assassin; if you name a
+target, Vin will eliminate them for you. The amount of
+time it takes for the assassination to occur is at the GM’s
+discretion. The Vin Assassination Frequency table lists
+how often you can call for her help, depending on your
+tier. However, if you make a request that works against
+Vin’s interests, you risk losing her trust and patronage.
+
+Vin Assassination Frequency
+
+Tier
+Frequency
+
+1–2
+Once per month
+
+3+
+Once per week
+
+Additionally, Vin can act as a mentor for any
+Allomantic power (see “Patrons and Mentors” at
+the beginning of this chapter). Each time you train
+with her, you choose which Allomantic power she
+mentors you in.
+
+Among Mistborn, Vin is a prodigy
+
+with her abilities.
+
+=== S. 135 (PDF 138) ===
+Yomen  Era 1
+
+Aradan Yomen is an obligator who rose to the rank of
+prelan in Fadrex City. As a youth, he’d always planned
+to join the Steel Ministry; joining the obligators seemed
+the obvious path for someone interested in philosophy.
+After the death of the Lord Ruler, Yomen—an honest
+and studied believer all his life—struggles to come to
+terms with this loss. Believing rule should be held by
+those with a divine mandate, Yomen quarrels with
+Ashweather Cett over control of Fadrex City, seizing the
+throne for himself when Cett leaves to besiege Luthadel
+(see “House Cett: Ashweather and Allrianne” earlier in
+this chapter).
+Yomen is an atium Misting, though the Lord Ruler
+worked to keep this ability secret. As king of the Western
+Dominance, Yomen wears a single bead of atium on his
+forehead. Some believe he is hiding Mistborn abilities,
+which aids in his political machinations.
+During the final days of the World of Ash,
+Ruin succeeds in placing a Hemalurgic spike
+in Yomen. However, thanks to Yomen’s logical
+and analytical mind, he removes the metal
+before Ruin takes hold.
+Until the arrival of the New Empire’s army,
+Yomen rules Fadrex City and the Western
+Dominance with renewed stability, creating
+safe harbors of peace in the collapsing world.
+Goals and Rewards
+
+If you’re using Yomen in your campaign,
+individual PCs who complete goals for him
+may be able to gain him as a patron, and in
+so doing, gain his patron benefit. However,
+Yomen’s motivations might not always align
+with those of everyone in the party.
+
+Patron Goals
+For PCs who are willing to risk association,
+Yomen might offer goals like the following:
+
+Impress with Intellect. Show your
+
+command of philosophical and tactical
+learnings by besting Yomen—or his
+rivals—in a battle of wits.
+
+Patron Benefit: Yomen
+Yomen doesn’t have access to the normal amenities of a
+patron until after the Lord Ruler’s death, when he gains
+control over much of the Western Dominance. However,
+if you can contact him, he can provide maps, plans, and
+knowledge to aid your pursuits—especially those against
+enemies you have in common. The information arrives
+at a time of the GM’s discretion; when it does, you can
+choose one cultural or utility expertise you don’t already
+have that’s related to the mission. You temporarily gain
+that expertise until you use this patron benefit again.
+(If you gain the Erudition talent from the Scholar path,
+this expertise counts as being granted by Erudition.)
+Additionally, if you have the Seek Quarry talent from
+the Hunter path, this information can allow you to
+mark a character as your quarry even if you’ve never
+encountered them.
+
+Aradan Yomen,
+faithful obligator.
+
+=== S. 136 (PDF 139) ===
+Elendel Constabulary  Era 2
+
+The Elendel Constabulary is Northern Scadrial’s most
+prominent and expansive law enforcement agency.
+The police force falls under the ultimate purview of
+the governor of Elendel, and it operates according to
+legislation passed by the Senate, at least in theory.
+The constabulary’s jurisdiction extends throughout
+the Basin, allowing Elendel to project its power across
+the whole region, including (albeit rarely) the otherwise
+lawless Roughs. The constabulary’s operations have
+been a source of friction and resentment between
+Elendel and the other cities of the Basin, particularly
+with other cities’ constabularies.
+Regardless of their rank, all members of the constabulary are often colloquially known to the people of the
+Elendel Basin as conners.
+Structure
+
+The constabulary is organized into eight distinct
+precincts corresponding to Elendel’s eight octants.
+Each precinct employs approximately 600 constables
+of varying ranks. A precinct serves a population of
+around six hundred thousand. Although there are fewer
+police per capita in Elendel than lawkeepers per capita
+in the Roughs, the constabulary’s ability to field a force
+of thousands of constables in times of need means their
+presence is often more keenly felt in the day-to-day lives
+of Elenders.
+Each octant has its own headquarters—its precinct
+building—where the local leadership coordinates their
+forces. For the most part, the eight precincts operate
+independently. Each is led by a constable-general, who’s
+historically been chosen from among the city’s nobility.
+In exceptional circumstances, the governor of
+Elendel may appoint a temporary lord high constable
+from among the constables-general to oversee citywide
+operations. Claude Aradel was elevated to this position
+during uprisings stoked by the serial killer Bleeder and
+the Set (see “The Set” later in this chapter).
+
+Ranks
+Within each precinct, the constabulary is organized
+according to a strict hierarchy. Career trajectories are
+relatively fixed, and conners who rise too quickly may
+earn resentment from their colleagues. The following
+are the most common ranks attainable within the
+constabulary:
+
+Constables. Joining as constables, most conners
+
+must work the streets and desks for years to earn a
+promotion to the rank of corporal, then to sergeant.
+Although the promotion of a sergeant to an officer’s
+rank can happen, these are rare exceptions.
+Officers. Young nobles typically join the constabulary
+
+as lieutenants. They can earn a promotion to captain
+if they wield significant influence (whether earned
+or inherited) or if they show exceptional merit in the
+field. The highest-ranking officer in each octant is the
+constable-general, who oversees the whole precinct.
+Qualified Ranks. Constables and officers can earn
+
+the additional titles of detective, senior detective,
+or special detective either by proving themselves
+with investigative case work or by taking formalized
+qualification exams. These titles are in addition to
+any other ranks. Detectives aren’t required to wear
+a uniform.
+Chief Aide. Outside the usual command structure,
+
+constables-general often employ a chief aide. The
+position is highly prized as a sure way to speed the
+development of a promising constable’s career.
+
+Notable Conners
+
+The constabulary membership is, in some ways, full
+of contradictions. As noted above, its hierarchy is
+stratified by class: nobles are afforded officers’ ranks and
+positions of power. In fact, nobles may even enjoy the
+authority of a position in law enforcement from outside
+of the organization. For example, Waxillium Ladrian
+is deputized with “citywide forbearance” in part
+because of his fortune and privilege, as well as his fame.
+However, the constabulary does make some egalitarian
+progress over time. Following the example of Vin as
+the Ascendant Warrior, the profession is no longer
+considered unfeminine.
+The following are representative members of the
+constabulary. (Captain Marasi Colms is also detailed
+later in this chapter.)
+
+Constable-General Reddi
+Though he’d long been valued as a senior member of
+the Fourth Octant precinct, Mathieu Reddi played
+a major role in several historic cases, giving him a
+remarkable boost in his career. Ambitious and eager
+to prove himself, Reddi is steadfastly loyal to his fellow
+constables—particularly Claude Aradel.
+Reddi is well known for his use of excessive force,
+particularly with detainees. His rough interrogation
+technique is supported by many of his colleagues,
+despite violating detainees’ rights.
+
+=== S. 137 (PDF 140) ===
+Claude Aradel
+Among the most prominent members of the Elendel
+Constabulary is Claude Aradel. Over his decades-long
+career, Aradel slowly worked his way from beat conner
+to captain, where his trajectory stagnated as a result
+of prejudices against non-nobles holding leadership
+positions. After a period of retirement, Aradel eventually
+broke through to take leadership of the Fourth Octant,
+becoming the first non-noble constable-general. He later
+succeeded the late Replar Innate as governor of Elendel
+(see the “Rise of Trell” section in chapter 4), serving as
+the first non-noble national leader in Northern Scadrial
+in the post-Catacendre era.
+As a leader, Aradel believes people work best under
+pressure—and particularly when they’re annoyed or in
+competition. Aradel has been known to directly stoke
+rivalries between the people in his employ.
+
+Corrupt Conners
+Like many organizations of its kind, the Elendel
+Constabulary suffers from corruption across all levels.
+That can take the form of street conners taking a sly
+boxing or ten to look the other way, patrols charging
+for their “protection” in vulnerable parts of town, or
+the rich and noble spending their influence to receive
+selective enforcement or favorable judgments.
+Corruption is particularly rife in the Second Octant
+Precinct, where prolific criminal families hold great
+sway. Detective Sergeant Vana Rhone is one of these
+syndicates’ most important agents. Though she collects
+bribes during her field work, her true value to the
+octant’s criminal families comes with her desk work.
+As an electrum Misting (commonly called an Oracle),
+Rhone can study her electrum shadows to anticipate
+possible futures and effectively infiltrate restricted
+constabulary areas without discovery. Once there, she
+steals or destroys evidence and documents which would
+implicate her allies. Her need for a constant supply of
+expensive Allomantic electrum keeps her in debt—and
+under control.
+Policing and Metalborn
+
+Standing apart from the structure of the eight octant
+precincts, the constabulary also maintains a citywide
+department to engage with restricted uses of Allomancy.
+This task force was assembled to support the Allomantic
+Agreement of ’94. The Agreement prohibits certain uses
+of Allomancy, particularly nonconsensual manipulation
+of emotions by Rioters and Soothers.
+
+Since the services of Mistings and Ferrings fetch
+a high price in the private sector, the constabulary
+employs very few Metalborn of its own. Metalborn
+constables are in high demand and are often shared
+between precincts, or even contracted in from external
+organizations. In particular, the constabulary often calls
+in chromium Mistings (commonly called Leechers)
+when a Metalborn is arrested.
+Goals and Rewards
+
+If you’re using the Elendel Constabulary in your
+campaign, individual PCs who complete goals for them
+may be able to gain them as a patron, and in so doing,
+gain their patron benefit.
+
+Patron Goals
+The constabulary might offer goals like the following:
+
+Bust a Crime Ring. Build a case against a noteworthy
+
+criminal or criminal enterprise, then bring them
+to justice.
+Investigate a Corrupt Politician. Even the
+
+Constabulary knows to tread lightly in politics—so
+quietly gather irrefutable evidence of an important
+senator’s misdeeds.
+
+Patron Benefit: Elendel
+Constabulary
+In addition to offering amenities in their stations and
+safehouses throughout Elendel, the constabulary may
+impart limited legal authority by deputizing you for
+a specific operation, temporarily granting the title of
+Honorable Citizen Deputy. If your tier is 3 or higher,
+they instead support a bid with the Senate to grant you
+a permanent citywide deputized forbearance. These
+titles give you an advantage on tests to influence law
+enforcement personnel.
+Additionally, if you collaborate with the constabulary
+on an investigation, they can assign constables to help
+for the duration. The Constabulary Companions table
+shows the maximum help the constabulary sends,
+depending on your tier.
+
+Constabulary Companions
+
+Tier
+Companion
+
+1
+1 constable
+
+2
+1 lawkeeper or informant
+
+3
+1 detective or 3 lawkeepers
+
+4+
+1 detective with an Allomancy module
+
+=== S. 138 (PDF 141) ===
+Ghostbloods  Era 2
+
+A powerful but highly secretive organization, the Ghostbloods were formed to protect the world of Scadrial at
+all costs. They’ve since spread to many planets, with
+separate chapters located throughout the cosmere. The
+Ghostbloods are led by the Cognitive Shadow of Kelsier,
+the Survivor. (For more details on Kelsier, see the
+“Kelsier and His Crew” section earlier in this chapter.)
+Tenets
+
+The Ghostbloods follow three core tenets:
+
+1. Protect Scadrial.
+2. Share information internally, but protect Ghostblood
+secrets from outsiders.
+3. Trust and do not betray other Ghostbloods.
+Structure
+
+Like Kelsier’s former crew, the Ghostbloods function
+as an elite team of specialists. Ghostblood hierarchy
+is based on mentorship, and senior agents nominate
+uniquely skilled or competent candidates for
+recruitment. If a recruit accepts, the nominating agent
+becomes their mentor and immediate superior.
+
+Ghostbloods identify themselves with a tattoo of three
+overlapping diamonds. The design is reminiscent of the
+Marewill flower, created by Harmony to commemorate
+Mare—Kelsier’s wife—and others who were lost.
+Cosmere Travelers
+
+The Ghostbloods rely on their knowledge of the
+cosmere, otherworldly technologies, and advanced
+applications of the Metallic Arts to accomplish their
+goals. They use seons from Sel to communicate,
+and sand from Taldain to detect kinetic Investiture.
+The Ghostbloods learned of electrolysis on other
+planets and now use the process to mass-produce and
+sell aluminum, using the proceeds to finance local
+endeavors on Scadrial.
+
+The Ghostbloods and Marasi communicate through a seon.
+
+Rosharan Ghostbloods
+
+Led by Iyatil and her second, Mraize, the Ghostblood
+chapter on the planet Roshar follows a different
+organizational ethos than the Scadrian chapter. Rosharan
+Ghostbloods have a strict hierarchy, and those who break
+with the group may be hunted or assassinated.
+
+=== S. 139 (PDF 142) ===
+Scadrian Chapter
+
+The Scadrian Ghostbloods are a well-bonded, close-knit
+crew under Kelsier’s leadership. Most Ghostbloods use a
+codename or nickname, especially around outsiders.
+
+Kelsier “The Survivor”
+In Era 2, as the leader of the Ghostbloods, Kelsier is
+affectionately referred to as “Kell” by his local team,
+forgoing formal titles like Survivor or Master Thaidakar
+(as he’s called by Rosharan Ghostbloods). Kelsier works
+toward several goals, including trying to learn how
+the Heralds of Roshar have persisted for thousands
+of years and researching how to move Investiture
+between worlds.
+As a Cognitive Shadow, Kelsier uses Hemalurgy
+to connect his soul to his body. The spike piercing his
+right eye grants him enhanced steelsight—the ability
+of Coinshots and Lurchers to see blue lines leading
+to metals—in addition to the regular vision of his left
+eye. Though he lost his innate Allomantic abilities
+and is unable to leave the Scadrian system, Kelsier
+continues to be one of the most dangerous individuals
+in the cosmere.
+
+Felt
+Felt, the third son of a minor Scadrian noble, is known
+for his competence and discretion. During the last years
+of the Final Empire, Felt was employed as a retainer
+of House Venture, a position he used to access Ruin’s
+Perpendicularity within the Pits of Hathsin.
+Recently, Felt has been working on Roshar, accompanied by his wife, Malli. He may return to Scadrial soon
+to report on the status of Roshar, now isolated under
+the influence of the hybrid Shard Retribution (see the
+“Roshar” section in chapter 3).
+
+Kaise “Codenames Are Stupid”
+Kaise, also known as “Codenames Are Stupid,” is from
+Arelon on the planet Sel. Bonded to a seon named Dao,
+Kaise is able to communicate with Ghostblood agents
+on other worlds. She takes pride in learning languages
+without relying on the Invested Arts, and she manages
+records and communications for the Ghostbloods.
+
+Shri Prasanva “TwinSoul”
+Sanvith Prasanva Maahik va Sila—also known as
+TwinSoul, Grand Aetherbound of the twelve kingdoms,
+and Raj of the Coriander Court—hails from the planet
+Dhatri. A kindly older man, Prasanva is bonded to the
+primal aether Silajana, and he can expend Investiture
+and moisture in his body to create constructs out of
+pink-red crystals called roseite.
+
+Wan ShaiLu “Moonlight”
+Wan ShaiLu, also called Moonlight, is a former thief
+and con artist from the Rose Empire on the planet
+Sel. She’s cunning and strategic, and Kelsier was her
+direct mentor. Shai is a practitioner of Forgery, a Selish
+Invested Art, and she can temporarily alter the Spiritual
+makeup or history of people and objects.
+Goals and Rewards
+
+If you’re using the Ghostbloods in your campaign,
+individual PCs who complete goals for them may be
+able to gain them as a patron, and in so doing, gain their
+patron benefit. Though the Ghostbloods’ motivations
+may not always align with other party members, they’re
+no strangers to agents with divided loyalties.
+
+Patron Goals
+The Ghostbloods might offer goals like the following:
+
+Clandestine Capabilities. Accompany a senior mem­
+
+ber of the Ghostbloods on a mission, during which
+you prove your mettle, intelligence, and proficiency
+in covert operations.
+
+Patron Benefit: Ghostbloods
+The Ghostbloods can provide access to very discreet and
+secretive amenities, even on other worlds. Additionally,
+they can acquire exotic items from places in the cosmere
+beyond Scadrial. At the GM’s discretion, the Ghostbloods can give or loan you a rare piece of Scadrian
+technology or an item from another world, such as:
+
+◆Black sand that turns white when exposed to an effect
+
+within 30 feet that could be detected with Bronze
+Allomancy.
+
+◆A strange cube that allows instantaneous commu­
+
+nication with the Ghostbloods (or other people with
+access to these cubes).
+
+◆A weapon, a set of armor, an aluminum-lined hat
+
+(which protects against emotional Allomancy), or
+another piece of equipment made with aluminum.
+
+◆Spores that explode when exposed to water, forming
+
+a wall of pink-red roseite crystal up to 10 feet tall,
+10 feet wide, and 2 feet thick. This wall instantly
+blocks doorways and creates cover.
+
+◆Items from other books in the Cosmere RPG (at the
+
+GM’s discretion).
+
+You can exchange this item for a new one when you next
+meet with your Ghostblood handler. The Ghostbloods
+can’t provide items that are limited to characters above
+your tier.
+
+=== S. 140 (PDF 143) ===
+The Malwish  Era 2
+
+Following the events at the Sovereign’s Temple (see
+“Search for the Bands of Mourning” in chapter 4),
+the Malwish people rose to prominence among the
+five distinct nations on the Southern Continent.
+Using growing apprehension about possible Northern
+aggression as a catalyst, the Malwish are attempting to
+unify the Southern nations, stilling once-tempestuous
+rivalries.
+Metallic Arts and
+Technology
+
+The Malwish compensate for their comparative lack of
+Metalborn with inventions allowing wider use of the
+Metallic Arts. The Malwish protect their technological
+advantage by closely guarding the secret of creating
+unsealed metalminds and regulating the trade of
+ettmetal. The greatest achievement of the Malwish is
+the creation of Allomantically powered flying airships,
+generating multiple economic and tactical advantages.
+For more about Malwish technology, see “Science and
+Technology” in chapter 1.
+
+Notable Citizens
+
+Malwish society has strict ideas regarding propriety, but
+individuals follow these traditions in their own way, as
+exemplified by the following notable Malwish citizens.
+
+Allik Neverfar
+Allik Neverfar’s rescue by Marasi Colms following the
+crash of the airship Brunstell was one of the first points
+of contact between Northern and Southern Scadrial.
+Marasi and Allik later become romantic partners. Allik
+is currently a “junior goodwill ambassador” to the
+Basin—a largely ceremonial post. He has a carefree
+nature, and he makes excellent pastries.
+
+Daal the Primary
+Admiral Daal, the Primary, is a widely respected
+military leader. A severe man, Daal is quick to seize
+opportunities to further his or his nation’s goals. He’s
+currently preparing to replace the current ambassador to
+the Elendel Basin, should a stronger hand be required in
+the North.
+Goals and Rewards
+
+If you’re using the Malwish in your campaign,
+individual PCs who complete goals for them may be
+able to gain them as a patron, and in so doing, gain their
+patron benefit.
+
+Patron Goals
+The Malwish might offer goals like the following:
+
+Protect Trade Secrets. Track down a spy who stole
+
+Malwish technology and retrieve the stolen items.
+Rescue an Airship Crew. Locate and rescue the
+
+survivors of a missing airship.
+
+Allik Neverfar has a habit
+of raising his mask with
+exuberance.
+
+“So…” Allik said. “I think we
+
+should all go next door and be
+very far away when he does
+this, yah?”
+
+“Yah,” Marasi agreed.
+
+=== S. 141 (PDF 144) ===
+Marasi Colms  Era 2
+
+A rising star in the Fourth Octant Constabulary of
+Elendel, Marasi Colms is perhaps the most active
+constable pursuing the Set (see “The Set” later in
+this chapter). Highly educated, Marasi is particularly
+interested in statistics and seeks to apply them to improve
+everything from law enforcement to city planning.
+The illegitimate daughter of Lord Jackstom Harms,
+Marasi cultivated a shy and timid persona to make
+interacting with her family easier—for them. Although
+Marasi romanticizes the adventures of Roughs
+lawkeepers like Waxillium Ladrian (see “Waxillium
+Ladrian” later in this chapter), she also appreciates
+urban luxuries and doesn’t see the need to compromise
+her femininity in a male-dominated profession.
+Following successes working alongside Waxillium
+and Wayne (see “Wayne” later in this chapter), Marasi
+has proven herself a talented investigator in her own
+right. Ever concerned about the threat the Set poses to
+Elendel, Marasi remains on the lookout for the elusive
+organization. She hopes the right arrest might reveal
+what the Set—and by extension, their mysterious backer,
+Trell—has planned for Scadrial.
+
+Patron Benefit: The Malwish
+In addition to offering amenities throughout Southern
+Scadrial and in their Northern embassies, the Malwish
+may offer to transport you via airship to a location of
+your choosing. If you can get in contact with a Malwish
+ambassador or commander, they can dispatch an airship
+to fly your group across Scadrial. This airship won’t
+knowingly fly you into any kind of danger or enemy
+territory that would require Agility or Stealth tests to
+safely navigate. The amount of time it takes for the
+airship to arrive to help you is at the GM’s discretion.
+The Airship Flight Frequency table lists how often you
+can call for this help, depending on your tier.
+
+Airship Flight Frequency
+
+Tier
+Frequency
+
+1
+Once per year
+
+2
+Once per month
+
+3
+Once per week
+
+4+
+Unlimited
+
+Additionally, at the GM’s discretion, the Malwish
+can give or loan you Southern Scadrian technology, such
+as Allomantic grenades or a Feruchemical medallion
+(see “Rare Creations” in chapter 8 of the Mistborn
+Handbook). You can exchange this item for a new one
+when you next meet with a Malwish representative.
+The Malwish can’t provide items that are restricted to
+characters above your tier.
+
+Marasi Colms has the skills,
+ambitions, and determination
+
+to accomplish great things
+
+for the Elendel Basin.
+
+“Why is it that small-minded men
+
+must destroy that which they know
+is better, and greater, than they?”
+
+—Marasi Colms
+
+=== S. 142 (PDF 145) ===
+A Graduate of Institutions
+
+Marasi received a comprehensive education at the
+University of Elendel, which covered topics from
+simple surgical procedures to ancient languages such as
+Ancient Terris and High Imperial. Marasi specialized
+in legal justice and criminal statistics, originally so
+she could become an attorney like her mother wished.
+While she did briefly work as a solicitor, the practical,
+active work of a constable became her passion.
+From the university to the constabulary, Marasi has
+access to many sources of information, and she excels
+at collating large data sources into illuminating trends.
+Trained in modern interrogation techniques, Marasi
+can goad people into talking at length—until they
+expose themselves in a lie. Marasi occasionally finds
+herself at odds with her constable colleagues, as she’s
+unwilling to let them violate suspects’ rights.
+
+Pulse of Justice
+
+Marasi is a cadmium Misting (commonly called a
+Pulser), who can create a speed bubble which slows
+down time for herself and anyone around her. While
+she was once embarrassed by the perceived limitations
+of her ability, she has grown out of that sentiment and
+now appreciates her gift.
+Though proficient with standard-issue constable
+sidearms, Marasi appreciates the art of target shooting
+with rifles. She was part of a target club at university
+and ranked well in shooting competitions against other
+clubs in the city.
+
+Valuable Relationships
+
+Though illegitimate by birth, Marasi and her half sister
+Steris worked to foster a comfortable relationship (see
+the upcoming “Steris Ladrian” section). Marasi’s past
+infatuation with Waxillium Ladrian has grown into
+mutual respect, and the two are united against the
+threat the Set poses. With Wax occupied with family
+and political duties, Marasi spearheads the hunt for the
+Set, often working alongside Wayne in his new position
+as an Elendel field constable.
+Marasi met Allik Neverfar, a Malwish pilot, during
+her quest to find the Bands of Mourning. Since Allik
+established a more permanent residence in Elendel, the
+two have been in a steady romantic relationship.
+
+Goals and Rewards
+
+If you’re using Marasi in your campaign, individual
+PCs who complete goals for her may be able to gain her
+as a patron, and in so doing, gain her patron benefit.
+
+Patron Goals
+Marasi might offer goals like the following:
+
+Investigate Trell. Uncover and report leads on
+
+activities of the Set, and help set up a sting.
+Protect Elendel. Keep the peace in the city: track
+
+down an elusive thief, uncover a corrupt politician,
+or help bust a crime ring.
+
+Patron Benefit: Marasi Colms
+In addition to offering amenities in areas where the
+constabulary has a presence within the Elendel Basin,
+at the GM’s discretion, Marasi can also give or loan
+you constabulary-issued items, such as:
+
+◆Non-special firearms, other weapons, and armor.
+
+◆Constabulary equipment, including aluminum-lined
+
+hats (which protect against emotional Allomancy),
+knucklebones, magnifying lenses, or manacles.
+
+◆Allomantic grenades infused with Cadmium
+
+Allomancy (see “Rare Creations” in chapter 8
+of the Mistborn Handbook).
+
+The maximum number of items you can have from
+Marasi at one time is equal to your tier, and you
+can request the same item (including Allomantic
+grenades) multiple times. You can exchange these
+items for different ones and have Marasi recharge any
+used Allomantic grenades when you next meet with
+her. Marasi can’t provide items that are restricted to
+characters above your tier.
+Additionally, Marasi can act as a Cadmium
+Allomancy mentor (see “Patrons and Mentors” at
+the beginning of this chapter).
+
+=== S. 143 (PDF 146) ===
+MeLaan  Era 1   Era 2
+
+MeLaan is a kandra of the Seventh Generation
+who was raised and mentored by TenSoon of the
+Third Generation. An independent spirit, MeLaan
+enjoys teasing (and sometimes flirting with) her
+companions. Her sense of humor is often macabre,
+especially by human standards. She holds a Blessing of
+Stability, granting enhanced emotional fortitude, and
+contributing to her strong sense of self.
+MeLaan switches between masculine, feminine,
+and androgynous features, and she prefers artificial
+True Bodies—humanoid skeletons with exaggerated
+features—instead of human bones. One of her
+favorite True Bodies is made of aluminum and has
+built-in weapons.
+
+Rebellious Youth
+
+In her youth during Era 1, MeLaan led a small group of
+young kandra whose eccentric True Bodies pushed the
+bounds of kandra propriety. MeLaan encouraged her
+mentor, TenSoon, to defy kandra leadership, and she
+later broke kandra law to assist him.
+
+Agent of Harmony
+
+In Era 2, MeLaan now acts as an agent of Harmony. She
+currently works with Waxillium Ladrian, Marasi Colms,
+and Wayne. MeLaan’s flirtations with Wayne recently
+developed into a romantic attachment (see the “Wayne”
+section later in this chapter). MeLaan is uncertain of the
+longevity of the relationship, however, as Harmony may
+soon have a new assignment for her on another world.
+
+Goals and Rewards
+
+If you’re using MeLaan in your campaign, individual
+PCs who complete goals for her may be able to gain her
+as a patron, and in so doing, gain her patron benefit.
+
+Patron Goals
+MeLaan might offer goals like the following:
+
+Find the Toxin. Infiltrate a group of Set thieves
+
+and recover a stolen substance that can be used to
+neutralize kandra.
+Return Stolen Property. Track down a kandra who
+
+borrowed a True Body from MeLaan and recover the
+bones, preferably without damaging the skeleton.
+
+Patron Benefit: MeLaan
+Though MeLaan can only offer amenities to other
+kandra, she can provide services to any PC, including
+infiltrating an off-limits location—like a noble keep
+(Era 1) or a constabulary office (Era 2)—to retrieve a
+specific object or piece of information. She may refuse
+such requests if they seem too dangerous, or if they run
+counter to the kandra’s interests in Era 1 or Harmony’s
+interests in Era 2.
+If your tier is 3 or higher, MeLaan may join the PCs
+as a temporary companion for the duration of a mission
+that aligns with her interests. In Era 2, MeLaan doesn’t
+adhere to traditions stemming from the First Contract
+and is one of few kandra skilled in combat. MeLaan
+uses the kandra spy stat block from chapter 8, but her
+Strength and Speed increase by 1, each of her physical
+skills increases by 2, and her health increases by 10.
+
+MeLaan flouts the social
+conventions of both kandra
+and human culture.
+
+=== S. 144 (PDF 147) ===
+Ranette  Era 2
+
+The fierce and innovative gunsmith Ranette is well
+known in her circle of clients and fellow smiths
+for providing excellent customized weaponry and
+tailor-made gadgets. Her work has garnered her a
+loyal customer base, among whom Waxillium Ladrian
+is a regular. For honest folks who help test her novel
+creations or bring her interesting weapons to take apart
+and study, Ranette is even willing to discount or waive
+the cost of their next purchase.
+Originally from the Roughs, Ranette moved to
+Elendel years ago to access electricity for her workshop.
+She lives and works in the Third Octant. Though she
+kept her workshop’s location secret from her more
+troublesome acquaintances—like Wayne—she was
+eventually tracked down—by Wayne—for assistance in
+the Vanishers case (see “Wayne” later in this chapter).
+Ranette is suspicious of Elenders and has no
+compunctions against resorting to violence when
+threatened. She’s particularly sensitive about strangers
+discovering she’s an iron Misting (commonly called
+a Lurcher), to the point where she hires Smokers to
+keep her house private at all times. Nevertheless, she’s
+recently started dating Jaxy, a woman she bowled over
+outside the Coolerim Playhouse.
+
+Goals and Rewards
+
+If you’re using Ranette in your campaign, individual
+PCs who complete goals for her may be able to gain her
+as a patron, and in so doing, gain her patron benefit.
+
+Patron Goals
+Ranette might offer goals like the following:
+
+Field Testing. Test out one of Ranette’s prototype
+
+guns or gadgets and report back.
+Package Delivery. Make sure one of Ranette’s
+
+precious creations reaches its intended recipient,
+a client out in the Roughs.
+
+Patron Benefit: Ranette
+Ranette offers amenities in her home workshop in the
+Third Octant, which acts as a hideout with an armory
+and workbench (see “Hideouts” in chapter 8 of the
+Mistborn Handbook). Ranette’s hideout is constantly
+shielded by a coppercloud (see “Copper Allomancy” in
+chapter 6 of the Mistborn Handbook)—but if asked, she
+usually denies knowing anything about it.
+Additionally, Ranette is a prodigious crafter and
+gunsmith who can help the party become more
+acquainted with the gunsmithing community, both in
+the Basin and the Roughs. Once per month, if you can
+contact her, Ranette will craft you hazekiller rounds
+or invent a firearm as close to your specifications as
+possible (see “Crafting” in chapter 7 of the Mistborn
+Handbook). Anything Ranette makes automatically has
+two upgrades or an advanced item feature, or you can
+work with the GM to design a unique customization.
+The amount of time it takes for the item to arrive is at
+the GM’s discretion.
+
+Ranette has three great
+loves: Jaxy, the shop, and
+a new project.
+
+“You should have mentioned
+
+that you’d brought a bribe. This
+might be enough to get me to
+forgive you!”
+
+=== S. 145 (PDF 148) ===
+ReLuur  Era 1   Era 2
+
+ReLuur, a kandra of the Third Generation, is an
+avid explorer known for his genius and expertise at
+replicating human bodies. ReLuur is driven to plumb
+the unknown areas of history, and he’s a romantic when
+it comes to lost relics.
+ReLuur’s Blessing is made out of pewter, rather
+than one of the four metals commonly used in Kandra
+Blessings. This extraordinarily rare Blessing of Elasticity
+affords ReLuur great flexibility when shaping his body,
+allowing him to create bodies of larger or smaller volume
+out of the same amount of material: He can compress a
+larger mass into a smaller body, and he can use less mass
+than other kandra would need to create a larger body.
+
+Contract Spy
+
+In Era 1, ReLuur spent centuries serving as a
+Contracted spy in exchange for atium. He focused on
+engagements requiring travel to the far reaches of the
+Final Empire.
+
+Hunting Legends
+
+In Era 2, ReLuur became fascinated by the legendary
+Bands of Mourning. He spent two centuries chasing
+them, cataloging his findings in his sketchbook or
+with his evanotype camera. He eventually locates the
+Sovereign’s Temple, the home of the Bands of Mourning
+(see “Search for the Bands of Mourning” in chapter 4).
+Following an ambush by the Set, ReLuur returns
+home missing an entire arm, half his chest, and one
+of his Blessing spikes. The removal of the spike leaves
+ReLuur’s mind fractured, impairing his ability to report
+his findings.
+
+Goals and Rewards
+
+If you’re using ReLuur in your campaign, individual
+PCs who complete goals for him may be able to gain him
+as a patron, and in so doing, gain his patron benefit.
+
+Patron Goals
+ReLuur might offer goals like the following:
+
+Dig Up a Body. In Era 1, procure the body of a
+
+deceased traveling merchant and bring the remains
+to ReLuur so he can assume the merchant’s identity
+in time to catch a barge heading for one of the Outer
+Dominances.
+
+Retrieve Notes. In Era 2, retrieve notes ReLuur left
+
+behind in a remote location, and then help him
+decipher research he no longer remembers, after
+the loss and return of his spike.
+
+Patron Benefit: ReLuur
+ReLuur can only offer amenities to other kandra, but
+if you can contact him and it aligns with his interests,
+he can provide you with directions to a secret location
+of your choosing, subject to the GM’s discretion. The
+ReLuur Aid Frequency table lists how often you can call
+for this help, depending on your tier.
+
+ReLuur Aid Frequency
+
+Tier
+Frequency
+
+1
+Once per month
+
+2
+Once per week
+
+3+
+Unlimited
+
+If your tier is 2 or higher, ReLuur might also assist
+by connecting you with a guide—or acting as your
+guide himself. When this happens, you can choose one
+cultural expertise related to your destination. You count
+as having this expertise until ReLuur assists you with
+travel again.
+
+ReLuur is single-minded,
+consumed by his interests.
+
+=== S. 146 (PDF 149) ===
+The Set  Era 2
+
+A secretive conglomerate that uses proxy corporations
+and organizations, the Set enacts the machinations of
+Trell, an avatar of the Shard Autonomy (see “Scadrial’s
+Shards” in chapter 3). The Set seeks control over
+the entire Elendel Basin—and perhaps even seeks to
+challenge Harmony.
+
+Origins
+
+The Set’s founders—a group of wealthy aristocrats who
+originally met in an Elendel establishment called the
+Cardinal Club—took notice of the Ghostbloods’ covert
+activities and recognized the opportunity to gain power
+through the patronage of a supernatural entity. Lacking
+an awareness of the wider cosmere, the Set sought
+out ancient deities as alternatives to Harmony. It was
+through these activities that Telsin Ladrian first made
+contact with Autonomy.
+Autonomy had long ago seeded “Trell” into the
+Nelazan religion of Classical Scadrial, Trelagism. The
+religion reemerged and evolved into the Set’s modern
+cult of Trellism (see “Trelagism and Trellism” in
+chapter 3). Autonomy replaced the original Nelazan
+myths with new doctrine, including prophecies
+surrounding Autonomy’s alien army.
+
+Structure
+
+The six ranks of Set leadership are Cycle, Array, Suit,
+Sequence, Series, and the Key. There is only one Key
+and only a small group of Series. Sequences and Suits
+provide most of the leadership in the group, and Cycles
+handle direct oversight of hired personnel. Arrays are
+outside the main chain of command, with moderate
+influence below Suit and Sequence.
+Many Set leaders are embedded within the Basin
+establishment. They exercise significant control over
+Outer Cities such as New Seran and Bilming, and they
+influence factions within the Elendel Senate.
+The Set uses criminal organizations like the Vanishers
+as fronts. Those fronts only share enough information
+for an agent or allied group to complete specific tasks,
+revealing nothing of the Set’s ultimate objectives.
+
+Hidden Guard
+The Hidden Guard is the military wing of the Set,
+identified by distinctive red uniforms. The Guard
+includes a large contingent of Metalborn; some have
+been granted Hemalurgic spikes.
+
+Telsin and Edwarn Ladrian
+are the backbone of the Set.
+
+=== S. 147 (PDF 150) ===
+Otherworldly Influence
+
+Autonomy, masquerading as Trell, is the true power
+behind the Set. Autonomy wishes to establish her
+influence on Scadrial, aiming to rival Harmony’s
+unchallenged authority as the sole Shard of the planet.
+In recent years, Autonomy has enveloped the planet with
+her influence, and she has begun testing Harmony’s
+defenses. Further information about Autonomy is
+presented in chapter 3.
+
+Bearers of the Final Metal
+The so-called “men of gold and red” are an army under
+Autonomy’s command. Trellist prophecy speaks of them
+as “bearers of the final metal” and “destroyers” who will
+come to rule over Scadrial.
+The soldiers in Autonomy’s otherworldly army
+have golden skin, glowing red eyes, and an inhuman
+quality, like living statues. Wielding advanced firearms,
+these soldiers are difficult to control and dangerous
+to unleash.
+
+Dark Machinations
+
+The Set wasn’t initially aware of Trell’s true nature or
+intentions; their members simply sought to reclaim the
+power of ancient Mistings and Mistborn. The Set’s
+plans have stretched through generations, beyond the
+lifetimes of individual members. In pursuit of their
+goals, they resort to horrific extremes, including human
+trafficking, eugenics, and Hemalurgic experimentation
+on unwilling victims. For details on how these plans
+unfold, see “Rise of Trell” in chapter 4.
+
+The Vanishers
+The Set has great interest in manipulating Allomantic
+bloodlines, with the express purpose of breeding
+Misting children. To that end, the Set abducts both
+known Allomancers and people whose family history
+includes an abundance of Allomancers. The gang
+known as the Vanishers serves as the public face of these
+crimes: The Vanishers perform a series of high-profile
+robberies, mostly targeting trains carrying valuable
+cargo into and out of Elendel, obscuring the Set’s true
+operations.
+
+The Community
+Many of the Vanishers’ kidnapping victims are brought
+to an underground community called Wayfarer, hidden
+deep beneath the city of Bilming. The Set convinces
+the prisoners they’re the only people left alive after a
+global disaster.
+
+Hemalurgic Experiments
+Under the guidance of Autonomy and Bleeder, a
+renegade kandra, the Set begins their experimentation
+with the Metallic Art of Hemalurgy. Many of the
+innocent Metalborn abducted by the Vanishers become
+victims of these experiments.
+
+Harmonium Experiments
+The Set is currently developing weapons in service
+of Autonomy’s plan to conquer Scadrial. These
+experiments are being conducted in the city of Bilming,
+using underground construction as a cover for weapons
+testing (see “Weaponized Harmonium” in chapter 4).
+
+Notable Members
+
+The Set’s members live lives steeped in subterfuge,
+strife, and the disposition of the Metallic Arts. The
+following are notable current and former members
+of the Set.
+
+Telsin Ladrian
+For as long as she can remember, Telsin Ladrian has
+placed her goals first—before friends, before family,
+and before any qualms about how she achieves those
+goals. As a young adult, while she was mingling among
+the influential and powerful of Elendel, her ambition
+naturally led her to discover the burgeoning organization
+known as the Set. Telsin joined the Set, recruiting her
+uncle Edwarn Ladrian to ensure she’d have the funds
+necessary for her prospects. Upon making contact with
+Trell, Telsin rapidly rose through the Set’s ranks.
+When her parents died in a coach accident, Telsin
+believed it was a deliberate attack from Harmony’s
+agents—one meant for her. Accordingly, she and
+Edwarn faked their deaths and went into hiding.
+When her brother Waxillium was named heir (see the
+“Waxillium Ladrian” section later in this chapter),
+Telsin was originally unconcerned, but his return proved
+disastrous for the Set: His involvement ultimately cost
+them the Bands of Mourning (see “Search for the Bands
+of Mourning” in chapter 4).
+Telsin rallied her support after the disaster at the
+Sovereign’s Temple, shifted the blame to her uncle
+Edwarn, and continued to pursue her goals. She has
+recently been elevated to the newly formed rank of
+Key—the undisputed leader of the Set’s council of
+Series. Using Hemalurgy and exchanging spikes when
+required, Telsin has employed the abilities of Steel
+Allomancy, Chromium Allomancy, and Iron Allomancy,
+as well as Gold Feruchemy and Tin Feruchemy.
+She now works toward total control of Scadrial, and
+Autonomy is looking favorably on her works.
+
+=== S. 148 (PDF 151) ===
+Edwarn Ladrian
+The fifteenth high lord of House Ladrian, Edwarn was
+well known to high society as a recluse. Though believed
+to be a poor steward of his house, Edwarn was actually
+a devotee of the Set who funneled his wealth into the
+organization. When Edwarn lost his son and heir,
+Hinston, to disease, Edwarn became even more secluded
+in his apparent grief.
+Edwarn’s leadership of House Ladrian came to its
+end when he, his wife, Hildred, and his niece, Telsin,
+faked their deaths in a carriage accident. Thereafter,
+Edwarn devoted himself entirely to the schemes of
+the Set, adopting the codename Mr. Suit. Edwarn
+sponsored the Vanishers and the Community, and he
+gained Steel Allomancy, Chromium Allomancy, and
+Gold Feruchemy through Hemalurgy.
+Hildred Ladrian, unwilling to become part of the
+Set’s machinations, retired to live a quiet life in Bilming,
+mourning her son. Meanwhile, Edwarn eventually dies
+while in custody of the Elendel Constabulary, after
+failing to secure the Bands of Mourning.
+
+Dumad and Getruda
+Dumad and Getruda are a duo of agents who have
+been equipped with Hemalurgic spikes and trained to
+fight Wax and Wayne (see the “Waxillium Ladrian”
+and “Wayne” sections later in this chapter). Focused
+and stoic, Dumad wields the Allomantic abilities of
+steel, duralumin, pewter, chromium, and bronze.
+Like Wayne, Getruda uses Allomantic bendalloy and
+Feruchemical gold. Competitive and shortsighted,
+Getruda attempts to replicate Wayne’s personality in
+addition to his abilities.
+
+Miles “Hundredlives” Dagouter
+A former Cycle of the Set, Miles was a leader of
+the Vanishers, a faithful convert to Trellism, and a
+Twinborn capable of Compounding gold. He served as
+Edwarn’s immediate subordinate, and his crew included
+Tarson, a koloss-blooded Pewterarm. With sufficient
+gold, Miles’s healing capabilities were nearly unlimited.
+A ruthless lawkeeper, Miles grew embittered against
+the Basin and their callous treatment of the Roughs.
+Eventually, Miles was executed for his crimes by the
+Elendel Constabulary.
+
+Goals and Rewards
+
+The Set often plays an important role in Era 2
+campaigns, usually as an antagonist. However,
+individual PCs may wish to align themselves with the
+Set. Such PCs may be able to complete goals for the
+Set to gain them as a patron, and in so doing, gain
+their patron benefit.
+
+Patron Goal
+For PCs who are willing to risk association, the Set
+might offer goals like the following:
+
+Destabilize and Dominate. Complete a task of
+
+sabotage or subterfuge, such as influencing an
+Elendel senator’s vote, financially ruining one of the
+Set’s rivals, or neutralizing the guards outside of a
+noble manor. You’re unlikely to fully understand
+why you need to complete this task.
+
+Patron Benefit: The Set
+In addition to offering amenities (both aboveboard
+and clandestine) across the Elendel Basin, the Set
+exerts a great deal of hidden influence. When in the
+Elendel Basin, you can invoke their patronage to Gain
+Advantage on certain tests, as shown in the Set Patron
+Advantages table. However, when you invoke the Set’s
+name, the GM might spend C to introduce various
+challenges, as Harmony’s agents could discover your
+association with the Set.
+Additionally, if your tier is 2 or higher and you
+complete further goals for the Set, the organization
+might also augment you with Hemalurgy. Upon
+completing a second patron goal for them, you gain
+the Hemalurgy expertise and are implanted with a
+Hemalurgic spike of your choice (see “Hemalurgy” in
+chapter 6 of the Mistborn Handbook). By completing
+additional goals for the Set, you can be implanted with
+up to 3 spikes, provided the combined tier of the spikes
+doesn’t exceed your tier.
+You can exchange any number of your Set-implanted
+spikes for new ones of your choice when you next meet
+with your Set handler, following these same restrictions.
+
+Set Patron Advantages
+
+Tier
+Tests
+Bonus
+
+1
+Intimidation
+One advantage
+
+2
+Deception, Intimidation
+One advantage
+
+3
+Deception, Intimidation, Persuasion
+Two advantages
+
+4+
+Deception, Intimidation, Leadership,
+Persuasion
+
+Two advantages
+
+=== S. 149 (PDF 152) ===
+Steris Ladrian  Era 2
+
+As the sole heir of House Harms, Steris grew up under
+the enormous expectation of improving her family’s
+influence through marriage. While she excelled in
+her lessons on being a proper lady of the house, Steris
+realized the way she understood and navigated the
+world wasn’t the way most people went about life.
+Her extraordinary attention to detail, persistent social
+anxiety, and tendency to over prepare for every occasion
+alienated her from her peers.
+That changed when she met Waxillium (see the
+next section, “Waxillium Ladrian”). What started
+as an agreement to a contractual marriage led to a
+harrowing, unpredictable, and exciting turning point
+in Steris’s life. In the end, she became Lady Ladrian
+not out of obligation, but out of love. While she and
+Wax are regarded as an odd couple by upper society,
+some seasoned politicians recognize Steris has been
+the driving force behind House Ladrian’s financial
+and political recovery. She also laid the groundwork for
+diplomacy and trade between Northern and Southern
+Scadrial, which may have bought the Elendel Basin a
+crucial grace period of low tensions and open dialogue.
+
+Goals and Rewards
+
+If you’re using Steris in your campaign, individual PCs
+who complete goals for her may be able to gain her as a
+patron, and in so doing, gain her patron benefit.
+
+Patron Goals
+Steris might offer goals like the following:
+
+Investigate Information. Verify the veracity of a piece
+
+of economic or political speculation for Steris, either
+by engaging in gossip at a high-society social function
+or by buying a round for a mining company’s crew.
+Survey Holdings. Visit House Ladrian’s various
+
+holdings and businesses to determine the source
+of an anomaly in the house ledgers.
+
+Patron Benefit: Steris Ladrian
+Steris can offer amenities throughout Northern
+Scadrial, either within House Ladrian’s holdings or by
+arranging lodging for you elsewhere (usually Modest or
+Comfortable, as she prefers to be efficient with finances).
+Additionally, Steris is a skilled logistician who excels at
+minimizing risk and creating contingency plans. If your
+mission doesn’t work against her interests, Steris can
+provide you with a number of contingency plans up to
+your tier. When you roll the plot die, you can expend
+one contingency plan to choose a different result, as
+shown on the Steris Contingency table.
+
+Steris Contingency
+
+Original Roll
+Changed Result
+
+Blank
+O or C2
+
+O
+C4
+
+C
+O
+
+The amount of time it takes for the contingency
+plans to arrive is at the GM’s discretion. The Steris Plan
+Frequency table lists how often you can call for her help,
+depending on your tier.
+
+Steris Plan Frequency
+
+Tier
+Frequency
+
+1–2
+Once per month
+
+3+
+Once per week
+
+Politicians and would-be gods
+underestimate Steris Ladrian
+at their own peril.
+
+=== S. 150 (PDF 153) ===
+
+
+=== S. 151 (PDF 154) ===
+Waxillium Ladrian  Era 2
+
+Waxillium Ladrian, Sixteenth High Lord of House
+Ladrian of Elendel, was once a runaway with dreams
+of becoming a hero. He spent twenty years as a
+lawkeeper-for-hire in the Roughs, developing varied
+interests—from philosophy and metallurgy to gunplay
+and investigation. He forged a lifelong friendship with
+his deputy Wayne (see the next section, “Wayne”). Wax
+also met and married Lessie, a fellow lawkeeper who was
+eventually revealed as a kandra agent of Harmony. This
+betrayal by his wife and his god, linked with multiple
+tragedies, deeply marred Wax’s Pathian faith.
+At his heart, Wax is a contrarian. He dislikes being
+told what to do or who to be, but he has no qualms
+about taking advantage of others’ assumptions about
+him. While his exploits and experience as a lawkeeper
+are forever part of him, his house duties, growing family,
+and disputes with Harmony have recently kept Wax
+from active crimefighting. However, his sister Telsin and
+her activities in the Set remain a constant shadow on
+his mind.
+
+Dawnshot
+
+During his time in the Roughs, Wax honed his skill
+with the Metallic Arts and built a reputation for
+himself—first as a dandy, then finally as a seasoned and
+relentless professional. Back in Elendel, reports of his
+exploits earned him the nickname Waxillium Dawnshot,
+though Wax wasn’t aware of the alias until he returned
+to the city.
+As a Twinborn steel Misting (commonly called
+a Coinshot) and iron Ferring (commonly called a
+Skimmer), Wax is exceptionally skilled in Steelpushing.
+Taking advantage of his Terris heritage, he frequently
+stores a portion of his weight away, making him lighter
+and quieter. Wax also often employs experimental
+rounds—gifts from another close friend, Ranette (see
+“Ranette” earlier in this chapter). These complement
+Wax’s Allomantic abilities, allowing him to push on his
+bullets to make shots that seem impossible.
+
+Family and Responsibility
+
+After several high-profile cases in Elendel, as well as the
+skirmish over the Bands of Mourning with the Set, Wax
+has dedicated himself to the politics of Elendel. He’s
+made more headway in the Senate than he expected,
+perhaps specifically because of his unique perspective
+and his reliance on his wife, Steris (see the previous
+“Steris Ladrian” section). However rough he may be
+around the edges, Wax has grown quite well into his role
+as a leader.
+Though their marriage was originally intended to be
+contractual, Steris and Wax’s affection for one another
+eventually became genuine. As new parents, Wax and
+Steris now divide their time between work, family, and
+keeping up with new discoveries in metallurgy.
+To properly turn to this new page of his life, Wax has
+moved his family residence to the penthouse at Ahlstrom
+Tower. He uses the Ladrian Mansion in the Fourth
+Octant as a residence for his allies as well as a private
+laboratory for his experiments.
+
+Waxillium Ladrian thinks of
+himself as a simple lawkeeper,
+but he’s a detective, a scientist,
+
+a high lord, and more.
+
+Opposite: Wax and Steris
+
+enjoy an evening flight.
+
+OPPOSITE: CYNTHIA SHEPPARD; RIGHT: MARIA DIMOVA
+
+=== S. 152 (PDF 155) ===
+Goals and Rewards
+
+If you’re using Wax in your campaign, individual PCs
+who complete goals for him may be able to gain him as
+a patron, and in so doing, gain his patron benefit.
+
+Patron Goals
+Wax might offer goals like the following:
+
+Old Friends and Foes. Help Wax’s lawkeeper col­
+
+leagues hunt down some old foes out in the Roughs.
+Weapon Retrieval. Locate and return a gun
+
+Ranette loaned Wax, which he dropped during
+a gunfight—again.
+
+Patron Benefit: Waxillium Ladrian
+In addition to offering amenities both in House
+Ladrian’s various holdings and the Roughs, you can
+invoke Wax’s patronage throughout Northern Scadrial
+to gain an advantage on various tests, as shown in the
+Wax Patron Advantages table. However, when you
+invoke Waxillium “Dawnshot” Ladrian’s name, raise
+the stakes. The GM might spend C from this test to
+introduce various challenges, as Wax has made many
+enemies through the years, from criminals and conners
+to politicians and nobles.
+
+Wax Patron Advantages
+
+Tier
+Tests
+Bonus
+
+1
+Intimidation
+One advantage
+
+2
+Intimidation, Leadership
+One advantage
+
+3
+Intimidation, Leadership,
+Persuasion
+
+Two advantages
+
+4+
+Insight, Intimidation, Leadership,
+Persuasion
+
+Two advantages
+
+Additionally, Wax can train you in a variety of areas
+during downtime (see “Downtime” in chapter 9 of the
+Mistborn Handbook). He can act as a Steel Allomancy
+or Iron Feruchemy mentor (see “Patrons and Mentors”
+at the beginning of this chapter), or you can gain an
+expertise in any firearm (including special firearms)
+or the Metallurgy utility expertise.
+
+Wayne  Era 2
+
+Ever the prankster and jokester, Wayne—known in
+later years as Wayne Terrisborn—is both endearing and
+aggravating—and sometimes completely baffling. He
+can be profound, crass, menacing, and reassuring, all in
+the space of a single sentence. A poet with abstraction
+and a genius at insightful extrapolation, Wayne can
+make remarkably accurate assessments with just a few
+details about a person. After Waxillium Ladrian saved
+a teenage Wayne from the noose and gave him a second
+chance (see the earlier “Waxillium Ladrian” section),
+Wayne became the lawkeeper’s reliable deputy.
+Though he rarely talks about his youth, Wayne is
+aware of how life in the Roughs works and the influence
+mining companies have out there. Wayne grew up
+in Tinweight Settlement as an orphan, after both his
+parents died in separate mining accidents. A series of
+poor choices led to Wayne robbing and murdering a
+man, an act he works very hard to make up for—and
+one for which he doesn’t believe he deserves forgiveness.
+Wayne’s flirtations with MeLaan recently developed
+into a romantic attachment (see “MeLaan” earlier in
+this chapter).
+
+Sliding in Gold
+
+Wayne is a Twinborn, able to use Allomantic bendalloy
+and Feruchemical gold. As a Slider and Bloodmaker,
+he can create speed bubbles that increase the passage
+of time for himself and others nearby, and he can heal
+quickly with the use of his goldminds.
+After investing his reward from the Vanishers
+case into a burgeoning electrical market, Wayne has
+secretly amassed a large fortune. With this enormous
+wealth, Wayne has invested in numerous other
+frivolous opportunities, most of which have also
+turned large profits.
+
+Pockets and Hats
+
+Wayne constantly borrows or trades items—or in other
+words, he pickpockets and steals. This practice is usually
+treated as a quirk by his friends and associates. Wayne
+has the uncanny ability to inadvertently give the right
+item to the right person at the right time.
+Wayne also has a gift for impersonation. Keenly
+aware of the intricacies of accents, he can pick up new
+speech patterns after less than a minute of conversation.
+Combined with the appropriate wardrobe (especially the
+hat), Wayne can easily infiltrate a place by looking and
+sounding like he was meant to be there.
+
+=== S. 153 (PDF 156) ===
+Goals and Rewards
+
+If you’re using Wayne in your campaign, individual PCs
+who complete goals for him may be able to gain him as a
+patron, and in so doing, gain his patron benefit.
+
+Patron Goals
+Wayne might offer goals like the following:
+
+Create Distraction. Help divert attention away from
+
+Wayne with sabotage, a fight, or some other spectacle
+so no one—including you—knows what Wayne
+got up to.
+Foil the “Assassins.” Keep Wayne’s dreaded accoun­
+
+tants, Call and Daring, away. There’s no peace to be
+had if the peacekeeper ain’t got none himself!
+
+Patron Benefit: Wayne
+Though Wayne is obscenely wealthy, he (by choice)
+doesn’t have access to the normal amenities of a patron.
+However, he has the uncanny ability to “trade” for
+whatever you might need… or what Wayne thinks you’ll
+need. Once per day when you meet with Wayne, you can
+mention an object you want and roll a plot die. Work
+with the GM to select a small, interesting item on your
+person Wayne “trades” from you (pickpockets) and
+
+replaces with a different item he considers to have equal
+value; Wayne’s idea of value has absolutely nothing to do
+with how much the item costs. The item you receive in
+the trade depends on the result of the plot die:
+
+◆On C, the item you receive is bafflingly useless,
+
+with practically no monetary value, such as a half-
+eaten sandwich.
+
+◆On a blank, you receive an item close to what you
+
+requested, of a similar monetary value to what Wayne
+took—both at the GM’s discretion.
+
+◆On O, you receive an item that’s somehow
+
+spectacularly better for your current situation than
+what you asked for, though you might not understand
+why at first.
+
+Additionally, Wayne can act as a Bendalloy Allomancy
+or Gold Feruchemy mentor (see “Patrons and Mentors”
+at the beginning of this chapter). If Wayne mentors you
+in Bendalloy Allomancy and your tier is 2 or higher,
+completing another of his patron goals causes him to
+become a source of bendalloy for you (see “Recurring
+Supplies of Rare Metals” in chapter 8 of the Mistborn
+Handbook).
+
+Crass and unserious,
+Wayne somehow always
+comes through when
+it counts.
+
+“Ain’t nobody what
+knows the cow better than
+the butcher, Wax.”
+
+=== S. 154 (PDF 157) ===
+

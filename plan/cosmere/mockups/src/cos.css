@@ -1,0 +1,49 @@
+@font-face{font-family:Plantin;src:url(fonts/cos-plantin.woff2)}
+@font-face{font-family:Plantin;font-weight:700;src:url(fonts/cos-plantin-bold.woff2)}
+@font-face{font-family:Plantin;font-style:italic;src:url(fonts/cos-plantin-italic.woff2)}
+@font-face{font-family:Laski;src:url(fonts/cos-laski.woff2)}
+@font-face{font-family:Laski;font-weight:600;src:url(fonts/cos-laski-bold.woff2)}
+@font-face{font-family:Laski;font-weight:700;src:url(fonts/cos-laski-bold.woff2)}
+@font-face{font-family:Penumbra,PenumbraSans,Plantin,serif;src:url(fonts/cos-penumbra-serif.woff2)}
+@font-face{font-family:PenumbraSans;src:url(fonts/cos-penumbra-sans.woff2)}
+
+:root{
+  --gold:#c59e57; --gold-hell:#e2c58a; --gold-dunkel:#8f7136;
+  --navy:#121a2e; --navy2:#1a2642; --navy3:#24345a; --sl-blau:#3f6db5;
+  --graphit:#252427; --graphit2:#323134; --asche:#6f6a6a; --mb-rot:#a33a2c;
+  --papier-sl:#eef0f3; --tinte-sl:#16233f; --papier-mb:#efebe6; --tinte-mb:#2a2627;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1440px}
+body{font-family:Plantin,Georgia,serif;-webkit-font-smoothing:antialiased}
+img{display:block}
+
+/* ---------- Kopfzeile ---------- */
+.kopf{position:absolute;top:0;left:0;right:0;height:56px;display:flex;align-items:center;padding:0 22px;z-index:20}
+.kopf.fest{position:relative}
+.kopf .logo{display:flex;align-items:center;gap:10px;height:56px}
+.kopf .logo img{height:34px}
+.kopf .logo .wm{font-family:Penumbra,PenumbraSans,Plantin,serif;color:var(--gold);font-size:22px;letter-spacing:.06em}
+.kopf .logo .pfeil{width:9px;height:9px;border-right:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:rotate(45deg) translateY(-3px);margin-left:4px;opacity:.8}
+.reiter{display:flex;height:56px;margin-left:34px}
+.reiter a{display:flex;align-items:center;padding:0 20px;font-family:Laski;font-weight:600;font-size:14px;letter-spacing:.09em;text-transform:uppercase;color:#c9cfdc;text-decoration:none}
+.reiter a.an{color:var(--gold-hell)}
+.knoepfe{margin-left:auto;display:flex;gap:20px;align-items:center}
+.knoepfe svg{width:20px;height:20px;stroke:#d8dce6;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+.unter{display:flex;align-items:stretch;height:42px;padding:0 22px 0 40px;position:relative}
+.unter a{display:flex;align-items:center;padding:0 15px;font-family:Laski;font-size:13.5px;color:#cdd3df;text-decoration:none;position:relative}
+.unter a.an{color:var(--gold-hell);font-weight:600}
+.unter a.an::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:2px;background:var(--gold)}
+.unter .rechts{margin-left:auto;display:flex;align-items:center}
+
+/* ---------- Erklär-Notizen ---------- */
+.note{position:absolute;z-index:50;background:#ffe55c;color:#111;font:600 12.5px/1.35 Laski,Arial,sans-serif;padding:7px 10px;border-radius:3px;box-shadow:0 2px 8px rgba(0,0,0,.35);max-width:260px}
+.note::before{content:attr(data-n);display:inline-block;background:#111;color:#ffe55c;border-radius:50%;width:19px;height:19px;text-align:center;line-height:19px;margin-right:6px;font-size:11px}
+body.sauber .note{display:none}
+/* ß fehlt in den Buch-Teilsätzen → aus EB Garamond */
+@font-face{font-family:Plantin;src:url(fonts/eb-garamond-latin-400-normal.woff2);unicode-range:U+00DF}
+@font-face{font-family:Plantin;font-weight:700;src:url(fonts/eb-garamond-latin-700-normal.woff2);unicode-range:U+00DF}
+@font-face{font-family:Plantin;font-style:italic;src:url(fonts/eb-garamond-latin-400-italic.woff2);unicode-range:U+00DF}
+@font-face{font-family:Laski;src:url(fonts/figtree-latin-400-normal.woff2);unicode-range:U+00DF}
+@font-face{font-family:Laski;font-weight:600;src:url(fonts/figtree-latin-600-normal.woff2);unicode-range:U+00DF}
+@font-face{font-family:Laski;font-weight:700;src:url(fonts/figtree-latin-600-normal.woff2);unicode-range:U+00DF}

@@ -1,0 +1,87 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="cos.css">
+<style>
+@font-face{font-family:Dingbats;src:url(fonts/cos-dingbats.woff2)}
+body{background:var(--papier-mb) url(img/mb-papier.jpg) center -120px/1440px auto;color:var(--tinte-mb);position:relative}
+.kopfbox{background:#1d1c1f url(img/mb-graphit.jpg) center/1440px auto}
+.kopf .logo img{height:32px}
+.reiter a.an{background:rgba(60,58,62,.95)}
+.unter{background:rgba(60,58,62,.95)}
+.schalter{display:flex;height:42px;margin-left:auto}
+.schalter a{padding:0 13px}
+.schalter .tr{width:1px;background:rgba(197,158,87,.45);margin:12px 8px}
+main{display:grid;grid-template-columns:600px 1fr;gap:46px;padding:34px 70px 60px}
+.tafel{position:relative}
+.kopfz{display:grid;grid-template-columns:104px repeat(4,1fr);gap:10px;margin-bottom:8px;font-family:Laski;font-weight:600;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#7a6f63;text-align:center}
+.reihe{display:grid;grid-template-columns:104px repeat(4,1fr);gap:10px;margin-bottom:12px;align-items:center}
+.reihe .rl{font-family:Penumbra,PenumbraSans,Plantin,serif;font-size:15px;letter-spacing:.04em;color:#4b4144;writing-mode:horizontal-tb;text-align:right;padding-right:6px}
+.m{position:relative;cursor:pointer;text-align:center}
+.m img{width:100%;aspect-ratio:1.3;object-fit:cover;border:1px solid rgba(42,38,39,.35);box-shadow:0 3px 8px rgba(0,0,0,.18)}
+.m span{display:block;font-family:Laski;font-weight:600;font-size:12.5px;margin-top:5px;color:#3b3335}
+.m.an img{outline:2px solid var(--gold);outline-offset:3px}
+.m.an span{color:#8b5a12}
+.extra{display:flex;gap:14px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(42,38,39,.18)}
+.extra .m{width:126px}
+.extra .m img{aspect-ratio:1.3}
+.detail{position:relative}
+.dk{display:flex;gap:24px;align-items:center;padding-bottom:18px;border-bottom:1px solid rgba(197,158,87,.8)}
+.dk img{width:150px;aspect-ratio:1.3;object-fit:cover;border:1px solid rgba(42,38,39,.4)}
+.dk h1{font-family:Penumbra,PenumbraSans,Plantin,serif;font-weight:normal;font-size:50px;letter-spacing:.04em;line-height:1;color:#2a2627}
+.dk h1 small{font-family:Laski;font-size:12px;color:#8b8079;letter-spacing:.03em;margin-left:10px}
+.dk .tags{margin-top:8px;font-family:Laski;font-weight:600;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8b5a12}
+.spalten{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:22px}
+.sp h2{font-family:Penumbra,PenumbraSans,Plantin,serif;font-weight:normal;font-size:24px;letter-spacing:.04em;color:#2a2627;display:flex;align-items:baseline;gap:10px}
+.sp h2 em{font-family:Laski;font-style:normal;font-size:12.5px;color:#8b8079;letter-spacing:.02em}
+.sp p{font-size:15.5px;line-height:1.55;margin:8px 0 14px}
+.kraft{background:rgba(255,253,250,.75);border:1px solid rgba(42,38,39,.16);border-left:3px solid var(--mb-rot);padding:12px 14px;margin-bottom:12px}
+.kraft h4{font-family:Laski;font-weight:700;font-size:14.5px}
+.kraft h4 i{display:block;font-style:normal;font-family:Laski;font-weight:400;font-size:12px;color:#7a6f63;margin-top:2px}
+.dg{font-family:Dingbats;font-size:10px;color:var(--mb-rot);margin-left:4px}
+.kraft p{font-size:14.5px;line-height:1.5;margin:6px 0 0}
+.kraft p b{font-family:Plantin;font-weight:700}
+.sp.feru .kraft{border-left-color:#4f6c8a}
+</style></head><body>
+<div class="kopfbox">
+<header class="kopf fest"><div class="logo"><img src="img/mistborn-emblem.png"><span class="wm">MISTBORN</span><span class="pfeil"></span></div>
+<nav class="reiter"><a>Welt</a><a>Figuren</a><a class="an">Charaktere</a><a>Regeln</a><a>Spielleitung</a></nav><div class="knoepfe"></div></header>
+<nav class="unter"><a>Erschaffung</a><a>Herkunft</a><a>Werte</a><a>Heroische Pfade</a><a>Metallgeborene</a><a class="an">Metallkünste</a><a>Gegenstände</a><a>Ziele & Belohnungen</a><a>Tiergefährten</a><a>Charakterbogen</a>
+<div class="schalter"><span class="tr"></span><a>Ära 1</a><a>Ära 2</a><a class="an">Beide</a></div></nav>
+</div>
+<main>
+  <div class="tafel">
+    <div class="kopfz"><div></div><div>Ziehen · extern</div><div>Drücken · extern</div><div>Ziehen · intern</div><div>Drücken · intern</div></div>
+    <div class="reihe"><div class="rl">Physisch</div>
+      <div class="m"><img src="img/metall-iron.jpg"><span>Eisen</span></div><div class="m an"><img src="img/metall-steel.jpg"><span>Stahl</span></div><div class="m"><img src="img/metall-tin.jpg"><span>Zinn</span></div><div class="m"><img src="img/metall-pewter.jpg"><span>Hartzinn</span></div></div>
+    <div class="reihe"><div class="rl">Geistig</div>
+      <div class="m"><img src="img/metall-zinc.jpg"><span>Zink</span></div><div class="m"><img src="img/metall-brass.jpg"><span>Messing</span></div><div class="m"><img src="img/metall-copper.jpg"><span>Kupfer</span></div><div class="m"><img src="img/metall-bronze.jpg"><span>Bronze</span></div></div>
+    <div class="reihe"><div class="rl">Erhöhend</div>
+      <div class="m"><img src="img/metall-chromium.jpg"><span>Chrom</span></div><div class="m"><img src="img/metall-nicrosil.jpg"><span>Nicrosil</span></div><div class="m"><img src="img/metall-aluminum.jpg"><span>Aluminium</span></div><div class="m"><img src="img/metall-duralumin.jpg"><span>Duralumin</span></div></div>
+    <div class="reihe"><div class="rl">Zeitlich</div>
+      <div class="m"><img src="img/metall-cadmium.jpg"><span>Cadmium</span></div><div class="m"><img src="img/metall-bendalloy.jpg"><span>Bendalloy</span></div><div class="m"><img src="img/metall-gold.jpg"><span>Gold</span></div><div class="m"><img src="img/metall-electrum.jpg"><span>Elektrum</span></div></div>
+    <div class="extra"><div class="m"><img src="img/metall-atium.jpg"><span>Atium</span></div><div class="m"><img src="img/haemalurgie.jpg"><span>Hämalurgie</span></div></div>
+  </div>
+  <div class="detail">
+    <div class="dk"><img src="img/metall-steel.jpg"><div><h1>Stahl</h1><div class="tags">Physisch · extern · drückend</div></div></div>
+    <div class="spalten">
+      <div class="sp allo"><h2>Allomantie <em>Münzwerfer · S. 205</em></h2>
+        <p>Stahl-Allomantie lässt dich blaue Linien sehen, die von deiner Körpermitte zu nahen Metallgegenständen reichen. Du kannst diese Metallquellen mit einem Stahlstoß wegdrücken – je nachdem, was massiger ist, bewegst du dich oder den Gegenstand.</p>
+        <div class="kraft"><h4>Stahl verbrennen <i>Aktivierung <span class="dg">1</span> · Dauer 1 Runde</i></h4>
+          <p>Solange du 1 Investitur oder mehr hast, kannst du eine kleine Menge Stahl verbrennen, ohne Investitur auszugeben. Bis zum Ende deines nächsten Zuges spürst du jede Metallquelle in Reichweite deiner Metallkunst und erfährst ihre Größe.</p></div>
+        <div class="kraft"><h4>Stahlstoß <i>Aktivierung <span class="dg">1</span> · Sofort</i></h4>
+          <p><b>Antreiben.</b> Du oder der Gegenstand – was kleiner ist – wird je ausgegebener Investitur bis zu 20 Fuß in gerader Linie weggestoßen.</p>
+          <p><b>Münze schießen.</b> Ist der Gegenstand kleiner als du, schießt du ihn als gefährliches Geschoss: Fernkampfangriff mit Allomantie gegen die Physische Verteidigung, 1W4 Wuchtschaden.</p></div>
+      </div>
+      <div class="sp feru"><h2>Ferochemie <em>Stahlläufer · S. 243</em></h2>
+        <p>Mit Stahl-Ferochemie speicherst du körperliche Geschwindigkeit in deinem Stahlgeist. Beim Speichern bewegst du dich träge wie durch Sirup; zapfst du die Geschwindigkeit an, bewegst du dich um ein Vielfaches schneller als sonst.</p>
+        <div class="kraft"><h4>Geschwindigkeit speichern <i>Aktivierung <span class="dg">1</span> · 1 Ladung je Szene</i></h4>
+          <p>Du wirst Geschwächt [Tempo −1] und kannst die Aktion Bewegen nur einmal pro Zug nutzen. Nach jeder Szene, in der du die ganze Zeit gespeichert hast, erhält dein Stahlgeist 1 Ladung.</p></div>
+        <div class="kraft"><h4>Geschwindigkeit anzapfen <i>Aktivierung <span class="dg">1</span> · Ränge in Ferochemie</i></h4>
+          <p>Gib 1 Ladung aus: Du wirst Gestärkt [Tempo +2] und kannst einmal pro Zug Bewegen als freie Aktion nutzen.</p></div>
+      </div>
+    </div>
+  </div>
+</main>
+<div class="note" data-n="1" style="top:62px;right:70px;max-width:260px">Ären-Schalter rechts in der Unterleiste – filtert Welt, Figuren, Schauplätze und Gegner (aktiver Punkt wieder mit Goldlinie)</div>
+<div class="note" data-n="2" style="top:140px;left:20px;max-width:240px">Metalltafel 4×4 aus den geprägten Metallplatten des Handbuchs, sortiert wie die Allomantie-Tabelle; Atium (Gottmetall) darunter</div>
+<div class="note" data-n="3" style="top:300px;left:760px;max-width:300px">Allomantie und Ferochemie desselben Metalls nebeneinander; Kräfte als Karten mit Aktionssymbolen aus der Buch-Schrift</div>
+<div class="note" data-n="4" style="top:830px;left:90px;max-width:300px">Metallnamen und Kräfte sind Vorschläge – kommen aus der Begriffsliste (z. B. Hartzinn, Bendalloy noch offen)</div>
+<script src="icons.js"></script></body></html>

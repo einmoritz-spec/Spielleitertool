@@ -1,0 +1,118 @@
+{
+ "slug": "mb-legacy",
+ "versatz_pdf_minus_buch": 3,
+ "kapitel": [
+  {
+   "datei": "00_vorspann.txt",
+   "titel": "Vorspann",
+   "pdf_von": 1,
+   "pdf_bis": 4,
+   "buch_von": -2
+  },
+  {
+   "datei": "01_introduction.txt",
+   "titel": "Introduction",
+   "pdf_von": 5,
+   "pdf_bis": 28,
+   "buch_von": 2
+  },
+  {
+   "datei": "02_chapter-1-echoes-of-the-lost.txt",
+   "titel": "Chapter 1: Echoes of the Lost",
+   "pdf_von": 29,
+   "pdf_bis": 44,
+   "buch_von": 26
+  },
+  {
+   "datei": "03_chapter-2-behind-gilded-masks.txt",
+   "titel": "Chapter 2: Behind Gilded Masks",
+   "pdf_von": 45,
+   "pdf_bis": 60,
+   "buch_von": 42
+  },
+  {
+   "datei": "04_chapter-3-the-many-and-the-few.txt",
+   "titel": "Chapter 3: The Many and the Few",
+   "pdf_von": 61,
+   "pdf_bis": 76,
+   "buch_von": 58
+  },
+  {
+   "datei": "05_chapter-4-eternity-s-vault.txt",
+   "titel": "Chapter 4: Eternity’s Vault",
+   "pdf_von": 77,
+   "pdf_bis": 94,
+   "buch_von": 74
+  },
+  {
+   "datei": "06_chapter-5-engines-and-espionage.txt",
+   "titel": "Chapter 5: Engines and Espionage",
+   "pdf_von": 95,
+   "pdf_bis": 113,
+   "buch_von": 92
+  },
+  {
+   "datei": "07_chapter-6-desire-of-a-hungry-soul.txt",
+   "titel": "Chapter 6: Desire of a Hungry Soul",
+   "pdf_von": 114,
+   "pdf_bis": 155,
+   "buch_von": 111
+  },
+  {
+   "datei": "08_chapter-8-fatal-fashion.txt",
+   "titel": "Chapter 8: Fatal Fashion",
+   "pdf_von": 156,
+   "pdf_bis": 174,
+   "buch_von": 153
+  },
+  {
+   "datei": "09_chapter-9-all-ends-in-luthadel.txt",
+   "titel": "Chapter 9: All Ends in Luthadel",
+   "pdf_von": 175,
+   "pdf_bis": 191,
+   "buch_von": 172
+  },
+  {
+   "datei": "10_appendix-a-adversaries.txt",
+   "titel": "Appendix A: Adversaries",
+   "pdf_von": 192,
+   "pdf_bis": 242,
+   "buch_von": 189
+  },
+  {
+   "datei": "11_appendix-b-items.txt",
+   "titel": "Appendix B: Items",
+   "pdf_von": 243,
+   "pdf_bis": 244,
+   "buch_von": 240
+  },
+  {
+   "datei": "12_appendix-c-eternity-spike.txt",
+   "titel": "Appendix C: Eternity Spike",
+   "pdf_von": 245,
+   "pdf_bis": 245,
+   "buch_von": 242
+  },
+  {
+   "datei": "13_appendix-d-handouts.txt",
+   "titel": "Appendix D: Handouts",
+   "pdf_von": 246,
+   "pdf_bis": 258,
+   "buch_von": 243
+  },
+  {
+   "datei": "14_appendix-e-downtime.txt",
+   "titel": "Appendix E: Downtime",
+   "pdf_von": 259,
+   "pdf_bis": 264,
+   "buch_von": 256
+  },
+  {
+   "datei": "15_appendix-f-the-guardians.txt",
+   "titel": "Appendix F: The Guardians",
+   "pdf_von": 265,
+   "pdf_bis": 270,
+   "buch_von": 262
+  }
+ ]
+}

@@ -27,5 +27,8 @@ Ordner an einen beliebigen Platz entpacken, z. B. C:\Spiele\Spielleitertool. Ein
 Eigene Daten (Notizen, geladene PDFs) liegen im Benutzerprofil (%APPDATA%\Erzähler-Tafel) und bleiben bei Updates erhalten, wenn du nur den Ordner austauschst.
 Die App startet im Vollbild (ohne Titelleiste). F11 schaltet Vollbild ein/aus. Zoom: Strg + Mausrad oder Strg +/-.
 T
-( cd "$OUT" && rm -rf work && zip -qr Spielleitertool-Windows.zip Spielleitertool )
-echo "Fertig: $OUT/Spielleitertool-Windows.zip"
+( cd "$OUT" && rm -rf work )
+# In Teil-ZIPs unter 450 MB aufteilen (Upload-Grenzen). Jedes Teil enthält den Ordner "Spielleitertool\";
+# alle Teile in denselben Zielordner entpacken, dann ergänzen sie sich zur vollständigen App.
+python3 "$REPO/desktop/teile_zippen.py" "$OUT" Spielleitertool 450
+ls -la "$OUT"/*.zip

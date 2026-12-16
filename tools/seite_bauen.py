@@ -114,8 +114,10 @@ def main():
             if not os.path.isdir(os.path.join(o.out, d)):
                 print("WARNUNG: %s gehört nach %s, fehlt aber" % (d, name))
             continue
-        if os.path.exists(os.path.join(o.out, d)):
+        weiterleitung_da = os.path.isfile(os.path.join(o.out, d, "index.html")) and len(os.listdir(os.path.join(o.out, d))) == 1 and "location.replace" in open(os.path.join(o.out, d, "index.html"), encoding="utf-8").read()
+        if os.path.exists(os.path.join(o.out, d)) and not weiterleitung_da:
             print("WARNUNG: %s liegt hier, gehört aber nach %s – wird ersetzt" % (d, repo))
+        if os.path.exists(os.path.join(o.out, d)):
             shutil.rmtree(os.path.join(o.out, d))
         os.makedirs(os.path.join(o.out, d))
         with open(os.path.join(o.out, d, "index.html"), "w", encoding="utf-8") as f:

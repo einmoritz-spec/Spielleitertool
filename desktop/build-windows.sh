@@ -28,7 +28,7 @@ Eigene Daten (Notizen, geladene PDFs) liegen im Benutzerprofil (%APPDATA%\Erzäh
 Die App startet im Vollbild (ohne Titelleiste). F11 schaltet Vollbild ein/aus. Zoom: Strg + Mausrad oder Strg +/-.
 T
 ( cd "$OUT" && rm -rf work )
-# In Teil-ZIPs unter 450 MB aufteilen (Upload-Grenzen). Jedes Teil enthält den Ordner "Spielleitertool\";
+# In Teil-ZIPs unter 380 MB aufteilen (Upload-Grenzen). Jedes Teil enthält den Ordner "Spielleitertool\";
 # alle Teile in denselben Zielordner entpacken, dann ergänzen sie sich zur vollständigen App.
-python3 "$REPO/desktop/teile_zippen.py" "$OUT" Spielleitertool 450
+python3 "$REPO/desktop/teile_zippen.py" "$OUT" Spielleitertool 380
 ls -la "$OUT"/*.zip
